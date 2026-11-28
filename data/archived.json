@@ -1728,5 +1728,31 @@
     "discovered_at": "2026-05-19T19:54:12.054Z",
     "archived_at": "2026-11-22T00:52:50.659Z",
     "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
+  },
+  "gurbaaz27/gpui-crypto-candlesticks": {
+    "name": "gurbaaz27/gpui-crypto-candlesticks",
+    "url": "https://github.com/gurbaaz27/gpui-crypto-candlesticks",
+    "description": "Real-time crypto candlestick charts built with gpui-rs",
+    "stars": 2,
+    "forks": 0,
+    "topics": [
+      "binance",
+      "candlestick",
+      "crypto",
+      "cryptocurrency",
+      "gpui",
+      "gpui-component",
+      "gui",
+      "rust",
+      "zed"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2025-11-28T18:30:34Z",
+    "updated_at": "2025-12-08T09:09:44Z",
+    "pushed_at": "2025-11-28T18:31:21Z",
+    "discovered_at": "2026-05-19T19:54:12.054Z",
+    "archived_at": "2026-11-28T18:43:53.556Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
   }
 }
