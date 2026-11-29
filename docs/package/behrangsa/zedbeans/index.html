@@ -1,0 +1,248 @@
+<!DOCTYPE html><html lang="en" class="h-full antialiased"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>ZedBeans Java - Zed Extension Safari</title><meta name="description" content="ZedBeans: Java syntax highlighter for Zed"><link rel="canonical" href="https://helgesverre.github.io/gh-packages-zed/package/behrangsa/zedbeans/"><!-- Open Graph --><meta property="og:type" content="website"><meta property="og:title" content="ZedBeans Java - Zed Extension Safari"><meta property="og:description" content="ZedBeans: Java syntax highlighter for Zed"><meta property="og:url" content="https://helgesverre.github.io/gh-packages-zed/package/behrangsa/zedbeans/"><meta property="og:image" content="https://helgesverre.github.io/gh-packages-zed/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Zed Extension Safari"><!-- Twitter Card --><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="ZedBeans Java - Zed Extension Safari"><meta name="twitter:description" content="ZedBeans: Java syntax highlighter for Zed"><meta name="twitter:image" content="https://helgesverre.github.io/gh-packages-zed/og-image.png"><link rel="icon" type="image/png" href="/gh-packages-zed/favicon.png"><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="animate"><script type="module" src="/gh-packages-zed/_astro/ClientRouter.astro_astro_type_script_index_0_lang.ClVLs1kt.js"></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ZedBeans Java","description":"ZedBeans: Java syntax highlighter for Zed","applicationCategory":"DeveloperApplication","operatingSystem":"macOS, Linux, Windows","url":"https://zed.dev/extensions/zedbeans","codeRepository":"https://github.com/behrangsa/zedbeans","author":[{"@type":"Person","name":"Behrang Saeedzadeh"}],"softwareVersion":"0.3.0","license":"NOASSERTION","keywords":"grammar, language-server","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script><script>
+        (function () {
+            try {
+                var params = new URLSearchParams(window.location.search);
+                var override = params.get('zed-theme');
+                var stored = localStorage.getItem('zed-theme');
+                var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+                var theme = (override === 'light' || override === 'dark')
+                    ? override
+                    : (stored || (prefersDark ? 'dark' : 'light'));
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'light');
+            }
+        })();
+    </script><link rel="stylesheet" href="/gh-packages-zed/_astro/Layout.CGDlMdWE.css"><script type="module" src="/gh-packages-zed/_astro/page.B8i1Zz-u.js"></script></head> <body class="flex h-full flex-col scroll-smooth" style="background:var(--zed-bg);color:var(--zed-text);"> <a href="#main" class="skip-to-content">Skip to content</a> <button id="theme-toggle" type="button" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode" data-astro-transition-persist="astro-fhchcgd7-1"> <svg class="theme-toggle-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <circle cx="12" cy="12" r="4"></circle> <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path> </svg> <svg class="theme-toggle-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path> </svg> </button>  <script type="application/json" id="pkg-extras">{"url":"https://github.com/behrangsa/zedbeans","language":"C","license":"NOASSERTION","topics":["java","zed-extension"],"extension":{"authors":["Behrang Saeedzadeh"],"schema_version":1}}</script> <header class="zed-grid relative" style="border-bottom:1px solid var(--zed-border);"> <div class="max-w-6xl mx-auto px-4 py-8 sm:px-6 lg:px-8"> <nav class="text-sm font-mono mb-10"> <a href="/gh-packages-zed" class="transition hover:underline" style="color:var(--zed-blue-deep);">← All extensions</a> </nav> <div class="max-w-3xl mx-auto text-center"> <div class="font-mono text-xs mb-3" style="color:var(--zed-muted);"> behrangsa/zedbeans </div> <h1 class="text-4xl sm:text-5xl font-semibold break-words leading-tight tracking-tight" style="color:var(--zed-blue-deep);"> ZedBeans Java </h1> <p class="mt-4 text-base sm:text-lg text-pretty" style="color:var(--zed-text-muted);"> Java syntax highlighting (all final language features through Java 27) and formatting with google-java-format, plus highlighting for .properties and JAR manifest files. </p> <div class="mt-5 flex flex-wrap items-center justify-center gap-2"> <span class="cat-badge" data-cat="grammar">Grammar</span><span class="cat-badge" data-cat="language-server">Language Server</span> </div> </div> </div> </header> <main id="main" class="flex-1 max-w-6xl mx-auto w-full px-4 py-8 sm:px-6 lg:px-8"> <div class="grid gap-6 lg:grid-cols-[320px_minmax(0,1fr)] lg:items-start"> <aside class="rounded-lg p-5 lg:sticky lg:top-6" style="background:var(--zed-surface);border:1px solid var(--zed-border);"> <div class="flex flex-col gap-3"> <a href="https://zed.dev/extensions/zedbeans" target="_blank" rel="noopener" class="zed-btn-primary inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md text-sm font-medium">
+Open on zed.dev
+<span aria-hidden="true">↗</span> </a> <a href="https://github.com/behrangsa/zedbeans" target="_blank" rel="noopener" class="zed-btn-ghost inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md text-sm font-medium"> <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"> <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path> </svg>
+View source
+</a> </div> <h2 class="mt-6 text-xs uppercase font-mono" style="color:var(--zed-muted);">Details</h2> <dl class="mt-3"> <div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Version</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">v0.3.0</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Extension ID</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">zedbeans</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Language</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">C</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">License</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">NOASSERTION</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Stars</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">0</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Updated</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">3h ago</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Schema</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">v1</dd> </div> <div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Authors</dt> <dd class="mt-1 text-sm" style="color:var(--zed-text);">Behrang Saeedzadeh</dd> </div> </dl>  <h2 class="mt-5 text-xs uppercase font-mono" style="color:var(--zed-muted);">Topics</h2> <div class="mt-3 flex flex-wrap gap-1.5"> <span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> java </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> zed-extension </span> </div>  </aside> <section class="min-w-0 rounded-lg p-5 sm:p-7" style="background:var(--zed-surface);border:1px solid var(--zed-border);"> <article class="prose readme-prose max-w-none"><h1 id="user-content-zedbeans-java"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#zedbeans-java"><span class="heading-anchor-icon">#</span></a>ZedBeans Java</h1>
+<p>A Zed extension for Java projects that provides:</p>
+<ul>
+<li><strong>Syntax highlighting</strong> for <code>.java</code> files, covering every final Java language feature through Java 27.</li>
+<li><strong>Formatting</strong> for <code>.java</code> files with the latest <a href="https://github.com/google/google-java-format">google-java-format</a>.</li>
+<li><strong>Syntax highlighting</strong> for <code>.properties</code> files, JAR manifests (<code>MANIFEST.MF</code>) and JAR signature files (<code>*.SF</code>).</li>
+</ul>
+<p>It has no outline, indentation rules, bracket matching, comment toggling, runnables,
+code completion or diagnostics. Only <code>.java</code> files are formatted.</p>
+<h2 id="user-content-language-coverage"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#language-coverage"><span class="heading-anchor-icon">#</span></a>Language coverage</h2>
+<p>It covers every <strong>final</strong> Java language feature through <strong>Java 27</strong>. Preview and incubator features are deliberately left out.
+JDK 26 and 27 added no final syntax, so the newest constructs come from Java 25:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Java</th><th>Feature</th></tr></thead><tbody><tr><td>25</td><td>Module import declarations (<code>import module java.base;</code>, JEP 511)</td></tr><tr><td>25</td><td>Compact source files and instance <code>main</code> methods (JEP 512)</td></tr><tr><td>25</td><td>Flexible constructor bodies: statements before <code>super(...)</code>/<code>this(...)</code> (JEP 513)</td></tr><tr><td>22</td><td>Unnamed variables and patterns (<code>_</code>)</td></tr><tr><td>21</td><td>Record patterns, pattern matching for <code>switch</code>, <code>case null, default</code>, <code>when</code> guards</td></tr><tr><td>17</td><td><code>sealed</code> / <code>non-sealed</code> / <code>permits</code></td></tr><tr><td>16</td><td>Records, pattern matching for <code>instanceof</code></td></tr><tr><td>15</td><td>Text blocks (including the <code>\s</code> and <code>\&#x3C;newline></code> escapes)</td></tr><tr><td>14</td><td>Switch expressions and <code>yield</code></td></tr><tr><td>9–11</td><td>Modules (<code>module-info.java</code>), <code>var</code></td></tr><tr><td>≤ 8</td><td>Everything else: generics, annotations, lambdas, method references, …</td></tr></tbody></table>
+<h2 id="user-content-properties-and-manifests"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#properties-and-manifests"><span class="heading-anchor-icon">#</span></a>Properties and manifests</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Language</th><th>Files</th><th>Grammar</th></tr></thead><tbody><tr><td>Java Properties</td><td><code>*.properties</code></td><td><a href="https://github.com/tree-sitter-grammars/tree-sitter-properties">tree-sitter-grammars/tree-sitter-properties</a> (MIT), used unmodified</td></tr><tr><td>JAR Manifest</td><td><code>MANIFEST.MF</code>, <code>manifest.mf</code></td><td><code>tree-sitter-manifest/</code> in this repository</td></tr><tr><td>JAR Signature File</td><td><code>*.SF</code></td><td><code>tree-sitter-manifest/</code> (same grammar)</td></tr></tbody></table>
+<p><code>.properties</code> highlighting covers:</p>
+<ul>
+<li>comments (<code>#</code>, <code>!</code>)</li>
+<li>keys, separators (<code>=</code>, <code>:</code>, whitespace) and values</li>
+<li>escapes, in keys as well as values</li>
+<li>line continuations</li>
+<li><code>list[0]</code> indices</li>
+<li>Spring/Maven <code>${NAME:default}</code> substitutions</li>
+</ul>
+<p>Manifest highlighting covers:</p>
+<ul>
+<li>header names and values, with continuation lines</li>
+<li><code>Manifest-Version</code> and the <code>Name:</code> header that starts each per-entry section</li>
+<li>version numbers and class names (<code>Main-Class</code>, <code>Premain-Class</code>, …)</li>
+<li><code>true</code>/<code>false</code> values</li>
+</ul>
+<p>JAR signature files (<code>META-INF/*.SF</code>, written by <code>jarsigner</code>) use the manifest format. They
+show up as their own language but get the same highlighting.</p>
+<p>None of these file types are formatted: google-java-format only handles Java source.</p>
+<h2 id="user-content-formatting"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#formatting"><span class="heading-anchor-icon">#</span></a>Formatting</h2>
+<p>The extension registers a language server named <code>google-java-format</code>. Its only job is
+<code>textDocument/formatting</code> and <code>textDocument/rangeFormatting</code>. It's a small Node.js shim
+(<code>lsp/gjf-lsp.js</code>, run with Zed's bundled Node), and each format request pipes the buffer
+through google-java-format once.</p>
+<p>When the server starts, the extension downloads the <strong>latest google-java-format
+release</strong> from GitHub into its work directory. New releases are picked up on the next
+Zed restart. If GitHub can't be reached, it uses the version it downloaded last.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Platform</th><th>What's used</th></tr></thead><tbody><tr><td>Linux x86-64 / arm64, macOS Apple Silicon, Windows x86-64</td><td>GraalVM native binary (no JDK needed)</td></tr><tr><td>Anything else, e.g. Intel macOS</td><td><code>-all-deps.jar</code>, run with a JDK 21+ from <code>JAVA_HOME</code> or <code>PATH</code></td></tr></tbody></table>
+<h3 id="user-content-required-setting"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#required-setting"><span class="heading-anchor-icon">#</span></a>Required setting</h3>
+<p>Zed formats Java with Prettier by default. To use google-java-format instead, add this
+to your Zed settings:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#032F62;--shiki-dark:#9ECBFF">"languages"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">  "Java"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">    "formatter"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: { </span><span style="color:#005CC5;--shiki-dark:#79B8FF">"language_server"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: { </span><span style="color:#005CC5;--shiki-dark:#79B8FF">"name"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"google-java-format"</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> } }</span></span>
+<span class="line"><span style="color:#6A737D;--shiki-dark:#6A737D">    // "format_on_save": "on"   // optional</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+<p>Then run <strong><code>editor: format</code></strong> (Ctrl-Shift-I / Cmd-Shift-I). Formatting a selection uses
+<code>--lines</code> and touches only those lines. If the file doesn't parse, nothing changes and
+the error from google-java-format is written to Zed's log (<code>zed: open log</code>).</p>
+<h3 id="user-content-options"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#options"><span class="heading-anchor-icon">#</span></a>Options</h3>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#032F62;--shiki-dark:#9ECBFF">"lsp"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">  "google-java-format"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#6A737D;--shiki-dark:#6A737D">    // Optional: use a specific binary or -all-deps.jar instead of the latest release.</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">    "binary"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: { </span><span style="color:#005CC5;--shiki-dark:#79B8FF">"path"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"/opt/google-java-format/google-java-format"</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> },</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">    "settings"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "style"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"google"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,                   </span><span style="color:#6A737D;--shiki-dark:#6A737D">// or "aosp" (4-space indentation)</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "maxLineLength"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">100</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "skipSortingImports"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">false</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "skipRemovingUnusedImports"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">false</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "skipReflowingLongStrings"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">false</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "skipJavadocFormatting"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">false</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "skipReorderingModifiers"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">false</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "extraArgs"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: []                      </span><span style="color:#6A737D;--shiki-dark:#6A737D">// any other google-java-format flags</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+<p>Changes to <code>settings</code> apply to the next format request; no restart is needed.</p>
+<p><strong>Troubleshooting.</strong> To log every message between Zed and the formatter server, set
+<code>"binary": { "env": { "GJF_LSP_TRACE": "/tmp/gjf-lsp-trace.log" } }</code> under
+<code>lsp.google-java-format</code>, then run <code>editor: restart language server</code>.</p>
+<h2 id="user-content-installation"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#installation"><span class="heading-anchor-icon">#</span></a>Installation</h2>
+<p>This extension is not in the Zed registry. Install it as a dev extension from a clone:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">git</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> clone</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> https://github.com/behrangsa/zedbeans.git</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> ~/zed-extensions/zedbeans</span></span></code></pre>
+<p>In Zed, open the command palette, run <strong><code>zed: install dev extension</code></strong> and select the
+cloned folder. Zed fetches the grammar from GitHub and compiles the grammar and the Rust extension. This needs
+<a href="https://rustup.rs">Rust</a> installed via rustup. Keep the clone where it is: Zed links to it rather than copying it.</p>
+<p>To update: <code>git pull</code> in the clone, then click <strong>Rebuild</strong> on the extension in Zed's
+Extensions page. Rebuilding stops the formatter server, and Zed doesn't restart it for
+Java files that are already open. Run <code>editor: restart language server</code>, or reopen them.</p>
+<h2 id="user-content-grammar"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#grammar"><span class="heading-anchor-icon">#</span></a>Grammar</h2>
+<p><code>tree-sitter-java/</code> is a fork of
+<a href="https://github.com/tree-sitter/tree-sitter-java">tree-sitter/tree-sitter-java</a>
+at commit <code>e10607b45ff745f5f876bfa3e94fbcc6b44bdc11</code> (v0.23.5). Changes:</p>
+<ul>
+<li>Added <code>import module &#x3C;name>;</code> (JEP 511).</li>
+<li><code>constructor_body</code> accepts statements before the explicit constructor invocation (JEP 513).</li>
+<li><code>case P1, P2 [when g]</code> (several patterns per label), <code>case null, default</code> and <code>_</code> in type patterns.</li>
+<li>Removed String Templates (<code>STR."…"</code>, <code>\{…}</code>), a preview feature that was withdrawn.</li>
+<li>Escape sequences: <code>\uXXXX</code> with repeated <code>u</code>s, and the same escape node inside text blocks.</li>
+</ul>
+<h2 id="user-content-development"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#development"><span class="heading-anchor-icon">#</span></a>Development</h2>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">cd</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> tree-sitter-java</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">npm</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> install</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">npm</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> run</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> generate</span><span style="color:#6A737D;--shiki-dark:#6A737D">   # tree-sitter generate --abi 14</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">npm</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> test</span><span style="color:#6A737D;--shiki-dark:#6A737D">           # corpus tests, including test/corpus/java25.txt</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">npx</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> tree-sitter</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> parse</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> --quiet</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> ../tests/fixtures/</span><span style="color:#005CC5;--shiki-dark:#79B8FF">*</span><span style="color:#032F62;--shiki-dark:#9ECBFF">.java</span><span style="color:#6A737D;--shiki-dark:#6A737D">              # must print nothing</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">npx</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> tree-sitter</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> query</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> ../languages/java/highlights.scm</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> ../tests/fixtures/Showcase.java</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">cd</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> ..</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#6A737D;--shiki-dark:#6A737D"># manifest grammar</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">cd</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> tree-sitter-manifest</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> &#x26;&#x26; </span><span style="color:#6F42C1;--shiki-dark:#B392F0">npx</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> tree-sitter</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> generate</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> --abi</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> 14</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> &#x26;&#x26; </span><span style="color:#6F42C1;--shiki-dark:#B392F0">npx</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> tree-sitter</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> test</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> &#x26;&#x26; </span><span style="color:#005CC5;--shiki-dark:#79B8FF">cd</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> ..</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#6A737D;--shiki-dark:#6A737D"># formatter</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">cargo</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> build</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> --release</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> --target</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> wasm32-wasip2</span><span style="color:#6A737D;--shiki-dark:#6A737D">    # the Rust extension (src/lib.rs)</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">node</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> tests/lsp/smoke.mjs</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> /path/to/google-java-format</span><span style="color:#6A737D;--shiki-dark:#6A737D">   # LSP shim end-to-end tests</span></span></code></pre>
+<p>Building the extension needs Rust with the <code>wasm32-wasip2</code> target
+(<code>rustup target add wasm32-wasip2</code>). Zed compiles it itself when you install or rebuild the dev extension.</p>
+<p>Zed fetches the grammar from this GitHub repository: <code>repository</code> plus <code>rev</code> (and
+<code>path = "tree-sitter-java"</code>) in <code>extension.toml</code>. <code>rev</code> must name a commit that
+is already pushed. After changing the grammar:</p>
+<ol>
+<li>Commit and push the grammar change.</li>
+<li>Set <code>rev</code> in <code>extension.toml</code> to that commit, then commit and push again.</li>
+<li>Click <strong>Rebuild</strong> on the extension in Zed's Extensions page.</li>
+</ol></article> </section> </div> </main> <footer class="mt-auto zed-blue-band"> <div class="max-w-6xl mx-auto px-4 py-6 sm:px-6 lg:px-8 text-sm" style="color:var(--zed-on-accent-muted);"> <a href="/gh-packages-zed" class="hover:underline transition" style="color:white;">
+← Back to extension list
+</a> </div> </footer>  <script>
+    (function () {
+        var btn = document.getElementById('theme-toggle');
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+            var current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+            var next = current === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', next);
+            try { localStorage.setItem('zed-theme', next); } catch (e) {}
+        });
+    })();
+</script> </body> </html>

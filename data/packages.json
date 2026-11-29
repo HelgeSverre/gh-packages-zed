@@ -505,7 +505,7 @@
     "name": "panxiaoan/falcon-zed-themes",
     "url": "https://github.com/panxiaoan/falcon-zed-themes",
     "description": "A gentle, eye-friendly themes to protect your eyesight for Zed. 一个温和的，对眼睛友好，保护视力的 Zed 护眼主题。",
-    "stars": 4,
+    "stars": 5,
     "forks": 0,
     "topics": [
       "eye-friendly",
@@ -517,7 +517,7 @@
     "language": null,
     "license": "MIT",
     "created_at": "2026-05-09T06:30:28Z",
-    "updated_at": "2026-10-11T23:38:31Z",
+    "updated_at": "2026-11-29T15:59:45Z",
     "pushed_at": "2026-05-22T01:41:00Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
@@ -3370,7 +3370,7 @@
     "name": "jenslys/zed-catppuccin-blur",
     "url": "https://github.com/jenslys/zed-catppuccin-blur",
     "description": "Catppuccin Theme but as blurred variants + custom ones",
-    "stars": 344,
+    "stars": 343,
     "forks": 15,
     "topics": [
       "catppuccin",
@@ -3382,7 +3382,7 @@
     "language": "Python",
     "license": "MIT",
     "created_at": "2024-07-12T16:43:02Z",
-    "updated_at": "2026-11-23T00:12:27Z",
+    "updated_at": "2026-11-29T14:16:37Z",
     "pushed_at": "2026-09-19T12:23:12Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
@@ -5056,7 +5056,7 @@
     "license": "MIT",
     "created_at": "2026-03-09T04:35:59Z",
     "updated_at": "2026-11-27T08:59:08Z",
-    "pushed_at": "2026-11-28T15:23:55Z",
+    "pushed_at": "2026-11-29T15:26:02Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false
   },
@@ -5083,7 +5083,7 @@
     "name": "Dylanmurzello/zed-android-port",
     "url": "https://github.com/Dylanmurzello/zed-android-port",
     "description": "Native Android port of the Zed code editor,  gpui rendering through Vulkan, integrated Termux for LSPs and tooling, remote SSH support. Runs as an APK on tablets and Android desktop modes.",
-    "stars": 277,
+    "stars": 278,
     "forks": 28,
     "topics": [
       "android",
@@ -5110,7 +5110,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-05-07T00:12:10Z",
-    "updated_at": "2026-11-28T23:26:03Z",
+    "updated_at": "2026-11-29T17:03:03Z",
     "pushed_at": "2026-11-26T03:16:55Z",
     "discovered_at": "2026-05-19T19:54:12.053Z",
     "official": false
@@ -14434,7 +14434,7 @@
     "name": "HarshNarayanJha/zed-sequoia-theme",
     "url": "https://github.com/HarshNarayanJha/zed-sequoia-theme",
     "description": "Black, elegant, modern, monochrome or colourful theme for Zed.",
-    "stars": 7,
+    "stars": 6,
     "forks": 1,
     "topics": [
       "ide-theme",
@@ -14446,7 +14446,7 @@
     "language": null,
     "license": "MIT",
     "created_at": "2025-03-03T17:01:20Z",
-    "updated_at": "2026-07-31T04:13:13Z",
+    "updated_at": "2026-11-29T14:16:40Z",
     "pushed_at": "2026-05-26T03:59:08Z",
     "discovered_at": "2026-05-19T20:15:46.472Z",
     "official": true
@@ -14669,41 +14669,6 @@
     "pushed_at": "2025-01-14T12:40:40Z",
     "discovered_at": "2026-05-19T20:15:46.472Z",
     "official": true
-  },
-  "mrfish1604/zed-vhdl": {
-    "name": "MrFish1604/Zed-VHDL",
-    "url": "https://github.com/MrFish1604/Zed-VHDL",
-    "description": "VHDL support for Zed",
-    "stars": 1,
-    "forks": 0,
-    "topics": [
-      "vhdl",
-      "zed-extension"
-    ],
-    "language": "Scheme",
-    "license": "GPL-3.0",
-    "created_at": "2024-10-28T10:07:54Z",
-    "updated_at": "2025-09-02T17:51:03Z",
-    "pushed_at": "2024-12-21T11:00:09Z",
-    "discovered_at": "2026-05-19T20:52:12.309Z",
-    "official": false
-  },
-  "abilityai/jina-reader-extension": {
-    "name": "Abilityai/jina-reader-extension",
-    "url": "https://github.com/Abilityai/jina-reader-extension",
-    "description": "Fetches content from a URL using r.jina.ai and inserts it into the chat.",
-    "stars": 0,
-    "forks": 0,
-    "topics": [
-      "zed-extension"
-    ],
-    "language": "Rust",
-    "license": null,
-    "created_at": "2024-11-25T17:15:42Z",
-    "updated_at": "2024-12-15T13:44:21Z",
-    "pushed_at": "2024-12-15T12:30:55Z",
-    "discovered_at": "2026-05-19T20:52:12.309Z",
-    "official": false
   },
   "ralphsun73221/zed-lighthaus-theme": {
     "name": "ralphsun73221/zed-lighthaus-theme",
@@ -17819,7 +17784,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-11-29T06:46:28Z",
+    "pushed_at": "2026-11-29T12:44:32Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -31936,7 +31901,7 @@
     "license": "MIT",
     "created_at": "2026-06-01T12:22:18Z",
     "updated_at": "2026-11-12T16:39:44Z",
-    "pushed_at": "2026-11-28T15:51:15Z",
+    "pushed_at": "2026-11-29T14:59:04Z",
     "discovered_at": "2026-07-09T13:39:01.645Z",
     "official": true
   },
@@ -32022,7 +31987,7 @@
     "language": "TypeScript",
     "license": "MIT",
     "created_at": "2026-07-10T08:40:40Z",
-    "updated_at": "2026-11-02T15:27:32Z",
+    "updated_at": "2026-11-29T15:49:39Z",
     "pushed_at": "2026-09-28T04:52:10Z",
     "discovered_at": "2026-07-10T13:22:23.420Z",
     "official": true
@@ -34545,7 +34510,7 @@
     "license": "MIT",
     "created_at": "2026-04-28T16:41:12Z",
     "updated_at": "2026-10-26T03:52:13Z",
-    "pushed_at": "2026-11-29T12:28:22Z",
+    "pushed_at": "2026-11-29T15:39:29Z",
     "discovered_at": "2026-08-11T01:04:41.365Z",
     "official": true
   },
@@ -35894,7 +35859,7 @@
     "license": "MIT",
     "created_at": "2025-12-13T09:32:42Z",
     "updated_at": "2026-11-23T07:47:57Z",
-    "pushed_at": "2026-11-29T12:05:14Z",
+    "pushed_at": "2026-11-29T13:15:31Z",
     "discovered_at": "2026-08-28T16:48:20.309Z",
     "official": true
   },
@@ -41099,7 +41064,7 @@
     "name": "thesimonho/kanagawa-paper",
     "url": "https://github.com/thesimonho/kanagawa-paper",
     "description": "🌊 Remixed Kanagawa colourschemes with muted colors.",
-    "stars": 410,
+    "stars": 411,
     "forks": 20,
     "topics": [
       "color-scheme",
@@ -41116,7 +41081,7 @@
     "language": "TypeScript",
     "license": "MIT",
     "created_at": "2024-06-02T08:11:44Z",
-    "updated_at": "2026-11-26T03:26:54Z",
+    "updated_at": "2026-11-29T14:11:43Z",
     "pushed_at": "2026-11-13T15:50:41Z",
     "discovered_at": "2026-10-18T01:13:08.292Z",
     "official": false
@@ -44753,7 +44718,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-11-24T09:54:29Z",
     "updated_at": "2026-11-26T11:42:31Z",
-    "pushed_at": "2026-11-29T12:43:22Z",
+    "pushed_at": "2026-11-29T15:49:10Z",
     "discovered_at": "2026-11-24T12:43:54.031Z",
     "official": false
   },
@@ -45265,9 +45230,69 @@
     "language": "TypeScript",
     "license": "MIT",
     "created_at": "2026-11-29T11:07:39Z",
-    "updated_at": "2026-11-29T12:09:59Z",
+    "updated_at": "2026-11-29T18:17:01Z",
     "pushed_at": "2026-11-29T12:29:20Z",
     "discovered_at": "2026-11-29T12:43:54.933Z",
+    "official": false
+  },
+  "sniperravan/zed-live-server": {
+    "name": "SniperRavan/zed-live-server",
+    "url": "https://github.com/SniperRavan/zed-live-server",
+    "description": " Lightweight Rust live-reload dev server for Zed with SSE hot CSS reload,   LAN/mobile preview, and clean daemon lifecycle.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "developer-tools",
+      "live-reload",
+      "live-server",
+      "rust",
+      "sse",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-11-29T17:47:36Z",
+    "updated_at": "2026-11-29T17:51:02Z",
+    "pushed_at": "2026-11-29T17:54:46Z",
+    "discovered_at": "2026-11-29T18:43:52.022Z",
+    "official": false
+  },
+  "behrangsa/zedbeans": {
+    "name": "behrangsa/zedbeans",
+    "url": "https://github.com/behrangsa/zedbeans",
+    "description": "ZedBeans: Java syntax highlighter for Zed",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "java",
+      "zed-extension"
+    ],
+    "language": "C",
+    "license": "NOASSERTION",
+    "created_at": "2026-11-29T13:10:02Z",
+    "updated_at": "2026-11-29T13:25:53Z",
+    "pushed_at": "2026-11-29T15:20:17Z",
+    "discovered_at": "2026-11-29T18:43:52.022Z",
+    "official": false
+  },
+  "draylegend/angular-tools": {
+    "name": "draylegend/angular-tools",
+    "url": "https://github.com/draylegend/angular-tools",
+    "description": "Angular support for the Zed editor, built with the Angular Language Server and Tree-sitter",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "angular",
+      "typescript",
+      "zed-extension"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "created_at": "2026-10-31T00:09:16Z",
+    "updated_at": "2026-11-29T12:45:00Z",
+    "pushed_at": "2026-11-05T14:05:56Z",
+    "discovered_at": "2026-11-29T18:43:52.022Z",
     "official": false
   }
 }

@@ -1,0 +1,24 @@
+id = "zedbeans"
+name = "ZedBeans Java"
+version = "0.3.0"
+schema_version = 1
+authors = ["Behrang Saeedzadeh"]
+description = "Java syntax highlighting (all final language features through Java 27) and formatting with google-java-format, plus highlighting for .properties and JAR manifest files."
+
+[grammars.java]
+repository = "https://github.com/behrangsa/zedbeans"
+rev = "461b0e7c0638fbf7dc5ada03f01cdee53c862d4a"
+path = "tree-sitter-java"
+
+[grammars.properties]
+repository = "https://github.com/tree-sitter-grammars/tree-sitter-properties"
+rev = "6310671b24d4e04b803577b1c675d765cbd5773b"
+
+[grammars.manifest]
+repository = "https://github.com/behrangsa/zedbeans"
+rev = "5a6d70489b7394ed22619fabfe472fa51f2c1b4a"
+path = "tree-sitter-manifest"
+
+[language_servers.google-java-format]
+name = "google-java-format"
+languages = ["Java"]

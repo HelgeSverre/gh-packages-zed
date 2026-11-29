@@ -606,7 +606,7 @@
     "name": "panxiaoan/falcon-zed-themes",
     "url": "https://github.com/panxiaoan/falcon-zed-themes",
     "description": "A gentle, eye-friendly themes to protect your eyesight for Zed. 一个温和的，对眼睛友好，保护视力的 Zed 护眼主题。",
-    "stars": 4,
+    "stars": 5,
     "forks": 0,
     "topics": [
       "eye-friendly",
@@ -618,7 +618,7 @@
     "language": null,
     "license": "MIT",
     "created_at": "2026-05-09T06:30:28Z",
-    "updated_at": "2026-10-11T23:38:31Z",
+    "updated_at": "2026-11-29T15:59:45Z",
     "pushed_at": "2026-05-22T01:41:00Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true,
@@ -5214,7 +5214,7 @@
     "name": "jenslys/zed-catppuccin-blur",
     "url": "https://github.com/jenslys/zed-catppuccin-blur",
     "description": "Catppuccin Theme but as blurred variants + custom ones",
-    "stars": 344,
+    "stars": 343,
     "forks": 15,
     "topics": [
       "catppuccin",
@@ -5226,7 +5226,7 @@
     "language": "Python",
     "license": "MIT",
     "created_at": "2024-07-12T16:43:02Z",
-    "updated_at": "2026-11-23T00:12:27Z",
+    "updated_at": "2026-11-29T14:16:37Z",
     "pushed_at": "2026-09-19T12:23:12Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true,
@@ -21747,7 +21747,7 @@
     "name": "HarshNarayanJha/zed-sequoia-theme",
     "url": "https://github.com/HarshNarayanJha/zed-sequoia-theme",
     "description": "Black, elegant, modern, monochrome or colourful theme for Zed.",
-    "stars": 7,
+    "stars": 6,
     "forks": 1,
     "topics": [
       "ide-theme",
@@ -21759,7 +21759,7 @@
     "language": null,
     "license": "MIT",
     "created_at": "2025-03-03T17:01:20Z",
-    "updated_at": "2026-07-31T04:13:13Z",
+    "updated_at": "2026-11-29T14:16:40Z",
     "pushed_at": "2026-05-26T03:59:08Z",
     "discovered_at": "2026-05-19T20:15:46.472Z",
     "official": true,
@@ -22150,78 +22150,6 @@
       "sections": [],
       "categories": [
         "theme"
-      ]
-    }
-  },
-  "mrfish1604/zed-vhdl": {
-    "name": "MrFish1604/Zed-VHDL",
-    "url": "https://github.com/MrFish1604/Zed-VHDL",
-    "description": "VHDL support for Zed",
-    "stars": 1,
-    "forks": 0,
-    "topics": [
-      "vhdl",
-      "zed-extension"
-    ],
-    "language": "Scheme",
-    "license": "GPL-3.0",
-    "created_at": "2024-10-28T10:07:54Z",
-    "updated_at": "2025-09-02T17:51:03Z",
-    "pushed_at": "2024-12-21T11:00:09Z",
-    "discovered_at": "2026-05-19T20:52:12.309Z",
-    "official": false,
-    "extension": {
-      "id": "vhdl",
-      "name": "VHDL",
-      "description": "Add VHDL support to Zed",
-      "version": "0.0.3",
-      "schema_version": 1,
-      "authors": [
-        "Matthias Cabillot <matthias.cabillot@telecomnancy.net>"
-      ],
-      "repository": "https://github.com/MrFish1604/Zed-VHDL",
-      "snippets": null,
-      "sections": [
-        "grammars"
-      ],
-      "categories": [
-        "grammar"
-      ]
-    }
-  },
-  "abilityai/jina-reader-extension": {
-    "name": "Abilityai/jina-reader-extension",
-    "url": "https://github.com/Abilityai/jina-reader-extension",
-    "description": "Fetches content from a URL using r.jina.ai and inserts it into the chat.",
-    "stars": 0,
-    "forks": 0,
-    "topics": [
-      "zed-extension"
-    ],
-    "language": "Rust",
-    "license": null,
-    "created_at": "2024-11-25T17:15:42Z",
-    "updated_at": "2024-12-15T13:44:21Z",
-    "pushed_at": "2024-12-15T12:30:55Z",
-    "discovered_at": "2026-05-19T20:52:12.309Z",
-    "official": false,
-    "extension": {
-      "id": "jina-reader-extension",
-      "name": "Jina Reader Extension",
-      "description": "Fetches content from a URL using r.jina.ai and inserts it into the chat.",
-      "version": "0.1.1",
-      "schema_version": 1,
-      "authors": [
-        "Alex Osipenko <alexey@ability.ai>",
-        "Serhii Konev <sergey@cimon.io>"
-      ],
-      "repository": "https://github.com/Abilityai/jina-reader-extension",
-      "snippets": null,
-      "sections": [
-        "slash_commands"
-      ],
-      "categories": [
-        "slash-command"
       ]
     }
   },
@@ -53639,7 +53567,7 @@
     "license": "MIT",
     "created_at": "2026-06-01T12:22:18Z",
     "updated_at": "2026-11-12T16:39:44Z",
-    "pushed_at": "2026-11-28T15:51:15Z",
+    "pushed_at": "2026-11-29T14:59:04Z",
     "discovered_at": "2026-07-09T13:39:01.645Z",
     "official": true,
     "extension": {
@@ -68479,6 +68407,126 @@
         "grammar",
         "language-server",
         "debug-adapter"
+      ]
+    }
+  },
+  "sniperravan/zed-live-server": {
+    "name": "SniperRavan/zed-live-server",
+    "url": "https://github.com/SniperRavan/zed-live-server",
+    "description": " Lightweight Rust live-reload dev server for Zed with SSE hot CSS reload,   LAN/mobile preview, and clean daemon lifecycle.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "developer-tools",
+      "live-reload",
+      "live-server",
+      "rust",
+      "sse",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-11-29T17:47:36Z",
+    "updated_at": "2026-11-29T17:51:02Z",
+    "pushed_at": "2026-11-29T17:54:46Z",
+    "discovered_at": "2026-11-29T18:43:52.022Z",
+    "official": false,
+    "extension": {
+      "id": "live-server",
+      "name": "Live Server",
+      "description": "Launch a local dev server with live reload for static pages",
+      "version": "0.1.0",
+      "schema_version": 1,
+      "authors": [
+        "SniperRavan"
+      ],
+      "repository": "https://github.com/SniperRavan/zed-live-server",
+      "snippets": null,
+      "sections": [
+        "lib",
+        "language_servers"
+      ],
+      "categories": [
+        "language-server"
+      ]
+    }
+  },
+  "behrangsa/zedbeans": {
+    "name": "behrangsa/zedbeans",
+    "url": "https://github.com/behrangsa/zedbeans",
+    "description": "ZedBeans: Java syntax highlighter for Zed",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "java",
+      "zed-extension"
+    ],
+    "language": "C",
+    "license": "NOASSERTION",
+    "created_at": "2026-11-29T13:10:02Z",
+    "updated_at": "2026-11-29T13:25:53Z",
+    "pushed_at": "2026-11-29T15:20:17Z",
+    "discovered_at": "2026-11-29T18:43:52.022Z",
+    "official": false,
+    "extension": {
+      "id": "zedbeans",
+      "name": "ZedBeans Java",
+      "description": "Java syntax highlighting (all final language features through Java 27) and formatting with google-java-format, plus highlighting for .properties and JAR manifest files.",
+      "version": "0.3.0",
+      "schema_version": 1,
+      "authors": [
+        "Behrang Saeedzadeh"
+      ],
+      "repository": null,
+      "snippets": null,
+      "sections": [
+        "grammars",
+        "language_servers"
+      ],
+      "categories": [
+        "grammar",
+        "language-server"
+      ]
+    }
+  },
+  "draylegend/angular-tools": {
+    "name": "draylegend/angular-tools",
+    "url": "https://github.com/draylegend/angular-tools",
+    "description": "Angular support for the Zed editor, built with the Angular Language Server and Tree-sitter",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "angular",
+      "typescript",
+      "zed-extension"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "created_at": "2026-10-31T00:09:16Z",
+    "updated_at": "2026-11-29T12:45:00Z",
+    "pushed_at": "2026-11-05T14:05:56Z",
+    "discovered_at": "2026-11-29T18:43:52.022Z",
+    "official": false,
+    "extension": {
+      "id": "angular-tools",
+      "name": "Angular Tools",
+      "description": "Angular templates with the official Angular Language Server.",
+      "version": "0.23.0",
+      "schema_version": 1,
+      "authors": [
+        "Vladimir Drayling <draylegend@gmail.com>"
+      ],
+      "repository": "https://github.com/draylegend/angular-tools",
+      "snippets": null,
+      "sections": [
+        "language_servers",
+        "capabilities",
+        "grammars"
+      ],
+      "categories": [
+        "grammar",
+        "language-server"
       ]
     }
   }

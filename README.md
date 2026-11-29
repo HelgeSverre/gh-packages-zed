@@ -3,7 +3,7 @@
 A searchable, browsable directory of every Zed editor extension and theme on GitHub — pulled from the [official zed-industries/extensions registry](https://github.com/zed-industries/extensions) plus topic-tagged repos, parsed from each project's `extension.toml`, and refreshed every 6 hours.
 
 [![discover](https://img.shields.io/github/actions/workflow/status/HelgeSverre/gh-packages-zed/discover.yml?style=flat-square&labelColor=24292f&label=discover)](https://github.com/HelgeSverre/gh-packages-zed/actions/workflows/discover.yml)
-[![extensions](https://img.shields.io/badge/extensions-1975-0969da?style=flat-square&labelColor=24292f)](https://helgesverre.github.io/gh-packages-zed/)
+[![extensions](https://img.shields.io/badge/extensions-1976-0969da?style=flat-square&labelColor=24292f)](https://helgesverre.github.io/gh-packages-zed/)
 ![astro](https://img.shields.io/badge/astro-6-8250df?style=flat-square&labelColor=24292f)
 ![updated](https://img.shields.io/badge/updated-every%206h-9a6700?style=flat-square&labelColor=24292f)
 [![license](https://img.shields.io/badge/license-MIT-1a7f37?style=flat-square&labelColor=24292f)](./LICENSE)
@@ -14,21 +14,21 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 
 | | Count |
 |---|---|
-| Total tracked | **1975** |
+| Total tracked | **1976** |
 | In official registry | 1379 |
-| Discovered via topics | 596 |
-| Last updated | 2026-11-29 12:43 UTC |
+| Discovered via topics | 597 |
+| Last updated | 2026-11-29 18:43 UTC |
 
 ### By capability
 
 | Type | Count |
 |------|-------|
 | Themes | 848 |
-| Grammars | 675 |
-| Language Servers | 639 |
+| Grammars | 676 |
+| Language Servers | 642 |
 | Context Servers | 152 |
 | Snippets | 98 |
-| Slash Commands | 64 |
+| Slash Commands | 63 |
 | Debug Adapters | 41 |
 | Docs Providers | 16 |
 
@@ -70,6 +70,9 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Description |
 |---|---|---|
+| [SniperRavan/zed-live-server](https://github.com/SniperRavan/zed-live-server) | 0 |  Lightweight Rust live-reload dev server for Zed with SSE hot CSS reload,   LAN/... |
+| [behrangsa/zedbeans](https://github.com/behrangsa/zedbeans) | 0 | ZedBeans: Java syntax highlighter for Zed |
+| [draylegend/angular-tools](https://github.com/draylegend/angular-tools) | 0 | Angular support for the Zed editor, built with the Angular Language Server and T... |
 | [Marin-Kitagawa/zed-raku](https://github.com/Marin-Kitagawa/zed-raku) | 0 | Raku language support for Zed: tree-sitter grammar, linter, formatter, and debug... |
 | [hiwadoio/zed-live-preview](https://github.com/hiwadoio/zed-live-preview) | 1 | Preview static web projects from Zed: start, restart, or stop a local server, op... |
 | [joansebgarcia/zed-symbols](https://github.com/joansebgarcia/zed-symbols) | 27 | Symbols Icons for Zed. |
@@ -87,9 +90,6 @@ cd website && npm install && npm run dev
 | [ulatte-theme/zed](https://github.com/ulatte-theme/zed) | 0 | A theme for Zed, with unified backgrounds for a seamless interface. |
 | [plumlang/zed-plum](https://github.com/plumlang/zed-plum) | 0 | Plumlang support for the Zed editor: syntax highlighting, outline and the plum l... |
 | [aaanh/artoria-theme-zed](https://github.com/aaanh/artoria-theme-zed) | 0 | Artoria Pendragon (Caster) and Akiyama Mizuki themes for Zed |
-| [ihssmaheel-dev/zed-titan-themes](https://github.com/ihssmaheel-dev/zed-titan-themes) | 0 |  |
-| [small-frappuccino/carbon-ink](https://github.com/small-frappuccino/carbon-ink) | 0 | A true-black syntax theme for Zed. |
-| [AntonZavalniuk/copper-charcoal-theme](https://github.com/AntonZavalniuk/copper-charcoal-theme) | 1 | A meticulously crafted dark theme for the Zed editor, designed to balance deep c... |
 
 ## Top starred (under 500)
 
@@ -97,7 +97,7 @@ cd website && npm install && npm run dev
 |---|---|---|
 | [biomejs/biome-zed](https://github.com/biomejs/biome-zed) | 466 | Biome extension for Zed |
 | [xhyrom/zed-discord-presence](https://github.com/xhyrom/zed-discord-presence) | 415 | extension for zed that adds support for discord rich presence using lsp |
-| [jenslys/zed-catppuccin-blur](https://github.com/jenslys/zed-catppuccin-blur) | 344 | Catppuccin Theme but as blurred variants + custom ones |
+| [jenslys/zed-catppuccin-blur](https://github.com/jenslys/zed-catppuccin-blur) | 343 | Catppuccin Theme but as blurred variants + custom ones |
 | [oxc-project/oxc-zed](https://github.com/oxc-project/oxc-zed) | 256 | Oxc extension for Zed |
 | [catppuccin/zed-icons](https://github.com/catppuccin/zed-icons) | 240 | 🦊 Soothing pastel icons for Zed |
 | [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 225 | Zed plugin for automatic time tracking and metrics generated from your programmi... |
@@ -120,6 +120,9 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [SniperRavan/zed-live-server](https://github.com/SniperRavan/zed-live-server) | 0 | 2026-11-29 |  Lightweight Rust live-reload dev server for Zed with SSE ho... |
+| [behrangsa/zedbeans](https://github.com/behrangsa/zedbeans) | 0 | 2026-11-29 | ZedBeans: Java syntax highlighter for Zed |
+| [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-11-29 | Zed editor support for Carve, a modern light markup language |
 | [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 105 | 2026-11-29 | True Dark Theme for Zed IDE |
 | [Marin-Kitagawa/zed-raku](https://github.com/Marin-Kitagawa/zed-raku) | 0 | 2026-11-29 | Raku language support for Zed: tree-sitter grammar, linter, ... |
 | [0xdea/zed-highlight](https://github.com/0xdea/zed-highlight) | 5 | 2026-11-29 | A Zed extension that allows to highlight all occurrences of ... |
@@ -127,7 +130,6 @@ cd website && npm install && npm run dev
 | [wiroai/Wiro-Zed](https://github.com/wiroai/Wiro-Zed) | 0 | 2026-11-29 | Wiro AI MCP server for the Zed editor: search, price and run... |
 | [gentlelionstudios/gentle-dark-zed](https://github.com/gentlelionstudios/gentle-dark-zed) | 6 | 2026-11-28 | Dark theme for the Zed code editor |
 | [hiwadoio/zed-live-preview](https://github.com/hiwadoio/zed-live-preview) | 1 | 2026-11-28 | Preview static web projects from Zed: start, restart, or sto... |
-| [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-11-28 | Zed editor support for Carve, a modern light markup language |
 | [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-11-28 | Zed extension that formats and lints HTML templates with djL... |
 | [matinfo-tech/zed-markdown-pdf-export](https://github.com/matinfo-tech/zed-markdown-pdf-export) | 0 | 2026-11-28 | Zed extension for markdown-pdf-export: Markdown to PDF with ... |
 | [SniperRavan/zed-mizu](https://github.com/SniperRavan/zed-mizu) | 0 | 2026-11-28 | A fork of mizu icon by m39u but for zed. Which modified usin... |
@@ -138,13 +140,12 @@ cd website && npm install && npm run dev
 | [lmn451/css-variables-zed](https://github.com/lmn451/css-variables-zed) | 9 | 2026-11-27 | Project-wide CSS custom property intelligence for Zed: compl... |
 | [zed-extentions/zed-agent-docs](https://github.com/zed-extentions/zed-agent-docs) | 0 | 2026-11-27 | LSP linter and validator for AI agent instruction and skill ... |
 | [ManSio/mscodebase-intelligence](https://github.com/ManSio/mscodebase-intelligence) | 3 | 2026-11-26 | Local-first code intelligence over MCP: BM25/FTS5 + AST grap... |
-| [WangWindow/zed-extension-axaml](https://github.com/WangWindow/zed-extension-axaml) | 0 | 2026-11-26 | Zed support for Avalonia axaml files. |
-| [cutie-full-of-charm/zed-ats2](https://github.com/cutie-full-of-charm/zed-ats2) | 0 | 2026-11-26 | Syntax highlighting for ATS2 (Applied Type System 2) in the ... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-11-29T18:43 | 3 | 788 | 2534 |
 | 2026-11-29T12:43 | 3 | 787 | 2533 |
 | 2026-11-29T06:45 | 0 | 788 | 2530 |
 | 2026-11-29T00:53 | 1 | 788 | 2530 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-11-28T00:51 | 1 | 785 | 2527 |
 | 2026-11-27T18:44 | 1 | 784 | 2526 |
 | 2026-11-27T12:44 | 1 | 784 | 2525 |
-| 2026-11-27T06:48 | 1 | 784 | 2524 |
 
 ---
 
