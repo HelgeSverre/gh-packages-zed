@@ -1,0 +1,19 @@
+id = "raku"
+name = "Raku"
+description = "Raku language support: syntax highlighting, linting, formatting, and debugging."
+version = "0.1.0"
+schema_version = 1
+authors = ["Ahri"]
+repository = "https://github.com/Marin-Kitagawa/zed-raku"
+languages = ["languages/raku"]
+
+[grammars.raku]
+repository = "https://github.com/justaperlhacker/tree-sitter-raku"
+rev = "84aa32f3c94aefd2b33302cf94333c31a8d35eac"
+
+[language_servers.raku-lsp]
+name = "Raku LSP"
+languages = ["Raku"]
+
+[debug_adapters.raku-dap]
+schema_path = "debug_adapter_schemas/raku-dap.json"
