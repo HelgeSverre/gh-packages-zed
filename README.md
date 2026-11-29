@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **1974** |
 | In official registry | 1379 |
 | Discovered via topics | 595 |
-| Last updated | 2026-11-29 00:53 UTC |
+| Last updated | 2026-11-29 06:45 UTC |
 
 ### By capability
 
@@ -120,6 +120,8 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [briar-systems/mach-zed](https://github.com/briar-systems/mach-zed) | 0 | 2026-11-29 | Mach language support for Zed including syntax highlighting,... |
+| [wiroai/Wiro-Zed](https://github.com/wiroai/Wiro-Zed) | 0 | 2026-11-29 | Wiro AI MCP server for the Zed editor: search, price and run... |
 | [gentlelionstudios/gentle-dark-zed](https://github.com/gentlelionstudios/gentle-dark-zed) | 6 | 2026-11-28 | Dark theme for the Zed code editor |
 | [hiwadoio/zed-live-preview](https://github.com/hiwadoio/zed-live-preview) | 1 | 2026-11-28 | Preview static web projects from Zed: start, restart, or sto... |
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-11-28 | Zed editor support for Carve, a modern light markup language |
@@ -138,13 +140,12 @@ cd website && npm install && npm run dev
 | [WangWindow/zed-extension-axaml](https://github.com/WangWindow/zed-extension-axaml) | 0 | 2026-11-26 | Zed support for Avalonia axaml files. |
 | [cutie-full-of-charm/zed-ats2](https://github.com/cutie-full-of-charm/zed-ats2) | 0 | 2026-11-26 | Syntax highlighting for ATS2 (Applied Type System 2) in the ... |
 | [encore-ecosystem/encore-zed](https://github.com/encore-ecosystem/encore-zed) | 0 | 2026-11-26 |  |
-| [husur/gradle-catalog-lsp](https://github.com/husur/gradle-catalog-lsp) | 0 | 2026-11-26 | Zed extension: shows newer versions of the libraries and plu... |
-| [wiroai/Wiro-Zed](https://github.com/wiroai/Wiro-Zed) | 0 | 2026-11-26 | Wiro AI MCP server for the Zed editor: search, price and run... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-11-29T06:45 | 0 | 788 | 2530 |
 | 2026-11-29T00:53 | 1 | 788 | 2530 |
 | 2026-11-28T18:43 | 1 | 788 | 2529 |
 | 2026-11-28T12:43 | 1 | 787 | 2529 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-11-27T12:44 | 1 | 784 | 2525 |
 | 2026-11-27T06:48 | 1 | 784 | 2524 |
 | 2026-11-27T00:52 | 0 | 785 | 2523 |
-| 2026-11-26T18:43 | 1 | 784 | 2523 |
 
 ---
 
