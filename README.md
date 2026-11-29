@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **1974** |
 | In official registry | 1379 |
 | Discovered via topics | 595 |
-| Last updated | 2026-11-28 18:43 UTC |
+| Last updated | 2026-11-29 00:53 UTC |
 
 ### By capability
 
@@ -145,6 +145,7 @@ cd website && npm install && npm run dev
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-11-29T00:53 | 1 | 788 | 2530 |
 | 2026-11-28T18:43 | 1 | 788 | 2529 |
 | 2026-11-28T12:43 | 1 | 787 | 2529 |
 | 2026-11-28T06:45 | 1 | 786 | 2528 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-11-27T06:48 | 1 | 784 | 2524 |
 | 2026-11-27T00:52 | 0 | 785 | 2523 |
 | 2026-11-26T18:43 | 1 | 784 | 2523 |
-| 2026-11-26T12:44 | 1 | 784 | 2522 |
 
 ---
 

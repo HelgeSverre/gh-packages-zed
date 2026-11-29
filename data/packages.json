@@ -3228,7 +3228,7 @@
     "url": "https://github.com/huacnlee/zed-theme-macos-classic",
     "description": "A macOS native style theme for Zed, let it same like native app in macOS.",
     "stars": 177,
-    "forks": 7,
+    "forks": 8,
     "topics": [
       "macos-classic",
       "zed",
@@ -5083,7 +5083,7 @@
     "name": "Dylanmurzello/zed-android-port",
     "url": "https://github.com/Dylanmurzello/zed-android-port",
     "description": "Native Android port of the Zed code editor,  gpui rendering through Vulkan, integrated Termux for LSPs and tooling, remote SSH support. Runs as an APK on tablets and Android desktop modes.",
-    "stars": 276,
+    "stars": 277,
     "forks": 28,
     "topics": [
       "android",
@@ -5110,7 +5110,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-05-07T00:12:10Z",
-    "updated_at": "2026-11-28T13:49:11Z",
+    "updated_at": "2026-11-28T23:26:03Z",
     "pushed_at": "2026-11-26T03:16:55Z",
     "discovered_at": "2026-05-19T19:54:12.053Z",
     "official": false
@@ -6512,7 +6512,7 @@
     "name": "wnkz/monoglow.nvim",
     "url": "https://github.com/wnkz/monoglow.nvim",
     "description": "🎆 A dark, mostly monochrome colorscheme with a touch of glowing.",
-    "stars": 179,
+    "stars": 180,
     "forks": 14,
     "topics": [
       "ghostty-theme",
@@ -6526,7 +6526,7 @@
     "language": "Lua",
     "license": "Apache-2.0",
     "created_at": "2024-10-05T14:40:58Z",
-    "updated_at": "2026-11-27T20:43:55Z",
+    "updated_at": "2026-11-28T21:36:50Z",
     "pushed_at": "2026-04-18T14:33:26Z",
     "discovered_at": "2026-05-19T19:54:12.054Z",
     "official": false
@@ -17819,7 +17819,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-11-28T12:44:25Z",
+    "pushed_at": "2026-11-28T18:44:16Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -21053,13 +21053,13 @@
     "name": "zed-extensions/log",
     "url": "https://github.com/zed-extensions/log",
     "description": "Syntax highlighting for log files in Zed.",
-    "stars": 55,
+    "stars": 56,
     "forks": 6,
     "topics": [],
     "language": "Tree-sitter Query",
     "license": "MIT",
     "created_at": "2024-02-18T13:35:25Z",
-    "updated_at": "2026-11-19T22:59:56Z",
+    "updated_at": "2026-11-28T19:41:44Z",
     "pushed_at": "2026-06-07T22:08:00Z",
     "discovered_at": "2026-05-19T21:55:15.596Z",
     "official": false
@@ -32916,7 +32916,7 @@
     "name": "dmitry-sorkin/zed-klipper",
     "url": "https://github.com/dmitry-sorkin/zed-klipper",
     "description": "Zed extension: Klipper printer.cfg syntax highlighting via tree-sitter-klipper.",
-    "stars": 2,
+    "stars": 3,
     "forks": 0,
     "topics": [
       "klipper",
@@ -32928,7 +32928,7 @@
     "language": "Tree-sitter Query",
     "license": "NOASSERTION",
     "created_at": "2026-07-23T21:54:47Z",
-    "updated_at": "2026-07-29T06:00:06Z",
+    "updated_at": "2026-11-28T20:46:10Z",
     "pushed_at": "2026-07-26T22:23:44Z",
     "discovered_at": "2026-07-24T01:10:45.997Z",
     "official": false
@@ -35894,7 +35894,7 @@
     "license": "MIT",
     "created_at": "2025-12-13T09:32:42Z",
     "updated_at": "2026-11-23T07:47:57Z",
-    "pushed_at": "2026-11-27T09:54:21Z",
+    "pushed_at": "2026-11-28T20:03:16Z",
     "discovered_at": "2026-08-28T16:48:20.309Z",
     "official": true
   },
@@ -36663,7 +36663,7 @@
     "license": "MIT",
     "created_at": "2026-09-07T16:00:35Z",
     "updated_at": "2026-11-16T01:20:52Z",
-    "pushed_at": "2026-11-28T17:17:12Z",
+    "pushed_at": "2026-11-28T23:40:19Z",
     "discovered_at": "2026-09-07T18:46:27.369Z",
     "official": false
   },
@@ -39053,7 +39053,7 @@
     "license": "MIT",
     "created_at": "2026-09-26T15:42:52Z",
     "updated_at": "2026-10-30T01:10:16Z",
-    "pushed_at": "2026-11-27T08:44:49Z",
+    "pushed_at": "2026-11-28T22:40:47Z",
     "discovered_at": "2026-09-26T18:48:00.642Z",
     "official": false
   },
@@ -39651,7 +39651,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-11-25T09:48:28Z",
-    "pushed_at": "2026-11-28T12:20:03Z",
+    "pushed_at": "2026-11-28T20:27:41Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -44850,7 +44850,7 @@
     "license": "MIT",
     "created_at": "2026-10-07T08:27:27Z",
     "updated_at": "2026-11-26T03:34:06Z",
-    "pushed_at": "2026-11-25T13:56:43Z",
+    "pushed_at": "2026-11-28T20:37:59Z",
     "discovered_at": "2026-11-25T06:48:03.463Z",
     "official": false
   },
@@ -44905,7 +44905,7 @@
     "name": "sawongam/zed-flutter-run",
     "url": "https://github.com/sawongam/zed-flutter-run",
     "description": "Run and debug Flutter apps in Zed: breakpoints, hot reload on save, device picker and DevTools, like in VS Code",
-    "stars": 2,
+    "stars": 3,
     "forks": 0,
     "topics": [
       "cli",
@@ -44928,7 +44928,7 @@
     "language": "Dart",
     "license": "BSD-3-Clause",
     "created_at": "2026-11-05T11:12:50Z",
-    "updated_at": "2026-11-27T13:08:04Z",
+    "updated_at": "2026-11-28T22:18:44Z",
     "pushed_at": "2026-11-25T13:55:00Z",
     "discovered_at": "2026-11-25T18:44:04.609Z",
     "official": false
@@ -45097,7 +45097,7 @@
     "name": "miskiewiczm/foxberry",
     "url": "https://github.com/miskiewiczm/foxberry",
     "description": "A light Nord theme for the terminal, editors, prompt and slides",
-    "stars": 102,
+    "stars": 103,
     "forks": 3,
     "topics": [
       "colorscheme",
@@ -45110,7 +45110,7 @@
     "language": "HTML",
     "license": "MIT",
     "created_at": "2026-11-22T22:06:59Z",
-    "updated_at": "2026-11-27T22:27:47Z",
+    "updated_at": "2026-11-28T23:57:44Z",
     "pushed_at": "2026-11-26T20:40:31Z",
     "discovered_at": "2026-11-28T00:51:43.323Z",
     "official": false
@@ -45184,6 +45184,27 @@
     "updated_at": "2026-11-28T17:15:03Z",
     "pushed_at": "2026-11-28T17:02:57Z",
     "discovered_at": "2026-11-28T18:43:53.554Z",
+    "official": false
+  },
+  "thomasquan/soshoku": {
+    "name": "ThomasQuan/Soshoku",
+    "url": "https://github.com/ThomasQuan/Soshoku",
+    "description": "Ink on paper for day and night reading. Washi and Sumi themes for Zed, VS Code and WezTerm.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "color-scheme",
+      "japanese",
+      "vscode-theme",
+      "wezterm",
+      "zed-theme"
+    ],
+    "language": null,
+    "license": "MIT",
+    "created_at": "2026-11-28T18:47:11Z",
+    "updated_at": "2026-11-28T20:18:45Z",
+    "pushed_at": "2026-11-28T19:18:42Z",
+    "discovered_at": "2026-11-29T00:53:56.276Z",
     "official": false
   }
 }
