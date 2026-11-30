@@ -144,7 +144,7 @@
     "license": "MIT",
     "created_at": "2024-02-22T02:32:46Z",
     "updated_at": "2026-11-21T10:34:39Z",
-    "pushed_at": "2026-11-29T09:30:32Z",
+    "pushed_at": "2026-11-30T10:40:28Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true,
     "extension": {
@@ -21955,44 +21955,6 @@
       "sections": [],
       "categories": [
         "theme"
-      ]
-    }
-  },
-  "dmeijboom/fhir-shorthand": {
-    "name": "dmeijboom/fhir-shorthand",
-    "url": "https://github.com/dmeijboom/fhir-shorthand",
-    "description": "FSH (fhir shorthand) language support for Zed",
-    "stars": 0,
-    "forks": 0,
-    "topics": [
-      "fhir",
-      "fsh",
-      "zed",
-      "zed-extension"
-    ],
-    "language": "Scheme",
-    "license": null,
-    "created_at": "2025-02-12T11:55:40Z",
-    "updated_at": "2025-02-12T11:56:22Z",
-    "pushed_at": "2025-02-12T11:55:48Z",
-    "discovered_at": "2026-05-19T20:15:46.472Z",
-    "official": false,
-    "extension": {
-      "id": "fhir-shorthand",
-      "name": "FHIR Shorthand",
-      "description": "FHIR Shorthand language support",
-      "version": "0.0.1",
-      "schema_version": 1,
-      "authors": [
-        "Dillen Meijboom <dillen@brainhive.nl>"
-      ],
-      "repository": "https://github.com/dmeijboom/fhir-shorthand",
-      "snippets": null,
-      "sections": [
-        "grammars"
-      ],
-      "categories": [
-        "grammar"
       ]
     }
   },
@@ -54372,7 +54334,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-07-17T11:35:16Z",
     "updated_at": "2026-11-26T17:52:38Z",
-    "pushed_at": "2026-11-30T06:48:27Z",
+    "pushed_at": "2026-11-30T10:31:26Z",
     "discovered_at": "2026-07-17T13:05:18.546Z",
     "official": false,
     "extension": {
@@ -66114,7 +66076,7 @@
     "license": "MIT",
     "created_at": "2026-11-02T21:19:09Z",
     "updated_at": "2026-11-09T04:29:21Z",
-    "pushed_at": "2026-11-30T05:39:08Z",
+    "pushed_at": "2026-11-30T11:18:22Z",
     "discovered_at": "2026-11-03T00:49:46.905Z",
     "official": false,
     "extension": {
@@ -68608,6 +68570,80 @@
       ],
       "categories": [
         "context-server"
+      ]
+    }
+  },
+  "super-ts/super-extension-zed": {
+    "name": "super-ts/super-extension-zed",
+    "url": "https://github.com/super-ts/super-extension-zed",
+    "description": "Zed extension for Super .super files: syntax highlighting, errors, completion and formatting.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "Tree-sitter Query",
+    "license": "MIT",
+    "created_at": "2026-11-26T21:06:21Z",
+    "updated_at": "2026-11-26T21:08:04Z",
+    "pushed_at": "2026-11-27T00:06:42Z",
+    "discovered_at": "2026-11-30T12:45:42.765Z",
+    "official": true,
+    "extension": {
+      "id": "super-lang",
+      "name": "Super",
+      "description": ".super files for the Super framework: highlighting, errors, completion, formatting.",
+      "version": "0.1.0",
+      "schema_version": 1,
+      "authors": [
+        "Dimitri Lahaye"
+      ],
+      "repository": "https://github.com/super-ts/super-extension-zed",
+      "snippets": null,
+      "sections": [
+        "language_servers",
+        "capabilities",
+        "grammars"
+      ],
+      "categories": [
+        "grammar",
+        "language-server"
+      ]
+    }
+  },
+  "suhailmalik07/zed-theme-mui3": {
+    "name": "suhailmalik07/zed-theme-mui3",
+    "url": "https://github.com/suhailmalik07/zed-theme-mui3",
+    "description": "Material Design 3 (Material You) color themes for the Zed editor: dynamic-color light, dark and high-contrast variants generated with material-color-utilities",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "material-3",
+      "material-design",
+      "material-you",
+      "zed",
+      "zed-extension",
+      "zed-theme"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "created_at": "2026-11-30T08:02:11Z",
+    "updated_at": "2026-11-30T08:20:33Z",
+    "pushed_at": "2026-11-30T08:21:47Z",
+    "discovered_at": "2026-11-30T12:45:42.765Z",
+    "official": false,
+    "extension": {
+      "id": "material-3-theme",
+      "name": "Material 3 Theme",
+      "description": "Material Design 3 (Material You) dynamic-color themes: baseline, blue, green and rose seeds in light, dark and high contrast.",
+      "version": "0.3.0",
+      "schema_version": 1,
+      "authors": [
+        "Suhail Malik"
+      ],
+      "repository": "https://github.com/suhailmalik07/zed-theme-mui3",
+      "snippets": null,
+      "sections": [],
+      "categories": [
+        "theme"
       ]
     }
   }

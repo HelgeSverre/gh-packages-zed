@@ -159,7 +159,7 @@
     "license": "MIT",
     "created_at": "2024-02-22T02:32:46Z",
     "updated_at": "2026-11-21T10:34:39Z",
-    "pushed_at": "2026-11-29T09:30:32Z",
+    "pushed_at": "2026-11-30T10:40:28Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -5083,7 +5083,7 @@
     "name": "Dylanmurzello/zed-android-port",
     "url": "https://github.com/Dylanmurzello/zed-android-port",
     "description": "Native Android port of the Zed code editor,  gpui rendering through Vulkan, integrated Termux for LSPs and tooling, remote SSH support. Runs as an APK on tablets and Android desktop modes.",
-    "stars": 279,
+    "stars": 280,
     "forks": 28,
     "topics": [
       "android",
@@ -5110,7 +5110,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-05-07T00:12:10Z",
-    "updated_at": "2026-11-30T00:14:26Z",
+    "updated_at": "2026-11-30T12:25:28Z",
     "pushed_at": "2026-11-26T03:16:55Z",
     "discovered_at": "2026-05-19T19:54:12.053Z",
     "official": false
@@ -5246,7 +5246,7 @@
     "name": "moabualruz/claude-code-cli-acp",
     "url": "https://github.com/moabualruz/claude-code-cli-acp",
     "description": "ACP adapter for the real Claude Code CLI: Rust PTY bridge for Zed and other Agent Client Protocol clients.",
-    "stars": 21,
+    "stars": 22,
     "forks": 4,
     "topics": [
       "acp",
@@ -5273,7 +5273,7 @@
     "language": "Rust",
     "license": "Apache-2.0",
     "created_at": "2026-05-14T10:16:29Z",
-    "updated_at": "2026-11-25T13:12:19Z",
+    "updated_at": "2026-11-30T07:13:55Z",
     "pushed_at": "2026-09-24T08:45:57Z",
     "discovered_at": "2026-05-19T19:54:12.054Z",
     "official": false
@@ -5361,7 +5361,7 @@
     "license": "MPL-2.0",
     "created_at": "2025-01-04T04:36:16Z",
     "updated_at": "2026-11-21T02:56:04Z",
-    "pushed_at": "2026-11-23T12:12:30Z",
+    "pushed_at": "2026-11-30T11:42:47Z",
     "discovered_at": "2026-05-19T19:54:12.054Z",
     "official": false
   },
@@ -14562,26 +14562,6 @@
     "discovered_at": "2026-05-19T20:15:46.472Z",
     "official": false
   },
-  "dmeijboom/fhir-shorthand": {
-    "name": "dmeijboom/fhir-shorthand",
-    "url": "https://github.com/dmeijboom/fhir-shorthand",
-    "description": "FSH (fhir shorthand) language support for Zed",
-    "stars": 0,
-    "forks": 0,
-    "topics": [
-      "fhir",
-      "fsh",
-      "zed",
-      "zed-extension"
-    ],
-    "language": "Scheme",
-    "license": null,
-    "created_at": "2025-02-12T11:55:40Z",
-    "updated_at": "2025-02-12T11:56:22Z",
-    "pushed_at": "2025-02-12T11:55:48Z",
-    "discovered_at": "2026-05-19T20:15:46.472Z",
-    "official": false
-  },
   "davccavalcante/pinescript-extension-for-zed": {
     "name": "davccavalcante/pinescript-extension-for-zed",
     "url": "https://github.com/davccavalcante/pinescript-extension-for-zed",
@@ -17784,7 +17764,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-11-30T00:56:09Z",
+    "pushed_at": "2026-11-30T06:59:04Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -32491,7 +32471,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-07-17T11:35:16Z",
     "updated_at": "2026-11-26T17:52:38Z",
-    "pushed_at": "2026-11-30T06:48:27Z",
+    "pushed_at": "2026-11-30T10:31:26Z",
     "discovered_at": "2026-07-17T13:05:18.546Z",
     "official": false
   },
@@ -37837,7 +37817,7 @@
     "license": "MIT",
     "created_at": "2026-09-21T07:36:15Z",
     "updated_at": "2026-10-23T10:59:12Z",
-    "pushed_at": "2026-11-27T11:37:25Z",
+    "pushed_at": "2026-11-30T12:06:20Z",
     "discovered_at": "2026-09-21T13:19:36.942Z",
     "official": false
   },
@@ -39616,7 +39596,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-11-25T09:48:28Z",
-    "pushed_at": "2026-11-30T04:56:04Z",
+    "pushed_at": "2026-11-30T08:38:24Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -42470,7 +42450,7 @@
     "license": "MPL-2.0",
     "created_at": "2017-08-17T11:05:21Z",
     "updated_at": "2026-11-11T18:06:21Z",
-    "pushed_at": "2026-11-30T00:57:53Z",
+    "pushed_at": "2026-11-30T08:33:26Z",
     "discovered_at": "2026-11-02T00:51:13.513Z",
     "official": false
   },
@@ -42495,7 +42475,7 @@
     "license": "MIT",
     "created_at": "2026-11-02T21:19:09Z",
     "updated_at": "2026-11-09T04:29:21Z",
-    "pushed_at": "2026-11-30T05:39:08Z",
+    "pushed_at": "2026-11-30T11:18:22Z",
     "discovered_at": "2026-11-03T00:49:46.905Z",
     "official": false
   },
@@ -42964,7 +42944,7 @@
     "name": "WenYin-Community/ZedG",
     "url": "https://github.com/WenYin-Community/ZedG",
     "description": "Simplified Chinese build of the Zed editor, auto-translated and rebuilt via CI.",
-    "stars": 34,
+    "stars": 35,
     "forks": 4,
     "topics": [
       "ai-translation",
@@ -42987,7 +42967,7 @@
     "language": "Python",
     "license": "MIT",
     "created_at": "2026-11-02T13:18:49Z",
-    "updated_at": "2026-11-30T01:21:21Z",
+    "updated_at": "2026-11-30T11:11:21Z",
     "pushed_at": "2026-11-30T02:22:39Z",
     "discovered_at": "2026-11-07T06:44:02.081Z",
     "official": false
@@ -43894,7 +43874,7 @@
     "license": "GPL-3.0",
     "created_at": "2026-07-19T22:08:43Z",
     "updated_at": "2026-11-27T13:57:29Z",
-    "pushed_at": "2026-11-26T12:37:22Z",
+    "pushed_at": "2026-11-30T09:44:50Z",
     "discovered_at": "2026-11-18T00:52:50.176Z",
     "official": false
   },
@@ -44693,7 +44673,7 @@
   "ponvasanthpon/transcompilator": {
     "name": "PonvasanthPon/TransCompilator",
     "url": "https://github.com/PonvasanthPon/TransCompilator",
-    "description": "The TransCompilator (tc_r1) is a zero-ML, std-only Rust compiler that compiles natural English (.eng) directly into static, zero-libc x86_64 ELF64 binaries using Link Grammar, WordNet/VerbNet, and a verified Core-7 IR — complete with an 8-module English standard library, native LSP, and Zed support.",
+    "description": "The TransCompilator Project began with a heresy: that a machine could be commanded in plain English, with no semicolons and no black-box guesswork. Written in std-only Rust, it turns deterministic prose into static, zero-libc x86_64 binaries. A tale of lost languages, hard lessons, and one stubborn sentence.",
     "stars": 0,
     "forks": 0,
     "topics": [
@@ -44717,7 +44697,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-11-24T09:54:29Z",
-    "updated_at": "2026-11-26T11:42:31Z",
+    "updated_at": "2026-11-30T06:59:52Z",
     "pushed_at": "2026-11-30T06:48:37Z",
     "discovered_at": "2026-11-24T12:43:54.031Z",
     "official": false
@@ -45338,6 +45318,58 @@
     "updated_at": "2026-11-30T06:00:31Z",
     "pushed_at": "2026-11-30T06:01:16Z",
     "discovered_at": "2026-11-30T06:58:36.296Z",
+    "official": false
+  },
+  "tms-outsource/clearsight-vscode": {
+    "name": "tms-outsource/clearsight-vscode",
+    "url": "https://github.com/tms-outsource/clearsight-vscode",
+    "description": "Accessible VS Code theme: WCAG AA contrast on every color, colorblind-safe. Dark, Soft and Light.",
+    "stars": 1,
+    "forks": 0,
+    "topics": [],
+    "language": "JavaScript",
+    "license": "MIT",
+    "created_at": "2026-11-23T15:29:43Z",
+    "updated_at": "2026-11-23T19:16:39Z",
+    "pushed_at": "2026-11-26T13:02:15Z",
+    "discovered_at": "2026-11-30T12:45:42.764Z",
+    "official": true
+  },
+  "super-ts/super-extension-zed": {
+    "name": "super-ts/super-extension-zed",
+    "url": "https://github.com/super-ts/super-extension-zed",
+    "description": "Zed extension for Super .super files: syntax highlighting, errors, completion and formatting.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "Tree-sitter Query",
+    "license": "MIT",
+    "created_at": "2026-11-26T21:06:21Z",
+    "updated_at": "2026-11-26T21:08:04Z",
+    "pushed_at": "2026-11-27T00:06:42Z",
+    "discovered_at": "2026-11-30T12:45:42.765Z",
+    "official": true
+  },
+  "suhailmalik07/zed-theme-mui3": {
+    "name": "suhailmalik07/zed-theme-mui3",
+    "url": "https://github.com/suhailmalik07/zed-theme-mui3",
+    "description": "Material Design 3 (Material You) color themes for the Zed editor: dynamic-color light, dark and high-contrast variants generated with material-color-utilities",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "material-3",
+      "material-design",
+      "material-you",
+      "zed",
+      "zed-extension",
+      "zed-theme"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "created_at": "2026-11-30T08:02:11Z",
+    "updated_at": "2026-11-30T08:20:33Z",
+    "pushed_at": "2026-11-30T08:21:47Z",
+    "discovered_at": "2026-11-30T12:45:42.765Z",
     "official": false
   }
 }
