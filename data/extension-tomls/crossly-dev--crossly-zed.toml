@@ -1,0 +1,10 @@
+id = "crossly"
+name = "Crossly"
+description = "Crossly MCP server: let the Zed agent run a reselling account (crosspost, inventory, orders, offers) across eBay, Poshmark, Mercari, Depop and more."
+version = "0.1.0"
+schema_version = 1
+authors = ["Crossly <support@crossly.net>"]
+repository = "https://github.com/crossly-dev/crossly-zed"
+
+[context_servers.crossly]
+name = "Crossly"

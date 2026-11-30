@@ -3,7 +3,7 @@
 A searchable, browsable directory of every Zed editor extension and theme on GitHub — pulled from the [official zed-industries/extensions registry](https://github.com/zed-industries/extensions) plus topic-tagged repos, parsed from each project's `extension.toml`, and refreshed every 6 hours.
 
 [![discover](https://img.shields.io/github/actions/workflow/status/HelgeSverre/gh-packages-zed/discover.yml?style=flat-square&labelColor=24292f&label=discover)](https://github.com/HelgeSverre/gh-packages-zed/actions/workflows/discover.yml)
-[![extensions](https://img.shields.io/badge/extensions-1977-0969da?style=flat-square&labelColor=24292f)](https://helgesverre.github.io/gh-packages-zed/)
+[![extensions](https://img.shields.io/badge/extensions-1978-0969da?style=flat-square&labelColor=24292f)](https://helgesverre.github.io/gh-packages-zed/)
 ![astro](https://img.shields.io/badge/astro-6-8250df?style=flat-square&labelColor=24292f)
 ![updated](https://img.shields.io/badge/updated-every%206h-9a6700?style=flat-square&labelColor=24292f)
 [![license](https://img.shields.io/badge/license-MIT-1a7f37?style=flat-square&labelColor=24292f)](./LICENSE)
@@ -14,10 +14,10 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 
 | | Count |
 |---|---|
-| Total tracked | **1977** |
+| Total tracked | **1978** |
 | In official registry | 1379 |
-| Discovered via topics | 598 |
-| Last updated | 2026-11-30 00:55 UTC |
+| Discovered via topics | 599 |
+| Last updated | 2026-11-30 06:58 UTC |
 
 ### By capability
 
@@ -26,7 +26,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Themes | 848 |
 | Grammars | 676 |
 | Language Servers | 643 |
-| Context Servers | 152 |
+| Context Servers | 153 |
 | Snippets | 98 |
 | Slash Commands | 63 |
 | Debug Adapters | 41 |
@@ -70,6 +70,7 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Description |
 |---|---|---|
+| [crossly-dev/crossly-zed](https://github.com/crossly-dev/crossly-zed) | 0 | Crossly for Zed: the Crossly MCP server in Zed's Agent Panel. Crosspost, manage ... |
 | [azhou555/zed-leetcode](https://github.com/azhou555/zed-leetcode) | 0 | Browse, solve, test and submit LeetCode problems in Zed |
 | [SniperRavan/zed-live-server](https://github.com/SniperRavan/zed-live-server) | 0 |  Lightweight Rust live-reload dev server for Zed with SSE hot CSS reload,   LAN/... |
 | [behrangsa/zedbeans](https://github.com/behrangsa/zedbeans) | 0 | ZedBeans: Java syntax highlighter for Zed |
@@ -89,7 +90,6 @@ cd website && npm install && npm run dev
 | [ZHENGSY/goose-zed](https://github.com/ZHENGSY/goose-zed) | 4 | Goose language extension for Zed (grammar, highlighting, Goose LSP integration, ... |
 | [HarryC919/MineralThemeForZed](https://github.com/HarryC919/MineralThemeForZed) | 0 |  |
 | [ulatte-theme/zed](https://github.com/ulatte-theme/zed) | 0 | A theme for Zed, with unified backgrounds for a seamless interface. |
-| [plumlang/zed-plum](https://github.com/plumlang/zed-plum) | 0 | Plumlang support for the Zed editor: syntax highlighting, outline and the plum l... |
 
 ## Top starred (under 500)
 
@@ -120,7 +120,12 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
-| [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 17 | 2026-11-29 | Spring Boot language intelligence for Zed, powered by the of... |
+| [xsynaptic/zed-mdxlint](https://github.com/xsynaptic/zed-mdxlint) | 0 | 2026-11-30 | Zed extension that runs mdxlint-language-server for MDX lint... |
+| [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 17 | 2026-11-30 | Spring Boot language intelligence for Zed, powered by the of... |
+| [crossly-dev/crossly-zed](https://github.com/crossly-dev/crossly-zed) | 0 | 2026-11-30 | Crossly for Zed: the Crossly MCP server in Zed's Agent Panel... |
+| [ChemisTechlabs/zed-pascal](https://github.com/ChemisTechlabs/zed-pascal) | 19 | 2026-11-30 | A Pascal language extension for Zed Editor |
+| [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-11-30 | Phalcon Volt template support for Zed: syntax highlighting a... |
+| [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 225 | 2026-11-30 | Zed plugin for automatic time tracking and metrics generated... |
 | [SniperRavan/zed-live-server](https://github.com/SniperRavan/zed-live-server) | 0 | 2026-11-29 |  Lightweight Rust live-reload dev server for Zed with SSE ho... |
 | [behrangsa/zedbeans](https://github.com/behrangsa/zedbeans) | 0 | 2026-11-29 | ZedBeans: Java syntax highlighter for Zed |
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-11-29 | Zed editor support for Carve, a modern light markup language |
@@ -135,16 +140,12 @@ cd website && npm install && npm run dev
 | [matinfo-tech/zed-markdown-pdf-export](https://github.com/matinfo-tech/zed-markdown-pdf-export) | 0 | 2026-11-28 | Zed extension for markdown-pdf-export: Markdown to PDF with ... |
 | [SniperRavan/zed-mizu](https://github.com/SniperRavan/zed-mizu) | 0 | 2026-11-28 | A fork of mizu icon by m39u but for zed. Which modified usin... |
 | [zed-extensions/ruby](https://github.com/zed-extensions/ruby) | 140 | 2026-11-28 | The Ruby language support for Zed editor |
-| [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 225 | 2026-11-27 | Zed plugin for automatic time tracking and metrics generated... |
-| [abhinaaaavvv/truly-zen-theme](https://github.com/abhinaaaavvv/truly-zen-theme) | 0 | 2026-11-27 | A zed editor theme for total concentration. |
-| [lmn451/css-variables-zed](https://github.com/lmn451/css-variables-zed) | 9 | 2026-11-27 | Project-wide CSS custom property intelligence for Zed: compl... |
-| [zed-extentions/zed-agent-docs](https://github.com/zed-extentions/zed-agent-docs) | 0 | 2026-11-27 | LSP linter and validator for AI agent instruction and skill ... |
-| [ManSio/mscodebase-intelligence](https://github.com/ManSio/mscodebase-intelligence) | 3 | 2026-11-26 | Local-first code intelligence over MCP: BM25/FTS5 + AST grap... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-11-30T06:58 | 1 | 792 | 2536 |
 | 2026-11-30T00:55 | 1 | 791 | 2535 |
 | 2026-11-29T18:43 | 3 | 788 | 2534 |
 | 2026-11-29T12:43 | 3 | 787 | 2533 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-11-28T12:43 | 1 | 787 | 2529 |
 | 2026-11-28T06:45 | 1 | 786 | 2528 |
 | 2026-11-28T00:51 | 1 | 785 | 2527 |
-| 2026-11-27T18:44 | 1 | 784 | 2526 |
 
 ---
 
