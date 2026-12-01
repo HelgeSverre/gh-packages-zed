@@ -1,0 +1,11 @@
+id = "bzw-highlighter"
+name = "BZW Highlighter"
+version = "0.1.0"
+schema_version = 1
+authors = ["Loymdayddaud"]
+description = "A Zed extension that adds syntax highlighting for BZFlag map files."
+repository = "https://github.com/TheGiraffe3/zed-bzw-highlighter"
+
+[grammars.bzw]
+repository = "https://github.com/TheGiraffe3/tree-sitter-bzw-grammar"
+commit = "ee0469e8ea56b25edd91b298aaa3df4478a5499e"

@@ -144,7 +144,7 @@
     "license": "MIT",
     "created_at": "2024-02-22T02:32:46Z",
     "updated_at": "2026-11-21T10:34:39Z",
-    "pushed_at": "2026-11-30T10:40:28Z",
+    "pushed_at": "2026-12-01T18:08:26Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true,
     "extension": {
@@ -19764,7 +19764,7 @@
     "language": "Rust",
     "license": "GPL-3.0",
     "created_at": "2025-11-15T12:51:35Z",
-    "updated_at": "2026-11-13T16:29:37Z",
+    "updated_at": "2026-12-01T16:30:23Z",
     "pushed_at": "2026-11-27T09:55:05Z",
     "discovered_at": "2026-05-19T20:07:54.613Z",
     "official": true,
@@ -54318,7 +54318,7 @@
     "name": "luceat-lux-vestra/zed-spring-tools",
     "url": "https://github.com/luceat-lux-vestra/zed-spring-tools",
     "description": "Spring Boot language intelligence for Zed, powered by the official standalone Spring Tools language server. Complements Zed's Java extension. Registry publication pending.",
-    "stars": 17,
+    "stars": 18,
     "forks": 1,
     "topics": [
       "java",
@@ -54333,7 +54333,7 @@
     "language": "JavaScript",
     "license": "Apache-2.0",
     "created_at": "2026-07-17T11:35:16Z",
-    "updated_at": "2026-11-26T17:52:38Z",
+    "updated_at": "2026-12-01T16:16:10Z",
     "pushed_at": "2026-11-30T10:31:26Z",
     "discovered_at": "2026-07-17T13:05:18.546Z",
     "official": false,
@@ -68705,7 +68705,7 @@
     "license": "MIT",
     "created_at": "2026-11-30T13:27:40Z",
     "updated_at": "2026-11-30T14:05:37Z",
-    "pushed_at": "2026-11-30T17:48:54Z",
+    "pushed_at": "2026-12-01T14:03:22Z",
     "discovered_at": "2026-11-30T18:44:05.167Z",
     "official": false,
     "extension": {
@@ -68802,7 +68802,7 @@
   "wenyin-community/zed-sync": {
     "name": "WenYin-Community/zed-sync",
     "url": "https://github.com/WenYin-Community/zed-sync",
-    "description": "Bidirectional Zed settings and extension-list sync for GitHub Gist and WebDAV, with a native Tauri settings window, platform installers, and conflict-safe recovery.",
+    "description": "Bidirectional Zed settings and extension-list sync for GitHub Gist and WebDAV, with a native Tauri window and platform installers that deploy the prebuilt extension directly.",
     "stars": 0,
     "forks": 0,
     "topics": [
@@ -68820,8 +68820,8 @@
     "language": "Rust",
     "license": "MIT",
     "created_at": "2026-12-01T06:49:22Z",
-    "updated_at": "2026-12-01T11:47:58Z",
-    "pushed_at": "2026-12-01T11:49:50Z",
+    "updated_at": "2026-12-01T14:46:03Z",
+    "pushed_at": "2026-12-01T15:37:15Z",
     "discovered_at": "2026-12-01T12:54:14.980Z",
     "official": false,
     "extension": {
@@ -68883,6 +68883,80 @@
       ],
       "categories": [
         "language-server"
+      ]
+    }
+  },
+  "thegiraffe3/zed-bzw-highlighter": {
+    "name": "TheGiraffe3/zed-bzw-highlighter",
+    "url": "https://github.com/TheGiraffe3/zed-bzw-highlighter",
+    "description": "A Zed extension that provides a language highlighter for BZFlag map files.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "bzflag",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Tree-sitter Query",
+    "license": "MIT",
+    "created_at": "2026-11-23T18:10:09Z",
+    "updated_at": "2026-12-01T15:52:20Z",
+    "pushed_at": "2026-11-29T14:11:11Z",
+    "discovered_at": "2026-12-01T18:51:01.483Z",
+    "official": false,
+    "extension": {
+      "id": "bzw-highlighter",
+      "name": "BZW Highlighter",
+      "description": "A Zed extension that adds syntax highlighting for BZFlag map files.",
+      "version": "0.1.0",
+      "schema_version": 1,
+      "authors": [
+        "Loymdayddaud"
+      ],
+      "repository": "https://github.com/TheGiraffe3/zed-bzw-highlighter",
+      "snippets": null,
+      "sections": [
+        "grammars"
+      ],
+      "categories": [
+        "grammar"
+      ]
+    }
+  },
+  "tcagriz/hadal-zed": {
+    "name": "tcagriz/hadal-zed",
+    "url": "https://github.com/tcagriz/hadal-zed",
+    "description": "Hadal Abyss dark theme for Zed, based on the VS Code Abyss palette",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "abyss-theme",
+      "color-theme",
+      "dark-theme",
+      "zed",
+      "zed-theme"
+    ],
+    "language": "Python",
+    "license": "NOASSERTION",
+    "created_at": "2026-11-21T18:54:18Z",
+    "updated_at": "2026-12-01T14:38:22Z",
+    "pushed_at": "2026-12-01T14:37:54Z",
+    "discovered_at": "2026-12-01T18:51:01.485Z",
+    "official": false,
+    "extension": {
+      "id": "hadal-abyss-theme",
+      "name": "Hadal Abyss Theme",
+      "description": "A deep-sea dark theme based on the VS Code Abyss color theme.",
+      "version": "0.1.0",
+      "schema_version": 1,
+      "authors": [
+        "tcagriz"
+      ],
+      "repository": "https://github.com/tcagriz/hadal-zed",
+      "snippets": null,
+      "sections": [],
+      "categories": [
+        "theme"
       ]
     }
   }
