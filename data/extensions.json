@@ -5214,8 +5214,8 @@
     "name": "jenslys/zed-catppuccin-blur",
     "url": "https://github.com/jenslys/zed-catppuccin-blur",
     "description": "Catppuccin Theme but as blurred variants + custom ones",
-    "stars": 343,
-    "forks": 15,
+    "stars": 344,
+    "forks": 16,
     "topics": [
       "catppuccin",
       "catppuccin-theme",
@@ -5226,7 +5226,7 @@
     "language": "Python",
     "license": "MIT",
     "created_at": "2024-07-12T16:43:02Z",
-    "updated_at": "2026-11-29T14:16:37Z",
+    "updated_at": "2026-12-01T10:49:42Z",
     "pushed_at": "2026-09-19T12:23:12Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true,
@@ -53890,7 +53890,7 @@
     "name": "petercr/varlock-zed-extension",
     "url": "https://github.com/petercr/varlock-zed-extension",
     "description": "Zed port of the Varlock VS Code @env-spec extension for .env.schema files.",
-    "stars": 3,
+    "stars": 4,
     "forks": 0,
     "topics": [
       "rust",
@@ -53900,7 +53900,7 @@
     "language": "C",
     "license": "MIT",
     "created_at": "2026-05-18T00:14:32Z",
-    "updated_at": "2026-11-27T12:48:02Z",
+    "updated_at": "2026-12-01T11:46:55Z",
     "pushed_at": "2026-07-29T16:19:53Z",
     "discovered_at": "2026-07-13T19:07:05.045Z",
     "official": false,
@@ -68153,7 +68153,7 @@
     "license": "MIT",
     "created_at": "2026-11-26T14:33:53Z",
     "updated_at": "2026-11-26T14:36:01Z",
-    "pushed_at": "2026-11-26T14:34:03Z",
+    "pushed_at": "2026-12-01T07:59:59Z",
     "discovered_at": "2026-11-26T18:43:59.443Z",
     "official": false,
     "extension": {
@@ -68746,7 +68746,7 @@
     "license": "MIT",
     "created_at": "2026-11-30T04:13:41Z",
     "updated_at": "2026-12-01T00:42:48Z",
-    "pushed_at": "2026-12-01T04:44:15Z",
+    "pushed_at": "2026-12-01T07:56:53Z",
     "discovered_at": "2026-12-01T01:09:39.878Z",
     "official": false,
     "extension": {
@@ -68796,6 +68796,93 @@
       "sections": [],
       "categories": [
         "theme"
+      ]
+    }
+  },
+  "wenyin-community/zed-sync": {
+    "name": "WenYin-Community/zed-sync",
+    "url": "https://github.com/WenYin-Community/zed-sync",
+    "description": "Bidirectional Zed settings and extension-list sync for GitHub Gist and WebDAV, with a native Tauri settings window, platform installers, and conflict-safe recovery.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "configuration-management",
+      "cross-platform",
+      "github-gist",
+      "rust",
+      "settings-sync",
+      "tauri",
+      "webdav",
+      "zed",
+      "zed-editor",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-12-01T06:49:22Z",
+    "updated_at": "2026-12-01T11:47:58Z",
+    "pushed_at": "2026-12-01T11:49:50Z",
+    "discovered_at": "2026-12-01T12:54:14.980Z",
+    "official": false,
+    "extension": {
+      "id": "settings-sync",
+      "name": "Settings Sync",
+      "description": "Bidirectional Zed settings and extension-list synchronization for GitHub Gist and WebDAV with a native Tauri settings window",
+      "version": "0.1.1",
+      "schema_version": 1,
+      "authors": [
+        "WenYin Community contributors"
+      ],
+      "repository": "https://github.com/WenYin-Community/zed-sync",
+      "snippets": null,
+      "sections": [
+        "language_servers"
+      ],
+      "categories": [
+        "language-server"
+      ]
+    }
+  },
+  "seregams/zed-dependency-guard": {
+    "name": "Seregams/zed-dependency-guard",
+    "url": "https://github.com/Seregams/zed-dependency-guard",
+    "description": "Outdated dependencies and known vulnerabilities inline in package.json and composer.json. A Zed extension.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "composer",
+      "dependencies",
+      "language-server",
+      "lsp",
+      "npm",
+      "osv",
+      "vulnerabilities",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "created_at": "2026-12-01T08:00:34Z",
+    "updated_at": "2026-12-01T08:00:48Z",
+    "pushed_at": "2026-12-01T08:54:19Z",
+    "discovered_at": "2026-12-01T12:54:14.980Z",
+    "official": false,
+    "extension": {
+      "id": "dependency-guard-lsp",
+      "name": "Dependency Guard",
+      "description": "Outdated dependencies and known vulnerabilities inline in package.json and composer.json.",
+      "version": "0.0.1",
+      "schema_version": 1,
+      "authors": [
+        "Seregams"
+      ],
+      "repository": "https://github.com/Seregams/zed-dependency-guard",
+      "snippets": null,
+      "sections": [
+        "language_servers"
+      ],
+      "categories": [
+        "language-server"
       ]
     }
   }

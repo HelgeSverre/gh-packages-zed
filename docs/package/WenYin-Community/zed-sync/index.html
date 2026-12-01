@@ -1,0 +1,396 @@
+<!DOCTYPE html><html lang="en" class="h-full antialiased"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Settings Sync - Zed Extension Safari</title><meta name="description" content="Bidirectional Zed settings and extension-list sync for GitHub Gist and WebDAV, with a native Tauri settings window, platform installers, and conflict-safe recovery."><link rel="canonical" href="https://helgesverre.github.io/gh-packages-zed/package/WenYin-Community/zed-sync/"><!-- Open Graph --><meta property="og:type" content="website"><meta property="og:title" content="Settings Sync - Zed Extension Safari"><meta property="og:description" content="Bidirectional Zed settings and extension-list sync for GitHub Gist and WebDAV, with a native Tauri settings window, platform installers, and conflict-safe recovery."><meta property="og:url" content="https://helgesverre.github.io/gh-packages-zed/package/WenYin-Community/zed-sync/"><meta property="og:image" content="https://helgesverre.github.io/gh-packages-zed/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Zed Extension Safari"><!-- Twitter Card --><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Settings Sync - Zed Extension Safari"><meta name="twitter:description" content="Bidirectional Zed settings and extension-list sync for GitHub Gist and WebDAV, with a native Tauri settings window, platform installers, and conflict-safe recovery."><meta name="twitter:image" content="https://helgesverre.github.io/gh-packages-zed/og-image.png"><link rel="icon" type="image/png" href="/gh-packages-zed/favicon.png"><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="animate"><script type="module" src="/gh-packages-zed/_astro/ClientRouter.astro_astro_type_script_index_0_lang.ClVLs1kt.js"></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Settings Sync","description":"Bidirectional Zed settings and extension-list sync for GitHub Gist and WebDAV, with a native Tauri settings window, platform installers, and conflict-safe recovery.","applicationCategory":"DeveloperApplication","operatingSystem":"macOS, Linux, Windows","url":"https://zed.dev/extensions/settings-sync","codeRepository":"https://github.com/WenYin-Community/zed-sync","author":[{"@type":"Person","name":"WenYin Community contributors"}],"softwareVersion":"0.1.1","license":"MIT","keywords":"language-server","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script><script>
+        (function () {
+            try {
+                var params = new URLSearchParams(window.location.search);
+                var override = params.get('zed-theme');
+                var stored = localStorage.getItem('zed-theme');
+                var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+                var theme = (override === 'light' || override === 'dark')
+                    ? override
+                    : (stored || (prefersDark ? 'dark' : 'light'));
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'light');
+            }
+        })();
+    </script><link rel="stylesheet" href="/gh-packages-zed/_astro/Layout.CGDlMdWE.css"><script type="module" src="/gh-packages-zed/_astro/page.B8i1Zz-u.js"></script></head> <body class="flex h-full flex-col scroll-smooth" style="background:var(--zed-bg);color:var(--zed-text);"> <a href="#main" class="skip-to-content">Skip to content</a> <button id="theme-toggle" type="button" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode" data-astro-transition-persist="astro-fhchcgd7-1"> <svg class="theme-toggle-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <circle cx="12" cy="12" r="4"></circle> <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path> </svg> <svg class="theme-toggle-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path> </svg> </button>  <script type="application/json" id="pkg-extras">{"url":"https://github.com/WenYin-Community/zed-sync","language":"Rust","license":"MIT","topics":["configuration-management","cross-platform","github-gist","rust","settings-sync","tauri","webdav","zed","zed-editor","zed-extension"],"extension":{"authors":["WenYin Community contributors"],"schema_version":1}}</script> <header class="zed-grid relative" style="border-bottom:1px solid var(--zed-border);"> <div class="max-w-6xl mx-auto px-4 py-8 sm:px-6 lg:px-8"> <nav class="text-sm font-mono mb-10"> <a href="/gh-packages-zed" class="transition hover:underline" style="color:var(--zed-blue-deep);">← All extensions</a> </nav> <div class="max-w-3xl mx-auto text-center"> <div class="font-mono text-xs mb-3" style="color:var(--zed-muted);"> WenYin-Community/zed-sync </div> <h1 class="text-4xl sm:text-5xl font-semibold break-words leading-tight tracking-tight" style="color:var(--zed-blue-deep);"> Settings Sync </h1> <p class="mt-4 text-base sm:text-lg text-pretty" style="color:var(--zed-text-muted);"> Bidirectional Zed settings and extension-list synchronization for GitHub Gist and WebDAV with a native Tauri settings window </p> <div class="mt-5 flex flex-wrap items-center justify-center gap-2"> <span class="cat-badge" data-cat="language-server">Language Server</span> </div> </div> </div> </header> <main id="main" class="flex-1 max-w-6xl mx-auto w-full px-4 py-8 sm:px-6 lg:px-8"> <div class="grid gap-6 lg:grid-cols-[320px_minmax(0,1fr)] lg:items-start"> <aside class="rounded-lg p-5 lg:sticky lg:top-6" style="background:var(--zed-surface);border:1px solid var(--zed-border);"> <div class="flex flex-col gap-3"> <a href="https://zed.dev/extensions/settings-sync" target="_blank" rel="noopener" class="zed-btn-primary inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md text-sm font-medium">
+Open on zed.dev
+<span aria-hidden="true">↗</span> </a> <a href="https://github.com/WenYin-Community/zed-sync" target="_blank" rel="noopener" class="zed-btn-ghost inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md text-sm font-medium"> <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"> <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path> </svg>
+View source
+</a> </div> <h2 class="mt-6 text-xs uppercase font-mono" style="color:var(--zed-muted);">Details</h2> <dl class="mt-3"> <div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Version</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">v0.1.1</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Extension ID</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">settings-sync</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Language</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">Rust</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">License</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">MIT</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Stars</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">0</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Updated</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">1h ago</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Schema</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">v1</dd> </div> <div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Authors</dt> <dd class="mt-1 text-sm" style="color:var(--zed-text);">WenYin Community contributors</dd> </div> </dl>  <h2 class="mt-5 text-xs uppercase font-mono" style="color:var(--zed-muted);">Topics</h2> <div class="mt-3 flex flex-wrap gap-1.5"> <span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> configuration-management </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> cross-platform </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> github-gist </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> rust </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> settings-sync </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> tauri </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> webdav </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> zed </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> zed-editor </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> zed-extension </span> </div>  </aside> <section class="min-w-0 rounded-lg p-5 sm:p-7" style="background:var(--zed-surface);border:1px solid var(--zed-border);"> <article class="prose readme-prose max-w-none"><h1 id="user-content-zed-settings-sync"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#zed-settings-sync"><span class="heading-anchor-icon">#</span></a>Zed Settings Sync</h1>
+<p><strong>English</strong> | <a href="https://github.com/WenYin-Community/zed-sync/blob/HEAD/README.zh-CN.md" target="_blank" rel="noopener">简体中文</a></p>
+<p>A bidirectional synchronization client for Zed user settings and the desired extension list, with GitHub Gist and WebDAV backends.</p>
+<p>The sync core is written in Rust and provides:</p>
+<ul>
+<li>A Zed extension / LSP for editor actions, background synchronization, and notifications.</li>
+<li>A native Tauri settings window for backend configuration, credentials, sync scope, extension management, and conflict handling.</li>
+<li>A CLI for automation, diagnostics, migration, and disaster recovery.</li>
+</ul>
+<p>Design documents:</p>
+<ul>
+<li><a href="https://github.com/WenYin-Community/zed-sync/blob/HEAD/ZED_SETTINGS_SYNC_IMPLEMENTATION_PLAN.md" target="_blank" rel="noopener">Final implementation plan</a></li>
+<li><a href="https://github.com/WenYin-Community/zed-sync/blob/HEAD/ZED_SETTINGS_SYNC_DESIGN.md" target="_blank" rel="noopener">Design review draft</a></li>
+</ul>
+<h2 id="user-content-features"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#features"><span class="heading-anchor-icon">#</span></a>Features</h2>
+<ul>
+<li>One versioned snapshot keeps settings and extension state consistent.</li>
+<li>JSONC is synchronized as text, preserving unrelated comments and formatting.</li>
+<li>Secret fields, local control configuration, and machine-only JSON Pointers are never uploaded.</li>
+<li>Extensions are synchronized as an <code>auto_install_extensions</code> ID list; WASM, language servers, and Node dependencies are not copied.</li>
+<li>Three-way comparison: local-only changes, remote-only changes, identical changes, and real conflicts.</li>
+<li>Conflicts are never silently overwritten. Choose the local or remote version in the settings window.</li>
+<li>Optional-file deletions and newly added remote extensions require confirmation.</li>
+<li>Deleting <code>settings.json</code> locally is not propagated by default.</li>
+<li>Backups before local overwrite, atomic writes, and cross-process locking.</li>
+<li>Persistent base state, transaction journal, and recovery after an interrupted local write.</li>
+<li>Gist and WebDAV use the same synchronization protocol.</li>
+<li>WebDAV prefers ETag conditional writes and explicitly reports degraded mode when ETags are unavailable.</li>
+<li>Tokens and passwords are stored in the operating-system keyring.</li>
+<li>Explicit migration from the legacy per-file Gist layout.</li>
+</ul>
+<h2 id="user-content-installation"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#installation"><span class="heading-anchor-icon">#</span></a>Installation</h2>
+<h3 id="user-content-option-a-prebuilt-binary-package-recommended"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#option-a-prebuilt-binary-package-recommended"><span class="heading-anchor-icon">#</span></a>Option A: Prebuilt binary package (recommended)</h3>
+<p>Download the asset matching your system from <a href="https://github.com/WenYin-Community/zed-sync/releases">Releases</a>:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>System</th><th>Architecture</th><th>Asset</th></tr></thead><tbody><tr><td>Linux</td><td>x86_64</td><td><code>zed-settings-sync-lsp-x86_64-unknown-linux-gnu.tar.gz</code></td></tr><tr><td>Linux</td><td>aarch64</td><td><code>zed-settings-sync-lsp-aarch64-unknown-linux-gnu.tar.gz</code></td></tr><tr><td>macOS</td><td>Intel</td><td><code>zed-settings-sync-lsp-x86_64-apple-darwin.tar.gz</code></td></tr><tr><td>macOS</td><td>Apple Silicon</td><td><code>zed-settings-sync-lsp-aarch64-apple-darwin.tar.gz</code></td></tr><tr><td>Windows</td><td>x86_64</td><td><code>zed-settings-sync-lsp-x86_64-pc-windows-msvc.zip</code></td></tr><tr><td>Windows</td><td>ARM64</td><td><code>zed-settings-sync-lsp-aarch64-pc-windows-msvc.zip</code></td></tr></tbody></table>
+<p>Every archive contains both binaries and the platform's install/uninstall scripts:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span># Linux</span></span>
+<span class="line"><span>zed-settings-sync-lsp</span></span>
+<span class="line"><span>zed-settings-sync-window</span></span>
+<span class="line"><span>install-linux.sh</span></span>
+<span class="line"><span>uninstall-linux.sh</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span># macOS</span></span>
+<span class="line"><span>zed-settings-sync-lsp</span></span>
+<span class="line"><span>zed-settings-sync-window</span></span>
+<span class="line"><span>install-macos.sh</span></span>
+<span class="line"><span>uninstall-macos.sh</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span># Windows</span></span>
+<span class="line"><span>zed-settings-sync-lsp.exe</span></span>
+<span class="line"><span>zed-settings-sync-window.exe</span></span>
+<span class="line"><span>install-windows.ps1</span></span>
+<span class="line"><span>uninstall-windows.ps1</span></span></code></pre>
+<p><strong>Both binaries must remain in the same directory</strong> because the LSP locates the settings window next to itself.</p>
+<h4 id="user-content-linux"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#linux"><span class="heading-anchor-icon">#</span></a>Linux</h4>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">tar</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> -xzf</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> zed-settings-sync-lsp-</span><span style="color:#D73A49;--shiki-dark:#F97583">&#x3C;</span><span style="color:#032F62;--shiki-dark:#9ECBFF">targe</span><span style="color:#24292E;--shiki-dark:#E1E4E8">t</span><span style="color:#D73A49;--shiki-dark:#F97583">></span><span style="color:#032F62;--shiki-dark:#9ECBFF">.tar.gz</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">chmod</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> +x</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> install-linux.sh</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> uninstall-linux.sh</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">./install-linux.sh</span></span></code></pre>
+<p>The installer copies both binaries to <code>${ZED_SETTINGS_SYNC_PREFIX:-$HOME/.local/bin}</code>, backs up an existing installation, marks the binaries executable, and prints a <code>PATH</code> instruction when needed. Start the window with:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">zed-settings-sync-window</span></span></code></pre>
+<p>Uninstall:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">./uninstall-linux.sh</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">./uninstall-linux.sh</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> --purge</span></span></code></pre>
+<p><code>--purge</code> also removes local synchronization state and install backups. It does not remove keyring credentials or modify Zed settings.</p>
+<p>The Linux runtime requires WebKitGTK 4.1, GTK 3, libsoup3, and libdbus. Most desktop installations already provide them.</p>
+<h4 id="user-content-macos"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#macos"><span class="heading-anchor-icon">#</span></a>macOS</h4>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">tar</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> -xzf</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> zed-settings-sync-lsp-</span><span style="color:#D73A49;--shiki-dark:#F97583">&#x3C;</span><span style="color:#032F62;--shiki-dark:#9ECBFF">targe</span><span style="color:#24292E;--shiki-dark:#E1E4E8">t</span><span style="color:#D73A49;--shiki-dark:#F97583">></span><span style="color:#032F62;--shiki-dark:#9ECBFF">.tar.gz</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">chmod</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> +x</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> install-macos.sh</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> uninstall-macos.sh</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">./install-macos.sh</span></span></code></pre>
+<p>The macOS installer uses the same <code>${ZED_SETTINGS_SYNC_PREFIX:-$HOME/.local/bin}</code> destination, creates a backup, and prints a <code>PATH</code> instruction when needed. Start the window with:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">zed-settings-sync-window</span></span></code></pre>
+<p>Uninstall:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">./uninstall-macos.sh</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">./uninstall-macos.sh</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> --purge</span></span></code></pre>
+<p>The macOS binaries are unsigned. If Gatekeeper blocks the first launch, allow the application manually under <strong>System Settings → Privacy &#x26; Security</strong>.</p>
+<h4 id="user-content-windows"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#windows"><span class="heading-anchor-icon">#</span></a>Windows</h4>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">Expand-Archive</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> zed</span><span style="color:#D73A49;--shiki-dark:#F97583">-</span><span style="color:#24292E;--shiki-dark:#E1E4E8">settings</span><span style="color:#D73A49;--shiki-dark:#F97583">-</span><span style="color:#005CC5;--shiki-dark:#79B8FF">sync-lsp</span><span style="color:#D73A49;--shiki-dark:#F97583">-&#x3C;</span><span style="color:#24292E;--shiki-dark:#E1E4E8">target</span><span style="color:#D73A49;--shiki-dark:#F97583">></span><span style="color:#24292E;--shiki-dark:#E1E4E8">.zip </span><span style="color:#D73A49;--shiki-dark:#F97583">-</span><span style="color:#24292E;--shiki-dark:#E1E4E8">DestinationPath $</span><span style="color:#005CC5;--shiki-dark:#79B8FF">env:</span><span style="color:#24292E;--shiki-dark:#E1E4E8">TEMP\zed</span><span style="color:#D73A49;--shiki-dark:#F97583">-</span><span style="color:#24292E;--shiki-dark:#E1E4E8">sync </span><span style="color:#D73A49;--shiki-dark:#F97583">-</span><span style="color:#24292E;--shiki-dark:#E1E4E8">Force</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">Set-Location</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> $</span><span style="color:#005CC5;--shiki-dark:#79B8FF">env:</span><span style="color:#24292E;--shiki-dark:#E1E4E8">TEMP\zed</span><span style="color:#D73A49;--shiki-dark:#F97583">-</span><span style="color:#24292E;--shiki-dark:#E1E4E8">sync</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">powershell </span><span style="color:#D73A49;--shiki-dark:#F97583">-</span><span style="color:#24292E;--shiki-dark:#E1E4E8">ExecutionPolicy Bypass </span><span style="color:#D73A49;--shiki-dark:#F97583">-</span><span style="color:#24292E;--shiki-dark:#E1E4E8">File .</span><span style="color:#005CC5;--shiki-dark:#79B8FF">\install-windows.ps1</span></span></code></pre>
+<p>The installer copies both executables to <code>%LOCALAPPDATA%\ZedSettingsSync\bin</code>, backs up an existing installation, and adds that directory to the user <code>PATH</code>. Open a new terminal and run:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">zed-settings-sync-window.exe</span></span></code></pre>
+<p>Uninstall:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">powershell </span><span style="color:#D73A49;--shiki-dark:#F97583">-</span><span style="color:#24292E;--shiki-dark:#E1E4E8">ExecutionPolicy Bypass </span><span style="color:#D73A49;--shiki-dark:#F97583">-</span><span style="color:#24292E;--shiki-dark:#E1E4E8">File .</span><span style="color:#005CC5;--shiki-dark:#79B8FF">\uninstall-windows.ps1</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">powershell </span><span style="color:#D73A49;--shiki-dark:#F97583">-</span><span style="color:#24292E;--shiki-dark:#E1E4E8">ExecutionPolicy Bypass </span><span style="color:#D73A49;--shiki-dark:#F97583">-</span><span style="color:#24292E;--shiki-dark:#E1E4E8">File .</span><span style="color:#005CC5;--shiki-dark:#79B8FF">\uninstall-windows.ps1</span><span style="color:#D73A49;--shiki-dark:#F97583"> -</span><span style="color:#24292E;--shiki-dark:#E1E4E8">Purge</span></span></code></pre>
+<p><code>-Purge</code> also removes local synchronization state and install backups. It does not remove Windows Credential Manager entries or modify Zed settings.</p>
+<p>Windows 10/11 normally includes the WebView2 Runtime. If it is missing, install Microsoft Edge WebView2 Runtime first.</p>
+<p>You can also copy both binaries manually into any directory, keep them together, and add that directory to <code>PATH</code>.</p>
+<h4 id="user-content-automatic-download"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#automatic-download"><span class="heading-anchor-icon">#</span></a>Automatic download</h4>
+<p>After installing the Zed extension, it can also download the LSP and settings window from the latest GitHub Release automatically. The manual binary package is intended for offline environments, pinned versions, or users who prefer to manage <code>PATH</code> themselves.</p>
+<p>The prebuilt archives do <strong>not</strong> include the CLI. Use Option B if you need the CLI.</p>
+<h3 id="user-content-option-b-build-from-source"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#option-b-build-from-source"><span class="heading-anchor-icon">#</span></a>Option B: Build from source</h3>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">cargo</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> install</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> --path</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> lsp</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">cargo</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> install</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> --path</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> settings-window</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">cargo</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> install</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> --path</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> cli</span></span></code></pre>
+<p>Make sure <code>~/.cargo/bin</code> is on <code>PATH</code>. The extension prefers binaries found on <code>PATH</code>.</p>
+<p>Building the Tauri settings window on Linux requires:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">sudo</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> dnf</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> install</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> webkit2gtk4.1-devel</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> gtk3-devel</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> librsvg2-devel</span></span></code></pre>
+<p>On Ubuntu/Debian:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">sudo</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> apt</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> install</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> libwebkit2gtk-4.1-dev</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> libgtk-3-dev</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> librsvg2-dev</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> libxdo-dev</span></span></code></pre>
+<h3 id="user-content-install-the-zed-extension"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#install-the-zed-extension"><span class="heading-anchor-icon">#</span></a>Install the Zed extension</h3>
+<p>The extension is not yet in the official Zed extension marketplace. Install it as a dev extension:</p>
+<ol>
+<li>Open the command palette and run <code>zed: install dev extension</code>.</li>
+<li>Select the repository root.</li>
+<li>Run <code>workspace: reload</code>.</li>
+</ol>
+<h2 id="user-content-first-time-setup"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#first-time-setup"><span class="heading-anchor-icon">#</span></a>First-time setup</h2>
+<h3 id="user-content-native-settings-window"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#native-settings-window"><span class="heading-anchor-icon">#</span></a>Native settings window</h3>
+<p>The settings UI is a <strong>native Tauri window</strong>, not a browser page or a URL bar. The default size is <strong>880×680</strong>, with a minimum of <strong>700×520</strong>; the window is resizable.</p>
+<p>Run the window from the binary package:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">zed-settings-sync-window</span></span></code></pre>
+<p>Development mode:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">cargo</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> run</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> -p</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> zed-settings-sync-window</span></span></code></pre>
+<p>With the CLI installed:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">zed-settings-sync</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> ui</span></span></code></pre>
+<p>Alternatively, open Zed <code>settings.json</code> and use a Code Action:</p>
+<ul>
+<li><code>Settings Sync: Open Configuration</code></li>
+<li><code>Settings Sync: Sync Now</code></li>
+<li><code>Settings Sync: Show Status</code></li>
+</ul>
+<p>When the LSP detects that synchronization is not configured, it also shows a <strong>Configure / Later</strong> prompt.</p>
+<p>The settings window supports:</p>
+<ul>
+<li>English as the base language, plus Simplified Chinese, Traditional Chinese, Japanese, and Korean.</li>
+<li>Automatic system WebView language detection; the selection is stored locally.</li>
+<li>Gist or WebDAV backend selection and connection testing.</li>
+<li>Creating a new Secret Gist.</li>
+<li>Creating a WebDAV collection.</li>
+<li>Storing tokens/passwords in the operating-system keyring.</li>
+<li>Automatic sync, polling interval, and optional file scope.</li>
+<li>Importing local extensions and editing the desired extension list.</li>
+<li>Sync status, conflict choices, deletion confirmation, and new-extension confirmation.</li>
+<li>Listing and restoring local transaction backups; current files are backed up before restore.</li>
+</ul>
+<h3 id="user-content-native-settingsjson"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#native-settingsjson"><span class="heading-anchor-icon">#</span></a>Native settings.json</h3>
+<p>The settings window writes the following non-secret configuration. It can also be edited manually:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">{</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">  "lsp"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">    "settings-sync"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "initialization_options"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">        "backend"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">          "kind"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"gist"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">          "gist_id"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"your-gist-id"</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">        },</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">        "credential_id"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"default"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">        "sync"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">          "auto"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">true</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">          "interval_seconds"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">300</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">          "settings"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">true</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">          "extensions"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">true</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">          "keymap"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">false</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">          "tasks"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">false</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">          "debug"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">false</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">        },</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">        "local_only_paths"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: [</span><span style="color:#032F62;--shiki-dark:#9ECBFF">"/proxy"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">]</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+<p>WebDAV Basic authentication:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#032F62;--shiki-dark:#9ECBFF">"backend"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">  "kind"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"webdav"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">  "url"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"https://dav.example.com/zed-sync/"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">  "username"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"your-name"</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+<p>For WebDAV Bearer authentication, omit <code>username</code>.</p>
+<p>Constraints:</p>
+<ul>
+<li><code>settings</code> and <code>extensions</code> must be <code>true</code>.</li>
+<li><code>interval_seconds</code> must be between 30 and 86400 seconds.</li>
+<li>The entire <code>initialization_options</code> object is local control-plane configuration and is not uploaded in snapshots.</li>
+<li>Credentials are never written to Zed settings; the settings window stores them in the operating-system keyring.</li>
+</ul>
+<h2 id="user-content-credentials"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#credentials"><span class="heading-anchor-icon">#</span></a>Credentials</h2>
+<p>The operating-system keyring is used by default:</p>
+<ul>
+<li>macOS Keychain</li>
+<li>Windows Credential Manager</li>
+<li>Linux Secret Service (KWallet / GNOME Keyring)</li>
+</ul>
+<p>Environments without a desktop keyring can override credentials with environment variables:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">export</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> ZED_SETTINGS_SYNC_TOKEN</span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#032F62;--shiki-dark:#9ECBFF">'github-or-bearer-token'</span></span>
+<span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">export</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> ZED_SETTINGS_SYNC_PASSWORD</span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#032F62;--shiki-dark:#9ECBFF">'webdav-basic-password'</span></span></code></pre>
+<p>Environment variables apply only to that process and are not written to disk. Both the settings window and the LSP prefer environment variables, then fall back to the keyring.</p>
+<p>Linux builds depend on <code>libdbus</code>; normal desktop installations provide it. CI and build machines need <code>libdbus-1-dev</code> and <code>pkg-config</code>.</p>
+<h2 id="user-content-automatic-synchronization"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#automatic-synchronization"><span class="heading-anchor-icon">#</span></a>Automatic synchronization</h2>
+<p>While the LSP is running:</p>
+<ul>
+<li>The complete Zed user configuration directory is watched.</li>
+<li>Local events are debounced for about two seconds.</li>
+<li>Remote changes are checked according to <code>sync.interval_seconds</code>.</li>
+<li>Offline failures keep the dirty state and retry on later events/polls; failed polls use exponential backoff.</li>
+<li>Background conflicts produce deduplicated notifications instead of repeated popups.</li>
+<li>Automatic synchronization never approves deletions or newly added extensions by itself.</li>
+</ul>
+<p>There is no system daemon while the LSP is not running. The next startup first recovers unfinished transactions, then performs a catch-up synchronization.</p>
+<h2 id="user-content-extension-synchronization-rules"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#extension-synchronization-rules"><span class="heading-anchor-icon">#</span></a>Extension synchronization rules</h2>
+<ul>
+<li>Use <strong>Import from this machine</strong> once to add non-dev extensions to the desired list.</li>
+<li>A newly added remote extension with value <code>true</code> requires confirmation.</li>
+<li>Extension versions are not pinned; Zed installs the currently compatible version.</li>
+<li>Removing an entry only disables automatic installation; it does not uninstall the extension locally.</li>
+<li><code>granted_extension_capabilities</code> is not synchronized.</li>
+<li>Dev extensions are excluded by default.</li>
+</ul>
+<h2 id="user-content-cli"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#cli"><span class="heading-anchor-icon">#</span></a>CLI</h2>
+<p>The CLI is intended for automation and recovery; normal configuration and synchronization do not require a terminal.</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">zed-settings-sync</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> ui</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">zed-settings-sync</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> status</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">zed-settings-sync</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> check</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">zed-settings-sync</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> sync</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">zed-settings-sync</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> backups</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">zed-settings-sync</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> restore</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> --id</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> BACKUP_ID</span></span></code></pre>
+<p><code>restore</code> backs up the current files first, then restores the selected transaction backup. Run <code>sync</code> afterwards to reconcile with the remote snapshot.</p>
+<p>Approve deletions or new extensions:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">zed-settings-sync</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> sync</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">  --approve-local-delete</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> keymap.json</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">  --approve-remote-delete</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> tasks.json</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">  --approve-extension</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> vue</span></span></code></pre>
+<p>Resolve divergent items explicitly:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">zed-settings-sync</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> sync</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">  --keep-local</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> settings.json</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">  --keep-remote</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> extensions</span></span></code></pre>
+<p>Create a Secret Gist:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">zed-settings-sync</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> create-gist</span></span></code></pre>
+<p>Migrate a legacy per-file Gist:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">zed-settings-sync</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> import-legacy-gist</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> --gist-id</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> OLD_GIST_ID</span></span></code></pre>
+<p>By default this imports only <code>keymap.json</code>, <code>tasks.json</code>, and <code>debug.json</code>, and does not overwrite existing files:</p>
+<ul>
+<li><code>--overwrite</code>: overwrite existing files after creating a backup.</li>
+<li><code>--include-settings</code>: also import the legacy <code>settings.json</code>, which may replace local sync configuration. This must be enabled explicitly.</li>
+<li>Migration only reads the old Gist and never modifies it. Run <code>sync</code> afterwards to create the new snapshot.</li>
+</ul>
+<p>Exit codes:</p>
+<ul>
+<li><code>0</code>: success or already up to date.</li>
+<li><code>1</code>: I/O, configuration, network, keyring, or recovery error.</li>
+<li><code>2</code>: conflict or confirmation required; no files were written.</li>
+<li><code>3</code>: a local base exists but the remote snapshot is missing; automatic recreation was refused.</li>
+</ul>
+<h2 id="user-content-security-boundaries"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#security-boundaries"><span class="heading-anchor-icon">#</span></a>Security boundaries</h2>
+<ul>
+<li>A Secret Gist is not encrypted storage and is treated as an untrusted remote.</li>
+<li>The remote snapshot is limited to 5 MiB and each file to 1 MiB.</li>
+<li>Schema, SHA-256, logical file allowlists, and extension IDs are validated.</li>
+<li>Unknown file paths and oversized content are rejected.</li>
+<li>SHA-256 detects corruption; it is not a digital signature.</li>
+<li>Gist writes use read-check-write followed by read-after-write verification, not a strong atomic CAS.</li>
+<li>WebDAV requires HTTPS outside loopback, and URLs may not contain embedded credentials.</li>
+<li>The settings window's internal API binds only to <code>127.0.0.1</code>, uses a random port, a one-time fragment token, Host/Origin validation, and a strict CSP.</li>
+<li>The Tauri window has no address bar or external web navigation. Closing the window ends the settings process.</li>
+<li>Backup directories are private to the current user. Backups may contain raw local secret fields and must not be uploaded or committed.</li>
+</ul>
+<h2 id="user-content-development"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#development"><span class="heading-anchor-icon">#</span></a>Development</h2>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">cargo</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> fmt</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> --all</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> --</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> --check</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">cargo</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> test</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> --workspace</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">cargo</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> clippy</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> --workspace</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> --all-targets</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> --</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> -D</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> warnings</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">cargo</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> build</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> --release</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> --target</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> wasm32-wasip1</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> -p</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> zed-settings-sync</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">cargo</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> build</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> -p</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> zed-settings-sync-window</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">node</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> --check</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> gui/static/app.js</span></span></code></pre>
+<p>Workspace:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span>src/          Zed WASM extension entry point</span></span>
+<span class="line"><span>extension.toml</span></span>
+<span class="line"><span>common/       Snapshot, JSONC, normalization/redaction, three-way plan, transaction engine, state, config, extensions</span></span>
+<span class="line"><span>providers/    GitHub Gist, WebDAV, shared runtime factory</span></span>
+<span class="line"><span>lsp/          Zed LSP: code actions, notifications, watching, polling, automatic sync</span></span>
+<span class="line"><span>gui/          Settings pages, locale resources, and loopback API</span></span>
+<span class="line"><span>settings-window/ Tauri native settings window</span></span>
+<span class="line"><span>cli/          Diagnostics, automation, migration, and recovery</span></span>
+<span class="line"><span>packaging/    Linux, macOS, and Windows install/uninstall scripts</span></span>
+<span class="line"><span>test_support/ Test fixtures</span></span></code></pre>
+<p>Test coverage includes:</p>
+<ul>
+<li>Snapshot digests, schema, allowlists, and size limits.</li>
+<li>JSONC comment preservation, secret redaction, and local-field restoration.</li>
+<li>Optional file scope, core-settings deletion protection, deletion and extension confirmations.</li>
+<li>Three-way conflicts, explicit conflict resolution, and extension conflict resolution.</li>
+<li>Initial push, pull, missing remote, cross-process lock, and transaction recovery.</li>
+<li>WebDAV ETag, degraded writes, authentication errors, and URL safety.</li>
+<li>Full two-device WebDAV synchronization.</li>
+<li>Local transaction backup listing, path validation, and restore.</li>
+<li>LSP initialize, code actions, and command registration.</li>
+<li>Settings-window internal API authorization.</li>
+<li>Locale key-set consistency across five languages and locale routes.</li>
+<li>Unix and Windows install/uninstall scripts in the release workflow.</li>
+</ul>
+<h2 id="user-content-release"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#release"><span class="heading-anchor-icon">#</span></a>Release</h2>
+<p>Current version: <strong><a href="https://github.com/WenYin-Community/zed-sync/releases/tag/v0.1.1">v0.1.1</a></strong>, with six Linux, macOS, and Windows assets covering x86_64 and aarch64. Each asset includes platform-specific install and uninstall scripts.</p>
+<p>Pushing a <code>v*</code> tag triggers GitHub Actions:</p>
+<ol>
+<li>Build the LSP and Tauri settings window for Linux x86_64/aarch64, macOS x86_64/aarch64, and Windows x86_64/aarch64.</li>
+<li>Upload <code>zed-settings-sync-lsp-&#x3C;target>.tar.gz</code> or <code>.zip</code>, each containing both binaries plus the matching install/uninstall scripts.</li>
+<li>Create a GitHub Release.</li>
+</ol>
+<p>The Zed extension downloads assets from the latest stable Release in <code>WenYin-Community/zed-sync</code>; the LSP finds the settings window in the same directory.</p>
+<h2 id="user-content-ui-localization"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#ui-localization"><span class="heading-anchor-icon">#</span></a>UI localization</h2>
+<p>The settings UI uses English as its source language, with <code>gui/static/i18n/en.json</code> as the complete key-set baseline. Current locales:</p>
+<ul>
+<li><code>en</code>: English</li>
+<li><code>zh-CN</code>: Simplified Chinese</li>
+<li><code>zh-TW</code>: Traditional Chinese</li>
+<li><code>ja</code>: Japanese</li>
+<li><code>ko</code>: Korean</li>
+</ul>
+<p>On first launch, the UI follows the system WebView language. Users can switch from the top-right selector, and the choice is stored locally. Locale resources are served from <code>/i18n/{locale}</code>. To add a language:</p>
+<ol>
+<li>Copy <code>en.json</code> and translate the values.</li>
+<li>Embed the resource in <code>gui/src/lib.rs</code> and add it to the route allowlist.</li>
+<li>Add the language to the selector in <code>gui/static/index.html</code>.</li>
+</ol>
+<p>Automated tests verify that every locale has exactly the same key set as the English baseline.</p>
+<h2 id="user-content-known-limitations"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#known-limitations"><span class="heading-anchor-icon">#</span></a>Known limitations</h2>
+<ul>
+<li>The extension is not yet in the official Zed extension marketplace, so first-time installation requires a dev extension.</li>
+<li>The Gist API does not provide strong atomic conditional writes. Concurrent-overwrite windows rely on read-after-write checks, backups, and Gist history for recovery.</li>
+<li>A WebDAV server may not support ETags or conditional requests; it then runs in degraded mode.</li>
+<li>Extension versions are not pinned, and automatic uninstallation is not implemented.</li>
+<li>There is no system-level background synchronization while the LSP is not running.</li>
+<li>The Tauri settings window is a separate process and exits when the window is closed. The Linux runtime requires WebKitGTK 4.1.</li>
+<li>The local Zed installation is a COPR build with internationalization patches; the implementation relies only on standard extension APIs and LSP behavior.</li>
+</ul>
+<hr>
+<p><strong>English</strong> | <a href="https://github.com/WenYin-Community/zed-sync/blob/HEAD/README.zh-CN.md" target="_blank" rel="noopener">简体中文</a></p></article> </section> </div> </main> <footer class="mt-auto zed-blue-band"> <div class="max-w-6xl mx-auto px-4 py-6 sm:px-6 lg:px-8 text-sm" style="color:var(--zed-on-accent-muted);"> <a href="/gh-packages-zed" class="hover:underline transition" style="color:white;">
+← Back to extension list
+</a> </div> </footer>  <script>
+    (function () {
+        var btn = document.getElementById('theme-toggle');
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+            var current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+            var next = current === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', next);
+            try { localStorage.setItem('zed-theme', next); } catch (e) {}
+        });
+    })();
+</script> </body> </html>
