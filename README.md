@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **1983** |
 | In official registry | 1380 |
 | Discovered via topics | 603 |
-| Last updated | 2026-12-01 01:09 UTC |
+| Last updated | 2026-12-01 07:01 UTC |
 
 ### By capability
 
@@ -120,6 +120,7 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [reuixiy7/zed-lean4](https://github.com/reuixiy7/zed-lean4) | 68 | 2026-12-01 | Lean 4 support for Zed, with proof goals, Unicode input, dia... |
 | [alibi85/blade-runner-zed](https://github.com/alibi85/blade-runner-zed) | 0 | 2026-12-01 | Neon-noir Blade Runner theme for Zed with multi-tier sbix gl... |
 | [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-11-30 | Phalcon Volt template support for Zed: syntax highlighting a... |
 | [Scrutor-AB/zed-theme](https://github.com/Scrutor-AB/zed-theme) | 0 | 2026-11-30 | Mirror of https://git.scrutor.dev/Scrutor/zed-theme |
@@ -139,12 +140,12 @@ cd website && npm install && npm run dev
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-11-29 | Zed editor support for Carve, a modern light markup language |
 | [Marin-Kitagawa/zed-raku](https://github.com/Marin-Kitagawa/zed-raku) | 0 | 2026-11-29 | Raku language support for Zed: tree-sitter grammar, linter, ... |
 | [0xdea/zed-highlight](https://github.com/0xdea/zed-highlight) | 5 | 2026-11-29 | A Zed extension that allows to highlight all occurrences of ... |
-| [briar-systems/mach-zed](https://github.com/briar-systems/mach-zed) | 0 | 2026-11-29 | Mach language support for Zed including syntax highlighting,... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-01T07:01 | 1 | 795 | 2543 |
 | 2026-12-01T01:09 | 2 | 794 | 2542 |
 | 2026-11-30T18:44 | 2 | 792 | 2540 |
 | 2026-11-30T12:45 | 3 | 792 | 2538 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-11-29T12:43 | 3 | 787 | 2533 |
 | 2026-11-29T06:45 | 0 | 788 | 2530 |
 | 2026-11-29T00:53 | 1 | 788 | 2530 |
-| 2026-11-28T18:43 | 1 | 788 | 2529 |
 
 ---
 
