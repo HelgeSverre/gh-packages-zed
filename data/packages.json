@@ -5056,7 +5056,7 @@
     "license": "MIT",
     "created_at": "2026-03-09T04:35:59Z",
     "updated_at": "2026-11-27T08:59:08Z",
-    "pushed_at": "2026-11-29T15:26:02Z",
+    "pushed_at": "2026-11-30T18:55:10Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false
   },
@@ -17764,7 +17764,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-11-30T12:46:13Z",
+    "pushed_at": "2026-11-30T18:44:32Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -36608,7 +36608,7 @@
     "license": "MIT",
     "created_at": "2026-09-07T16:00:35Z",
     "updated_at": "2026-11-16T01:20:52Z",
-    "pushed_at": "2026-11-28T23:40:19Z",
+    "pushed_at": "2026-12-01T00:28:12Z",
     "discovered_at": "2026-09-07T18:46:27.369Z",
     "official": false
   },
@@ -37046,7 +37046,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-08-28T14:03:54Z",
     "updated_at": "2026-09-18T02:36:17Z",
-    "pushed_at": "2026-11-28T01:30:40Z",
+    "pushed_at": "2026-11-30T21:39:24Z",
     "discovered_at": "2026-09-13T21:07:24.622Z",
     "official": false
   },
@@ -38088,7 +38088,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-09-21T20:10:00Z",
     "updated_at": "2026-11-25T04:21:27Z",
-    "pushed_at": "2026-11-26T08:42:13Z",
+    "pushed_at": "2026-11-30T23:07:32Z",
     "discovered_at": "2026-09-21T22:12:12.101Z",
     "official": false
   },
@@ -38998,7 +38998,7 @@
     "license": "MIT",
     "created_at": "2026-09-26T15:42:52Z",
     "updated_at": "2026-10-30T01:10:16Z",
-    "pushed_at": "2026-11-30T15:54:26Z",
+    "pushed_at": "2026-11-30T22:32:23Z",
     "discovered_at": "2026-09-26T18:48:00.642Z",
     "official": false
   },
@@ -39596,7 +39596,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-11-25T09:48:28Z",
-    "pushed_at": "2026-11-30T14:36:12Z",
+    "pushed_at": "2026-11-30T21:42:00Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -40433,7 +40433,7 @@
     "license": "MIT",
     "created_at": "2026-10-11T15:56:55Z",
     "updated_at": "2026-11-11T09:27:15Z",
-    "pushed_at": "2026-11-30T18:14:36Z",
+    "pushed_at": "2026-11-30T20:05:46Z",
     "discovered_at": "2026-10-11T07:00:45.399Z",
     "official": false
   },
@@ -42475,7 +42475,7 @@
     "license": "MIT",
     "created_at": "2026-11-02T21:19:09Z",
     "updated_at": "2026-11-09T04:29:21Z",
-    "pushed_at": "2026-11-30T11:18:22Z",
+    "pushed_at": "2026-11-30T22:08:25Z",
     "discovered_at": "2026-11-03T00:49:46.905Z",
     "official": false
   },
@@ -44114,7 +44114,7 @@
     "name": "bytebeast/kissaten.nvim",
     "url": "https://github.com/bytebeast/kissaten.nvim",
     "description": "Coffee-house Neovim / Vim / VS Code colorscheme. WCAG-checked, LazyVim-ready, 5 styles. Code theme with Treesitter, LSP semantic tokens, 62 plugin integrations, 28 tool themes, lualine and terminal themes",
-    "stars": 17,
+    "stars": 18,
     "forks": 0,
     "topics": [
       "accessibility",
@@ -44141,7 +44141,7 @@
     "language": "Lua",
     "license": "MIT",
     "created_at": "2026-10-22T18:40:09Z",
-    "updated_at": "2026-11-26T13:10:21Z",
+    "updated_at": "2026-11-30T23:32:06Z",
     "pushed_at": "2026-11-28T02:37:47Z",
     "discovered_at": "2026-11-21T00:51:13.841Z",
     "official": false
@@ -44874,7 +44874,7 @@
     "license": "BSD-3-Clause",
     "created_at": "2026-11-05T11:12:50Z",
     "updated_at": "2026-11-28T22:18:44Z",
-    "pushed_at": "2026-11-25T13:55:00Z",
+    "pushed_at": "2026-11-30T20:07:53Z",
     "discovered_at": "2026-11-25T18:44:04.609Z",
     "official": false
   },
@@ -45412,6 +45412,48 @@
     "updated_at": "2026-11-30T14:05:37Z",
     "pushed_at": "2026-11-30T17:48:54Z",
     "discovered_at": "2026-11-30T18:44:05.167Z",
+    "official": false
+  },
+  "alibi85/blade-runner-zed": {
+    "name": "alibi85/blade-runner-zed",
+    "url": "https://github.com/alibi85/blade-runner-zed",
+    "description": "Neon-noir Blade Runner theme for Zed with multi-tier sbix glow typography (Meslo Glow).",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "blade-runner",
+      "colorscheme",
+      "dark-theme",
+      "macos",
+      "neon",
+      "typography",
+      "zed",
+      "zed-extension",
+      "zed-theme"
+    ],
+    "language": null,
+    "license": "MIT",
+    "created_at": "2026-11-30T04:13:41Z",
+    "updated_at": "2026-12-01T00:42:48Z",
+    "pushed_at": "2026-12-01T00:39:30Z",
+    "discovered_at": "2026-12-01T01:09:39.878Z",
+    "official": false
+  },
+  "scrutor-ab/zed-theme": {
+    "name": "Scrutor-AB/zed-theme",
+    "url": "https://github.com/Scrutor-AB/zed-theme",
+    "description": "Mirror of https://git.scrutor.dev/Scrutor/zed-theme",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "zed-theme"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "created_at": "2026-11-30T20:11:02Z",
+    "updated_at": "2026-11-30T20:25:53Z",
+    "pushed_at": "2026-11-30T20:35:12Z",
+    "discovered_at": "2026-12-01T01:09:39.879Z",
     "official": false
   }
 }

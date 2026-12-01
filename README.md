@@ -3,7 +3,7 @@
 A searchable, browsable directory of every Zed editor extension and theme on GitHub — pulled from the [official zed-industries/extensions registry](https://github.com/zed-industries/extensions) plus topic-tagged repos, parsed from each project's `extension.toml`, and refreshed every 6 hours.
 
 [![discover](https://img.shields.io/github/actions/workflow/status/HelgeSverre/gh-packages-zed/discover.yml?style=flat-square&labelColor=24292f&label=discover)](https://github.com/HelgeSverre/gh-packages-zed/actions/workflows/discover.yml)
-[![extensions](https://img.shields.io/badge/extensions-1981-0969da?style=flat-square&labelColor=24292f)](https://helgesverre.github.io/gh-packages-zed/)
+[![extensions](https://img.shields.io/badge/extensions-1983-0969da?style=flat-square&labelColor=24292f)](https://helgesverre.github.io/gh-packages-zed/)
 ![astro](https://img.shields.io/badge/astro-6-8250df?style=flat-square&labelColor=24292f)
 ![updated](https://img.shields.io/badge/updated-every%206h-9a6700?style=flat-square&labelColor=24292f)
 [![license](https://img.shields.io/badge/license-MIT-1a7f37?style=flat-square&labelColor=24292f)](./LICENSE)
@@ -14,16 +14,16 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 
 | | Count |
 |---|---|
-| Total tracked | **1981** |
+| Total tracked | **1983** |
 | In official registry | 1380 |
-| Discovered via topics | 601 |
-| Last updated | 2026-11-30 18:44 UTC |
+| Discovered via topics | 603 |
+| Last updated | 2026-12-01 01:09 UTC |
 
 ### By capability
 
 | Type | Count |
 |------|-------|
-| Themes | 850 |
+| Themes | 852 |
 | Grammars | 677 |
 | Language Servers | 645 |
 | Context Servers | 153 |
@@ -70,6 +70,8 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Description |
 |---|---|---|
+| [Scrutor-AB/zed-theme](https://github.com/Scrutor-AB/zed-theme) | 0 | Mirror of https://git.scrutor.dev/Scrutor/zed-theme |
+| [alibi85/blade-runner-zed](https://github.com/alibi85/blade-runner-zed) | 0 | Neon-noir Blade Runner theme for Zed with multi-tier sbix glow typography (Meslo... |
 | [recas4/insomnia-zed](https://github.com/recas4/insomnia-zed) | 0 | A dark, almost monochrome theme for Zed |
 | [gram-lang/zed-gram](https://github.com/gram-lang/zed-gram) | 0 | [MIRROR] Zed editor extension for the Gram recipe language (.gram): syntax highl... |
 | [super-ts/super-extension-zed](https://github.com/super-ts/super-extension-zed) | 0 | Zed extension for Super .super files: syntax highlighting, errors, completion an... |
@@ -88,8 +90,6 @@ cd website && npm install && npm run dev
 | [skrtk98/zed-pdf-viewer](https://github.com/skrtk98/zed-pdf-viewer) | 0 | A PDF viewer extension for the Zed editor. |
 | [rillmind/zed-vinho](https://github.com/rillmind/zed-vinho) | 0 | Vinho: a dark wine theme for Zed, with a light mode |
 | [jonaprieto/zed-wkey](https://github.com/jonaprieto/zed-wkey) | 0 | Which-key for Zed's vim mode, in a terminal beside the editor |
-| [Arteiimis/one-dark-noir-theme](https://github.com/Arteiimis/one-dark-noir-theme) | 0 | One Dark Pro's palette for Zed, generated from the VS Code theme and mapped onto... |
-| [Arteiimis/zed-cuda](https://github.com/Arteiimis/zed-cuda) | 0 | CUDA support for Zed: tree-sitter-cuda grammar, kernel launch syntax and CUDA sp... |
 
 ## Top starred (under 500)
 
@@ -120,12 +120,14 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [alibi85/blade-runner-zed](https://github.com/alibi85/blade-runner-zed) | 0 | 2026-12-01 | Neon-noir Blade Runner theme for Zed with multi-tier sbix gl... |
+| [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-11-30 | Phalcon Volt template support for Zed: syntax highlighting a... |
+| [Scrutor-AB/zed-theme](https://github.com/Scrutor-AB/zed-theme) | 0 | 2026-11-30 | Mirror of https://git.scrutor.dev/Scrutor/zed-theme |
 | [ManuLinares/c3-zed](https://github.com/ManuLinares/c3-zed) | 6 | 2026-11-30 | Language support for Zed editor |
 | [recas4/insomnia-zed](https://github.com/recas4/insomnia-zed) | 0 | 2026-11-30 | A dark, almost monochrome theme for Zed |
 | [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 225 | 2026-11-30 | Zed plugin for automatic time tracking and metrics generated... |
 | [EDM115/zed-embedded-languages](https://github.com/EDM115/zed-embedded-languages) | 2 | 2026-11-30 | Zed extension to add syntax highlighting to any string as yo... |
 | [gram-lang/zed-gram](https://github.com/gram-lang/zed-gram) | 0 | 2026-11-30 | [MIRROR] Zed editor extension for the Gram recipe language (... |
-| [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-11-30 | Phalcon Volt template support for Zed: syntax highlighting a... |
 | [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 105 | 2026-11-30 | True Dark Theme for Zed IDE |
 | [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 17 | 2026-11-30 | Spring Boot language intelligence for Zed, powered by the of... |
 | [suhailmalik07/zed-theme-mui3](https://github.com/suhailmalik07/zed-theme-mui3) | 0 | 2026-11-30 | Material Design 3 (Material You) color themes for the Zed ed... |
@@ -138,13 +140,12 @@ cd website && npm install && npm run dev
 | [Marin-Kitagawa/zed-raku](https://github.com/Marin-Kitagawa/zed-raku) | 0 | 2026-11-29 | Raku language support for Zed: tree-sitter grammar, linter, ... |
 | [0xdea/zed-highlight](https://github.com/0xdea/zed-highlight) | 5 | 2026-11-29 | A Zed extension that allows to highlight all occurrences of ... |
 | [briar-systems/mach-zed](https://github.com/briar-systems/mach-zed) | 0 | 2026-11-29 | Mach language support for Zed including syntax highlighting,... |
-| [wiroai/Wiro-Zed](https://github.com/wiroai/Wiro-Zed) | 0 | 2026-11-29 | Wiro AI MCP server for the Zed editor: search, price and run... |
-| [gentlelionstudios/gentle-dark-zed](https://github.com/gentlelionstudios/gentle-dark-zed) | 6 | 2026-11-28 | Dark theme for the Zed code editor |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-01T01:09 | 2 | 794 | 2542 |
 | 2026-11-30T18:44 | 2 | 792 | 2540 |
 | 2026-11-30T12:45 | 3 | 792 | 2538 |
 | 2026-11-30T06:58 | 1 | 792 | 2536 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-11-29T06:45 | 0 | 788 | 2530 |
 | 2026-11-29T00:53 | 1 | 788 | 2530 |
 | 2026-11-28T18:43 | 1 | 788 | 2529 |
-| 2026-11-28T12:43 | 1 | 787 | 2529 |
 
 ---
 
