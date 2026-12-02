@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **1987** |
 | In official registry | 1380 |
 | Discovered via topics | 607 |
-| Last updated | 2026-12-02 07:00 UTC |
+| Last updated | 2026-12-02 12:54 UTC |
 
 ### By capability
 
@@ -120,6 +120,9 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-02 | Phalcon Volt template support for Zed: syntax highlighting a... |
+| [RenaudDenis/cursor-zed](https://github.com/RenaudDenis/cursor-zed) | 2 | 2026-12-02 | Cursor Dark and Cursor Light for Zed, generated from the the... |
+| [felixtensor/zed-mlir](https://github.com/felixtensor/zed-mlir) | 11 | 2026-12-02 | MLIR Extension for Zed |
 | [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 225 | 2026-12-02 | Zed plugin for automatic time tracking and metrics generated... |
 | [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 105 | 2026-12-01 | True Dark Theme for Zed IDE |
 | [WenYin-Community/zed-sync](https://github.com/WenYin-Community/zed-sync) | 0 | 2026-12-01 | Bidirectional Zed settings and extension-list sync for GitHu... |
@@ -129,7 +132,6 @@ cd website && npm install && npm run dev
 | [WangWindow/zed-extension-axaml](https://github.com/WangWindow/zed-extension-axaml) | 0 | 2026-12-01 | Zed support for Avalonia axaml files. |
 | [alibi85/blade-runner-zed](https://github.com/alibi85/blade-runner-zed) | 0 | 2026-12-01 | Neon-noir Blade Runner theme for Zed with multi-tier sbix gl... |
 | [reuixiy7/zed-lean4](https://github.com/reuixiy7/zed-lean4) | 68 | 2026-12-01 | Lean 4 support for Zed, with proof goals, Unicode input, dia... |
-| [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-11-30 | Phalcon Volt template support for Zed: syntax highlighting a... |
 | [Scrutor-AB/zed-theme](https://github.com/Scrutor-AB/zed-theme) | 0 | 2026-11-30 | Mirror of https://git.scrutor.dev/Scrutor/zed-theme |
 | [ManuLinares/c3-zed](https://github.com/ManuLinares/c3-zed) | 6 | 2026-11-30 | Language support for Zed editor |
 | [EDM115/zed-embedded-languages](https://github.com/EDM115/zed-embedded-languages) | 2 | 2026-11-30 | Zed extension to add syntax highlighting to any string as yo... |
@@ -138,13 +140,12 @@ cd website && npm install && npm run dev
 | [suhailmalik07/zed-theme-mui3](https://github.com/suhailmalik07/zed-theme-mui3) | 0 | 2026-11-30 | Material Design 3 (Material You) color themes for the Zed ed... |
 | [xsynaptic/zed-mdxlint](https://github.com/xsynaptic/zed-mdxlint) | 0 | 2026-11-30 | Zed extension that runs mdxlint-language-server for MDX lint... |
 | [crossly-dev/crossly-zed](https://github.com/crossly-dev/crossly-zed) | 0 | 2026-11-30 | Crossly for Zed: the Crossly MCP server in Zed's Agent Panel... |
-| [ChemisTechlabs/zed-pascal](https://github.com/ChemisTechlabs/zed-pascal) | 19 | 2026-11-30 | A Pascal language extension for Zed Editor |
-| [SniperRavan/zed-live-server](https://github.com/SniperRavan/zed-live-server) | 0 | 2026-11-29 |  Lightweight Rust live-reload dev server for Zed with SSE ho... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-02T12:54 | 1 | 801 | 2549 |
 | 2026-12-02T07:00 | 0 | 801 | 2548 |
 | 2026-12-02T01:06 | 0 | 801 | 2548 |
 | 2026-12-01T18:51 | 3 | 798 | 2548 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-11-30T18:44 | 2 | 792 | 2540 |
 | 2026-11-30T12:45 | 3 | 792 | 2538 |
 | 2026-11-30T06:58 | 1 | 792 | 2536 |
-| 2026-11-30T00:55 | 1 | 791 | 2535 |
 
 ---
 
