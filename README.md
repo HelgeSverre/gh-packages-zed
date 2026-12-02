@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **1987** |
 | In official registry | 1380 |
 | Discovered via topics | 607 |
-| Last updated | 2026-12-02 01:06 UTC |
+| Last updated | 2026-12-02 07:00 UTC |
 
 ### By capability
 
@@ -120,6 +120,7 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 225 | 2026-12-02 | Zed plugin for automatic time tracking and metrics generated... |
 | [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 105 | 2026-12-01 | True Dark Theme for Zed IDE |
 | [WenYin-Community/zed-sync](https://github.com/WenYin-Community/zed-sync) | 0 | 2026-12-01 | Bidirectional Zed settings and extension-list sync for GitHu... |
 | [tcagriz/hadal-zed](https://github.com/tcagriz/hadal-zed) | 0 | 2026-12-01 | Hadal Abyss dark theme for Zed, based on the VS Code Abyss p... |
@@ -131,7 +132,6 @@ cd website && npm install && npm run dev
 | [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-11-30 | Phalcon Volt template support for Zed: syntax highlighting a... |
 | [Scrutor-AB/zed-theme](https://github.com/Scrutor-AB/zed-theme) | 0 | 2026-11-30 | Mirror of https://git.scrutor.dev/Scrutor/zed-theme |
 | [ManuLinares/c3-zed](https://github.com/ManuLinares/c3-zed) | 6 | 2026-11-30 | Language support for Zed editor |
-| [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 225 | 2026-11-30 | Zed plugin for automatic time tracking and metrics generated... |
 | [EDM115/zed-embedded-languages](https://github.com/EDM115/zed-embedded-languages) | 2 | 2026-11-30 | Zed extension to add syntax highlighting to any string as yo... |
 | [gram-lang/zed-gram](https://github.com/gram-lang/zed-gram) | 0 | 2026-11-30 | [MIRROR] Zed editor extension for the Gram recipe language (... |
 | [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 18 | 2026-11-30 | Spring Boot language intelligence for Zed, powered by the of... |
@@ -145,6 +145,7 @@ cd website && npm install && npm run dev
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-02T07:00 | 0 | 801 | 2548 |
 | 2026-12-02T01:06 | 0 | 801 | 2548 |
 | 2026-12-01T18:51 | 3 | 798 | 2548 |
 | 2026-12-01T12:54 | 2 | 796 | 2545 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-11-30T12:45 | 3 | 792 | 2538 |
 | 2026-11-30T06:58 | 1 | 792 | 2536 |
 | 2026-11-30T00:55 | 1 | 791 | 2535 |
-| 2026-11-29T18:43 | 3 | 788 | 2534 |
 
 ---
 
