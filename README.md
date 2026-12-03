@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **1987** |
 | In official registry | 1380 |
 | Discovered via topics | 607 |
-| Last updated | 2026-12-03 01:09 UTC |
+| Last updated | 2026-12-03 07:01 UTC |
 
 ### By capability
 
@@ -114,20 +114,22 @@ cd website && npm install && npm run dev
 | [thedadams/zed-comment](https://github.com/thedadams/zed-comment) | 148 | A comment extension for the Zed editor |
 | [slymax/zedokai](https://github.com/slymax/zedokai) | 145 | a theme for Zed based on the Monokai Pro color scheme |
 | [nathansbradshaw/zed-angular](https://github.com/nathansbradshaw/zed-angular) | 144 |  |
-| [zed-extensions/ruby](https://github.com/zed-extensions/ruby) | 140 | The Ruby language support for Zed editor |
+| [zed-extensions/ruby](https://github.com/zed-extensions/ruby) | 139 | The Ruby language support for Zed editor |
 
 ## Recently active
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
 | [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 18 | 2026-12-03 | Spring Boot language intelligence for Zed, powered by the of... |
+| [chiploom/zed-wit](https://github.com/chiploom/zed-wit) | 0 | 2026-12-03 | Modern WIT language support for Zed, with Tree-sitter syntax... |
+| [gentlelionstudios/gentle-dark-zed](https://github.com/gentlelionstudios/gentle-dark-zed) | 6 | 2026-12-03 | Dark theme for the Zed code editor |
+| [felixtensor/zed-mlir](https://github.com/felixtensor/zed-mlir) | 11 | 2026-12-03 | MLIR Extension for Zed |
+| [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-03 | Zed editor support for Carve, a modern light markup language |
 | [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 105 | 2026-12-02 | True Dark Theme for Zed IDE |
-| [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-02 | Zed editor support for Carve, a modern light markup language |
 | [alibi85/blade-runner-zed](https://github.com/alibi85/blade-runner-zed) | 0 | 2026-12-02 | Neon-noir Blade Runner theme for Zed with multi-tier sbix gl... |
 | [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-02 | Zed extension that formats and lints HTML templates with djL... |
 | [catthode/zed](https://github.com/catthode/zed) | 1 | 2026-12-02 | Warm OLED theme for Zed |
 | [adrijshikhar/zed-htmx](https://github.com/adrijshikhar/zed-htmx) | 0 | 2026-12-02 | HTMX 2.0 language server extension for the Zed editor, power... |
-| [felixtensor/zed-mlir](https://github.com/felixtensor/zed-mlir) | 11 | 2026-12-02 | MLIR Extension for Zed |
 | [recas4/insomnia-zed](https://github.com/recas4/insomnia-zed) | 0 | 2026-12-02 | A dark, almost monochrome theme for Zed |
 | [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-02 | Phalcon Volt template support for Zed: syntax highlighting a... |
 | [RenaudDenis/cursor-zed](https://github.com/RenaudDenis/cursor-zed) | 2 | 2026-12-02 | Cursor Dark and Cursor Light for Zed, generated from the the... |
@@ -138,13 +140,12 @@ cd website && npm install && npm run dev
 | [WangWindow/zed-extension-axaml](https://github.com/WangWindow/zed-extension-axaml) | 0 | 2026-12-01 | Zed support for Avalonia axaml files. |
 | [reuixiy7/zed-lean4](https://github.com/reuixiy7/zed-lean4) | 69 | 2026-12-01 | Lean 4 support for Zed, with proof goals, Unicode input, dia... |
 | [Scrutor-AB/zed-theme](https://github.com/Scrutor-AB/zed-theme) | 0 | 2026-11-30 | Mirror of https://git.scrutor.dev/Scrutor/zed-theme |
-| [ManuLinares/c3-zed](https://github.com/ManuLinares/c3-zed) | 6 | 2026-11-30 | Language support for Zed editor |
-| [EDM115/zed-embedded-languages](https://github.com/EDM115/zed-embedded-languages) | 2 | 2026-11-30 | Zed extension to add syntax highlighting to any string as yo... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-03T07:01 | 0 | 802 | 2550 |
 | 2026-12-03T01:09 | 0 | 802 | 2550 |
 | 2026-12-02T18:52 | 1 | 801 | 2550 |
 | 2026-12-02T12:54 | 1 | 801 | 2549 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-01T12:54 | 2 | 796 | 2545 |
 | 2026-12-01T07:01 | 1 | 795 | 2543 |
 | 2026-12-01T01:09 | 2 | 794 | 2542 |
-| 2026-11-30T18:44 | 2 | 792 | 2540 |
 
 ---
 
