@@ -159,7 +159,7 @@
     "license": "MIT",
     "created_at": "2024-02-22T02:32:46Z",
     "updated_at": "2026-11-21T10:34:39Z",
-    "pushed_at": "2026-12-01T18:08:26Z",
+    "pushed_at": "2026-12-02T23:24:30Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -854,7 +854,7 @@
     "name": "kartikvashistha/zed-ansible",
     "url": "https://github.com/kartikvashistha/zed-ansible",
     "description": "Ansible Extension for the Zed editor",
-    "stars": 63,
+    "stars": 64,
     "forks": 10,
     "topics": [
       "ansible",
@@ -864,7 +864,7 @@
     "language": "Tree-sitter Query",
     "license": "MIT",
     "created_at": "2024-08-04T09:47:08Z",
-    "updated_at": "2026-11-21T17:11:23Z",
+    "updated_at": "2026-12-03T01:04:30Z",
     "pushed_at": "2026-05-04T07:54:34Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
@@ -2039,7 +2039,7 @@
     "name": "mantou132/zed-cspell",
     "url": "https://github.com/mantou132/zed-cspell",
     "description": "",
-    "stars": 43,
+    "stars": 42,
     "forks": 8,
     "topics": [
       "zed",
@@ -2048,7 +2048,7 @@
     "language": "Rust",
     "license": "MIT",
     "created_at": "2025-01-05T07:27:09Z",
-    "updated_at": "2026-11-20T16:35:07Z",
+    "updated_at": "2026-12-03T00:59:42Z",
     "pushed_at": "2026-08-28T15:50:10Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
@@ -5111,7 +5111,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-05-07T00:12:10Z",
     "updated_at": "2026-12-01T14:57:30Z",
-    "pushed_at": "2026-11-26T03:16:55Z",
+    "pushed_at": "2026-12-03T00:38:59Z",
     "discovered_at": "2026-05-19T19:54:12.053Z",
     "official": false
   },
@@ -17764,7 +17764,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-02T12:54:35Z",
+    "pushed_at": "2026-12-02T18:53:13Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -31881,7 +31881,7 @@
     "license": "MIT",
     "created_at": "2026-06-01T12:22:18Z",
     "updated_at": "2026-11-12T16:39:44Z",
-    "pushed_at": "2026-11-29T14:59:04Z",
+    "pushed_at": "2026-12-02T20:20:28Z",
     "discovered_at": "2026-07-09T13:39:01.645Z",
     "official": true
   },
@@ -32471,7 +32471,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-07-17T11:35:16Z",
     "updated_at": "2026-12-01T16:16:10Z",
-    "pushed_at": "2026-11-30T10:31:26Z",
+    "pushed_at": "2026-12-03T00:23:17Z",
     "discovered_at": "2026-07-17T13:05:18.546Z",
     "official": false
   },
@@ -38485,7 +38485,7 @@
     "name": "johngbl/staff-engineer",
     "url": "https://github.com/johngbl/staff-engineer",
     "description": "Staff-Level Engineering Meta-Skill for AI coding agents. Evidence-based verified loops, strict TDD, anti-guessing discipline, and clean code.",
-    "stars": 6,
+    "stars": 7,
     "forks": 0,
     "topics": [
       "agentic-coding",
@@ -38512,7 +38512,7 @@
     "language": null,
     "license": "MIT",
     "created_at": "2026-08-07T18:46:45Z",
-    "updated_at": "2026-09-30T00:33:04Z",
+    "updated_at": "2026-12-02T22:34:00Z",
     "pushed_at": "2026-09-30T00:33:00Z",
     "discovered_at": "2026-09-23T21:46:17.072Z",
     "official": false
@@ -38998,7 +38998,7 @@
     "license": "MIT",
     "created_at": "2026-09-26T15:42:52Z",
     "updated_at": "2026-10-30T01:10:16Z",
-    "pushed_at": "2026-12-02T17:25:56Z",
+    "pushed_at": "2026-12-02T21:01:48Z",
     "discovered_at": "2026-09-26T18:48:00.642Z",
     "official": false
   },
@@ -40072,7 +40072,7 @@
     "name": "codizelabs/agent-rewake",
     "url": "https://github.com/codizelabs/agent-rewake",
     "description": "Auto Resume Claude, Codex or any Zed agent automatically when its usage limit resets. Also schedules messages into your agent threads. An add-on for Zed.",
-    "stars": 5,
+    "stars": 6,
     "forks": 0,
     "topics": [
       "acp",
@@ -40091,7 +40091,7 @@
     "language": "TypeScript",
     "license": "Apache-2.0",
     "created_at": "2026-10-06T03:31:12Z",
-    "updated_at": "2026-11-14T12:15:01Z",
+    "updated_at": "2026-12-02T23:41:15Z",
     "pushed_at": "2026-12-01T14:40:39Z",
     "discovered_at": "2026-10-06T12:56:24.959Z",
     "official": false
@@ -42133,13 +42133,13 @@
     "name": "reuixiy7/zed-lean4",
     "url": "https://github.com/reuixiy7/zed-lean4",
     "description": "Lean 4 support for Zed, with proof goals, Unicode input, diagnostics, and snippets.",
-    "stars": 68,
+    "stars": 69,
     "forks": 17,
     "topics": [],
     "language": "Rust",
     "license": "Apache-2.0",
     "created_at": "2025-04-18T13:34:52Z",
-    "updated_at": "2026-11-26T07:30:17Z",
+    "updated_at": "2026-12-02T19:49:04Z",
     "pushed_at": "2026-12-01T05:51:33Z",
     "discovered_at": "2026-10-31T00:48:59.196Z",
     "official": false
@@ -42340,7 +42340,7 @@
     "license": "MIT",
     "created_at": "2026-11-01T01:34:22Z",
     "updated_at": "2026-11-16T15:05:06Z",
-    "pushed_at": "2026-11-28T14:43:41Z",
+    "pushed_at": "2026-12-02T19:48:17Z",
     "discovered_at": "2026-11-01T12:43:52.373Z",
     "official": false
   },
@@ -42987,7 +42987,7 @@
     "language": "Shell",
     "license": "NOASSERTION",
     "created_at": "2025-10-08T21:11:35Z",
-    "updated_at": "2026-11-07T16:23:16Z",
+    "updated_at": "2026-12-02T22:51:41Z",
     "pushed_at": "2026-05-12T06:02:06Z",
     "discovered_at": "2026-11-07T18:43:58.266Z",
     "official": false
@@ -43557,7 +43557,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-13T13:07:55Z",
     "updated_at": "2026-11-23T14:34:46Z",
-    "pushed_at": "2026-12-02T10:12:00Z",
+    "pushed_at": "2026-12-02T21:09:42Z",
     "discovered_at": "2026-11-14T18:44:11.951Z",
     "official": false
   },
@@ -45435,7 +45435,7 @@
     "license": "MIT",
     "created_at": "2026-11-30T04:13:41Z",
     "updated_at": "2026-12-02T18:29:50Z",
-    "pushed_at": "2026-12-01T07:56:53Z",
+    "pushed_at": "2026-12-02T20:05:00Z",
     "discovered_at": "2026-12-01T01:09:39.878Z",
     "official": false
   },
@@ -45567,11 +45567,11 @@
       "typora-theme",
       "zed-theme"
     ],
-    "language": "CSS",
+    "language": "JavaScript",
     "license": "MIT",
     "created_at": "2026-05-26T09:59:19Z",
-    "updated_at": "2026-12-01T17:15:08Z",
-    "pushed_at": "2026-12-01T17:26:39Z",
+    "updated_at": "2026-12-02T21:32:51Z",
+    "pushed_at": "2026-12-02T20:32:46Z",
     "discovered_at": "2026-12-01T18:51:01.485Z",
     "official": false
   },
@@ -45614,7 +45614,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-09-26T13:02:12Z",
     "updated_at": "2026-12-02T09:20:16Z",
-    "pushed_at": "2026-12-02T17:28:07Z",
+    "pushed_at": "2026-12-03T00:11:28Z",
     "discovered_at": "2026-12-02T12:54:08.133Z",
     "official": false
   },
@@ -45633,9 +45633,9 @@
     ],
     "language": "TypeScript",
     "license": "MIT",
-    "created_at": "2026-12-02T15:13:37Z",
-    "updated_at": "2026-12-02T15:13:55Z",
-    "pushed_at": "2026-12-02T15:13:53Z",
+    "created_at": "2026-12-02T19:17:33Z",
+    "updated_at": "2026-12-02T19:32:50Z",
+    "pushed_at": "2026-12-02T19:33:02Z",
     "discovered_at": "2026-12-02T18:52:34.755Z",
     "official": false
   }

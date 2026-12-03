@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **1987** |
 | In official registry | 1380 |
 | Discovered via topics | 607 |
-| Last updated | 2026-12-02 18:52 UTC |
+| Last updated | 2026-12-03 01:09 UTC |
 
 ### By capability
 
@@ -120,6 +120,11 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 18 | 2026-12-03 | Spring Boot language intelligence for Zed, powered by the of... |
+| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 105 | 2026-12-02 | True Dark Theme for Zed IDE |
+| [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-02 | Zed editor support for Carve, a modern light markup language |
+| [alibi85/blade-runner-zed](https://github.com/alibi85/blade-runner-zed) | 0 | 2026-12-02 | Neon-noir Blade Runner theme for Zed with multi-tier sbix gl... |
+| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-02 | Zed extension that formats and lints HTML templates with djL... |
 | [catthode/zed](https://github.com/catthode/zed) | 1 | 2026-12-02 | Warm OLED theme for Zed |
 | [adrijshikhar/zed-htmx](https://github.com/adrijshikhar/zed-htmx) | 0 | 2026-12-02 | HTMX 2.0 language server extension for the Zed editor, power... |
 | [felixtensor/zed-mlir](https://github.com/felixtensor/zed-mlir) | 11 | 2026-12-02 | MLIR Extension for Zed |
@@ -127,24 +132,20 @@ cd website && npm install && npm run dev
 | [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-02 | Phalcon Volt template support for Zed: syntax highlighting a... |
 | [RenaudDenis/cursor-zed](https://github.com/RenaudDenis/cursor-zed) | 2 | 2026-12-02 | Cursor Dark and Cursor Light for Zed, generated from the the... |
 | [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 225 | 2026-12-02 | Zed plugin for automatic time tracking and metrics generated... |
-| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 105 | 2026-12-01 | True Dark Theme for Zed IDE |
 | [WenYin-Community/zed-sync](https://github.com/WenYin-Community/zed-sync) | 0 | 2026-12-01 | Bidirectional Zed settings and extension-list sync for GitHu... |
 | [tcagriz/hadal-zed](https://github.com/tcagriz/hadal-zed) | 0 | 2026-12-01 | Hadal Abyss dark theme for Zed, based on the VS Code Abyss p... |
 | [Seregams/zed-dependency-guard](https://github.com/Seregams/zed-dependency-guard) | 0 | 2026-12-01 | Outdated dependencies and known vulnerabilities inline in pa... |
 | [WangWindow/zed-extension-axaml](https://github.com/WangWindow/zed-extension-axaml) | 0 | 2026-12-01 | Zed support for Avalonia axaml files. |
-| [alibi85/blade-runner-zed](https://github.com/alibi85/blade-runner-zed) | 0 | 2026-12-01 | Neon-noir Blade Runner theme for Zed with multi-tier sbix gl... |
-| [reuixiy7/zed-lean4](https://github.com/reuixiy7/zed-lean4) | 68 | 2026-12-01 | Lean 4 support for Zed, with proof goals, Unicode input, dia... |
+| [reuixiy7/zed-lean4](https://github.com/reuixiy7/zed-lean4) | 69 | 2026-12-01 | Lean 4 support for Zed, with proof goals, Unicode input, dia... |
 | [Scrutor-AB/zed-theme](https://github.com/Scrutor-AB/zed-theme) | 0 | 2026-11-30 | Mirror of https://git.scrutor.dev/Scrutor/zed-theme |
 | [ManuLinares/c3-zed](https://github.com/ManuLinares/c3-zed) | 6 | 2026-11-30 | Language support for Zed editor |
 | [EDM115/zed-embedded-languages](https://github.com/EDM115/zed-embedded-languages) | 2 | 2026-11-30 | Zed extension to add syntax highlighting to any string as yo... |
-| [gram-lang/zed-gram](https://github.com/gram-lang/zed-gram) | 0 | 2026-11-30 | [MIRROR] Zed editor extension for the Gram recipe language (... |
-| [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 18 | 2026-11-30 | Spring Boot language intelligence for Zed, powered by the of... |
-| [suhailmalik07/zed-theme-mui3](https://github.com/suhailmalik07/zed-theme-mui3) | 0 | 2026-11-30 | Material Design 3 (Material You) color themes for the Zed ed... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-03T01:09 | 0 | 802 | 2550 |
 | 2026-12-02T18:52 | 1 | 801 | 2550 |
 | 2026-12-02T12:54 | 1 | 801 | 2549 |
 | 2026-12-02T07:00 | 0 | 801 | 2548 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-01T07:01 | 1 | 795 | 2543 |
 | 2026-12-01T01:09 | 2 | 794 | 2542 |
 | 2026-11-30T18:44 | 2 | 792 | 2540 |
-| 2026-11-30T12:45 | 3 | 792 | 2538 |
 
 ---
 
