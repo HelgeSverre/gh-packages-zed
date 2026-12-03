@@ -207,7 +207,7 @@
     "name": "zed-extensions/ruby",
     "url": "https://github.com/zed-extensions/ruby",
     "description": "The Ruby language support for Zed editor",
-    "stars": 139,
+    "stars": 140,
     "forks": 35,
     "topics": [
       "ruby",
@@ -217,7 +217,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2024-10-11T18:22:02Z",
-    "updated_at": "2026-12-03T06:06:44Z",
+    "updated_at": "2026-12-03T13:40:35Z",
     "pushed_at": "2026-11-28T06:33:23Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
@@ -854,7 +854,7 @@
     "name": "kartikvashistha/zed-ansible",
     "url": "https://github.com/kartikvashistha/zed-ansible",
     "description": "Ansible Extension for the Zed editor",
-    "stars": 64,
+    "stars": 65,
     "forks": 10,
     "topics": [
       "ansible",
@@ -864,7 +864,7 @@
     "language": "Tree-sitter Query",
     "license": "MIT",
     "created_at": "2024-08-04T09:47:08Z",
-    "updated_at": "2026-12-03T01:04:30Z",
+    "updated_at": "2026-12-03T16:23:05Z",
     "pushed_at": "2026-05-04T07:54:34Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
@@ -5238,7 +5238,7 @@
     "license": null,
     "created_at": "2024-08-14T22:46:54Z",
     "updated_at": "2026-11-29T19:49:08Z",
-    "pushed_at": "2026-11-26T01:58:35Z",
+    "pushed_at": "2026-12-03T15:08:46Z",
     "discovered_at": "2026-05-19T19:54:12.054Z",
     "official": false
   },
@@ -8782,7 +8782,7 @@
     "name": "eallender/zed-python-autodoc",
     "url": "https://github.com/eallender/zed-python-autodoc",
     "description": "Zed extension for python auto-documentation",
-    "stars": 5,
+    "stars": 6,
     "forks": 0,
     "topics": [
       "auto-comments",
@@ -8797,7 +8797,7 @@
     "language": "Rust",
     "license": "MIT",
     "created_at": "2026-05-12T23:09:15Z",
-    "updated_at": "2026-10-06T14:18:34Z",
+    "updated_at": "2026-12-03T13:20:35Z",
     "pushed_at": "2026-07-07T23:26:26Z",
     "discovered_at": "2026-05-19T20:07:54.613Z",
     "official": true
@@ -17764,7 +17764,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-03T07:02:18Z",
+    "pushed_at": "2026-12-03T12:55:19Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -18985,13 +18985,13 @@
     "name": "zed-extensions/git_firefly",
     "url": "https://github.com/zed-extensions/git_firefly",
     "description": "",
-    "stars": 160,
+    "stars": 161,
     "forks": 6,
     "topics": [],
     "language": "Tree-sitter Query",
     "license": "Apache-2.0",
     "created_at": "2024-02-19T14:56:35Z",
-    "updated_at": "2026-11-20T09:49:48Z",
+    "updated_at": "2026-12-03T16:23:34Z",
     "pushed_at": "2026-07-28T23:40:00Z",
     "discovered_at": "2026-05-19T21:42:53.670Z",
     "official": false
@@ -27474,13 +27474,13 @@
     "name": "kevcamel/vscode_dark_modern.zed",
     "url": "https://github.com/kevcamel/vscode_dark_modern.zed",
     "description": "VS Code Dark Modern theme for Zed",
-    "stars": 65,
+    "stars": 66,
     "forks": 23,
     "topics": [],
     "language": null,
     "license": "MIT",
     "created_at": "2024-05-17T15:44:22Z",
-    "updated_at": "2026-11-25T11:36:52Z",
+    "updated_at": "2026-12-03T15:29:36Z",
     "pushed_at": "2026-09-06T04:32:53Z",
     "discovered_at": "2026-05-20T03:49:49.286Z",
     "official": false
@@ -31178,7 +31178,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-04-30T15:29:50Z",
     "updated_at": "2026-11-07T10:28:41Z",
-    "pushed_at": "2026-12-02T02:42:39Z",
+    "pushed_at": "2026-12-03T16:59:10Z",
     "discovered_at": "2026-06-26T18:36:57.330Z",
     "official": false
   },
@@ -31788,7 +31788,7 @@
     "license": "MIT",
     "created_at": "2026-06-22T16:59:52Z",
     "updated_at": "2026-11-12T19:03:45Z",
-    "pushed_at": "2026-11-26T20:03:13Z",
+    "pushed_at": "2026-12-03T18:36:03Z",
     "discovered_at": "2026-07-07T19:19:42.542Z",
     "official": false
   },
@@ -32078,7 +32078,7 @@
     "license": "MIT",
     "created_at": "2025-09-04T13:25:25Z",
     "updated_at": "2026-11-11T09:51:23Z",
-    "pushed_at": "2026-12-01T05:15:41Z",
+    "pushed_at": "2026-12-03T14:18:08Z",
     "discovered_at": "2026-07-12T13:04:37.755Z",
     "official": false
   },
@@ -38998,7 +38998,7 @@
     "license": "MIT",
     "created_at": "2026-09-26T15:42:52Z",
     "updated_at": "2026-10-30T01:10:16Z",
-    "pushed_at": "2026-12-03T05:39:39Z",
+    "pushed_at": "2026-12-03T16:54:35Z",
     "discovered_at": "2026-09-26T18:48:00.642Z",
     "official": false
   },
@@ -41532,7 +41532,7 @@
     "license": "BSD-3-Clause",
     "created_at": "2026-09-16T20:49:29Z",
     "updated_at": "2026-11-12T12:10:50Z",
-    "pushed_at": "2026-11-18T17:08:05Z",
+    "pushed_at": "2026-12-03T18:11:23Z",
     "discovered_at": "2026-10-26T01:14:17.224Z",
     "official": false
   },
@@ -42450,7 +42450,7 @@
     "license": "MPL-2.0",
     "created_at": "2017-08-17T11:05:21Z",
     "updated_at": "2026-11-11T18:06:21Z",
-    "pushed_at": "2026-12-03T07:59:41Z",
+    "pushed_at": "2026-12-03T16:39:31Z",
     "discovered_at": "2026-11-02T00:51:13.513Z",
     "official": false
   },
@@ -43536,7 +43536,7 @@
     "name": "bash-spbu/kotlin-analyzer",
     "url": "https://github.com/bash-spbu/kotlin-analyzer",
     "description": "Fast, lightweight Kotlin language server in Rust, built like rust-analyzer. Kotlin/JVM, Multiplatform and Android via Gradle. Extensions for VS Code, Neovim, Helix and Zed. Designed to be adapted by your own AI agent.",
-    "stars": 3,
+    "stars": 4,
     "forks": 0,
     "topics": [
       "android",
@@ -43556,7 +43556,7 @@
     "language": "Rust",
     "license": "Apache-2.0",
     "created_at": "2026-11-13T13:07:55Z",
-    "updated_at": "2026-12-03T12:31:57Z",
+    "updated_at": "2026-12-03T13:06:37Z",
     "pushed_at": "2026-12-03T12:10:24Z",
     "discovered_at": "2026-11-14T18:44:11.951Z",
     "official": false

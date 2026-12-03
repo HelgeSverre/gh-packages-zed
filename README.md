@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **1987** |
 | In official registry | 1380 |
 | Discovered via topics | 607 |
-| Last updated | 2026-12-03 12:54 UTC |
+| Last updated | 2026-12-03 18:50 UTC |
 
 ### By capability
 
@@ -109,17 +109,18 @@ cd website && npm install && npm run dev
 | [zed-extensions/java](https://github.com/zed-extensions/java) | 188 | Extension for Zed to support Java |
 | [zed-extensions/vue](https://github.com/zed-extensions/vue) | 187 | Vue support |
 | [huacnlee/zed-theme-macos-classic](https://github.com/huacnlee/zed-theme-macos-classic) | 178 | A macOS native style theme for Zed, let it same like native app in macOS. |
-| [zed-extensions/git_firefly](https://github.com/zed-extensions/git_firefly) | 160 |  |
+| [zed-extensions/git_firefly](https://github.com/zed-extensions/git_firefly) | 161 |  |
 | [zed-extensions/swift](https://github.com/zed-extensions/swift) | 149 | Extension for Zed to support Swift |
 | [thedadams/zed-comment](https://github.com/thedadams/zed-comment) | 148 | A comment extension for the Zed editor |
 | [slymax/zedokai](https://github.com/slymax/zedokai) | 145 | a theme for Zed based on the Monokai Pro color scheme |
 | [nathansbradshaw/zed-angular](https://github.com/nathansbradshaw/zed-angular) | 144 |  |
-| [zed-extensions/ruby](https://github.com/zed-extensions/ruby) | 139 | The Ruby language support for Zed editor |
+| [zed-extensions/ruby](https://github.com/zed-extensions/ruby) | 140 | The Ruby language support for Zed editor |
 
 ## Recently active
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [ManSio/mscodebase-intelligence](https://github.com/ManSio/mscodebase-intelligence) | 3 | 2026-12-03 | Local-first code intelligence over MCP: BM25/FTS5 + AST grap... |
 | [felixtensor/zed-mlir](https://github.com/felixtensor/zed-mlir) | 11 | 2026-12-03 | MLIR Extension for Zed |
 | [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 18 | 2026-12-03 | Spring Boot language intelligence for Zed, powered by the of... |
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-03 | Zed editor support for Carve, a modern light markup language |
@@ -139,12 +140,12 @@ cd website && npm install && npm run dev
 | [Seregams/zed-dependency-guard](https://github.com/Seregams/zed-dependency-guard) | 0 | 2026-12-01 | Outdated dependencies and known vulnerabilities inline in pa... |
 | [WangWindow/zed-extension-axaml](https://github.com/WangWindow/zed-extension-axaml) | 0 | 2026-12-01 | Zed support for Avalonia axaml files. |
 | [reuixiy7/zed-lean4](https://github.com/reuixiy7/zed-lean4) | 69 | 2026-12-01 | Lean 4 support for Zed, with proof goals, Unicode input, dia... |
-| [Scrutor-AB/zed-theme](https://github.com/Scrutor-AB/zed-theme) | 0 | 2026-11-30 | Mirror of https://git.scrutor.dev/Scrutor/zed-theme |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-03T18:50 | 0 | 802 | 2550 |
 | 2026-12-03T12:54 | 0 | 802 | 2550 |
 | 2026-12-03T07:01 | 0 | 802 | 2550 |
 | 2026-12-03T01:09 | 0 | 802 | 2550 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-02T01:06 | 0 | 801 | 2548 |
 | 2026-12-01T18:51 | 3 | 798 | 2548 |
 | 2026-12-01T12:54 | 2 | 796 | 2545 |
-| 2026-12-01T07:01 | 1 | 795 | 2543 |
 
 ---
 
