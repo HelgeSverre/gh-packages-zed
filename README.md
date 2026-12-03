@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **1987** |
 | In official registry | 1380 |
 | Discovered via topics | 607 |
-| Last updated | 2026-12-03 07:01 UTC |
+| Last updated | 2026-12-03 12:54 UTC |
 
 ### By capability
 
@@ -108,7 +108,7 @@ cd website && npm install && npm run dev
 | [cange/nightfox.zed](https://github.com/cange/nightfox.zed) | 197 | 🦊 Zed editor theme ported from Neovim |
 | [zed-extensions/java](https://github.com/zed-extensions/java) | 188 | Extension for Zed to support Java |
 | [zed-extensions/vue](https://github.com/zed-extensions/vue) | 187 | Vue support |
-| [huacnlee/zed-theme-macos-classic](https://github.com/huacnlee/zed-theme-macos-classic) | 177 | A macOS native style theme for Zed, let it same like native app in macOS. |
+| [huacnlee/zed-theme-macos-classic](https://github.com/huacnlee/zed-theme-macos-classic) | 178 | A macOS native style theme for Zed, let it same like native app in macOS. |
 | [zed-extensions/git_firefly](https://github.com/zed-extensions/git_firefly) | 160 |  |
 | [zed-extensions/swift](https://github.com/zed-extensions/swift) | 149 | Extension for Zed to support Swift |
 | [thedadams/zed-comment](https://github.com/thedadams/zed-comment) | 148 | A comment extension for the Zed editor |
@@ -120,11 +120,11 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [felixtensor/zed-mlir](https://github.com/felixtensor/zed-mlir) | 11 | 2026-12-03 | MLIR Extension for Zed |
 | [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 18 | 2026-12-03 | Spring Boot language intelligence for Zed, powered by the of... |
+| [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-03 | Zed editor support for Carve, a modern light markup language |
 | [chiploom/zed-wit](https://github.com/chiploom/zed-wit) | 0 | 2026-12-03 | Modern WIT language support for Zed, with Tree-sitter syntax... |
 | [gentlelionstudios/gentle-dark-zed](https://github.com/gentlelionstudios/gentle-dark-zed) | 6 | 2026-12-03 | Dark theme for the Zed code editor |
-| [felixtensor/zed-mlir](https://github.com/felixtensor/zed-mlir) | 11 | 2026-12-03 | MLIR Extension for Zed |
-| [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-03 | Zed editor support for Carve, a modern light markup language |
 | [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 105 | 2026-12-02 | True Dark Theme for Zed IDE |
 | [alibi85/blade-runner-zed](https://github.com/alibi85/blade-runner-zed) | 0 | 2026-12-02 | Neon-noir Blade Runner theme for Zed with multi-tier sbix gl... |
 | [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-02 | Zed extension that formats and lints HTML templates with djL... |
@@ -145,6 +145,7 @@ cd website && npm install && npm run dev
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-03T12:54 | 0 | 802 | 2550 |
 | 2026-12-03T07:01 | 0 | 802 | 2550 |
 | 2026-12-03T01:09 | 0 | 802 | 2550 |
 | 2026-12-02T18:52 | 1 | 801 | 2550 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-01T18:51 | 3 | 798 | 2548 |
 | 2026-12-01T12:54 | 2 | 796 | 2545 |
 | 2026-12-01T07:01 | 1 | 795 | 2543 |
-| 2026-12-01T01:09 | 2 | 794 | 2542 |
 
 ---
 

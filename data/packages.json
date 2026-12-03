@@ -3227,7 +3227,7 @@
     "name": "huacnlee/zed-theme-macos-classic",
     "url": "https://github.com/huacnlee/zed-theme-macos-classic",
     "description": "A macOS native style theme for Zed, let it same like native app in macOS.",
-    "stars": 177,
+    "stars": 178,
     "forks": 8,
     "topics": [
       "macos-classic",
@@ -3238,7 +3238,7 @@
     "language": "JavaScript",
     "license": "MIT",
     "created_at": "2024-01-29T02:19:59Z",
-    "updated_at": "2026-11-20T21:57:19Z",
+    "updated_at": "2026-12-03T10:13:44Z",
     "pushed_at": "2026-02-05T02:23:27Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
@@ -5083,7 +5083,7 @@
     "name": "Dylanmurzello/zed-android-port",
     "url": "https://github.com/Dylanmurzello/zed-android-port",
     "description": "Native Android port of the Zed code editor,  gpui rendering through Vulkan, integrated Termux for LSPs and tooling, remote SSH support. Runs as an APK on tablets and Android desktop modes.",
-    "stars": 281,
+    "stars": 282,
     "forks": 29,
     "topics": [
       "android",
@@ -5110,7 +5110,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-05-07T00:12:10Z",
-    "updated_at": "2026-12-01T14:57:30Z",
+    "updated_at": "2026-12-03T12:50:34Z",
     "pushed_at": "2026-12-03T00:38:59Z",
     "discovered_at": "2026-05-19T19:54:12.053Z",
     "official": false
@@ -8439,12 +8439,12 @@
     "url": "https://github.com/zed-extensions/typst",
     "description": "Typst extension for zed",
     "stars": 212,
-    "forks": 23,
+    "forks": 24,
     "topics": [],
     "language": "Rust",
     "license": "Apache-2.0",
     "created_at": "2024-04-27T19:27:52Z",
-    "updated_at": "2026-11-23T17:28:38Z",
+    "updated_at": "2026-12-03T09:53:05Z",
     "pushed_at": "2026-08-22T09:27:03Z",
     "discovered_at": "2026-05-19T20:07:54.613Z",
     "official": false
@@ -17764,7 +17764,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-03T01:09:47Z",
+    "pushed_at": "2026-12-03T07:02:18Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -31881,7 +31881,7 @@
     "license": "MIT",
     "created_at": "2026-06-01T12:22:18Z",
     "updated_at": "2026-11-12T16:39:44Z",
-    "pushed_at": "2026-12-03T02:06:10Z",
+    "pushed_at": "2026-12-03T08:17:33Z",
     "discovered_at": "2026-07-09T13:39:01.645Z",
     "official": true
   },
@@ -32471,7 +32471,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-07-17T11:35:16Z",
     "updated_at": "2026-12-01T16:16:10Z",
-    "pushed_at": "2026-12-03T06:20:31Z",
+    "pushed_at": "2026-12-03T08:18:10Z",
     "discovered_at": "2026-07-17T13:05:18.546Z",
     "official": false
   },
@@ -36040,7 +36040,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-03-09T03:40:37Z",
     "updated_at": "2026-11-15T14:31:45Z",
-    "pushed_at": "2026-12-03T03:21:14Z",
+    "pushed_at": "2026-12-03T08:33:38Z",
     "discovered_at": "2026-08-31T18:46:32.811Z",
     "official": true
   },
@@ -39596,7 +39596,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-03T05:36:30Z",
+    "pushed_at": "2026-12-03T10:11:35Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -42450,7 +42450,7 @@
     "license": "MPL-2.0",
     "created_at": "2017-08-17T11:05:21Z",
     "updated_at": "2026-11-11T18:06:21Z",
-    "pushed_at": "2026-12-02T16:43:14Z",
+    "pushed_at": "2026-12-03T07:59:41Z",
     "discovered_at": "2026-11-02T00:51:13.513Z",
     "official": false
   },
@@ -42968,7 +42968,7 @@
     "license": "MIT",
     "created_at": "2026-11-02T13:18:49Z",
     "updated_at": "2026-12-02T03:14:39Z",
-    "pushed_at": "2026-12-03T06:00:12Z",
+    "pushed_at": "2026-12-03T07:51:33Z",
     "discovered_at": "2026-11-07T06:44:02.081Z",
     "official": false
   },
@@ -43556,8 +43556,8 @@
     "language": "Rust",
     "license": "Apache-2.0",
     "created_at": "2026-11-13T13:07:55Z",
-    "updated_at": "2026-11-23T14:34:46Z",
-    "pushed_at": "2026-12-03T06:42:52Z",
+    "updated_at": "2026-12-03T12:31:57Z",
+    "pushed_at": "2026-12-03T12:10:24Z",
     "discovered_at": "2026-11-14T18:44:11.951Z",
     "official": false
   },
