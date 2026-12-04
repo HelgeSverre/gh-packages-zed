@@ -8338,8 +8338,8 @@
     "name": "cange/nightfox.zed",
     "url": "https://github.com/cange/nightfox.zed",
     "description": "🦊 Zed editor theme ported from Neovim",
-    "stars": 197,
-    "forks": 5,
+    "stars": 198,
+    "forks": 6,
     "topics": [
       "zed",
       "zed-theme"
@@ -8347,7 +8347,7 @@
     "language": "Lua",
     "license": "MIT",
     "created_at": "2024-05-02T20:49:30Z",
-    "updated_at": "2026-11-26T09:09:07Z",
+    "updated_at": "2026-12-04T16:17:04Z",
     "pushed_at": "2026-11-08T13:15:34Z",
     "discovered_at": "2026-05-19T19:54:12.054Z",
     "official": true,
@@ -53405,7 +53405,7 @@
     "license": "MIT",
     "created_at": "2026-06-22T16:59:52Z",
     "updated_at": "2026-11-12T19:03:45Z",
-    "pushed_at": "2026-12-03T22:42:57Z",
+    "pushed_at": "2026-12-04T18:06:34Z",
     "discovered_at": "2026-07-07T19:19:42.542Z",
     "official": false,
     "extension": {
@@ -53536,7 +53536,7 @@
     "license": "MIT",
     "created_at": "2026-06-01T12:22:18Z",
     "updated_at": "2026-11-12T16:39:44Z",
-    "pushed_at": "2026-12-04T04:58:14Z",
+    "pushed_at": "2026-12-04T18:31:12Z",
     "discovered_at": "2026-07-09T13:39:01.645Z",
     "official": true,
     "extension": {
@@ -69004,6 +69004,42 @@
       ],
       "categories": [
         "context-server"
+      ]
+    }
+  },
+  "personalusevictor/cozy-theme": {
+    "name": "personalusevictor/cozy-theme",
+    "url": "https://github.com/personalusevictor/cozy-theme",
+    "description": "A calmer theme for Zed",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "theme",
+      "zed",
+      "zed-extension",
+      "zed-theme"
+    ],
+    "language": null,
+    "license": "MIT",
+    "created_at": "2026-12-04T13:16:03Z",
+    "updated_at": "2026-12-04T13:16:15Z",
+    "pushed_at": "2026-12-04T13:16:13Z",
+    "discovered_at": "2026-12-04T18:44:32.719Z",
+    "official": false,
+    "extension": {
+      "id": "cozy-theme",
+      "name": "Cozy Theme",
+      "description": "A calmer theme for Zed",
+      "version": "0.1.0",
+      "schema_version": 1,
+      "authors": [
+        "Víctor <https://github.com/personalusevictor>"
+      ],
+      "repository": "https://github.com/personalusevictor/cozy-theme",
+      "snippets": null,
+      "sections": [],
+      "categories": [
+        "theme"
       ]
     }
   }
