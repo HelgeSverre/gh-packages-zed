@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **1987** |
 | In official registry | 1380 |
 | Discovered via topics | 607 |
-| Last updated | 2026-12-03 18:50 UTC |
+| Last updated | 2026-12-04 01:21 UTC |
 
 ### By capability
 
@@ -75,7 +75,7 @@ cd website && npm install && npm run dev
 | [WenYin-Community/zed-sync](https://github.com/WenYin-Community/zed-sync) | 0 | Bidirectional Zed settings and extension-list sync for GitHub Gist and WebDAV, w... |
 | [Seregams/zed-dependency-guard](https://github.com/Seregams/zed-dependency-guard) | 0 | Outdated dependencies and known vulnerabilities inline in package.json and compo... |
 | [Scrutor-AB/zed-theme](https://github.com/Scrutor-AB/zed-theme) | 0 | Mirror of https://git.scrutor.dev/Scrutor/zed-theme |
-| [alibi85/blade-runner-zed](https://github.com/alibi85/blade-runner-zed) | 0 | Neon-noir Blade Runner theme for Zed with multi-tier sbix glow typography (Meslo... |
+| [alibi85/blade-runner-zed](https://github.com/alibi85/blade-runner-zed) | 1 | Neon-noir Blade Runner theme for Zed with multi-tier sbix glow typography (Meslo... |
 | [recas4/insomnia-zed](https://github.com/recas4/insomnia-zed) | 0 | A dark, almost monochrome theme for Zed |
 | [gram-lang/zed-gram](https://github.com/gram-lang/zed-gram) | 0 | [MIRROR] Zed editor extension for the Gram recipe language (.gram): syntax highl... |
 | [super-ts/super-extension-zed](https://github.com/super-ts/super-extension-zed) | 0 | Zed extension for Super .super files: syntax highlighting, errors, completion an... |
@@ -121,14 +121,14 @@ cd website && npm install && npm run dev
 | Package | Stars | Last push | Description |
 |---|---|---|---|
 | [ManSio/mscodebase-intelligence](https://github.com/ManSio/mscodebase-intelligence) | 3 | 2026-12-03 | Local-first code intelligence over MCP: BM25/FTS5 + AST grap... |
+| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-03 | Zed extension that formats and lints HTML templates with djL... |
 | [felixtensor/zed-mlir](https://github.com/felixtensor/zed-mlir) | 11 | 2026-12-03 | MLIR Extension for Zed |
 | [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 18 | 2026-12-03 | Spring Boot language intelligence for Zed, powered by the of... |
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-03 | Zed editor support for Carve, a modern light markup language |
 | [chiploom/zed-wit](https://github.com/chiploom/zed-wit) | 0 | 2026-12-03 | Modern WIT language support for Zed, with Tree-sitter syntax... |
 | [gentlelionstudios/gentle-dark-zed](https://github.com/gentlelionstudios/gentle-dark-zed) | 6 | 2026-12-03 | Dark theme for the Zed code editor |
 | [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 105 | 2026-12-02 | True Dark Theme for Zed IDE |
-| [alibi85/blade-runner-zed](https://github.com/alibi85/blade-runner-zed) | 0 | 2026-12-02 | Neon-noir Blade Runner theme for Zed with multi-tier sbix gl... |
-| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-02 | Zed extension that formats and lints HTML templates with djL... |
+| [alibi85/blade-runner-zed](https://github.com/alibi85/blade-runner-zed) | 1 | 2026-12-02 | Neon-noir Blade Runner theme for Zed with multi-tier sbix gl... |
 | [catthode/zed](https://github.com/catthode/zed) | 1 | 2026-12-02 | Warm OLED theme for Zed |
 | [adrijshikhar/zed-htmx](https://github.com/adrijshikhar/zed-htmx) | 0 | 2026-12-02 | HTMX 2.0 language server extension for the Zed editor, power... |
 | [recas4/insomnia-zed](https://github.com/recas4/insomnia-zed) | 0 | 2026-12-02 | A dark, almost monochrome theme for Zed |
@@ -145,6 +145,7 @@ cd website && npm install && npm run dev
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-04T01:21 | 2 | 801 | 2552 |
 | 2026-12-03T18:50 | 0 | 802 | 2550 |
 | 2026-12-03T12:54 | 0 | 802 | 2550 |
 | 2026-12-03T07:01 | 0 | 802 | 2550 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-02T07:00 | 0 | 801 | 2548 |
 | 2026-12-02T01:06 | 0 | 801 | 2548 |
 | 2026-12-01T18:51 | 3 | 798 | 2548 |
-| 2026-12-01T12:54 | 2 | 796 | 2545 |
 
 ---
 
