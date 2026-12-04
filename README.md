@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **1987** |
 | In official registry | 1380 |
 | Discovered via topics | 607 |
-| Last updated | 2026-12-04 01:21 UTC |
+| Last updated | 2026-12-04 06:48 UTC |
 
 ### By capability
 
@@ -120,14 +120,16 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-04 | Zed editor support for Carve, a modern light markup language |
+| [bajrangCoder/zed-laravel-blade](https://github.com/bajrangCoder/zed-laravel-blade) | 47 | 2026-12-04 | Laravel Blade templating language support for Zed. |
+| [bajrangCoder/zed-unocss](https://github.com/bajrangCoder/zed-unocss) | 31 | 2026-12-04 | UnoCSS extension for Zed |
+| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 105 | 2026-12-04 | True Dark Theme for Zed IDE |
 | [ManSio/mscodebase-intelligence](https://github.com/ManSio/mscodebase-intelligence) | 3 | 2026-12-03 | Local-first code intelligence over MCP: BM25/FTS5 + AST grap... |
 | [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-03 | Zed extension that formats and lints HTML templates with djL... |
 | [felixtensor/zed-mlir](https://github.com/felixtensor/zed-mlir) | 11 | 2026-12-03 | MLIR Extension for Zed |
 | [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 18 | 2026-12-03 | Spring Boot language intelligence for Zed, powered by the of... |
-| [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-03 | Zed editor support for Carve, a modern light markup language |
 | [chiploom/zed-wit](https://github.com/chiploom/zed-wit) | 0 | 2026-12-03 | Modern WIT language support for Zed, with Tree-sitter syntax... |
 | [gentlelionstudios/gentle-dark-zed](https://github.com/gentlelionstudios/gentle-dark-zed) | 6 | 2026-12-03 | Dark theme for the Zed code editor |
-| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 105 | 2026-12-02 | True Dark Theme for Zed IDE |
 | [alibi85/blade-runner-zed](https://github.com/alibi85/blade-runner-zed) | 1 | 2026-12-02 | Neon-noir Blade Runner theme for Zed with multi-tier sbix gl... |
 | [catthode/zed](https://github.com/catthode/zed) | 1 | 2026-12-02 | Warm OLED theme for Zed |
 | [adrijshikhar/zed-htmx](https://github.com/adrijshikhar/zed-htmx) | 0 | 2026-12-02 | HTMX 2.0 language server extension for the Zed editor, power... |
@@ -138,13 +140,12 @@ cd website && npm install && npm run dev
 | [WenYin-Community/zed-sync](https://github.com/WenYin-Community/zed-sync) | 0 | 2026-12-01 | Bidirectional Zed settings and extension-list sync for GitHu... |
 | [tcagriz/hadal-zed](https://github.com/tcagriz/hadal-zed) | 0 | 2026-12-01 | Hadal Abyss dark theme for Zed, based on the VS Code Abyss p... |
 | [Seregams/zed-dependency-guard](https://github.com/Seregams/zed-dependency-guard) | 0 | 2026-12-01 | Outdated dependencies and known vulnerabilities inline in pa... |
-| [WangWindow/zed-extension-axaml](https://github.com/WangWindow/zed-extension-axaml) | 0 | 2026-12-01 | Zed support for Avalonia axaml files. |
-| [reuixiy7/zed-lean4](https://github.com/reuixiy7/zed-lean4) | 69 | 2026-12-01 | Lean 4 support for Zed, with proof goals, Unicode input, dia... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-04T06:48 | 0 | 803 | 2552 |
 | 2026-12-04T01:21 | 2 | 801 | 2552 |
 | 2026-12-03T18:50 | 0 | 802 | 2550 |
 | 2026-12-03T12:54 | 0 | 802 | 2550 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-02T12:54 | 1 | 801 | 2549 |
 | 2026-12-02T07:00 | 0 | 801 | 2548 |
 | 2026-12-02T01:06 | 0 | 801 | 2548 |
-| 2026-12-01T18:51 | 3 | 798 | 2548 |
 
 ---
 

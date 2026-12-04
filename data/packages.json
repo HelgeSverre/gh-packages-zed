@@ -159,7 +159,7 @@
     "license": "MIT",
     "created_at": "2024-02-22T02:32:46Z",
     "updated_at": "2026-11-21T10:34:39Z",
-    "pushed_at": "2026-12-02T23:24:30Z",
+    "pushed_at": "2026-12-04T02:33:49Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -12243,7 +12243,7 @@
     "license": "MIT",
     "created_at": "2024-04-28T16:23:15Z",
     "updated_at": "2026-11-22T04:55:50Z",
-    "pushed_at": "2026-11-22T03:49:11Z",
+    "pushed_at": "2026-12-04T04:23:55Z",
     "discovered_at": "2026-05-19T20:07:54.613Z",
     "official": true
   },
@@ -13040,7 +13040,7 @@
     "license": "MIT",
     "created_at": "2024-05-21T16:24:15Z",
     "updated_at": "2026-12-03T22:58:15Z",
-    "pushed_at": "2026-02-25T10:14:08Z",
+    "pushed_at": "2026-12-04T04:19:28Z",
     "discovered_at": "2026-05-19T20:07:54.613Z",
     "official": true
   },
@@ -17764,7 +17764,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-03T18:51:14Z",
+    "pushed_at": "2026-12-04T01:22:00Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -18542,15 +18542,22 @@
   "findrakecil/alabaster-zed-theme": {
     "name": "findrakecil/alabaster-zed-theme",
     "url": "https://github.com/findrakecil/alabaster-zed-theme",
-    "description": "Light and Dark theme for Zed ported from https://github.com/tonsky/sublime-scheme-alabaster",
-    "stars": 2,
+    "description": "Light and Dark theme for Zed editor",
+    "stars": 4,
     "forks": 0,
-    "topics": [],
+    "topics": [
+      "color-scheme",
+      "theme",
+      "zed",
+      "zed-editor",
+      "zed-extension",
+      "zed-theme"
+    ],
     "language": null,
     "license": "MIT",
     "created_at": "2025-11-28T13:53:04Z",
-    "updated_at": "2026-04-03T14:56:41Z",
-    "pushed_at": "2026-04-03T14:59:49Z",
+    "updated_at": "2026-12-04T04:38:22Z",
+    "pushed_at": "2026-06-09T07:00:02Z",
     "discovered_at": "2026-05-19T21:42:53.670Z",
     "official": true
   },
@@ -31881,7 +31888,7 @@
     "license": "MIT",
     "created_at": "2026-06-01T12:22:18Z",
     "updated_at": "2026-11-12T16:39:44Z",
-    "pushed_at": "2026-12-03T08:17:33Z",
+    "pushed_at": "2026-12-04T04:58:14Z",
     "discovered_at": "2026-07-09T13:39:01.645Z",
     "official": true
   },
@@ -38998,7 +39005,7 @@
     "license": "MIT",
     "created_at": "2026-09-26T15:42:52Z",
     "updated_at": "2026-10-30T01:10:16Z",
-    "pushed_at": "2026-12-04T00:42:22Z",
+    "pushed_at": "2026-12-04T05:48:47Z",
     "discovered_at": "2026-09-26T18:48:00.642Z",
     "official": false
   },
@@ -40911,7 +40918,7 @@
     "license": "MIT",
     "created_at": "2026-05-15T04:25:08Z",
     "updated_at": "2026-11-24T05:42:31Z",
-    "pushed_at": "2026-10-16T11:23:57Z",
+    "pushed_at": "2026-12-04T05:33:50Z",
     "discovered_at": "2026-10-16T01:06:28.869Z",
     "official": false
   },
@@ -42968,7 +42975,7 @@
     "license": "MIT",
     "created_at": "2026-11-02T13:18:49Z",
     "updated_at": "2026-12-02T03:14:39Z",
-    "pushed_at": "2026-12-03T20:49:31Z",
+    "pushed_at": "2026-12-04T03:53:51Z",
     "discovered_at": "2026-11-07T06:44:02.081Z",
     "official": false
   },
@@ -45478,7 +45485,7 @@
     "license": null,
     "created_at": "2018-06-18T10:24:57Z",
     "updated_at": "2026-12-01T05:50:11Z",
-    "pushed_at": "2026-12-01T22:17:01Z",
+    "pushed_at": "2026-12-04T03:29:19Z",
     "discovered_at": "2026-12-01T07:01:17.531Z",
     "official": false
   },
