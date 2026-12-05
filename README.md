@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **1990** |
 | In official registry | 1380 |
 | Discovered via topics | 610 |
-| Last updated | 2026-12-05 12:44 UTC |
+| Last updated | 2026-12-05 18:43 UTC |
 
 ### By capability
 
@@ -108,7 +108,7 @@ cd website && npm install && npm run dev
 | [zed-extensions/postgres-context-server](https://github.com/zed-extensions/postgres-context-server) | 198 | An extension providing a Model Context Server extension for PostgreSQL |
 | [zed-extensions/java](https://github.com/zed-extensions/java) | 188 | Extension for Zed to support Java |
 | [zed-extensions/vue](https://github.com/zed-extensions/vue) | 187 | Vue support |
-| [huacnlee/zed-theme-macos-classic](https://github.com/huacnlee/zed-theme-macos-classic) | 178 | A macOS native style theme for Zed, let it same like native app in macOS. |
+| [huacnlee/zed-theme-macos-classic](https://github.com/huacnlee/zed-theme-macos-classic) | 179 | A macOS native style theme for Zed, let it same like native app in macOS. |
 | [zed-extensions/git_firefly](https://github.com/zed-extensions/git_firefly) | 161 |  |
 | [zed-extensions/swift](https://github.com/zed-extensions/swift) | 149 | Extension for Zed to support Swift |
 | [thedadams/zed-comment](https://github.com/thedadams/zed-comment) | 148 | A comment extension for the Zed editor |
@@ -120,14 +120,15 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [abhinaaaavvv/truly-zen-theme](https://github.com/abhinaaaavvv/truly-zen-theme) | 0 | 2026-12-05 | A zed editor theme for total concentration. |
+| [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-05 | Zed editor support for Carve, a modern light markup language |
+| [ManSio/mscodebase-intelligence](https://github.com/ManSio/mscodebase-intelligence) | 3 | 2026-12-05 | Local-first code intelligence over MCP: BM25/FTS5 + AST grap... |
 | [casoon/zed-godot-enhanced](https://github.com/casoon/zed-godot-enhanced) | 3 | 2026-12-05 | Zed Godot Enhanced ExtensionComplete Godot support for Zed E... |
 | [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 105 | 2026-12-05 | True Dark Theme for Zed IDE |
 | [AbineshDev01/catppuccin-glass-theme](https://github.com/AbineshDev01/catppuccin-glass-theme) | 0 | 2026-12-05 | Catppuccin themes for Zed with optional frosted-glass (blurr... |
 | [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-04 | Zed extension that formats and lints HTML templates with djL... |
 | [briar-systems/mach-zed](https://github.com/briar-systems/mach-zed) | 0 | 2026-12-04 | Mach language support for Zed including syntax highlighting,... |
 | [0xdea/zed-highlight](https://github.com/0xdea/zed-highlight) | 5 | 2026-12-04 | A Zed extension that allows to highlight all occurrences of ... |
-| [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-04 | Zed editor support for Carve, a modern light markup language |
-| [ManSio/mscodebase-intelligence](https://github.com/ManSio/mscodebase-intelligence) | 3 | 2026-12-04 | Local-first code intelligence over MCP: BM25/FTS5 + AST grap... |
 | [personalusevictor/cozy-theme](https://github.com/personalusevictor/cozy-theme) | 0 | 2026-12-04 | A calmer theme for Zed |
 | [theastraway/zed-mind](https://github.com/theastraway/zed-mind) | 0 | 2026-12-04 | MIND for Zed: MCP context server extension giving the Zed Ag... |
 | [onza/typo3-fluid](https://github.com/onza/typo3-fluid) | 0 | 2026-12-04 | Fluid template language support for the Zed editor |
@@ -139,12 +140,12 @@ cd website && npm install && npm run dev
 | [gentlelionstudios/gentle-dark-zed](https://github.com/gentlelionstudios/gentle-dark-zed) | 6 | 2026-12-03 | Dark theme for the Zed code editor |
 | [alibi85/blade-runner-zed](https://github.com/alibi85/blade-runner-zed) | 2 | 2026-12-02 | Neon-noir Blade Runner theme for Zed with multi-tier sbix gl... |
 | [catthode/zed](https://github.com/catthode/zed) | 1 | 2026-12-02 | Warm OLED theme for Zed |
-| [adrijshikhar/zed-htmx](https://github.com/adrijshikhar/zed-htmx) | 0 | 2026-12-02 | HTMX 2.0 language server extension for the Zed editor, power... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-05T18:43 | 0 | 806 | 2558 |
 | 2026-12-05T12:44 | 1 | 805 | 2558 |
 | 2026-12-05T06:45 | 0 | 805 | 2557 |
 | 2026-12-05T00:52 | 1 | 804 | 2557 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-04T01:21 | 2 | 801 | 2552 |
 | 2026-12-03T18:50 | 0 | 802 | 2550 |
 | 2026-12-03T12:54 | 0 | 802 | 2550 |
-| 2026-12-03T07:01 | 0 | 802 | 2550 |
 
 ---
 
