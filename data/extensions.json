@@ -144,7 +144,7 @@
     "license": "MIT",
     "created_at": "2024-02-22T02:32:46Z",
     "updated_at": "2026-11-21T10:34:39Z",
-    "pushed_at": "2026-12-04T02:33:49Z",
+    "pushed_at": "2026-12-05T09:52:07Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true,
     "extension": {
@@ -8338,7 +8338,7 @@
     "name": "cange/nightfox.zed",
     "url": "https://github.com/cange/nightfox.zed",
     "description": "🦊 Zed editor theme ported from Neovim",
-    "stars": 198,
+    "stars": 199,
     "forks": 6,
     "topics": [
       "zed",
@@ -8347,7 +8347,7 @@
     "language": "Lua",
     "license": "MIT",
     "created_at": "2024-05-02T20:49:30Z",
-    "updated_at": "2026-12-04T16:17:04Z",
+    "updated_at": "2026-12-05T12:35:43Z",
     "pushed_at": "2026-11-08T13:15:34Z",
     "discovered_at": "2026-05-19T19:54:12.054Z",
     "official": true,
@@ -11504,7 +11504,7 @@
     "name": "eallender/zed-python-autodoc",
     "url": "https://github.com/eallender/zed-python-autodoc",
     "description": "Zed extension for python auto-documentation",
-    "stars": 6,
+    "stars": 5,
     "forks": 0,
     "topics": [
       "auto-comments",
@@ -11519,7 +11519,7 @@
     "language": "Rust",
     "license": "MIT",
     "created_at": "2026-05-12T23:09:15Z",
-    "updated_at": "2026-12-03T13:20:35Z",
+    "updated_at": "2026-12-05T11:43:57Z",
     "pushed_at": "2026-07-07T23:26:26Z",
     "discovered_at": "2026-05-19T20:07:54.613Z",
     "official": true,
@@ -66571,11 +66571,11 @@
       "zed",
       "zed-extension"
     ],
-    "language": "Shell",
+    "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2025-10-08T21:11:35Z",
-    "updated_at": "2026-12-02T22:51:41Z",
-    "pushed_at": "2026-12-05T06:32:34Z",
+    "updated_at": "2026-12-05T08:09:34Z",
+    "pushed_at": "2026-12-05T12:34:54Z",
     "discovered_at": "2026-11-07T18:43:58.266Z",
     "official": false,
     "extension": {
@@ -69036,6 +69036,43 @@
         "Víctor <https://github.com/personalusevictor>"
       ],
       "repository": "https://github.com/personalusevictor/cozy-theme",
+      "snippets": null,
+      "sections": [],
+      "categories": [
+        "theme"
+      ]
+    }
+  },
+  "abineshdev01/catppuccin-glass-theme": {
+    "name": "AbineshDev01/catppuccin-glass-theme",
+    "url": "https://github.com/AbineshDev01/catppuccin-glass-theme",
+    "description": "Catppuccin themes for Zed with optional frosted-glass (blurred) variants",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "catppuccin",
+      "glassmorphism",
+      "theme",
+      "zed",
+      "zed-theme"
+    ],
+    "language": "JavaScript",
+    "license": "NOASSERTION",
+    "created_at": "2026-12-05T07:41:29Z",
+    "updated_at": "2026-12-05T07:41:41Z",
+    "pushed_at": "2026-12-05T08:11:29Z",
+    "discovered_at": "2026-12-05T12:44:01.497Z",
+    "official": false,
+    "extension": {
+      "id": "catppuccin-glass-theme",
+      "name": "Catppuccin Glass",
+      "description": "Soothing pastel Catppuccin themes with optional frosted-glass (blurred) variants",
+      "version": "0.2.0",
+      "schema_version": 1,
+      "authors": [
+        "Abinesh <101916855+AbineshDev01@users.noreply.github.com>"
+      ],
+      "repository": "https://github.com/AbineshDev01/catppuccin-glass-theme",
       "snippets": null,
       "sections": [],
       "categories": [

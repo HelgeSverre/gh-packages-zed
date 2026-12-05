@@ -1,0 +1,526 @@
+<!DOCTYPE html><html lang="en" class="h-full antialiased"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Catppuccin Glass - Zed Extension Safari</title><meta name="description" content="Catppuccin themes for Zed with optional frosted-glass (blurred) variants"><link rel="canonical" href="https://helgesverre.github.io/gh-packages-zed/package/AbineshDev01/catppuccin-glass-theme/"><!-- Open Graph --><meta property="og:type" content="website"><meta property="og:title" content="Catppuccin Glass - Zed Extension Safari"><meta property="og:description" content="Catppuccin themes for Zed with optional frosted-glass (blurred) variants"><meta property="og:url" content="https://helgesverre.github.io/gh-packages-zed/package/AbineshDev01/catppuccin-glass-theme/"><meta property="og:image" content="https://helgesverre.github.io/gh-packages-zed/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Zed Extension Safari"><!-- Twitter Card --><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Catppuccin Glass - Zed Extension Safari"><meta name="twitter:description" content="Catppuccin themes for Zed with optional frosted-glass (blurred) variants"><meta name="twitter:image" content="https://helgesverre.github.io/gh-packages-zed/og-image.png"><link rel="icon" type="image/png" href="/gh-packages-zed/favicon.png"><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="animate"><script type="module" src="/gh-packages-zed/_astro/ClientRouter.astro_astro_type_script_index_0_lang.ClVLs1kt.js"></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Catppuccin Glass","description":"Catppuccin themes for Zed with optional frosted-glass (blurred) variants","applicationCategory":"DeveloperApplication","operatingSystem":"macOS, Linux, Windows","url":"https://zed.dev/extensions/catppuccin-glass-theme","codeRepository":"https://github.com/AbineshDev01/catppuccin-glass-theme","author":[{"@type":"Person","name":"Abinesh"}],"softwareVersion":"0.2.0","license":"NOASSERTION","keywords":"theme","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script><script>
+        (function () {
+            try {
+                var params = new URLSearchParams(window.location.search);
+                var override = params.get('zed-theme');
+                var stored = localStorage.getItem('zed-theme');
+                var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+                var theme = (override === 'light' || override === 'dark')
+                    ? override
+                    : (stored || (prefersDark ? 'dark' : 'light'));
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'light');
+            }
+        })();
+    </script><link rel="stylesheet" href="/gh-packages-zed/_astro/Layout.CGDlMdWE.css"><script type="module" src="/gh-packages-zed/_astro/page.B8i1Zz-u.js"></script></head> <body class="flex h-full flex-col scroll-smooth" style="background:var(--zed-bg);color:var(--zed-text);"> <a href="#main" class="skip-to-content">Skip to content</a> <button id="theme-toggle" type="button" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode" data-astro-transition-persist="astro-fhchcgd7-1"> <svg class="theme-toggle-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <circle cx="12" cy="12" r="4"></circle> <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path> </svg> <svg class="theme-toggle-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path> </svg> </button>  <script type="application/json" id="pkg-extras">{"url":"https://github.com/AbineshDev01/catppuccin-glass-theme","language":"JavaScript","license":"NOASSERTION","topics":["catppuccin","glassmorphism","theme","zed","zed-theme"],"extension":{"authors":["Abinesh"],"schema_version":1}}</script> <header class="zed-grid relative" style="border-bottom:1px solid var(--zed-border);"> <div class="max-w-6xl mx-auto px-4 py-8 sm:px-6 lg:px-8"> <nav class="text-sm font-mono mb-10"> <a href="/gh-packages-zed" class="transition hover:underline" style="color:var(--zed-blue-deep);">← All extensions</a> </nav> <div class="max-w-3xl mx-auto text-center"> <div class="font-mono text-xs mb-3" style="color:var(--zed-muted);"> AbineshDev01/catppuccin-glass-theme </div> <h1 class="text-4xl sm:text-5xl font-semibold break-words leading-tight tracking-tight" style="color:var(--zed-blue-deep);"> Catppuccin Glass </h1> <p class="mt-4 text-base sm:text-lg text-pretty" style="color:var(--zed-text-muted);"> Soothing pastel Catppuccin themes with optional frosted-glass (blurred) variants </p> <div class="mt-5 flex flex-wrap items-center justify-center gap-2"> <span class="cat-badge" data-cat="theme">Theme</span> </div> </div> </div> </header> <main id="main" class="flex-1 max-w-6xl mx-auto w-full px-4 py-8 sm:px-6 lg:px-8"> <div class="grid gap-6 lg:grid-cols-[320px_minmax(0,1fr)] lg:items-start"> <aside class="rounded-lg p-5 lg:sticky lg:top-6" style="background:var(--zed-surface);border:1px solid var(--zed-border);"> <div class="flex flex-col gap-3"> <a href="https://zed.dev/extensions/catppuccin-glass-theme" target="_blank" rel="noopener" class="zed-btn-primary inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md text-sm font-medium">
+Open on zed.dev
+<span aria-hidden="true">↗</span> </a> <a href="https://github.com/AbineshDev01/catppuccin-glass-theme" target="_blank" rel="noopener" class="zed-btn-ghost inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md text-sm font-medium"> <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"> <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path> </svg>
+View source
+</a> </div> <h2 class="mt-6 text-xs uppercase font-mono" style="color:var(--zed-muted);">Details</h2> <dl class="mt-3"> <div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Version</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">v0.2.0</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Extension ID</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">catppuccin-glass-theme</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Language</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">JavaScript</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">License</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">NOASSERTION</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Stars</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">0</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Updated</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">4h ago</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Schema</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">v1</dd> </div> <div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Authors</dt> <dd class="mt-1 text-sm" style="color:var(--zed-text);">Abinesh</dd> </div> </dl>  <h2 class="mt-5 text-xs uppercase font-mono" style="color:var(--zed-muted);">Topics</h2> <div class="mt-3 flex flex-wrap gap-1.5"> <span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> catppuccin </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> glassmorphism </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> theme </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> zed </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> zed-theme </span> </div>  </aside> <section class="min-w-0 rounded-lg p-5 sm:p-7" style="background:var(--zed-surface);border:1px solid var(--zed-border);"> <article class="prose readme-prose max-w-none"><h1 id="user-content-catppuccin-glass-for-zed"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#catppuccin-glass-for-zed"><span class="heading-anchor-icon">#</span></a>Catppuccin Glass for Zed</h1>
+<p>Soothing pastel <a href="https://github.com/catppuccin/catppuccin">Catppuccin</a> themes for <a href="https://zed.dev">Zed</a>, each with optional <strong>frosted-glass</strong> variants.</p>
+<blockquote>
+<p><strong>Inspired by <a href="https://github.com/zhijun-dai/Catppuccin-dsh-theme">zhijun-dai/Catppuccin-dsh-theme</a></strong>, the Catppuccin plugin for DeepSeek Harness. The glassmorphism presets (Clear, Standard, Frosted) and the Mica and Compat modes come from that plugin. This is an independent Zed port, not affiliated with it.</p>
+</blockquote>
+<h2 id="user-content-themes"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#themes"><span class="heading-anchor-icon">#</span></a>Themes</h2>
+<p>Every flavor ships seven themes, so there are 28 in total.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Flavor</th><th>Appearance</th><th>Themes</th></tr></thead><tbody><tr><td>Latte</td><td>light</td><td>Solid + {Clear, Standard, Frosted} × {Mica, Compat}</td></tr><tr><td>Frappé</td><td>dark</td><td>same</td></tr><tr><td>Macchiato</td><td>dark</td><td>same</td></tr><tr><td>Mocha</td><td>dark</td><td>same</td></tr></tbody></table>
+<p>Theme names look like <code>Catppuccin Glass Mocha (Standard Mica)</code>.</p>
+<p><strong>Presets</strong> set how frosted the glass is. They match the Clear, Standard and Frosted presets of the original plugin.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Preset</th><th>Surface opacity (dark flavors, Compat)</th></tr></thead><tbody><tr><td><strong>Solid</strong></td><td>100%, opaque, a plain Catppuccin port</td></tr><tr><td><strong>Clear</strong></td><td>about 22–40% (editor 40%)</td></tr><tr><td><strong>Standard</strong></td><td>about 36–60% (editor 60%)</td></tr><tr><td><strong>Frosted</strong></td><td>about 52–80% (editor 80%)</td></tr></tbody></table>
+<p><strong>Modes</strong> match the original plugin's Mica and Compat modes. The plugin's Mica turns the UI into floating blurred cards. Zed themes can't move panels, so here the modes differ in material only:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th></th><th>Mica</th><th>Compat</th></tr></thead><tbody><tr><td>Panes</td><td>Denser cards (editor, panels and bars about 8–10 points more opaque)</td><td>One uniform sheet</td></tr><tr><td>Ground behind panes</td><td>More see-through (window layer 12 points lower), so cards separate from it</td><td>Stock layering, ground stays close to the panels</td></tr><tr><td>Borders</td><td>Visible light rim (text colour at 24% on dark, 18% on light), as in the plugin's glass rim</td><td>Subtle palette borders</td></tr><tr><td>Hover</td><td>Stronger accent tint</td><td>Gentle accent tint</td></tr></tbody></table>
+<p>Light Latte uses slightly higher opacity so dark text stays readable. Text, icons and syntax colors are always fully opaque.</p>
+<h2 id="user-content-install"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#install"><span class="heading-anchor-icon">#</span></a>Install</h2>
+<p>Open the extensions page (<code>zed: extensions</code>), search for <strong>Catppuccin Glass</strong>, and install it.</p>
+<p>To try it from source, run <code>zed: install dev extension</code> and select this directory.</p>
+<p>Then pick a theme with <code>theme selector: toggle</code> (<kbd>ctrl-k</kbd> <kbd>ctrl-t</kbd>), or set it in <code>settings.json</code>:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">{</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">  "theme"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">    "mode"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"system"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">    "light"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"Catppuccin Glass Latte (Standard Mica)"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">    "dark"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"Catppuccin Glass Mocha (Standard Mica)"</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+<h2 id="user-content-what-works-on-each-platform"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#what-works-on-each-platform"><span class="heading-anchor-icon">#</span></a>What works on each platform</h2>
+<p>Zed does the blurring, not the theme. A glass theme sets <code>background.appearance: "blurred"</code> and makes the surface colors translucent, and Zed decides what blur is possible.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Platform</th><th>Result</th></tr></thead><tbody><tr><td>macOS</td><td>Real blur. The window loses its drop shadow (<a href="https://github.com/zed-industries/zed/issues/15383">zed#15383</a>). On macOS 27, Zed's <code>blurred</code> mode renders no blur (<a href="https://github.com/zed-industries/zed/issues/64284">zed#64284</a>). The window is then plain transparent.</td></tr><tr><td>Windows</td><td>Real blur. Energy-saver mode disables transparency. White windows behind Zed can make text look fuzzy.</td></tr><tr><td>Linux, Wayland with KDE</td><td>Real blur.</td></tr><tr><td>Linux, GNOME or X11</td><td>Transparency only, with no blur. Use a compositor blur such as the Blur my Shell GNOME extension.</td></tr></tbody></table>
+<p>If a glass theme looks fully transparent or fully opaque, use the <strong>Solid</strong> variant. If you want the glass look without the blur, set <code>"background.appearance": "transparent"</code> in an override.</p>
+<h2 id="user-content-compared-with-the-dsh-plugin"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#compared-with-the-dsh-plugin"><span class="heading-anchor-icon">#</span></a>Compared with the DSH plugin</h2>
+<p>Zed theme extensions can only ship JSON, so some features of the original plugin can't exist here. This is the complete list.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>DSH plugin feature</th><th>Here</th></tr></thead><tbody><tr><td>Four Catppuccin flavors</td><td>Yes</td></tr><tr><td>Full 26-color palette coverage (UI, syntax, terminal)</td><td>Yes</td></tr><tr><td>Accent tinting, with mauve as the accent</td><td>Yes (selection, focus, active line number, hover)</td></tr><tr><td>Persisted choice, Default restores the stock look</td><td>Yes, through Zed's <code>settings.json</code></td></tr><tr><td>Clear, Standard and Frosted presets</td><td>Yes, as separate themes</td></tr><tr><td>Mica and Compat modes</td><td>Yes, as a material difference (see above). The floating-card layout isn't possible.</td></tr><tr><td>Frost slider</td><td>Approximated by the three presets plus alpha overrides (<a href="#tune-frost-opacity">Tune frost</a>)</td></tr><tr><td>Background brightness slider</td><td>Approximated by the <code>background</code> override (<a href="#tune-brightness">Tune brightness</a>)</td></tr><tr><td>Edge fades at the window top and bottom</td><td>No, themes can't draw</td></tr><tr><td>Pastel glow (gradient washes and halos)</td><td>No, themes can't draw gradients. Hover tint is the closest.</td></tr><tr><td>In-app settings row and update check</td><td>No, extensions can't add UI. Zed's store handles updates.</td></tr><tr><td>Blur radius slider (0–40 px)</td><td>No, Zed's blur radius is fixed by the OS</td></tr><tr><td>Per-panel <code>backdrop-filter</code></td><td>No, Zed blurs the whole window</td></tr><tr><td>dsh-TUI themes</td><td>Not applicable, Zed has no terminal client. The terminal pane uses the ANSI colors.</td></tr></tbody></table>
+<h2 id="user-content-switching-and-tuning"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#switching-and-tuning"><span class="heading-anchor-icon">#</span></a>Switching and tuning</h2>
+<p>Zed extensions can't add a settings panel, so everything the original plugin does with its settings row happens through Zed's own theme picker and <code>settings.json</code>.</p>
+<h3 id="user-content-switch-flavor-preset-or-mode"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#switch-flavor-preset-or-mode"><span class="heading-anchor-icon">#</span></a>Switch flavor, preset or mode</h3>
+<p>Flavor, preset and mode are all part of the theme name, so switching any of them means picking a different theme.</p>
+<p><strong>With the theme picker (no file editing).</strong> Run <code>theme selector: toggle</code> (<kbd>ctrl-k</kbd> <kbd>ctrl-t</kbd>). Moving up and down previews each theme live, and Enter saves your choice to <code>settings.json</code>. Type <code>Mica</code>, <code>Compat</code>, <code>Frosted</code> or <code>Mocha</code> to filter the list.</p>
+<p><strong>By editing <code>settings.json</code>.</strong> Open it with <code>zed: open settings file</code>. The change applies when you save.</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">{</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">  "theme"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"Catppuccin Glass Mocha (Standard Mica)"</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+<p><strong>Light and dark that follow your system.</strong> Set a pair, and Zed switches with the OS:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">{</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">  "theme"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">    "mode"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"system"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">    "light"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"Catppuccin Glass Latte (Standard Mica)"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">    "dark"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"Catppuccin Glass Mocha (Standard Mica)"</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+<p><kbd>ctrl-k</kbd> <kbd>ctrl-shift-t</kbd> toggles between the light and dark entries.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>DSH settings row</th><th>In Zed</th></tr></thead><tbody><tr><td>Flavor buttons</td><td>Pick the flavor in the theme name</td></tr><tr><td>Presets: Clear, Standard, Frosted</td><td>Pick the preset in the theme name</td></tr><tr><td>Mode: Mica or Compat</td><td>Pick the mode in the theme name</td></tr><tr><td>Enable glass / Default</td><td>Pick a Solid theme, or any other theme</td></tr><tr><td>Frost slider</td><td><code>theme_overrides</code> alpha (below)</td></tr><tr><td>Brightness slider</td><td><code>theme_overrides</code> <code>background</code> tint (below)</td></tr><tr><td>Reset defaults</td><td>Delete the <code>theme_overrides</code> block</td></tr></tbody></table>
+<h3 id="user-content-tune-frost-opacity"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#tune-frost-opacity"><span class="heading-anchor-icon">#</span></a>Tune frost (opacity)</h3>
+<p>Add <code>theme_overrides</code> to <code>settings.json</code>. The key is the exact theme name, and the override applies on top of that theme only. Colors are <code>#rrggbbaa</code>, and the last two digits are the opacity (alpha).</p>
+<p>Alpha cheat sheet:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Opacity</th><th>10%</th><th>20%</th><th>30%</th><th>40%</th><th>50%</th><th>60%</th><th>70%</th><th>80%</th><th>90%</th><th>100%</th></tr></thead><tbody><tr><td>Hex</td><td><code>1a</code></td><td><code>33</code></td><td><code>4d</code></td><td><code>66</code></td><td><code>7f</code></td><td><code>99</code></td><td><code>b3</code></td><td><code>cc</code></td><td><code>e5</code></td><td><code>ff</code></td></tr></tbody></table>
+<p>The surfaces that make up the glass, with the colors to put the alpha on (use the flavor's own base, mantle and crust):</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Flavor</th><th>base</th><th>mantle</th><th>crust</th></tr></thead><tbody><tr><td>Latte</td><td><code>#eff1f5</code></td><td><code>#e6e9ef</code></td><td><code>#dce0e8</code></td></tr><tr><td>Frappé</td><td><code>#303446</code></td><td><code>#292c3c</code></td><td><code>#232634</code></td></tr><tr><td>Macchiato</td><td><code>#24273a</code></td><td><code>#1e2030</code></td><td><code>#181926</code></td></tr><tr><td>Mocha</td><td><code>#1e1e2e</code></td><td><code>#181825</code></td><td><code>#11111b</code></td></tr></tbody></table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Zed key</th><th>Color</th><th>Role</th></tr></thead><tbody><tr><td><code>editor.background</code>, <code>editor.gutter.background</code>, <code>toolbar.background</code>, <code>tab.active_background</code>, <code>terminal.background</code>, <code>terminal.ansi.background</code></td><td>base</td><td>The code area</td></tr><tr><td><code>panel.background</code>, <code>surface.background</code>, <code>editor.subheader.background</code></td><td>mantle</td><td>Side panels</td></tr><tr><td><code>title_bar.background</code>, <code>status_bar.background</code>, <code>tab_bar.background</code></td><td>crust</td><td>Window chrome</td></tr><tr><td><code>elevated_surface.background</code>, <code>panel.overlay_background</code></td><td>mantle</td><td>Menus and popovers. Keep these dense (85% or more) so text stays readable.</td></tr></tbody></table>
+<p>For example, to make the editor and terminal of Mocha Standard Mica more opaque (80%) and the side panels more see-through (35%):</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">{</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">  "theme_overrides"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">    "Catppuccin Glass Mocha (Standard Mica)"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "editor.background"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"#1e1e2ecc"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "editor.gutter.background"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"#1e1e2ecc"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "toolbar.background"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"#1e1e2ecc"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "tab.active_background"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"#1e1e2ecc"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "terminal.background"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"#1e1e2ecc"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "terminal.ansi.background"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"#1e1e2ecc"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "panel.background"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"#18182559"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "surface.background"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"#18182559"</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+<p>Shipped Mocha values, as a starting point (Latte runs about 8 points higher):</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Theme</th><th>editor</th><th>panel</th><th>title bar</th><th>window ground</th></tr></thead><tbody><tr><td>Clear Compat</td><td>40%</td><td>32%</td><td>28%</td><td>22%</td></tr><tr><td>Standard Compat</td><td>60%</td><td>50%</td><td>44%</td><td>36%</td></tr><tr><td>Frosted Compat</td><td>80%</td><td>70%</td><td>62%</td><td>52%</td></tr><tr><td>Clear Mica</td><td>48%</td><td>40%</td><td>38%</td><td>10%</td></tr><tr><td>Standard Mica</td><td>68%</td><td>58%</td><td>54%</td><td>24%</td></tr><tr><td>Frosted Mica</td><td>88%</td><td>78%</td><td>72%</td><td>40%</td></tr></tbody></table>
+<h3 id="user-content-tune-brightness"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#tune-brightness"><span class="heading-anchor-icon">#</span></a>Tune brightness</h3>
+<p>The <code>background</code> key is the tint under all panes, and it is the closest thing to the plugin's brightness slider. Make it darker or lighter and raise or lower its alpha:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">{</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">  "theme_overrides"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">    "Catppuccin Glass Mocha (Clear Compat)"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "background"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"#00000066"</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+<p>A black tint (<code>#000000</code>) darkens the glass. On a light flavor, a white tint (<code>#ffffff</code>) brightens it.</p>
+<h3 id="user-content-apply-one-override-to-every-theme"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#apply-one-override-to-every-theme"><span class="heading-anchor-icon">#</span></a>Apply one override to every theme</h3>
+<p><code>theme_overrides</code> is keyed by theme name. To tweak whichever theme is active, use the experimental key instead. It applies to the current theme, and Zed marks it experimental, so it may change:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">{</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">  "experimental.theme_overrides"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">    "background.appearance"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"transparent"</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+<p>Set <code>"background.appearance": "transparent"</code> to keep the see-through look without the blur. That helps on GNOME and X11 where blur isn't available anyway.</p>
+<h3 id="user-content-reset"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#reset"><span class="heading-anchor-icon">#</span></a>Reset</h3>
+<p>Delete the <code>theme_overrides</code> block, or pick the <strong>Solid</strong> theme.</p>
+<h3 id="user-content-windows-11-mica-backdrop-opt-in"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#windows-11-mica-backdrop-opt-in"><span class="heading-anchor-icon">#</span></a>Windows 11 Mica backdrop (opt-in)</h3>
+<p>Zed 1.30 and later can use the real Windows 11 Mica materials. They are not part of the shipped themes, because macOS and Linux don't implement them and would fall back to opaque. On Windows 11 you can add one to any glass theme:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">{</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">  "theme_overrides"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">    "Catppuccin Glass Mocha (Standard Mica)"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "background.appearance"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"mica_backdrop"</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+<p>Use <code>"mica_alt_backdrop"</code> for the Mica Alt (tabbed) material.</p>
+<h2 id="user-content-development"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#development"><span class="heading-anchor-icon">#</span></a>Development</h2>
+<p>The theme JSON is generated from the official Catppuccin palette. Don't edit <code>themes/*.json</code> by hand.</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">npm</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> run</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> gen</span><span style="color:#6A737D;--shiki-dark:#6A737D">    # regenerate themes/ from palette/palette.json</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">npm</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> test</span><span style="color:#6A737D;--shiki-dark:#6A737D">       # schema, translucency and palette checks</span></span></code></pre>
+<ul>
+<li><code>palette/palette.json</code> is the official <a href="https://github.com/catppuccin/palette">catppuccin/palette</a> data.</li>
+<li><code>scripts/gen-themes.mjs</code> maps the palette onto Zed's style keys. The <code>GLASS_PRESETS</code> table at the top controls how translucent each preset is.</li>
+<li><code>schema/zed-theme-v0.2.0.json</code> is a copy of Zed's theme schema, used by the tests.</li>
+<li><code>tests/themes.test.mjs</code> checks:
+<ul>
+<li>schema shape and key coverage</li>
+<li>valid hex colors</li>
+<li>that glass themes are translucent and Solid is opaque</li>
+<li>that Mica and Compat differ the way this README says</li>
+<li>that text and syntax stay opaque</li>
+<li>that committed themes match the generator output</li>
+</ul>
+</li>
+</ul>
+<p>Before publishing to the Zed extension store, test every glass theme in Zed on a desktop.</p>
+<h2 id="user-content-license"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#license"><span class="heading-anchor-icon">#</span></a>License</h2>
+<p>MIT. Catppuccin colors come from <a href="https://github.com/catppuccin/palette">catppuccin/palette</a>, also MIT.</p>
+<h2 id="user-content-thanks-to"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#thanks-to"><span class="heading-anchor-icon">#</span></a>Thanks to</h2>
+<ul>
+<li><a href="https://github.com/zhijun-dai/Catppuccin-dsh-theme">zhijun-dai/Catppuccin-dsh-theme</a>: the DeepSeek Harness plugin this project is inspired by.</li>
+<li><a href="https://github.com/catppuccin">Catppuccin</a>: the palette, and the official <a href="https://github.com/catppuccin/zed">Zed port</a> whose key mapping this follows.</li>
+</ul></article> </section> </div> </main> <footer class="mt-auto zed-blue-band"> <div class="max-w-6xl mx-auto px-4 py-6 sm:px-6 lg:px-8 text-sm" style="color:var(--zed-on-accent-muted);"> <a href="/gh-packages-zed" class="hover:underline transition" style="color:white;">
+← Back to extension list
+</a> </div> </footer>  <script>
+    (function () {
+        var btn = document.getElementById('theme-toggle');
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+            var current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+            var next = current === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', next);
+            try { localStorage.setItem('zed-theme', next); } catch (e) {}
+        });
+    })();
+</script> </body> </html>

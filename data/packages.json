@@ -159,7 +159,7 @@
     "license": "MIT",
     "created_at": "2024-02-22T02:32:46Z",
     "updated_at": "2026-11-21T10:34:39Z",
-    "pushed_at": "2026-12-04T02:33:49Z",
+    "pushed_at": "2026-12-05T09:52:07Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -5083,7 +5083,7 @@
     "name": "Dylanmurzello/zed-android-port",
     "url": "https://github.com/Dylanmurzello/zed-android-port",
     "description": "Native Android port of the Zed code editor,  gpui rendering through Vulkan, integrated Termux for LSPs and tooling, remote SSH support. Runs as an APK on tablets and Android desktop modes.",
-    "stars": 283,
+    "stars": 284,
     "forks": 29,
     "topics": [
       "android",
@@ -5110,7 +5110,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-05-07T00:12:10Z",
-    "updated_at": "2026-12-03T22:25:43Z",
+    "updated_at": "2026-12-05T07:08:38Z",
     "pushed_at": "2026-12-03T00:38:59Z",
     "discovered_at": "2026-05-19T19:54:12.053Z",
     "official": false
@@ -6185,7 +6185,7 @@
     "name": "cange/nightfox.zed",
     "url": "https://github.com/cange/nightfox.zed",
     "description": "🦊 Zed editor theme ported from Neovim",
-    "stars": 198,
+    "stars": 199,
     "forks": 6,
     "topics": [
       "zed",
@@ -6194,7 +6194,7 @@
     "language": "Lua",
     "license": "MIT",
     "created_at": "2024-05-02T20:49:30Z",
-    "updated_at": "2026-12-04T16:17:04Z",
+    "updated_at": "2026-12-05T12:35:43Z",
     "pushed_at": "2026-11-08T13:15:34Z",
     "discovered_at": "2026-05-19T19:54:12.054Z",
     "official": true
@@ -8782,7 +8782,7 @@
     "name": "eallender/zed-python-autodoc",
     "url": "https://github.com/eallender/zed-python-autodoc",
     "description": "Zed extension for python auto-documentation",
-    "stars": 6,
+    "stars": 5,
     "forks": 0,
     "topics": [
       "auto-comments",
@@ -8797,7 +8797,7 @@
     "language": "Rust",
     "license": "MIT",
     "created_at": "2026-05-12T23:09:15Z",
-    "updated_at": "2026-12-03T13:20:35Z",
+    "updated_at": "2026-12-05T11:43:57Z",
     "pushed_at": "2026-07-07T23:26:26Z",
     "discovered_at": "2026-05-19T20:07:54.613Z",
     "official": true
@@ -17764,7 +17764,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-05T00:53:00Z",
+    "pushed_at": "2026-12-05T06:46:14Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -39603,7 +39603,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-05T04:26:32Z",
+    "pushed_at": "2026-12-05T10:11:32Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -42991,11 +42991,11 @@
       "zed",
       "zed-extension"
     ],
-    "language": "Shell",
+    "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2025-10-08T21:11:35Z",
-    "updated_at": "2026-12-02T22:51:41Z",
-    "pushed_at": "2026-12-05T06:32:34Z",
+    "updated_at": "2026-12-05T08:09:34Z",
+    "pushed_at": "2026-12-05T12:34:54Z",
     "discovered_at": "2026-11-07T18:43:58.266Z",
     "official": false
   },
@@ -44318,7 +44318,7 @@
     "license": "MIT",
     "created_at": "2026-11-05T16:40:16Z",
     "updated_at": "2026-11-27T22:23:35Z",
-    "pushed_at": "2026-12-02T16:55:25Z",
+    "pushed_at": "2026-12-05T07:51:56Z",
     "discovered_at": "2026-11-23T12:44:56.586Z",
     "official": false
   },
@@ -44802,7 +44802,7 @@
     "license": "MIT",
     "created_at": "2026-10-07T08:27:27Z",
     "updated_at": "2026-11-26T03:34:06Z",
-    "pushed_at": "2026-12-04T22:27:48Z",
+    "pushed_at": "2026-12-05T12:02:02Z",
     "discovered_at": "2026-11-25T06:48:03.463Z",
     "official": false
   },
@@ -45063,7 +45063,7 @@
     "license": "MIT",
     "created_at": "2026-11-22T22:06:59Z",
     "updated_at": "2026-12-04T15:39:30Z",
-    "pushed_at": "2026-12-04T23:04:35Z",
+    "pushed_at": "2026-12-05T12:16:14Z",
     "discovered_at": "2026-11-28T00:51:43.323Z",
     "official": false
   },
@@ -45797,6 +45797,27 @@
     "updated_at": "2026-12-04T20:40:45Z",
     "pushed_at": "2026-12-04T20:54:22Z",
     "discovered_at": "2026-12-05T00:52:30.642Z",
+    "official": false
+  },
+  "abineshdev01/catppuccin-glass-theme": {
+    "name": "AbineshDev01/catppuccin-glass-theme",
+    "url": "https://github.com/AbineshDev01/catppuccin-glass-theme",
+    "description": "Catppuccin themes for Zed with optional frosted-glass (blurred) variants",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "catppuccin",
+      "glassmorphism",
+      "theme",
+      "zed",
+      "zed-theme"
+    ],
+    "language": "JavaScript",
+    "license": "NOASSERTION",
+    "created_at": "2026-12-05T07:41:29Z",
+    "updated_at": "2026-12-05T07:41:41Z",
+    "pushed_at": "2026-12-05T08:11:29Z",
+    "discovered_at": "2026-12-05T12:44:01.497Z",
     "official": false
   }
 }
