@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **1989** |
 | In official registry | 1380 |
 | Discovered via topics | 609 |
-| Last updated | 2026-12-05 00:52 UTC |
+| Last updated | 2026-12-05 06:45 UTC |
 
 ### By capability
 
@@ -97,7 +97,7 @@ cd website && npm install && npm run dev
 |---|---|---|
 | [biomejs/biome-zed](https://github.com/biomejs/biome-zed) | 466 | Biome extension for Zed |
 | [xhyrom/zed-discord-presence](https://github.com/xhyrom/zed-discord-presence) | 415 | extension for zed that adds support for discord rich presence using lsp |
-| [jenslys/zed-catppuccin-blur](https://github.com/jenslys/zed-catppuccin-blur) | 344 | Catppuccin Theme but as blurred variants + custom ones |
+| [jenslys/zed-catppuccin-blur](https://github.com/jenslys/zed-catppuccin-blur) | 343 | Catppuccin Theme but as blurred variants + custom ones |
 | [oxc-project/oxc-zed](https://github.com/oxc-project/oxc-zed) | 256 | Oxc extension for Zed |
 | [catppuccin/zed-icons](https://github.com/catppuccin/zed-icons) | 240 | 🦊 Soothing pastel icons for Zed |
 | [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 225 | Zed plugin for automatic time tracking and metrics generated from your programmi... |
@@ -120,6 +120,7 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [casoon/zed-godot-enhanced](https://github.com/casoon/zed-godot-enhanced) | 3 | 2026-12-05 | Zed Godot Enhanced ExtensionComplete Godot support for Zed E... |
 | [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-04 | Zed extension that formats and lints HTML templates with djL... |
 | [briar-systems/mach-zed](https://github.com/briar-systems/mach-zed) | 0 | 2026-12-04 | Mach language support for Zed including syntax highlighting,... |
 | [0xdea/zed-highlight](https://github.com/0xdea/zed-highlight) | 5 | 2026-12-04 | A Zed extension that allows to highlight all occurrences of ... |
@@ -139,12 +140,12 @@ cd website && npm install && npm run dev
 | [catthode/zed](https://github.com/catthode/zed) | 1 | 2026-12-02 | Warm OLED theme for Zed |
 | [adrijshikhar/zed-htmx](https://github.com/adrijshikhar/zed-htmx) | 0 | 2026-12-02 | HTMX 2.0 language server extension for the Zed editor, power... |
 | [recas4/insomnia-zed](https://github.com/recas4/insomnia-zed) | 0 | 2026-12-02 | A dark, almost monochrome theme for Zed |
-| [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-02 | Phalcon Volt template support for Zed: syntax highlighting a... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-05T06:45 | 0 | 805 | 2557 |
 | 2026-12-05T00:52 | 1 | 804 | 2557 |
 | 2026-12-04T18:44 | 2 | 802 | 2556 |
 | 2026-12-04T12:45 | 2 | 802 | 2554 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-03T12:54 | 0 | 802 | 2550 |
 | 2026-12-03T07:01 | 0 | 802 | 2550 |
 | 2026-12-03T01:09 | 0 | 802 | 2550 |
-| 2026-12-02T18:52 | 1 | 801 | 2550 |
 
 ---
 
