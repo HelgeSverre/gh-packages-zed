@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **1990** |
 | In official registry | 1380 |
 | Discovered via topics | 610 |
-| Last updated | 2026-12-06 00:53 UTC |
+| Last updated | 2026-12-06 06:45 UTC |
 
 ### By capability
 
@@ -120,14 +120,15 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [zyplos/scoria-zed](https://github.com/zyplos/scoria-zed) | 0 | 2026-12-06 | An OLED/Pure Black Zed theme with a bit of red |
+| [ManSio/mscodebase-intelligence](https://github.com/ManSio/mscodebase-intelligence) | 3 | 2026-12-06 | Local-first code intelligence over MCP: BM25/FTS5 + AST grap... |
+| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-06 | Zed extension that formats and lints HTML templates with djL... |
 | [casoon/zed-godot-enhanced](https://github.com/casoon/zed-godot-enhanced) | 3 | 2026-12-06 | Zed Godot Enhanced ExtensionComplete Godot support for Zed E... |
 | [coredumped7893/zed-zener](https://github.com/coredumped7893/zed-zener) | 0 | 2026-12-05 | Zed extension for Zener (.zen) PCB design files: syntax high... |
 | [abhinaaaavvv/truly-zen-theme](https://github.com/abhinaaaavvv/truly-zen-theme) | 0 | 2026-12-05 | A zed editor theme for total concentration. |
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-05 | Zed editor support for Carve, a modern light markup language |
-| [ManSio/mscodebase-intelligence](https://github.com/ManSio/mscodebase-intelligence) | 3 | 2026-12-05 | Local-first code intelligence over MCP: BM25/FTS5 + AST grap... |
 | [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 105 | 2026-12-05 | True Dark Theme for Zed IDE |
 | [AbineshDev01/catppuccin-glass-theme](https://github.com/AbineshDev01/catppuccin-glass-theme) | 0 | 2026-12-05 | Catppuccin themes for Zed with optional frosted-glass (blurr... |
-| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-04 | Zed extension that formats and lints HTML templates with djL... |
 | [briar-systems/mach-zed](https://github.com/briar-systems/mach-zed) | 0 | 2026-12-04 | Mach language support for Zed including syntax highlighting,... |
 | [0xdea/zed-highlight](https://github.com/0xdea/zed-highlight) | 5 | 2026-12-04 | A Zed extension that allows to highlight all occurrences of ... |
 | [personalusevictor/cozy-theme](https://github.com/personalusevictor/cozy-theme) | 0 | 2026-12-04 | A calmer theme for Zed |
@@ -139,12 +140,12 @@ cd website && npm install && npm run dev
 | [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 19 | 2026-12-03 | Spring Boot language intelligence for Zed, powered by the of... |
 | [chiploom/zed-wit](https://github.com/chiploom/zed-wit) | 0 | 2026-12-03 | Modern WIT language support for Zed, with Tree-sitter syntax... |
 | [gentlelionstudios/gentle-dark-zed](https://github.com/gentlelionstudios/gentle-dark-zed) | 6 | 2026-12-03 | Dark theme for the Zed code editor |
-| [alibi85/blade-runner-zed](https://github.com/alibi85/blade-runner-zed) | 3 | 2026-12-02 | Neon-noir Blade Runner theme for Zed with multi-tier sbix gl... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-06T06:45 | 0 | 806 | 2558 |
 | 2026-12-06T00:53 | 1 | 805 | 2558 |
 | 2026-12-05T18:43 | 0 | 806 | 2558 |
 | 2026-12-05T12:44 | 1 | 805 | 2558 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-04T12:45 | 2 | 802 | 2554 |
 | 2026-12-04T06:48 | 0 | 803 | 2552 |
 | 2026-12-04T01:21 | 2 | 801 | 2552 |
-| 2026-12-03T18:50 | 0 | 802 | 2550 |
 
 ---
 
