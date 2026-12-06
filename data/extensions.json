@@ -5175,7 +5175,7 @@
     "name": "gabeins/zed-mermaid",
     "url": "https://github.com/gabeins/zed-mermaid",
     "description": "Mermaid support for Zed",
-    "stars": 83,
+    "stars": 84,
     "forks": 7,
     "topics": [
       "diagrams",
@@ -5187,7 +5187,7 @@
     "language": "Tree-sitter Query",
     "license": "MIT",
     "created_at": "2024-10-16T07:12:13Z",
-    "updated_at": "2026-10-29T05:20:54Z",
+    "updated_at": "2026-12-05T20:14:45Z",
     "pushed_at": "2026-01-26T08:59:52Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false,
@@ -21440,43 +21440,6 @@
         "Kartik Vashistha <kartikv.work@gmail.com>"
       ],
       "repository": "https://github.com/kartikvashistha/zed-gosum",
-      "snippets": null,
-      "sections": [
-        "grammars"
-      ],
-      "categories": [
-        "grammar"
-      ]
-    }
-  },
-  "tera-language/teralang-zed": {
-    "name": "tera-language/teralang-zed",
-    "url": "https://github.com/tera-language/teralang-zed",
-    "description": "Zed extension for TeraLang",
-    "stars": 0,
-    "forks": 0,
-    "topics": [
-      "teralang",
-      "zed",
-      "zed-extension"
-    ],
-    "language": "Tree-sitter Query",
-    "license": "0BSD",
-    "created_at": "2025-04-13T17:40:30Z",
-    "updated_at": "2025-04-20T08:52:51Z",
-    "pushed_at": "2025-04-20T08:52:48Z",
-    "discovered_at": "2026-05-19T20:15:46.472Z",
-    "official": false,
-    "extension": {
-      "id": "teralang",
-      "name": "TeraLang",
-      "description": "TeraLang extension for Zed",
-      "version": "0.1.0",
-      "schema_version": 1,
-      "authors": [
-        "noClaps <contact@zerolimits.dev>"
-      ],
-      "repository": "https://github.com/tera-language/teralang-zed",
       "snippets": null,
       "sections": [
         "grammars"
@@ -54325,7 +54288,7 @@
     "name": "luceat-lux-vestra/zed-spring-tools",
     "url": "https://github.com/luceat-lux-vestra/zed-spring-tools",
     "description": "Spring Boot language intelligence for Zed, powered by the official standalone Spring Tools language server. Complements Zed's Java extension. Registry publication pending.",
-    "stars": 18,
+    "stars": 19,
     "forks": 2,
     "topics": [
       "java",
@@ -54340,7 +54303,7 @@
     "language": "JavaScript",
     "license": "Apache-2.0",
     "created_at": "2026-07-17T11:35:16Z",
-    "updated_at": "2026-12-01T16:16:10Z",
+    "updated_at": "2026-12-06T00:30:20Z",
     "pushed_at": "2026-12-03T08:18:10Z",
     "discovered_at": "2026-07-17T13:05:18.546Z",
     "official": false,
@@ -66575,7 +66538,7 @@
     "license": "NOASSERTION",
     "created_at": "2025-10-08T21:11:35Z",
     "updated_at": "2026-12-05T08:09:34Z",
-    "pushed_at": "2026-12-05T12:34:54Z",
+    "pushed_at": "2026-12-06T00:43:36Z",
     "discovered_at": "2026-11-07T18:43:58.266Z",
     "official": false,
     "extension": {
@@ -68736,7 +68699,7 @@
     "name": "alibi85/blade-runner-zed",
     "url": "https://github.com/alibi85/blade-runner-zed",
     "description": "Neon-noir Blade Runner theme for Zed with multi-tier sbix glow typography (Meslo Glow).",
-    "stars": 2,
+    "stars": 3,
     "forks": 0,
     "topics": [
       "blade-runner",
@@ -68752,7 +68715,7 @@
     "language": null,
     "license": "MIT",
     "created_at": "2026-11-30T04:13:41Z",
-    "updated_at": "2026-12-04T09:40:14Z",
+    "updated_at": "2026-12-05T18:53:05Z",
     "pushed_at": "2026-12-02T20:05:00Z",
     "discovered_at": "2026-12-01T01:09:39.878Z",
     "official": false,
@@ -69077,6 +69040,48 @@
       "sections": [],
       "categories": [
         "theme"
+      ]
+    }
+  },
+  "coredumped7893/zed-zener": {
+    "name": "coredumped7893/zed-zener",
+    "url": "https://github.com/coredumped7893/zed-zener",
+    "description": "Zed extension for Zener (.zen) PCB design files: syntax highlighting, snippets and the pcb lsp language server",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "pcb",
+      "starlark",
+      "zed",
+      "zed-extension",
+      "zener"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-12-05T18:35:27Z",
+    "updated_at": "2026-12-05T21:59:48Z",
+    "pushed_at": "2026-12-05T22:09:41Z",
+    "discovered_at": "2026-12-06T00:53:45.536Z",
+    "official": false,
+    "extension": {
+      "id": "zener",
+      "name": "Zener",
+      "description": "Zener (.zen) PCB language support",
+      "version": "0.1.0",
+      "schema_version": 1,
+      "authors": [
+        "Maciek Malik"
+      ],
+      "repository": "https://github.com/coredumped7893/zed-zener",
+      "snippets": "snippets/zener.json",
+      "sections": [
+        "language_servers",
+        "grammars"
+      ],
+      "categories": [
+        "grammar",
+        "language-server",
+        "snippets"
       ]
     }
   }
