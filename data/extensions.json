@@ -144,7 +144,7 @@
     "license": "MIT",
     "created_at": "2024-02-22T02:32:46Z",
     "updated_at": "2026-11-21T10:34:39Z",
-    "pushed_at": "2026-12-05T09:52:07Z",
+    "pushed_at": "2026-12-06T09:30:37Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true,
     "extension": {
@@ -8012,11 +8012,11 @@
       "zed",
       "zed-editor"
     ],
-    "language": "Tree-sitter Query",
+    "language": "Just",
     "license": "BSD-3-Clause",
     "created_at": "2024-06-18T00:20:22Z",
-    "updated_at": "2026-09-17T17:30:48Z",
-    "pushed_at": "2026-08-01T06:40:12Z",
+    "updated_at": "2026-12-06T08:55:14Z",
+    "pushed_at": "2026-12-06T08:16:15Z",
     "discovered_at": "2026-05-19T19:54:12.054Z",
     "official": true,
     "extension": {
@@ -53340,7 +53340,7 @@
     "name": "ManSio/mscodebase-intelligence",
     "url": "https://github.com/ManSio/mscodebase-intelligence",
     "description": "Local-first code intelligence over MCP: BM25/FTS5 + AST graph, impact analysis, project memory and safe writes. Text-first by default; optional dense. Works with OpenCode and Zed.",
-    "stars": 3,
+    "stars": 4,
     "forks": 0,
     "topics": [
       "adr",
@@ -53367,8 +53367,8 @@
     "language": "Python",
     "license": "MIT",
     "created_at": "2026-06-22T16:59:52Z",
-    "updated_at": "2026-11-12T19:03:45Z",
-    "pushed_at": "2026-12-06T03:15:05Z",
+    "updated_at": "2026-12-06T08:10:43Z",
+    "pushed_at": "2026-12-06T07:42:30Z",
     "discovered_at": "2026-07-07T19:19:42.542Z",
     "official": false,
     "extension": {
@@ -59113,7 +59113,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-03-09T03:40:37Z",
     "updated_at": "2026-11-15T14:31:45Z",
-    "pushed_at": "2026-12-03T08:33:38Z",
+    "pushed_at": "2026-12-06T08:03:55Z",
     "discovered_at": "2026-08-31T18:46:32.811Z",
     "official": true,
     "extension": {
@@ -65572,7 +65572,7 @@
     "license": "MIT",
     "created_at": "2026-10-29T09:01:07Z",
     "updated_at": "2026-10-29T11:51:50Z",
-    "pushed_at": "2026-10-29T11:51:46Z",
+    "pushed_at": "2026-12-06T06:59:53Z",
     "discovered_at": "2026-10-29T12:46:50.748Z",
     "official": false,
     "extension": {
@@ -65925,7 +65925,7 @@
     "license": "MIT",
     "created_at": "2026-11-01T01:34:22Z",
     "updated_at": "2026-11-16T15:05:06Z",
-    "pushed_at": "2026-12-06T01:19:27Z",
+    "pushed_at": "2026-12-06T10:03:44Z",
     "discovered_at": "2026-11-01T12:43:52.373Z",
     "official": false,
     "extension": {
