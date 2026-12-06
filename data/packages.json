@@ -602,7 +602,7 @@
     "license": "MIT",
     "created_at": "2025-07-14T14:11:36Z",
     "updated_at": "2026-11-26T17:08:58Z",
-    "pushed_at": "2026-06-19T18:37:59Z",
+    "pushed_at": "2026-12-06T14:10:36Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -5056,7 +5056,7 @@
     "license": "MIT",
     "created_at": "2026-03-09T04:35:59Z",
     "updated_at": "2026-12-06T10:23:14Z",
-    "pushed_at": "2026-12-05T15:31:07Z",
+    "pushed_at": "2026-12-06T15:33:38Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false
   },
@@ -5083,7 +5083,7 @@
     "name": "Dylanmurzello/zed-android-port",
     "url": "https://github.com/Dylanmurzello/zed-android-port",
     "description": "Native Android port of the Zed code editor,  gpui rendering through Vulkan, integrated Termux for LSPs and tooling, remote SSH support. Runs as an APK on tablets and Android desktop modes.",
-    "stars": 285,
+    "stars": 286,
     "forks": 30,
     "topics": [
       "android",
@@ -5110,7 +5110,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-05-07T00:12:10Z",
-    "updated_at": "2026-12-06T07:57:42Z",
+    "updated_at": "2026-12-06T14:59:25Z",
     "pushed_at": "2026-12-03T00:38:59Z",
     "discovered_at": "2026-05-19T19:54:12.053Z",
     "official": false
@@ -17745,7 +17745,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-06T06:46:05Z",
+    "pushed_at": "2026-12-06T12:44:17Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -31869,7 +31869,7 @@
     "license": "MIT",
     "created_at": "2026-06-01T12:22:18Z",
     "updated_at": "2026-11-12T16:39:44Z",
-    "pushed_at": "2026-12-05T17:04:34Z",
+    "pushed_at": "2026-12-06T16:05:36Z",
     "discovered_at": "2026-07-09T13:39:01.645Z",
     "official": true
   },
@@ -38986,7 +38986,7 @@
     "license": "MIT",
     "created_at": "2026-09-26T15:42:52Z",
     "updated_at": "2026-10-30T01:10:16Z",
-    "pushed_at": "2026-12-06T07:25:09Z",
+    "pushed_at": "2026-12-06T16:39:36Z",
     "discovered_at": "2026-09-26T18:48:00.642Z",
     "official": false
   },
@@ -41569,7 +41569,7 @@
     "license": "GPL-3.0",
     "created_at": "2024-09-30T17:41:34Z",
     "updated_at": "2026-10-31T01:12:02Z",
-    "pushed_at": "2026-12-06T11:57:51Z",
+    "pushed_at": "2026-12-06T13:31:35Z",
     "discovered_at": "2026-10-26T01:14:17.224Z",
     "official": false
   },
@@ -42328,7 +42328,7 @@
     "license": "MIT",
     "created_at": "2026-11-01T01:34:22Z",
     "updated_at": "2026-11-16T15:05:06Z",
-    "pushed_at": "2026-12-06T10:03:44Z",
+    "pushed_at": "2026-12-06T16:54:19Z",
     "discovered_at": "2026-11-01T12:43:52.373Z",
     "official": false
   },
@@ -43524,7 +43524,7 @@
     "name": "bash-spbu/kotlin-analyzer",
     "url": "https://github.com/bash-spbu/kotlin-analyzer",
     "description": "Fast, lightweight Kotlin language server in Rust, built like rust-analyzer. Kotlin/JVM, Multiplatform and Android via Gradle. Extensions for VS Code, Neovim, Helix and Zed. Designed to be adapted by your own AI agent.",
-    "stars": 5,
+    "stars": 6,
     "forks": 0,
     "topics": [
       "android",
@@ -43544,7 +43544,7 @@
     "language": "Rust",
     "license": "Apache-2.0",
     "created_at": "2026-11-13T13:07:55Z",
-    "updated_at": "2026-12-04T09:45:49Z",
+    "updated_at": "2026-12-06T15:38:48Z",
     "pushed_at": "2026-12-03T12:10:24Z",
     "discovered_at": "2026-11-14T18:44:11.951Z",
     "official": false
@@ -43931,7 +43931,7 @@
     "language": "JavaScript",
     "license": "MIT",
     "created_at": "2026-11-18T16:24:24Z",
-    "updated_at": "2026-11-24T23:41:12Z",
+    "updated_at": "2026-12-06T14:12:11Z",
     "pushed_at": "2026-11-30T16:54:38Z",
     "discovered_at": "2026-11-18T18:44:11.984Z",
     "official": false
@@ -45030,7 +45030,7 @@
     "name": "miskiewiczm/foxberry",
     "url": "https://github.com/miskiewiczm/foxberry",
     "description": "A light Nord theme for the terminal, editors, prompt and slides",
-    "stars": 108,
+    "stars": 109,
     "forks": 3,
     "topics": [
       "colorscheme",
@@ -45043,7 +45043,7 @@
     "language": "HTML",
     "license": "MIT",
     "created_at": "2026-11-22T22:06:59Z",
-    "updated_at": "2026-12-05T17:48:55Z",
+    "updated_at": "2026-12-06T16:10:48Z",
     "pushed_at": "2026-12-05T12:16:14Z",
     "discovered_at": "2026-11-28T00:51:43.323Z",
     "official": false
@@ -45406,7 +45406,7 @@
     "name": "alibi85/blade-runner-zed",
     "url": "https://github.com/alibi85/blade-runner-zed",
     "description": "Neon-noir Blade Runner theme for Zed with multi-tier sbix glow typography (Meslo Glow).",
-    "stars": 3,
+    "stars": 4,
     "forks": 0,
     "topics": [
       "blade-runner",
@@ -45422,7 +45422,7 @@
     "language": null,
     "license": "MIT",
     "created_at": "2026-11-30T04:13:41Z",
-    "updated_at": "2026-12-05T18:53:05Z",
+    "updated_at": "2026-12-06T12:52:55Z",
     "pushed_at": "2026-12-02T20:05:00Z",
     "discovered_at": "2026-12-01T01:09:39.878Z",
     "official": false
@@ -45580,7 +45580,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-11-21T18:54:18Z",
     "updated_at": "2026-12-01T14:38:22Z",
-    "pushed_at": "2026-12-01T14:37:54Z",
+    "pushed_at": "2026-12-06T18:37:27Z",
     "discovered_at": "2026-12-01T18:51:01.485Z",
     "official": false
   },
