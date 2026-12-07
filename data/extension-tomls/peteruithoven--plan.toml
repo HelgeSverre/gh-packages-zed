@@ -1,0 +1,10 @@
+id = "plan"
+name = "Plan"
+version = "0.1.0"
+schema_version = 1
+authors = ["Peter Uithoven"]
+description = "Fill in and correct times in a plan, using the durations as hints, in Markdown and Plain Text via code actions."
+
+[language_servers.plan-language-server]
+name = "Plan Language Server"
+languages = ["Markdown", "Plain Text"]

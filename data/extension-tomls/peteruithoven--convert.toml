@@ -1,0 +1,10 @@
+id = "inline-convert"
+name = "Inline Convert"
+version = "0.1.0"
+schema_version = 1
+authors = ["Peter Uithoven"]
+description = "Convert units in Markdown and Plain Text via code actions."
+
+[language_servers.convert-language-server]
+name = "Inline Convert Language Server"
+languages = ["Markdown", "Plain Text"]

@@ -1,0 +1,138 @@
+<!DOCTYPE html><html lang="en" class="h-full antialiased"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Plan - Zed Extension Safari</title><meta name="description" content="Fill in and correct times in a plan, using the durations as hints, in Markdown and Plain Text via code actions."><link rel="canonical" href="https://helgesverre.github.io/gh-packages-zed/package/peteruithoven/plan/"><!-- Open Graph --><meta property="og:type" content="website"><meta property="og:title" content="Plan - Zed Extension Safari"><meta property="og:description" content="Fill in and correct times in a plan, using the durations as hints, in Markdown and Plain Text via code actions."><meta property="og:url" content="https://helgesverre.github.io/gh-packages-zed/package/peteruithoven/plan/"><meta property="og:image" content="https://helgesverre.github.io/gh-packages-zed/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Zed Extension Safari"><!-- Twitter Card --><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Plan - Zed Extension Safari"><meta name="twitter:description" content="Fill in and correct times in a plan, using the durations as hints, in Markdown and Plain Text via code actions."><meta name="twitter:image" content="https://helgesverre.github.io/gh-packages-zed/og-image.png"><link rel="icon" type="image/png" href="/gh-packages-zed/favicon.png"><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="animate"><script type="module" src="/gh-packages-zed/_astro/ClientRouter.astro_astro_type_script_index_0_lang.ClVLs1kt.js"></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Plan","description":"Fill in and correct times in a plan, using the durations as hints, in Markdown and Plain Text via code actions.","applicationCategory":"DeveloperApplication","operatingSystem":"macOS, Linux, Windows","url":"https://zed.dev/extensions/plan","codeRepository":"https://github.com/peteruithoven/plan","author":[{"@type":"Person","name":"Peter Uithoven"}],"softwareVersion":"0.1.0","license":"MIT","keywords":"language-server","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script><script>
+        (function () {
+            try {
+                var params = new URLSearchParams(window.location.search);
+                var override = params.get('zed-theme');
+                var stored = localStorage.getItem('zed-theme');
+                var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+                var theme = (override === 'light' || override === 'dark')
+                    ? override
+                    : (stored || (prefersDark ? 'dark' : 'light'));
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'light');
+            }
+        })();
+    </script><link rel="stylesheet" href="/gh-packages-zed/_astro/Layout.CGDlMdWE.css"><script type="module" src="/gh-packages-zed/_astro/page.B8i1Zz-u.js"></script></head> <body class="flex h-full flex-col scroll-smooth" style="background:var(--zed-bg);color:var(--zed-text);"> <a href="#main" class="skip-to-content">Skip to content</a> <button id="theme-toggle" type="button" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode" data-astro-transition-persist="astro-fhchcgd7-1"> <svg class="theme-toggle-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <circle cx="12" cy="12" r="4"></circle> <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path> </svg> <svg class="theme-toggle-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path> </svg> </button>  <script type="application/json" id="pkg-extras">{"url":"https://github.com/peteruithoven/plan","language":"Rust","license":"MIT","topics":["zed","zed-extension"],"extension":{"authors":["Peter Uithoven"],"schema_version":1}}</script> <header class="zed-grid relative" style="border-bottom:1px solid var(--zed-border);"> <div class="max-w-6xl mx-auto px-4 py-8 sm:px-6 lg:px-8"> <nav class="text-sm font-mono mb-10"> <a href="/gh-packages-zed" class="transition hover:underline" style="color:var(--zed-blue-deep);">← All extensions</a> </nav> <div class="max-w-3xl mx-auto text-center"> <div class="font-mono text-xs mb-3" style="color:var(--zed-muted);"> peteruithoven/plan </div> <h1 class="text-4xl sm:text-5xl font-semibold break-words leading-tight tracking-tight" style="color:var(--zed-blue-deep);"> Plan </h1> <p class="mt-4 text-base sm:text-lg text-pretty" style="color:var(--zed-text-muted);"> Fill in and correct times in a plan, using the durations as hints, in Markdown and Plain Text via code actions. </p> <div class="mt-5 flex flex-wrap items-center justify-center gap-2"> <span class="cat-badge" data-cat="language-server">Language Server</span> </div> </div> </div> </header> <main id="main" class="flex-1 max-w-6xl mx-auto w-full px-4 py-8 sm:px-6 lg:px-8"> <div class="grid gap-6 lg:grid-cols-[320px_minmax(0,1fr)] lg:items-start"> <aside class="rounded-lg p-5 lg:sticky lg:top-6" style="background:var(--zed-surface);border:1px solid var(--zed-border);"> <div class="flex flex-col gap-3"> <a href="https://zed.dev/extensions/plan" target="_blank" rel="noopener" class="zed-btn-primary inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md text-sm font-medium">
+Open on zed.dev
+<span aria-hidden="true">↗</span> </a> <a href="https://github.com/peteruithoven/plan" target="_blank" rel="noopener" class="zed-btn-ghost inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md text-sm font-medium"> <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"> <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path> </svg>
+View source
+</a> </div> <h2 class="mt-6 text-xs uppercase font-mono" style="color:var(--zed-muted);">Details</h2> <dl class="mt-3"> <div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Version</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">v0.1.0</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Extension ID</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">plan</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Language</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">Rust</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">License</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">MIT</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Stars</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">0</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Updated</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">10/2/2026</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Schema</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">v1</dd> </div> <div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Authors</dt> <dd class="mt-1 text-sm" style="color:var(--zed-text);">Peter Uithoven</dd> </div> </dl>  <h2 class="mt-5 text-xs uppercase font-mono" style="color:var(--zed-muted);">Topics</h2> <div class="mt-3 flex flex-wrap gap-1.5"> <span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> zed </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> zed-extension </span> </div>  </aside> <section class="min-w-0 rounded-lg p-5 sm:p-7" style="background:var(--zed-surface);border:1px solid var(--zed-border);"> <article class="prose readme-prose max-w-none"><h1 id="user-content-plan-for-zed"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#plan-for-zed"><span class="heading-anchor-icon">#</span></a>Plan for Zed</h1>
+<p>Plan is a Zed extension that fills in the times of a plan in Markdown and Plain Text buffers, using the durations in the text as hints. It works backwards from an appointment, or forwards from a start time, so you don't have to do the arithmetic yourself.</p>
+<h2 id="user-content-how-it-works"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#how-it-works"><span class="heading-anchor-icon">#</span></a>How it works</h2>
+<p>Write the steps of your plan, give each step either a time or a duration, and leave the times you want calculated empty or as <code>?</code>:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span>6 min buffer</span></span>
+<span class="line"><span>? 6 min cycling to Amsterdam Centraal</span></span>
+<span class="line"><span>? 8 min time for coffee etc</span></span>
+<span class="line"><span>14:00 Train to Amersfoort</span></span>
+<span class="line"><span>14:36 Train to Zwolle</span></span>
+<span class="line"><span>? 9 min walking</span></span>
+<span class="line"><span>15:20 Appointment</span></span></code></pre>
+<p>Open code actions in Zed and choose <code>Calculate times</code>:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span>13:40 6 min buffer</span></span>
+<span class="line"><span>13:46 6 min cycling to Amsterdam Centraal</span></span>
+<span class="line"><span>13:52 8 min time for coffee etc</span></span>
+<span class="line"><span>14:00 Train to Amersfoort</span></span>
+<span class="line"><span>14:36 Train to Zwolle</span></span>
+<span class="line"><span>15:11 9 min walking</span></span>
+<span class="line"><span>15:20 Appointment</span></span></code></pre>
+<p>It also works forwards. Every line is a step that starts at its time and lasts its duration, so the next step starts when the previous one ends:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span>15 min get ready</span></span>
+<span class="line"><span>9:00 5 min leave</span></span>
+<span class="line"><span>20 min cycle</span></span>
+<span class="line"><span>10 min wait</span></span></code></pre>
+<p>becomes</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span>8:45 15 min get ready</span></span>
+<span class="line"><span>9:00 5 min leave</span></span>
+<span class="line"><span>9:05 20 min cycle</span></span>
+<span class="line"><span>9:25 10 min wait</span></span></code></pre>
+<p>A step needs a duration for the next step to be calculated from it. Add a plain last line to get its time too:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span>22:30 1hr Dinner</span></span>
+<span class="line"><span>90 min movie</span></span>
+<span class="line"><span>45 min walk home</span></span>
+<span class="line"><span>home</span></span></code></pre>
+<p>becomes</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span>22:30 1hr Dinner</span></span>
+<span class="line"><span>23:30 90 min movie</span></span>
+<span class="line"><span>1:00 45 min walk home</span></span>
+<span class="line"><span>1:45 home</span></span></code></pre>
+<h2 id="user-content-feedback-lines"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#feedback-lines"><span class="heading-anchor-icon">#</span></a>Feedback lines</h2>
+<p>Written times are never changed, so a plan can end up not adding up. Where a step doesn't end when the next one starts, Calculate times adds a feedback line in between:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span>12:00 15 min preparation A</span></span>
+<span class="line"><span>15 min preparation B</span></span>
+<span class="line"><span>13:00 10 min cycling</span></span>
+<span class="line"><span>14:00 1hr meeting A</span></span>
+<span class="line"><span>14:30 meeting B</span></span></code></pre>
+<p>becomes</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span>12:00 15 min preparation A</span></span>
+<span class="line"><span>12:15 15 min preparation B</span></span>
+<span class="line"><span>[12:30 30 min wait]</span></span>
+<span class="line"><span>13:00 10 min cycling</span></span>
+<span class="line"><span>[13:10 50 min wait]</span></span>
+<span class="line"><span>14:00 1hr meeting A</span></span>
+<span class="line"><span>[30 min short]</span></span>
+<span class="line"><span>14:30 meeting B</span></span></code></pre>
+<ul>
+<li><code>[12:30 30 min wait]</code> is time left over: the step before ends at 12:30 and the next one only starts 30 minutes later.</li>
+<li><code>[30 min short]</code> means the step before runs 30 minutes into the next one.</li>
+<li>Feedback lines are not part of the plan. Calculate times removes them and adds them again every time, so a feedback line disappears once you fix the times it was about. Only lines in exactly this format are treated as feedback, so <code>[x] done</code> or a link is left alone.</li>
+<li>Remove times does not remove feedback lines, but the next Calculate times does.</li>
+</ul>
+<h2 id="user-content-rules"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#rules"><span class="heading-anchor-icon">#</span></a>Rules</h2>
+<ul>
+<li>Every non-blank line is a step. A step <strong>starts at its time</strong> and <strong>lasts its duration</strong> (a duration at the start of the text, after an optional time or <code>?</code>). The next step starts at <code>time + duration</code>.</li>
+<li>That one rule is solved in both directions. Lines without a time are calculated <strong>forwards</strong> from the previous step when possible, and otherwise <strong>backwards</strong> from the next step (its time minus the duration).</li>
+<li><strong>Written times are never changed.</strong> They are the fixed points the other times are calculated from. A duration elsewhere in the text, like <code>14:00 Trein (33 min)</code>, is ignored.</li>
+<li>A step needs a duration for the next step to be calculated from it. Without one, the chain stops there.</li>
+<li>A line without a time or duration (like <code>home</code>) gets a time when the step above it has both. Otherwise it is left alone.</li>
+<li>Blank lines are skipped. Calculations wrap around midnight.</li>
+<li>Times are written as <code>H:MM</code>. Indentation and <code>-</code>, <code>*</code> and <code>+</code> list markers are kept.</li>
+</ul>
+<p>Supported durations: <code>6 min</code>, <code>6min</code>, <code>2 uur</code>, <code>2h</code>, <code>1.5 hours</code>, <code>1,5 uur</code>, <code>1h30</code> and <code>1 h 30 min</code>. The units <code>min</code>, <code>minuut</code>, <code>minuten</code>, <code>minute(s)</code>, <code>h</code>, <code>hr</code>, <code>hrs</code>, <code>hour(s)</code>, <code>u</code>, <code>uur</code> and <code>uren</code> are recognized.</p>
+<h2 id="user-content-actions"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#actions"><span class="heading-anchor-icon">#</span></a>Actions</h2>
+<ul>
+<li><strong>Calculate times</strong> applies to the selected lines. Without a selection it applies to the block of non-blank lines around the cursor. It only shows up when it would change something.</li>
+<li><strong>Remove times</strong> removes the time from the start of each selected line, or of the line the cursor is on when nothing is selected. It never touches the lines around it, so you can start over after changing a plan.</li>
+</ul>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span>9:00 30 min a              30 min a</span></span>
+<span class="line"><span>9:45 15 min b        →     15 min b</span></span>
+<span class="line"><span>c                          c</span></span></code></pre>
+<h2 id="user-content-local-development"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#local-development"><span class="heading-anchor-icon">#</span></a>Local development</h2>
+<p>This repository pins Rust <code>1.94.0</code> via <code>rust-toolchain.toml</code> for consistent local builds.
+The Zed extension itself is compiled for <code>wasm32-wasip2</code>, so make sure that target is installed too.</p>
+<ol>
+<li>
+<p>Install the language server binary on your <code>PATH</code>:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">cargo</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> install</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> --path</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> language-server</span></span></code></pre>
+</li>
+<li>
+<p>Install the Rust target Zed needs for compiling the extension:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">rustup</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> target</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> add</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> wasm32-wasip2</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> --toolchain</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> 1.94.0</span></span></code></pre>
+</li>
+<li>
+<p>Install this repository as a dev extension in Zed with <code>zed: install dev extension</code>.</p>
+</li>
+<li>
+<p>Test from a saved Markdown or Plain Text file.</p>
+</li>
+</ol>
+<h2 id="user-content-build-checks"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#build-checks"><span class="heading-anchor-icon">#</span></a>Build checks</h2>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">cargo</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> check</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> -p</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> plan</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">cargo</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> test</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> -p</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> plan-language-server</span></span></code></pre>
+<h2 id="user-content-ideas"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#ideas"><span class="heading-anchor-icon">#</span></a>Ideas</h2>
+<ul>
+<li>Show the duration between two timed lines, e.g. the train ride</li>
+</ul></article> </section> </div> </main> <footer class="mt-auto zed-blue-band"> <div class="max-w-6xl mx-auto px-4 py-6 sm:px-6 lg:px-8 text-sm" style="color:var(--zed-on-accent-muted);"> <a href="/gh-packages-zed" class="hover:underline transition" style="color:white;">
+← Back to extension list
+</a> </div> </footer>  <script>
+    (function () {
+        var btn = document.getElementById('theme-toggle');
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+            var current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+            var next = current === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', next);
+            try { localStorage.setItem('zed-theme', next); } catch (e) {}
+        });
+    })();
+</script> </body> </html>

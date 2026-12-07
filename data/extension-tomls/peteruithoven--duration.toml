@@ -1,0 +1,10 @@
+id = "duration"
+name = "Duration"
+version = "0.1.0"
+schema_version = 1
+authors = ["Peter Uithoven"]
+description = "Calculate durations in Markdown and Plain Text via code actions."
+
+[language_servers.duration-language-server]
+name = "Duration Language Server"
+languages = ["Markdown", "Plain Text"]

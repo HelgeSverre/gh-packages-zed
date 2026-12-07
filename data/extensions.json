@@ -53499,7 +53499,7 @@
     "license": "MIT",
     "created_at": "2026-06-01T12:22:18Z",
     "updated_at": "2026-11-12T16:39:44Z",
-    "pushed_at": "2026-12-06T16:05:36Z",
+    "pushed_at": "2026-12-06T23:16:15Z",
     "discovered_at": "2026-07-09T13:39:01.645Z",
     "official": true,
     "extension": {
@@ -54288,7 +54288,7 @@
     "name": "luceat-lux-vestra/zed-spring-tools",
     "url": "https://github.com/luceat-lux-vestra/zed-spring-tools",
     "description": "Spring Boot language intelligence for Zed, powered by the official standalone Spring Tools language server. Complements Zed's Java extension. Registry publication pending.",
-    "stars": 19,
+    "stars": 20,
     "forks": 2,
     "topics": [
       "java",
@@ -54303,7 +54303,7 @@
     "language": "JavaScript",
     "license": "Apache-2.0",
     "created_at": "2026-07-17T11:35:16Z",
-    "updated_at": "2026-12-06T00:30:20Z",
+    "updated_at": "2026-12-06T23:23:34Z",
     "pushed_at": "2026-12-03T08:18:10Z",
     "discovered_at": "2026-07-17T13:05:18.546Z",
     "official": false,
@@ -55355,46 +55355,6 @@
       ],
       "categories": [
         "context-server"
-      ]
-    }
-  },
-  "ashpool37/zed-extension-opentofu": {
-    "name": "ashpool37/zed-extension-opentofu",
-    "url": "https://github.com/ashpool37/zed-extension-opentofu",
-    "description": "OpenTofu support for Zed",
-    "stars": 8,
-    "forks": 0,
-    "topics": [
-      "tofu-ls",
-      "zed-extension"
-    ],
-    "language": "Tree-sitter Query",
-    "license": "Apache-2.0",
-    "created_at": "2025-06-27T01:35:10Z",
-    "updated_at": "2026-11-01T21:14:13Z",
-    "pushed_at": "2025-06-27T01:39:04Z",
-    "discovered_at": "2026-07-28T07:34:46.549Z",
-    "official": false,
-    "extension": {
-      "id": "opentofu",
-      "name": "OpenTofu",
-      "description": "OpenTofu support.",
-      "version": "0.2.0",
-      "schema_version": 1,
-      "authors": [
-        "Caius Durling <dev@caius.name>",
-        "Daniel Banck <dbanck@users.noreply.github.com>",
-        "Artem Zhurikhin <github.code@ash.pw>"
-      ],
-      "repository": "https://github.com/ashpool37/zed-extension-opentofu",
-      "snippets": null,
-      "sections": [
-        "language_servers",
-        "grammars"
-      ],
-      "categories": [
-        "grammar",
-        "language-server"
       ]
     }
   },
@@ -68699,7 +68659,7 @@
     "name": "alibi85/blade-runner-zed",
     "url": "https://github.com/alibi85/blade-runner-zed",
     "description": "Neon-noir Blade Runner theme for Zed with multi-tier sbix glow typography (Meslo Glow).",
-    "stars": 4,
+    "stars": 5,
     "forks": 0,
     "topics": [
       "blade-runner",
@@ -68715,7 +68675,7 @@
     "language": null,
     "license": "MIT",
     "created_at": "2026-11-30T04:13:41Z",
-    "updated_at": "2026-12-06T12:52:55Z",
+    "updated_at": "2026-12-06T20:19:09Z",
     "pushed_at": "2026-12-02T20:05:00Z",
     "discovered_at": "2026-12-01T01:09:39.878Z",
     "official": false,
@@ -68910,7 +68870,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-11-21T18:54:18Z",
     "updated_at": "2026-12-01T14:38:22Z",
-    "pushed_at": "2026-12-06T18:37:27Z",
+    "pushed_at": "2026-12-06T18:43:29Z",
     "discovered_at": "2026-12-01T18:51:01.485Z",
     "official": false,
     "extension": {
@@ -69082,6 +69042,222 @@
         "grammar",
         "language-server",
         "snippets"
+      ]
+    }
+  },
+  "peteruithoven/total": {
+    "name": "peteruithoven/total",
+    "url": "https://github.com/peteruithoven/total",
+    "description": "Zed extension that adds up a list of numbers or prices",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-12-06T22:54:48Z",
+    "updated_at": "2026-12-06T22:56:41Z",
+    "pushed_at": "2026-12-06T22:54:53Z",
+    "discovered_at": "2026-12-07T00:54:34.485Z",
+    "official": false,
+    "extension": {
+      "id": "total",
+      "name": "Total",
+      "description": "Add up a list of numbers or prices in Markdown and Plain Text via an \"Add total\" code action.",
+      "version": "0.1.0",
+      "schema_version": 1,
+      "authors": [
+        "Peter Uithoven"
+      ],
+      "repository": null,
+      "snippets": null,
+      "sections": [
+        "language_servers"
+      ],
+      "categories": [
+        "language-server"
+      ]
+    }
+  },
+  "peteruithoven/plan": {
+    "name": "peteruithoven/plan",
+    "url": "https://github.com/peteruithoven/plan",
+    "description": "",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-10-02T23:56:59Z",
+    "updated_at": "2026-12-06T22:58:02Z",
+    "pushed_at": "2026-10-02T23:57:03Z",
+    "discovered_at": "2026-12-07T00:54:34.485Z",
+    "official": false,
+    "extension": {
+      "id": "plan",
+      "name": "Plan",
+      "description": "Fill in and correct times in a plan, using the durations as hints, in Markdown and Plain Text via code actions.",
+      "version": "0.1.0",
+      "schema_version": 1,
+      "authors": [
+        "Peter Uithoven"
+      ],
+      "repository": null,
+      "snippets": null,
+      "sections": [
+        "language_servers"
+      ],
+      "categories": [
+        "language-server"
+      ]
+    }
+  },
+  "peteruithoven/duration": {
+    "name": "peteruithoven/duration",
+    "url": "https://github.com/peteruithoven/duration",
+    "description": "Zed extension to calculate duration",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-08-10T17:27:11Z",
+    "updated_at": "2026-12-06T22:57:55Z",
+    "pushed_at": "2026-08-10T17:28:14Z",
+    "discovered_at": "2026-12-07T00:54:34.486Z",
+    "official": false,
+    "extension": {
+      "id": "duration",
+      "name": "Duration",
+      "description": "Calculate durations in Markdown and Plain Text via code actions.",
+      "version": "0.1.0",
+      "schema_version": 1,
+      "authors": [
+        "Peter Uithoven"
+      ],
+      "repository": null,
+      "snippets": null,
+      "sections": [
+        "language_servers"
+      ],
+      "categories": [
+        "language-server"
+      ]
+    }
+  },
+  "peteruithoven/list": {
+    "name": "peteruithoven/list",
+    "url": "https://github.com/peteruithoven/list",
+    "description": "",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-06-26T17:03:53Z",
+    "updated_at": "2026-12-06T22:57:45Z",
+    "pushed_at": "2026-06-26T17:03:56Z",
+    "discovered_at": "2026-12-07T00:54:34.486Z",
+    "official": false,
+    "extension": {
+      "id": "list-converter",
+      "name": "List Converter",
+      "description": "Convert selected text into unordered or numbered lists in Markdown and Plain Text via code actions.",
+      "version": "0.1.0",
+      "schema_version": 1,
+      "authors": [
+        "Peter Uithoven"
+      ],
+      "repository": null,
+      "snippets": null,
+      "sections": [
+        "language_servers"
+      ],
+      "categories": [
+        "language-server"
+      ]
+    }
+  },
+  "peteruithoven/convert": {
+    "name": "peteruithoven/convert",
+    "url": "https://github.com/peteruithoven/convert",
+    "description": "",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-05-17T19:05:05Z",
+    "updated_at": "2026-12-06T22:57:37Z",
+    "pushed_at": "2026-05-17T19:05:08Z",
+    "discovered_at": "2026-12-07T00:54:34.486Z",
+    "official": false,
+    "extension": {
+      "id": "inline-convert",
+      "name": "Inline Convert",
+      "description": "Convert units in Markdown and Plain Text via code actions.",
+      "version": "0.1.0",
+      "schema_version": 1,
+      "authors": [
+        "Peter Uithoven"
+      ],
+      "repository": null,
+      "snippets": null,
+      "sections": [
+        "language_servers"
+      ],
+      "categories": [
+        "language-server"
+      ]
+    }
+  },
+  "peteruithoven/calc": {
+    "name": "peteruithoven/calc",
+    "url": "https://github.com/peteruithoven/calc",
+    "description": "Zed extension that calculates inline expressions",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-05-17T14:35:20Z",
+    "updated_at": "2026-12-06T22:57:28Z",
+    "pushed_at": "2026-05-17T14:35:23Z",
+    "discovered_at": "2026-12-07T00:54:34.486Z",
+    "official": false,
+    "extension": {
+      "id": "inline-calc",
+      "name": "Inline Calc",
+      "description": "Evaluate math expressions in Markdown and Plain Text via code actions.",
+      "version": "0.1.0",
+      "schema_version": 1,
+      "authors": [
+        "Peter Uithoven"
+      ],
+      "repository": null,
+      "snippets": null,
+      "sections": [
+        "language_servers"
+      ],
+      "categories": [
+        "language-server"
       ]
     }
   }

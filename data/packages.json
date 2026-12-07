@@ -5726,7 +5726,7 @@
     "name": "AprilNEA/gpui-symbols",
     "url": "https://github.com/AprilNEA/gpui-symbols",
     "description": "SF Symbols for GPUI – Render Apple's 9000+ icons in Rust desktop apps with type-safe enums and native macOS rendering",
-    "stars": 23,
+    "stars": 24,
     "forks": 1,
     "topics": [
       "desktop-app",
@@ -5741,7 +5741,7 @@
     "language": "Rust",
     "license": "Apache-2.0",
     "created_at": "2026-01-20T14:53:11Z",
-    "updated_at": "2026-12-01T14:34:25Z",
+    "updated_at": "2026-12-06T19:01:37Z",
     "pushed_at": "2026-01-21T15:33:27Z",
     "discovered_at": "2026-05-19T19:54:12.054Z",
     "official": false
@@ -14229,27 +14229,6 @@
     "discovered_at": "2026-05-19T20:07:54.613Z",
     "official": false
   },
-  "jamesn-dev/zed-svelte-theme": {
-    "name": "JamesN-dev/zed-svelte-theme",
-    "url": "https://github.com/JamesN-dev/zed-svelte-theme",
-    "description": "Svelte 5 inspired zed editor theme. Dark & light modes.",
-    "stars": 0,
-    "forks": 0,
-    "topics": [
-      "svelte",
-      "theme",
-      "zed",
-      "zed-editor-theme",
-      "zed-extension"
-    ],
-    "language": null,
-    "license": null,
-    "created_at": "2025-05-13T20:08:39Z",
-    "updated_at": "2025-05-16T01:24:10Z",
-    "pushed_at": "2025-05-16T01:26:57Z",
-    "discovered_at": "2026-05-19T20:15:46.472Z",
-    "official": false
-  },
   "kartikvashistha/zed-gosum": {
     "name": "kartikvashistha/zed-gosum",
     "url": "https://github.com/kartikvashistha/zed-gosum",
@@ -17745,7 +17724,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-06T12:44:17Z",
+    "pushed_at": "2026-12-06T18:44:10Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -30903,7 +30882,7 @@
     "license": "MIT",
     "created_at": "2026-05-02T07:08:10Z",
     "updated_at": "2026-12-05T20:23:26Z",
-    "pushed_at": "2026-12-06T09:15:36Z",
+    "pushed_at": "2026-12-06T20:07:43Z",
     "discovered_at": "2026-06-22T00:44:44.144Z",
     "official": false
   },
@@ -31869,7 +31848,7 @@
     "license": "MIT",
     "created_at": "2026-06-01T12:22:18Z",
     "updated_at": "2026-11-12T16:39:44Z",
-    "pushed_at": "2026-12-06T16:05:36Z",
+    "pushed_at": "2026-12-06T23:16:15Z",
     "discovered_at": "2026-07-09T13:39:01.645Z",
     "official": true
   },
@@ -32443,7 +32422,7 @@
     "name": "luceat-lux-vestra/zed-spring-tools",
     "url": "https://github.com/luceat-lux-vestra/zed-spring-tools",
     "description": "Spring Boot language intelligence for Zed, powered by the official standalone Spring Tools language server. Complements Zed's Java extension. Registry publication pending.",
-    "stars": 19,
+    "stars": 20,
     "forks": 2,
     "topics": [
       "java",
@@ -32458,7 +32437,7 @@
     "language": "JavaScript",
     "license": "Apache-2.0",
     "created_at": "2026-07-17T11:35:16Z",
-    "updated_at": "2026-12-06T00:30:20Z",
+    "updated_at": "2026-12-06T23:23:34Z",
     "pushed_at": "2026-12-03T08:18:10Z",
     "discovered_at": "2026-07-17T13:05:18.546Z",
     "official": false
@@ -33148,24 +33127,6 @@
     "created_at": "2025-06-29T04:59:25Z",
     "updated_at": "2025-12-26T02:30:13Z",
     "pushed_at": "2025-07-11T18:52:28Z",
-    "discovered_at": "2026-07-28T07:34:46.549Z",
-    "official": false
-  },
-  "ashpool37/zed-extension-opentofu": {
-    "name": "ashpool37/zed-extension-opentofu",
-    "url": "https://github.com/ashpool37/zed-extension-opentofu",
-    "description": "OpenTofu support for Zed",
-    "stars": 8,
-    "forks": 0,
-    "topics": [
-      "tofu-ls",
-      "zed-extension"
-    ],
-    "language": "Tree-sitter Query",
-    "license": "Apache-2.0",
-    "created_at": "2025-06-27T01:35:10Z",
-    "updated_at": "2026-11-01T21:14:13Z",
-    "pushed_at": "2025-06-27T01:39:04Z",
     "discovered_at": "2026-07-28T07:34:46.549Z",
     "official": false
   },
@@ -41569,7 +41530,7 @@
     "license": "GPL-3.0",
     "created_at": "2024-09-30T17:41:34Z",
     "updated_at": "2026-10-31T01:12:02Z",
-    "pushed_at": "2026-12-06T13:31:35Z",
+    "pushed_at": "2026-12-06T18:47:57Z",
     "discovered_at": "2026-10-26T01:14:17.224Z",
     "official": false
   },
@@ -42438,7 +42399,7 @@
     "license": "MPL-2.0",
     "created_at": "2017-08-17T11:05:21Z",
     "updated_at": "2026-12-05T00:13:03Z",
-    "pushed_at": "2026-12-04T11:21:44Z",
+    "pushed_at": "2026-12-07T00:47:45Z",
     "discovered_at": "2026-11-02T00:51:13.513Z",
     "official": false
   },
@@ -44299,7 +44260,7 @@
     "license": "MIT",
     "created_at": "2026-11-05T16:40:16Z",
     "updated_at": "2026-11-27T22:23:35Z",
-    "pushed_at": "2026-12-05T07:51:56Z",
+    "pushed_at": "2026-12-06T22:44:35Z",
     "discovered_at": "2026-11-23T12:44:56.586Z",
     "official": false
   },
@@ -45406,7 +45367,7 @@
     "name": "alibi85/blade-runner-zed",
     "url": "https://github.com/alibi85/blade-runner-zed",
     "description": "Neon-noir Blade Runner theme for Zed with multi-tier sbix glow typography (Meslo Glow).",
-    "stars": 4,
+    "stars": 5,
     "forks": 0,
     "topics": [
       "blade-runner",
@@ -45422,7 +45383,7 @@
     "language": null,
     "license": "MIT",
     "created_at": "2026-11-30T04:13:41Z",
-    "updated_at": "2026-12-06T12:52:55Z",
+    "updated_at": "2026-12-06T20:19:09Z",
     "pushed_at": "2026-12-02T20:05:00Z",
     "discovered_at": "2026-12-01T01:09:39.878Z",
     "official": false
@@ -45466,7 +45427,7 @@
     "license": null,
     "created_at": "2018-06-18T10:24:57Z",
     "updated_at": "2026-12-01T05:50:11Z",
-    "pushed_at": "2026-12-04T22:04:11Z",
+    "pushed_at": "2026-12-07T00:45:38Z",
     "discovered_at": "2026-12-01T07:01:17.531Z",
     "official": false
   },
@@ -45580,7 +45541,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-11-21T18:54:18Z",
     "updated_at": "2026-12-01T14:38:22Z",
-    "pushed_at": "2026-12-06T18:37:27Z",
+    "pushed_at": "2026-12-06T18:43:29Z",
     "discovered_at": "2026-12-01T18:51:01.485Z",
     "official": false
   },
@@ -45820,6 +45781,114 @@
     "updated_at": "2026-12-05T21:59:48Z",
     "pushed_at": "2026-12-05T22:09:41Z",
     "discovered_at": "2026-12-06T00:53:45.536Z",
+    "official": false
+  },
+  "peteruithoven/total": {
+    "name": "peteruithoven/total",
+    "url": "https://github.com/peteruithoven/total",
+    "description": "Zed extension that adds up a list of numbers or prices",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-12-06T22:54:48Z",
+    "updated_at": "2026-12-06T22:56:41Z",
+    "pushed_at": "2026-12-06T22:54:53Z",
+    "discovered_at": "2026-12-07T00:54:34.485Z",
+    "official": false
+  },
+  "peteruithoven/plan": {
+    "name": "peteruithoven/plan",
+    "url": "https://github.com/peteruithoven/plan",
+    "description": "",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-10-02T23:56:59Z",
+    "updated_at": "2026-12-06T22:58:02Z",
+    "pushed_at": "2026-10-02T23:57:03Z",
+    "discovered_at": "2026-12-07T00:54:34.485Z",
+    "official": false
+  },
+  "peteruithoven/duration": {
+    "name": "peteruithoven/duration",
+    "url": "https://github.com/peteruithoven/duration",
+    "description": "Zed extension to calculate duration",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-08-10T17:27:11Z",
+    "updated_at": "2026-12-06T22:57:55Z",
+    "pushed_at": "2026-08-10T17:28:14Z",
+    "discovered_at": "2026-12-07T00:54:34.486Z",
+    "official": false
+  },
+  "peteruithoven/list": {
+    "name": "peteruithoven/list",
+    "url": "https://github.com/peteruithoven/list",
+    "description": "",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-06-26T17:03:53Z",
+    "updated_at": "2026-12-06T22:57:45Z",
+    "pushed_at": "2026-06-26T17:03:56Z",
+    "discovered_at": "2026-12-07T00:54:34.486Z",
+    "official": false
+  },
+  "peteruithoven/convert": {
+    "name": "peteruithoven/convert",
+    "url": "https://github.com/peteruithoven/convert",
+    "description": "",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-05-17T19:05:05Z",
+    "updated_at": "2026-12-06T22:57:37Z",
+    "pushed_at": "2026-05-17T19:05:08Z",
+    "discovered_at": "2026-12-07T00:54:34.486Z",
+    "official": false
+  },
+  "peteruithoven/calc": {
+    "name": "peteruithoven/calc",
+    "url": "https://github.com/peteruithoven/calc",
+    "description": "Zed extension that calculates inline expressions",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-05-17T14:35:20Z",
+    "updated_at": "2026-12-06T22:57:28Z",
+    "pushed_at": "2026-05-17T14:35:23Z",
+    "discovered_at": "2026-12-07T00:54:34.486Z",
     "official": false
   }
 }

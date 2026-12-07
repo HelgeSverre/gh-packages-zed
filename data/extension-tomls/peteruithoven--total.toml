@@ -1,0 +1,10 @@
+id = "total"
+name = "Total"
+version = "0.1.0"
+schema_version = 1
+authors = ["Peter Uithoven"]
+description = "Add up a list of numbers or prices in Markdown and Plain Text via an \"Add total\" code action."
+
+[language_servers.total-language-server]
+name = "Total Language Server"
+languages = ["Markdown", "Plain Text"]
