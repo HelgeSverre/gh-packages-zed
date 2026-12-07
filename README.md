@@ -17,16 +17,16 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **1995** |
 | In official registry | 1380 |
 | Discovered via topics | 615 |
-| Last updated | 2026-12-07 00:54 UTC |
+| Last updated | 2026-12-07 06:57 UTC |
 
 ### By capability
 
 | Type | Count |
 |------|-------|
-| Themes | 855 |
+| Themes | 856 |
 | Grammars | 677 |
 | Language Servers | 653 |
-| Context Servers | 154 |
+| Context Servers | 153 |
 | Snippets | 99 |
 | Slash Commands | 63 |
 | Debug Adapters | 41 |
@@ -70,6 +70,7 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Description |
 |---|---|---|
+| [jack2000-dev/clear-glass-theme](https://github.com/jack2000-dev/clear-glass-theme) | 0 | Clean, glassy macOS Graphite light and dark themes for Zed with GitHub Default s... |
 | [peteruithoven/duration](https://github.com/peteruithoven/duration) | 0 | Zed extension to calculate duration |
 | [peteruithoven/list](https://github.com/peteruithoven/list) | 0 |  |
 | [peteruithoven/convert](https://github.com/peteruithoven/convert) | 0 |  |
@@ -89,7 +90,6 @@ cd website && npm install && npm run dev
 | [recas4/insomnia-zed](https://github.com/recas4/insomnia-zed) | 0 | A dark, almost monochrome theme for Zed |
 | [gram-lang/zed-gram](https://github.com/gram-lang/zed-gram) | 0 | [MIRROR] Zed editor extension for the Gram recipe language (.gram): syntax highl... |
 | [super-ts/super-extension-zed](https://github.com/super-ts/super-extension-zed) | 0 | Zed extension for Super .super files: syntax highlighting, errors, completion an... |
-| [suhailmalik07/zed-theme-mui3](https://github.com/suhailmalik07/zed-theme-mui3) | 0 | Material Design 3 (Material You) color themes for the Zed editor: dynamic-color ... |
 
 ## Top starred (under 500)
 
@@ -102,7 +102,7 @@ cd website && npm install && npm run dev
 | [catppuccin/zed-icons](https://github.com/catppuccin/zed-icons) | 240 | 🦊 Soothing pastel icons for Zed |
 | [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 225 | Zed plugin for automatic time tracking and metrics generated from your programmi... |
 | [GDQuest/zed-gdscript](https://github.com/GDQuest/zed-gdscript) | 217 | Zed support for the Godot game engine and the GDScript language |
-| [zed-extensions/typst](https://github.com/zed-extensions/typst) | 212 | Typst extension for zed |
+| [zed-extensions/typst](https://github.com/zed-extensions/typst) | 213 | Typst extension for zed |
 | [zed-extensions/tsgo](https://github.com/zed-extensions/tsgo) | 207 | Extension for Zed to support TypeScript Native |
 | [cange/nightfox.zed](https://github.com/cange/nightfox.zed) | 199 | 🦊 Zed editor theme ported from Neovim |
 | [zed-extensions/postgres-context-server](https://github.com/zed-extensions/postgres-context-server) | 198 | An extension providing a Model Context Server extension for PostgreSQL |
@@ -120,31 +120,32 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-07 | Phalcon Volt template support for Zed: syntax highlighting a... |
+| [casoon/zed-godot-enhanced](https://github.com/casoon/zed-godot-enhanced) | 3 | 2026-12-07 | Zed Godot Enhanced ExtensionComplete Godot support for Zed E... |
+| [kevcamel/vscode_dark_modern.zed](https://github.com/kevcamel/vscode_dark_modern.zed) | 66 | 2026-12-07 | VS Code Dark Modern theme for Zed |
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-06 | Zed editor support for Carve, a modern light markup language |
 | [peteruithoven/total](https://github.com/peteruithoven/total) | 0 | 2026-12-06 | Zed extension that adds up a list of numbers or prices |
 | [tcagriz/hadal-zed](https://github.com/tcagriz/hadal-zed) | 0 | 2026-12-06 | Hadal Abyss dark theme for Zed, based on the VS Code Abyss p... |
 | [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-06 | Zed extension that formats and lints HTML templates with djL... |
 | [FollowTheProcess/zed-txtar](https://github.com/FollowTheProcess/zed-txtar) | 1 | 2026-12-06 | A Zed extension providing syntax highlighting for txtar file... |
+| [jack2000-dev/clear-glass-theme](https://github.com/jack2000-dev/clear-glass-theme) | 0 | 2026-12-06 | Clean, glassy macOS Graphite light and dark themes for Zed w... |
 | [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 105 | 2026-12-06 | True Dark Theme for Zed IDE |
 | [ChemisTechlabs/zed-firebase-security-rules](https://github.com/ChemisTechlabs/zed-firebase-security-rules) | 4 | 2026-12-06 | A Firebase Security Rules language syntax highlight extensio... |
 | [felixtensor/zed-mlir](https://github.com/felixtensor/zed-mlir) | 11 | 2026-12-06 | MLIR Extension for Zed |
 | [ManSio/mscodebase-intelligence](https://github.com/ManSio/mscodebase-intelligence) | 4 | 2026-12-06 | Local-first code intelligence over MCP: BM25/FTS5 + AST grap... |
 | [hisyam-zayd/mermaid-preview](https://github.com/hisyam-zayd/mermaid-preview) | 0 | 2026-12-06 | Interactive live preview for Mermaid diagrams in Zed — zero-... |
 | [zyplos/scoria-zed](https://github.com/zyplos/scoria-zed) | 0 | 2026-12-06 | An OLED/Pure Black Zed theme with a bit of red |
-| [casoon/zed-godot-enhanced](https://github.com/casoon/zed-godot-enhanced) | 3 | 2026-12-06 | Zed Godot Enhanced ExtensionComplete Godot support for Zed E... |
 | [coredumped7893/zed-zener](https://github.com/coredumped7893/zed-zener) | 0 | 2026-12-05 | Zed extension for Zener (.zen) PCB design files: syntax high... |
 | [abhinaaaavvv/truly-zen-theme](https://github.com/abhinaaaavvv/truly-zen-theme) | 0 | 2026-12-05 | A zed editor theme for total concentration. |
 | [AbineshDev01/catppuccin-glass-theme](https://github.com/AbineshDev01/catppuccin-glass-theme) | 0 | 2026-12-05 | Catppuccin themes for Zed with optional frosted-glass (blurr... |
 | [briar-systems/mach-zed](https://github.com/briar-systems/mach-zed) | 0 | 2026-12-04 | Mach language support for Zed including syntax highlighting,... |
 | [0xdea/zed-highlight](https://github.com/0xdea/zed-highlight) | 5 | 2026-12-04 | A Zed extension that allows to highlight all occurrences of ... |
-| [personalusevictor/cozy-theme](https://github.com/personalusevictor/cozy-theme) | 0 | 2026-12-04 | A calmer theme for Zed |
-| [theastraway/zed-mind](https://github.com/theastraway/zed-mind) | 0 | 2026-12-04 | MIND for Zed: MCP context server extension giving the Zed Ag... |
-| [onza/typo3-fluid](https://github.com/onza/typo3-fluid) | 0 | 2026-12-04 | Fluid template language support for the Zed editor |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-07T06:57 | 1 | 808 | 2562 |
 | 2026-12-07T00:54 | 6 | 803 | 2562 |
 | 2026-12-06T18:43 | 0 | 806 | 2558 |
 | 2026-12-06T12:43 | 0 | 806 | 2558 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-05T12:44 | 1 | 805 | 2558 |
 | 2026-12-05T06:45 | 0 | 805 | 2557 |
 | 2026-12-05T00:52 | 1 | 804 | 2557 |
-| 2026-12-04T18:44 | 2 | 802 | 2556 |
 
 ---
 

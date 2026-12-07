@@ -10818,13 +10818,13 @@
     "name": "zed-extensions/typst",
     "url": "https://github.com/zed-extensions/typst",
     "description": "Typst extension for zed",
-    "stars": 212,
+    "stars": 213,
     "forks": 24,
     "topics": [],
     "language": "Rust",
     "license": "Apache-2.0",
     "created_at": "2024-04-27T19:27:52Z",
-    "updated_at": "2026-12-03T09:53:05Z",
+    "updated_at": "2026-12-07T00:55:26Z",
     "pushed_at": "2026-08-22T09:27:03Z",
     "discovered_at": "2026-05-19T20:07:54.613Z",
     "official": false,
@@ -47537,7 +47537,7 @@
     "license": "MIT",
     "created_at": "2024-05-17T15:44:22Z",
     "updated_at": "2026-12-03T15:29:36Z",
-    "pushed_at": "2026-09-06T04:32:53Z",
+    "pushed_at": "2026-12-07T03:35:49Z",
     "discovered_at": "2026-05-20T03:49:49.286Z",
     "official": false,
     "extension": {
@@ -54288,7 +54288,7 @@
     "name": "luceat-lux-vestra/zed-spring-tools",
     "url": "https://github.com/luceat-lux-vestra/zed-spring-tools",
     "description": "Spring Boot language intelligence for Zed, powered by the official standalone Spring Tools language server. Complements Zed's Java extension. Registry publication pending.",
-    "stars": 20,
+    "stars": 21,
     "forks": 2,
     "topics": [
       "java",
@@ -54303,7 +54303,7 @@
     "language": "JavaScript",
     "license": "Apache-2.0",
     "created_at": "2026-07-17T11:35:16Z",
-    "updated_at": "2026-12-06T23:23:34Z",
+    "updated_at": "2026-12-07T02:07:18Z",
     "pushed_at": "2026-12-03T08:18:10Z",
     "discovered_at": "2026-07-17T13:05:18.546Z",
     "official": false,
@@ -55310,51 +55310,6 @@
       ],
       "categories": [
         "grammar"
-      ]
-    }
-  },
-  "davccavalcante/vercel-mcp-server-for-zed": {
-    "name": "davccavalcante/vercel-mcp-server-for-zed",
-    "url": "https://github.com/davccavalcante/vercel-mcp-server-for-zed",
-    "description": "💾 Model Context Protocol (MCP) Server Vercel for Zed Editor",
-    "stars": 5,
-    "forks": 4,
-    "topics": [
-      "davidccavalcante",
-      "fjallstoppur",
-      "mcp",
-      "mcp-server",
-      "takk-ag",
-      "takk-design",
-      "takk8is",
-      "vercel",
-      "zed",
-      "zed-extension"
-    ],
-    "language": "Rust",
-    "license": null,
-    "created_at": "2025-06-29T04:59:25Z",
-    "updated_at": "2025-12-26T02:30:13Z",
-    "pushed_at": "2025-07-11T18:52:28Z",
-    "discovered_at": "2026-07-28T07:34:46.549Z",
-    "official": false,
-    "extension": {
-      "id": "aws-mcp-server-for-zed",
-      "name": "AWS MCP Server",
-      "description": "💾 Model Context Protocol (MCP) Server for AWS",
-      "version": "1.0.0",
-      "schema_version": 1,
-      "authors": [
-        "David C Cavalcante <davcavalcante@proton.me>",
-        "Takk™ Innovate Studio <say@takk.ag>"
-      ],
-      "repository": "https://github.com/Takk8IS/aws-mcp-server-for-zed",
-      "snippets": null,
-      "sections": [
-        "context_servers"
-      ],
-      "categories": [
-        "context-server"
       ]
     }
   },
@@ -66006,7 +65961,7 @@
     "license": "MIT",
     "created_at": "2026-11-02T21:19:09Z",
     "updated_at": "2026-11-09T04:29:21Z",
-    "pushed_at": "2026-12-02T11:53:41Z",
+    "pushed_at": "2026-12-07T06:56:10Z",
     "discovered_at": "2026-11-03T00:49:46.905Z",
     "official": false,
     "extension": {
@@ -66498,7 +66453,7 @@
     "license": "NOASSERTION",
     "created_at": "2025-10-08T21:11:35Z",
     "updated_at": "2026-12-05T08:09:34Z",
-    "pushed_at": "2026-12-06T00:43:36Z",
+    "pushed_at": "2026-12-07T06:34:27Z",
     "discovered_at": "2026-11-07T18:43:58.266Z",
     "official": false,
     "extension": {
@@ -69258,6 +69213,42 @@
       ],
       "categories": [
         "language-server"
+      ]
+    }
+  },
+  "jack2000-dev/clear-glass-theme": {
+    "name": "jack2000-dev/clear-glass-theme",
+    "url": "https://github.com/jack2000-dev/clear-glass-theme",
+    "description": "Clean, glassy macOS Graphite light and dark themes for Zed with GitHub Default syntax highlighting",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "zed",
+      "zed-editor",
+      "zed-extension",
+      "zed-theme"
+    ],
+    "language": null,
+    "license": "MIT",
+    "created_at": "2026-12-06T12:08:31Z",
+    "updated_at": "2026-12-07T05:23:56Z",
+    "pushed_at": "2026-12-06T12:09:31Z",
+    "discovered_at": "2026-12-07T06:57:53.889Z",
+    "official": false,
+    "extension": {
+      "id": "clear-glass",
+      "name": "Clear Glass",
+      "description": "Clean, glassy macOS Graphite light and dark themes with GitHub Default syntax highlighting.",
+      "version": "0.1.0",
+      "schema_version": 1,
+      "authors": [
+        "jack2000-dev <jackwforwork@gmail.com>"
+      ],
+      "repository": "https://github.com/jack2000-dev/clear-glass-theme",
+      "snippets": null,
+      "sections": [],
+      "categories": [
+        "theme"
       ]
     }
   }
