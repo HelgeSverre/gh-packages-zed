@@ -1,0 +1,8 @@
+id = "tailwind-v4-theme"
+name = "Tailwind V4"
+version = "0.1.0"
+schema_version = 1
+authors = ["Robert Iyitor"]
+description = "Dark and light themes inspired by the Tailwind CSS v4 website, with sky-blue strings and pink tags."
+repository = "https://github.com/Chukwunonso-Iyitor/tailwind-v4-theme"
+themes = ["themes/tailwind-v4.json"]

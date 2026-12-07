@@ -1,0 +1,18 @@
+id = "bazel"
+name = "Bazel"
+version = "0.1.0"
+schema_version = 1
+authors = ["Roy S. <rskulles@gmail.com>"]
+description = "Bazel & Starlark support for Zed with automatic starpls LSP, syntax highlighting, symbol outline, and gutter run/test/build buttons for targets."
+repository = "https://github.com/rskulles/zed-bazel"
+
+[grammars.starlark]
+repository = "https://github.com/tree-sitter-grammars/tree-sitter-starlark"
+rev = "5654e4512e83f3a3f7dfab3de80715c1e2eea4a4"
+
+[language_servers.starpls]
+name = "starpls"
+languages = ["Bazel"]
+
+[language_servers.starpls.language_ids]
+"Bazel" = "starlark"
