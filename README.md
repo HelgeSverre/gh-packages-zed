@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **1996** |
 | In official registry | 1380 |
 | Discovered via topics | 616 |
-| Last updated | 2026-12-07 12:45 UTC |
+| Last updated | 2026-12-07 18:44 UTC |
 
 ### By capability
 
@@ -97,7 +97,7 @@ cd website && npm install && npm run dev
 |---|---|---|
 | [biomejs/biome-zed](https://github.com/biomejs/biome-zed) | 466 | Biome extension for Zed |
 | [xhyrom/zed-discord-presence](https://github.com/xhyrom/zed-discord-presence) | 415 | extension for zed that adds support for discord rich presence using lsp |
-| [jenslys/zed-catppuccin-blur](https://github.com/jenslys/zed-catppuccin-blur) | 343 | Catppuccin Theme but as blurred variants + custom ones |
+| [jenslys/zed-catppuccin-blur](https://github.com/jenslys/zed-catppuccin-blur) | 344 | Catppuccin Theme but as blurred variants + custom ones |
 | [oxc-project/oxc-zed](https://github.com/oxc-project/oxc-zed) | 256 | Oxc extension for Zed |
 | [catppuccin/zed-icons](https://github.com/catppuccin/zed-icons) | 240 | 🦊 Soothing pastel icons for Zed |
 | [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 225 | Zed plugin for automatic time tracking and metrics generated from your programmi... |
@@ -120,6 +120,8 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [pngdrift/zed-actionscript](https://github.com/pngdrift/zed-actionscript) | 3 | 2026-12-07 | ActionScript language support for Zed editor |
+| [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 225 | 2026-12-07 | Zed plugin for automatic time tracking and metrics generated... |
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-07 | Zed editor support for Carve, a modern light markup language |
 | [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 21 | 2026-12-07 | Spring Boot language intelligence for Zed, powered by the of... |
 | [rskulles/zed-bazel](https://github.com/rskulles/zed-bazel) | 0 | 2026-12-07 | Bazel & Starlark extension for Zed with automatic starpls LS... |
@@ -138,13 +140,12 @@ cd website && npm install && npm run dev
 | [ManSio/mscodebase-intelligence](https://github.com/ManSio/mscodebase-intelligence) | 4 | 2026-12-06 | Local-first code intelligence over MCP: BM25/FTS5 + AST grap... |
 | [hisyam-zayd/mermaid-preview](https://github.com/hisyam-zayd/mermaid-preview) | 0 | 2026-12-06 | Interactive live preview for Mermaid diagrams in Zed — zero-... |
 | [zyplos/scoria-zed](https://github.com/zyplos/scoria-zed) | 0 | 2026-12-06 | An OLED/Pure Black Zed theme with a bit of red |
-| [coredumped7893/zed-zener](https://github.com/coredumped7893/zed-zener) | 0 | 2026-12-05 | Zed extension for Zener (.zen) PCB design files: syntax high... |
-| [abhinaaaavvv/truly-zen-theme](https://github.com/abhinaaaavvv/truly-zen-theme) | 0 | 2026-12-05 | A zed editor theme for total concentration. |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-07T18:44 | 0 | 810 | 2563 |
 | 2026-12-07T12:45 | 2 | 808 | 2563 |
 | 2026-12-07T06:57 | 1 | 808 | 2562 |
 | 2026-12-07T00:54 | 6 | 803 | 2562 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-06T00:53 | 1 | 805 | 2558 |
 | 2026-12-05T18:43 | 0 | 806 | 2558 |
 | 2026-12-05T12:44 | 1 | 805 | 2558 |
-| 2026-12-05T06:45 | 0 | 805 | 2557 |
 
 ---
 
