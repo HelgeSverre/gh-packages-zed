@@ -5214,7 +5214,7 @@
     "name": "jenslys/zed-catppuccin-blur",
     "url": "https://github.com/jenslys/zed-catppuccin-blur",
     "description": "Catppuccin Theme but as blurred variants + custom ones",
-    "stars": 344,
+    "stars": 345,
     "forks": 16,
     "topics": [
       "catppuccin",
@@ -5226,7 +5226,7 @@
     "language": "Python",
     "license": "MIT",
     "created_at": "2024-07-12T16:43:02Z",
-    "updated_at": "2026-12-07T18:36:05Z",
+    "updated_at": "2026-12-08T06:02:52Z",
     "pushed_at": "2026-09-19T12:23:12Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true,
@@ -6315,7 +6315,7 @@
     "name": "hjr265/zed-gotmpl",
     "url": "https://github.com/hjr265/zed-gotmpl",
     "description": "Go template (gotmpl, gohtml) support for Zed",
-    "stars": 35,
+    "stars": 36,
     "forks": 5,
     "topics": [
       "gohtml",
@@ -6327,7 +6327,7 @@
     "language": "Tree-sitter Query",
     "license": "MIT",
     "created_at": "2025-08-03T06:00:52Z",
-    "updated_at": "2026-11-15T22:48:14Z",
+    "updated_at": "2026-12-08T00:53:21Z",
     "pushed_at": "2025-11-16T17:22:24Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true,
@@ -54289,7 +54289,7 @@
     "url": "https://github.com/luceat-lux-vestra/zed-spring-tools",
     "description": "Spring Boot language intelligence for Zed, powered by the official standalone Spring Tools language server. Complements Zed's Java extension. Registry publication pending.",
     "stars": 21,
-    "forks": 2,
+    "forks": 3,
     "topics": [
       "java",
       "language-server",
@@ -65925,7 +65925,7 @@
     "license": "MIT",
     "created_at": "2026-11-02T21:19:09Z",
     "updated_at": "2026-11-09T04:29:21Z",
-    "pushed_at": "2026-12-07T19:38:36Z",
+    "pushed_at": "2026-12-08T04:14:58Z",
     "discovered_at": "2026-11-03T00:49:46.905Z",
     "official": false,
     "extension": {
@@ -66417,7 +66417,7 @@
     "license": "NOASSERTION",
     "created_at": "2025-10-08T21:11:35Z",
     "updated_at": "2026-12-05T08:09:34Z",
-    "pushed_at": "2026-12-07T10:36:35Z",
+    "pushed_at": "2026-12-08T06:36:45Z",
     "discovered_at": "2026-11-07T18:43:58.266Z",
     "official": false,
     "extension": {
@@ -69290,6 +69290,43 @@
         "Robert Iyitor"
       ],
       "repository": "https://github.com/Chukwunonso-Iyitor/tailwind-v4-theme",
+      "snippets": null,
+      "sections": [],
+      "categories": [
+        "theme"
+      ]
+    }
+  },
+  "cr7hibiki/marathon-carbon-zed": {
+    "name": "cr7hibiki/marathon-carbon-zed",
+    "url": "https://github.com/cr7hibiki/marathon-carbon-zed",
+    "description": "A dark and light theme for Zed: six-step graphite layering and a dual acid/violet signal, ported from the Marathon Skin for Tern plugin.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "dark-theme",
+      "light-theme",
+      "theme",
+      "zed",
+      "zed-theme"
+    ],
+    "language": null,
+    "license": "MIT",
+    "created_at": "2026-12-08T06:10:28Z",
+    "updated_at": "2026-12-08T06:10:44Z",
+    "pushed_at": "2026-12-08T06:10:35Z",
+    "discovered_at": "2026-12-08T06:47:49.890Z",
+    "official": false,
+    "extension": {
+      "id": "marathon-carbon-theme",
+      "name": "Marathon Carbon",
+      "description": "Six-step graphite layering and a dual acid/violet signal, ported from the Marathon Skin for Tern plugin. Dark and light.",
+      "version": "0.1.0",
+      "schema_version": 1,
+      "authors": [
+        "cr7hibiki <cr7hibiki@users.noreply.github.com>"
+      ],
+      "repository": "https://github.com/cr7hibiki/marathon-carbon-zed",
       "snippets": null,
       "sections": [],
       "categories": [
