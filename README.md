@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **1996** |
 | In official registry | 1380 |
 | Discovered via topics | 616 |
-| Last updated | 2026-12-07 18:44 UTC |
+| Last updated | 2026-12-08 00:51 UTC |
 
 ### By capability
 
@@ -120,16 +120,16 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [Chukwunonso-Iyitor/tailwind-v4-theme](https://github.com/Chukwunonso-Iyitor/tailwind-v4-theme) | 0 | 2026-12-07 | Dark and light themes for Zed inspired by the Tailwind CSS v... |
+| [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-07 | Zed editor support for Carve, a modern light markup language |
+| [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-07 | Phalcon Volt template support for Zed: syntax highlighting a... |
 | [pngdrift/zed-actionscript](https://github.com/pngdrift/zed-actionscript) | 3 | 2026-12-07 | ActionScript language support for Zed editor |
 | [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 225 | 2026-12-07 | Zed plugin for automatic time tracking and metrics generated... |
-| [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-07 | Zed editor support for Carve, a modern light markup language |
 | [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 21 | 2026-12-07 | Spring Boot language intelligence for Zed, powered by the of... |
 | [rskulles/zed-bazel](https://github.com/rskulles/zed-bazel) | 0 | 2026-12-07 | Bazel & Starlark extension for Zed with automatic starpls LS... |
 | [casoon/zed-godot-enhanced](https://github.com/casoon/zed-godot-enhanced) | 3 | 2026-12-07 | Zed Godot Enhanced ExtensionComplete Godot support for Zed E... |
 | [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 105 | 2026-12-07 | True Dark Theme for Zed IDE |
-| [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-07 | Phalcon Volt template support for Zed: syntax highlighting a... |
 | [kevcamel/vscode_dark_modern.zed](https://github.com/kevcamel/vscode_dark_modern.zed) | 66 | 2026-12-07 | VS Code Dark Modern theme for Zed |
-| [Chukwunonso-Iyitor/tailwind-v4-theme](https://github.com/Chukwunonso-Iyitor/tailwind-v4-theme) | 0 | 2026-12-07 | Dark and light themes for Zed inspired by the Tailwind CSS v... |
 | [peteruithoven/total](https://github.com/peteruithoven/total) | 0 | 2026-12-06 | Zed extension that adds up a list of numbers or prices |
 | [tcagriz/hadal-zed](https://github.com/tcagriz/hadal-zed) | 0 | 2026-12-06 | Hadal Abyss dark theme for Zed, based on the VS Code Abyss p... |
 | [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-06 | Zed extension that formats and lints HTML templates with djL... |
@@ -145,6 +145,7 @@ cd website && npm install && npm run dev
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-08T00:51 | 0 | 810 | 2563 |
 | 2026-12-07T18:44 | 0 | 810 | 2563 |
 | 2026-12-07T12:45 | 2 | 808 | 2563 |
 | 2026-12-07T06:57 | 1 | 808 | 2562 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-06T06:45 | 0 | 806 | 2558 |
 | 2026-12-06T00:53 | 1 | 805 | 2558 |
 | 2026-12-05T18:43 | 0 | 806 | 2558 |
-| 2026-12-05T12:44 | 1 | 805 | 2558 |
 
 ---
 
