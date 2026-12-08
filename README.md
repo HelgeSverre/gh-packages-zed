@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **1998** |
 | In official registry | 1380 |
 | Discovered via topics | 618 |
-| Last updated | 2026-12-08 12:44 UTC |
+| Last updated | 2026-12-08 18:43 UTC |
 
 ### By capability
 
@@ -101,14 +101,14 @@ cd website && npm install && npm run dev
 | [oxc-project/oxc-zed](https://github.com/oxc-project/oxc-zed) | 256 | Oxc extension for Zed |
 | [catppuccin/zed-icons](https://github.com/catppuccin/zed-icons) | 240 | 🦊 Soothing pastel icons for Zed |
 | [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 225 | Zed plugin for automatic time tracking and metrics generated from your programmi... |
-| [GDQuest/zed-gdscript](https://github.com/GDQuest/zed-gdscript) | 217 | Zed support for the Godot game engine and the GDScript language |
+| [GDQuest/zed-gdscript](https://github.com/GDQuest/zed-gdscript) | 218 | Zed support for the Godot game engine and the GDScript language |
 | [zed-extensions/typst](https://github.com/zed-extensions/typst) | 213 | Typst extension for zed |
 | [zed-extensions/tsgo](https://github.com/zed-extensions/tsgo) | 207 | Extension for Zed to support TypeScript Native |
 | [cange/nightfox.zed](https://github.com/cange/nightfox.zed) | 199 | 🦊 Zed editor theme ported from Neovim |
 | [zed-extensions/postgres-context-server](https://github.com/zed-extensions/postgres-context-server) | 198 | An extension providing a Model Context Server extension for PostgreSQL |
 | [zed-extensions/java](https://github.com/zed-extensions/java) | 188 | Extension for Zed to support Java |
 | [zed-extensions/vue](https://github.com/zed-extensions/vue) | 187 | Vue support |
-| [huacnlee/zed-theme-macos-classic](https://github.com/huacnlee/zed-theme-macos-classic) | 179 | A macOS native style theme for Zed, let it same like native app in macOS. |
+| [huacnlee/zed-theme-macos-classic](https://github.com/huacnlee/zed-theme-macos-classic) | 180 | A macOS native style theme for Zed, let it same like native app in macOS. |
 | [zed-extensions/git_firefly](https://github.com/zed-extensions/git_firefly) | 161 |  |
 | [zed-extensions/swift](https://github.com/zed-extensions/swift) | 149 | Extension for Zed to support Swift |
 | [thedadams/zed-comment](https://github.com/thedadams/zed-comment) | 148 | A comment extension for the Zed editor |
@@ -120,12 +120,13 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [pataruco/zed-mjml](https://github.com/pataruco/zed-mjml) | 4 | 2026-12-08 | MJML syntax support for Zed |
+| [Chukwunonso-Iyitor/tailwind-v4-theme](https://github.com/Chukwunonso-Iyitor/tailwind-v4-theme) | 0 | 2026-12-08 | Dark and light themes for Zed inspired by the Tailwind CSS v... |
 | [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 105 | 2026-12-08 | True Dark Theme for Zed IDE |
 | [hasirciogluhq/xl-zed](https://github.com/hasirciogluhq/xl-zed) | 0 | 2026-12-08 | Zed extension for xlang: syntax highlighting, language decla... |
 | [casoon/zed-godot-enhanced](https://github.com/casoon/zed-godot-enhanced) | 3 | 2026-12-08 | Zed Godot Enhanced ExtensionComplete Godot support for Zed E... |
 | [cr7hibiki/marathon-carbon-zed](https://github.com/cr7hibiki/marathon-carbon-zed) | 0 | 2026-12-08 | A dark and light theme for Zed: six-step graphite layering a... |
 | [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-08 | Phalcon Volt template support for Zed: syntax highlighting a... |
-| [Chukwunonso-Iyitor/tailwind-v4-theme](https://github.com/Chukwunonso-Iyitor/tailwind-v4-theme) | 0 | 2026-12-07 | Dark and light themes for Zed inspired by the Tailwind CSS v... |
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-07 | Zed editor support for Carve, a modern light markup language |
 | [pngdrift/zed-actionscript](https://github.com/pngdrift/zed-actionscript) | 3 | 2026-12-07 | ActionScript language support for Zed editor |
 | [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 225 | 2026-12-07 | Zed plugin for automatic time tracking and metrics generated... |
@@ -139,12 +140,12 @@ cd website && npm install && npm run dev
 | [jack2000-dev/clear-glass-theme](https://github.com/jack2000-dev/clear-glass-theme) | 0 | 2026-12-06 | Clean, glassy macOS Graphite light and dark themes for Zed w... |
 | [ChemisTechlabs/zed-firebase-security-rules](https://github.com/ChemisTechlabs/zed-firebase-security-rules) | 4 | 2026-12-06 | A Firebase Security Rules language syntax highlight extensio... |
 | [felixtensor/zed-mlir](https://github.com/felixtensor/zed-mlir) | 11 | 2026-12-06 | MLIR Extension for Zed |
-| [ManSio/mscodebase-intelligence](https://github.com/ManSio/mscodebase-intelligence) | 4 | 2026-12-06 | Local-first code intelligence over MCP: BM25/FTS5 + AST grap... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-08T18:43 | 0 | 811 | 2565 |
 | 2026-12-08T12:44 | 1 | 810 | 2565 |
 | 2026-12-08T06:47 | 1 | 810 | 2564 |
 | 2026-12-08T00:51 | 0 | 810 | 2563 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-07T00:54 | 6 | 803 | 2562 |
 | 2026-12-06T18:43 | 0 | 806 | 2558 |
 | 2026-12-06T12:43 | 0 | 806 | 2558 |
-| 2026-12-06T06:45 | 0 | 806 | 2558 |
 
 ---
 
