@@ -1,0 +1,10 @@
+id = "odile-direct"
+name = "Odile Direct"
+version = "0.1.0"
+schema_version = 1
+authors = ["Odile Labs <hello@odilelabs.com>"]
+description = "Reach a business by its phone number from Zed's agent: look it up, leave a message or book a time (Odile Direct MCP)."
+repository = "https://github.com/tolga-boop/zed-odile-direct"
+
+[context_servers.odile-direct]
+name = "Odile Direct"

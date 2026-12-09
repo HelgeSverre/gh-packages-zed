@@ -5040,7 +5040,7 @@
     "name": "alanisme/awesome-zed-extensions",
     "url": "https://github.com/alanisme/awesome-zed-extensions",
     "description": "⭐ Discover the best Zed extensions, ranked by stars, loved by developers, updated daily. Find your next favorite tool! 🚀📊",
-    "stars": 29,
+    "stars": 30,
     "forks": 1,
     "topics": [
       "awesome",
@@ -5055,7 +5055,7 @@
     "language": "Go",
     "license": "MIT",
     "created_at": "2026-03-09T04:35:59Z",
-    "updated_at": "2026-12-06T10:23:14Z",
+    "updated_at": "2026-12-08T19:28:44Z",
     "pushed_at": "2026-12-08T18:02:47Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false
@@ -5083,7 +5083,7 @@
     "name": "Dylanmurzello/zed-android-port",
     "url": "https://github.com/Dylanmurzello/zed-android-port",
     "description": "Native Android port of the Zed code editor,  gpui rendering through Vulkan, integrated Termux for LSPs and tooling, remote SSH support. Runs as an APK on tablets and Android desktop modes.",
-    "stars": 289,
+    "stars": 291,
     "forks": 30,
     "topics": [
       "android",
@@ -5110,7 +5110,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-05-07T00:12:10Z",
-    "updated_at": "2026-12-08T08:28:22Z",
+    "updated_at": "2026-12-08T23:07:03Z",
     "pushed_at": "2026-12-03T00:38:59Z",
     "discovered_at": "2026-05-19T19:54:12.053Z",
     "official": false
@@ -17724,7 +17724,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-08T12:45:25Z",
+    "pushed_at": "2026-12-08T18:44:20Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -31153,7 +31153,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-04-30T15:29:50Z",
     "updated_at": "2026-11-07T10:28:41Z",
-    "pushed_at": "2026-12-08T16:33:08Z",
+    "pushed_at": "2026-12-08T21:10:33Z",
     "discovered_at": "2026-06-26T18:36:57.330Z",
     "official": false
   },
@@ -33074,26 +33074,6 @@
     "discovered_at": "2026-07-28T07:34:46.549Z",
     "official": false
   },
-  "rustlanges/zed-dotenv": {
-    "name": "RustLangES/zed-dotenv",
-    "url": "https://github.com/RustLangES/zed-dotenv",
-    "description": "Zed env variables plugin",
-    "stars": 2,
-    "forks": 0,
-    "topics": [
-      "dotenv",
-      "environment-variables",
-      "zed",
-      "zed-extension"
-    ],
-    "language": "Rust",
-    "license": "Apache-2.0",
-    "created_at": "2024-09-26T03:18:29Z",
-    "updated_at": "2026-05-28T16:47:01Z",
-    "pushed_at": "2025-07-27T02:12:01Z",
-    "discovered_at": "2026-07-28T07:34:46.549Z",
-    "official": false
-  },
   "vetr0s/zed_odin_template": {
     "name": "vetr0s/zed_odin_template",
     "url": "https://github.com/vetr0s/zed_odin_template",
@@ -34403,7 +34383,7 @@
     "license": "MIT",
     "created_at": "2026-04-28T16:41:12Z",
     "updated_at": "2026-10-26T03:52:13Z",
-    "pushed_at": "2026-12-08T18:36:04Z",
+    "pushed_at": "2026-12-08T21:15:06Z",
     "discovered_at": "2026-08-11T01:04:41.365Z",
     "official": true
   },
@@ -36495,7 +36475,7 @@
     "license": "MIT",
     "created_at": "2026-02-11T18:21:24Z",
     "updated_at": "2026-09-30T21:38:44Z",
-    "pushed_at": "2026-12-04T22:47:26Z",
+    "pushed_at": "2026-12-08T20:40:24Z",
     "discovered_at": "2026-09-07T18:46:27.368Z",
     "official": true
   },
@@ -36521,7 +36501,7 @@
     "license": "MIT",
     "created_at": "2026-09-07T16:00:35Z",
     "updated_at": "2026-11-16T01:20:52Z",
-    "pushed_at": "2026-12-08T18:29:44Z",
+    "pushed_at": "2026-12-08T23:52:15Z",
     "discovered_at": "2026-09-07T18:46:27.369Z",
     "official": false
   },
@@ -39509,7 +39489,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-08T09:51:54Z",
+    "pushed_at": "2026-12-08T21:44:34Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -42388,7 +42368,7 @@
     "license": "MIT",
     "created_at": "2026-11-02T21:19:09Z",
     "updated_at": "2026-11-09T04:29:21Z",
-    "pushed_at": "2026-12-08T04:14:58Z",
+    "pushed_at": "2026-12-08T20:30:39Z",
     "discovered_at": "2026-11-03T00:49:46.905Z",
     "official": false
   },
@@ -42901,7 +42881,7 @@
     "license": "NOASSERTION",
     "created_at": "2025-10-08T21:11:35Z",
     "updated_at": "2026-12-05T08:09:34Z",
-    "pushed_at": "2026-12-08T06:36:45Z",
+    "pushed_at": "2026-12-08T19:00:45Z",
     "discovered_at": "2026-11-07T18:43:58.266Z",
     "official": false
   },
@@ -45963,6 +45943,28 @@
     "updated_at": "2026-12-08T07:17:24Z",
     "pushed_at": "2026-12-08T07:14:22Z",
     "discovered_at": "2026-12-08T12:44:55.584Z",
+    "official": false
+  },
+  "tolga-boop/zed-odile-direct": {
+    "name": "tolga-boop/zed-odile-direct",
+    "url": "https://github.com/tolga-boop/zed-odile-direct",
+    "description": "Zed extension: Odile Direct MCP context server (an AI agent reaches a business by its phone number)",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "ai-agents",
+      "context-server",
+      "mcp",
+      "odile",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-11-01T20:06:56Z",
+    "updated_at": "2026-11-01T21:01:48Z",
+    "pushed_at": "2026-11-01T20:07:01Z",
+    "discovered_at": "2026-12-09T00:53:38.148Z",
     "official": false
   }
 }

@@ -17,16 +17,16 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **1998** |
 | In official registry | 1380 |
 | Discovered via topics | 618 |
-| Last updated | 2026-12-08 18:43 UTC |
+| Last updated | 2026-12-09 00:53 UTC |
 
 ### By capability
 
 | Type | Count |
 |------|-------|
 | Themes | 858 |
-| Grammars | 678 |
-| Language Servers | 655 |
-| Context Servers | 153 |
+| Grammars | 677 |
+| Language Servers | 654 |
+| Context Servers | 154 |
 | Snippets | 99 |
 | Slash Commands | 63 |
 | Debug Adapters | 41 |
@@ -70,6 +70,7 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Description |
 |---|---|---|
+| [tolga-boop/zed-odile-direct](https://github.com/tolga-boop/zed-odile-direct) | 0 | Zed extension: Odile Direct MCP context server (an AI agent reaches a business b... |
 | [hasirciogluhq/xl-zed](https://github.com/hasirciogluhq/xl-zed) | 0 | Zed extension for xlang: syntax highlighting, language declaration and toolchain... |
 | [cr7hibiki/marathon-carbon-zed](https://github.com/cr7hibiki/marathon-carbon-zed) | 0 | A dark and light theme for Zed: six-step graphite layering and a dual acid/viole... |
 | [rskulles/zed-bazel](https://github.com/rskulles/zed-bazel) | 0 | Bazel & Starlark extension for Zed with automatic starpls LSP, Tree-sitter highl... |
@@ -89,7 +90,6 @@ cd website && npm install && npm run dev
 | [TheGiraffe3/zed-bzw-highlighter](https://github.com/TheGiraffe3/zed-bzw-highlighter) | 0 | A Zed extension that provides a language highlighter for BZFlag map files. |
 | [WenYin-Community/zed-sync](https://github.com/WenYin-Community/zed-sync) | 0 | Bidirectional Zed settings and extension-list sync for GitHub Gist and WebDAV, w... |
 | [Seregams/zed-dependency-guard](https://github.com/Seregams/zed-dependency-guard) | 0 | Outdated dependencies and known vulnerabilities inline in package.json and compo... |
-| [Scrutor-AB/zed-theme](https://github.com/Scrutor-AB/zed-theme) | 0 | Mirror of https://git.scrutor.dev/Scrutor/zed-theme |
 
 ## Top starred (under 500)
 
@@ -120,13 +120,14 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [briar-systems/mach-zed](https://github.com/briar-systems/mach-zed) | 0 | 2026-12-08 | Mach language support for Zed including syntax highlighting,... |
+| [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-08 | Phalcon Volt template support for Zed: syntax highlighting a... |
+| [casoon/zed-godot-enhanced](https://github.com/casoon/zed-godot-enhanced) | 3 | 2026-12-08 | Zed Godot Enhanced ExtensionComplete Godot support for Zed E... |
 | [pataruco/zed-mjml](https://github.com/pataruco/zed-mjml) | 4 | 2026-12-08 | MJML syntax support for Zed |
 | [Chukwunonso-Iyitor/tailwind-v4-theme](https://github.com/Chukwunonso-Iyitor/tailwind-v4-theme) | 0 | 2026-12-08 | Dark and light themes for Zed inspired by the Tailwind CSS v... |
 | [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 105 | 2026-12-08 | True Dark Theme for Zed IDE |
 | [hasirciogluhq/xl-zed](https://github.com/hasirciogluhq/xl-zed) | 0 | 2026-12-08 | Zed extension for xlang: syntax highlighting, language decla... |
-| [casoon/zed-godot-enhanced](https://github.com/casoon/zed-godot-enhanced) | 3 | 2026-12-08 | Zed Godot Enhanced ExtensionComplete Godot support for Zed E... |
 | [cr7hibiki/marathon-carbon-zed](https://github.com/cr7hibiki/marathon-carbon-zed) | 0 | 2026-12-08 | A dark and light theme for Zed: six-step graphite layering a... |
-| [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-08 | Phalcon Volt template support for Zed: syntax highlighting a... |
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-07 | Zed editor support for Carve, a modern light markup language |
 | [pngdrift/zed-actionscript](https://github.com/pngdrift/zed-actionscript) | 3 | 2026-12-07 | ActionScript language support for Zed editor |
 | [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 225 | 2026-12-07 | Zed plugin for automatic time tracking and metrics generated... |
@@ -139,12 +140,12 @@ cd website && npm install && npm run dev
 | [FollowTheProcess/zed-txtar](https://github.com/FollowTheProcess/zed-txtar) | 1 | 2026-12-06 | A Zed extension providing syntax highlighting for txtar file... |
 | [jack2000-dev/clear-glass-theme](https://github.com/jack2000-dev/clear-glass-theme) | 0 | 2026-12-06 | Clean, glassy macOS Graphite light and dark themes for Zed w... |
 | [ChemisTechlabs/zed-firebase-security-rules](https://github.com/ChemisTechlabs/zed-firebase-security-rules) | 4 | 2026-12-06 | A Firebase Security Rules language syntax highlight extensio... |
-| [felixtensor/zed-mlir](https://github.com/felixtensor/zed-mlir) | 11 | 2026-12-06 | MLIR Extension for Zed |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-09T00:53 | 1 | 810 | 2565 |
 | 2026-12-08T18:43 | 0 | 811 | 2565 |
 | 2026-12-08T12:44 | 1 | 810 | 2565 |
 | 2026-12-08T06:47 | 1 | 810 | 2564 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-07T06:57 | 1 | 808 | 2562 |
 | 2026-12-07T00:54 | 6 | 803 | 2562 |
 | 2026-12-06T18:43 | 0 | 806 | 2558 |
-| 2026-12-06T12:43 | 0 | 806 | 2558 |
 
 ---
 
