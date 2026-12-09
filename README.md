@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **1998** |
 | In official registry | 1380 |
 | Discovered via topics | 618 |
-| Last updated | 2026-12-09 12:49 UTC |
+| Last updated | 2026-12-09 18:44 UTC |
 
 ### By capability
 
@@ -114,19 +114,20 @@ cd website && npm install && npm run dev
 | [thedadams/zed-comment](https://github.com/thedadams/zed-comment) | 148 | A comment extension for the Zed editor |
 | [slymax/zedokai](https://github.com/slymax/zedokai) | 145 | a theme for Zed based on the Monokai Pro color scheme |
 | [nathansbradshaw/zed-angular](https://github.com/nathansbradshaw/zed-angular) | 144 |  |
-| [zed-extensions/ruby](https://github.com/zed-extensions/ruby) | 141 | The Ruby language support for Zed editor |
+| [zed-extensions/ruby](https://github.com/zed-extensions/ruby) | 142 | The Ruby language support for Zed editor |
 
 ## Recently active
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [adrijshikhar/zed-htmx](https://github.com/adrijshikhar/zed-htmx) | 0 | 2026-12-09 | HTMX 2.0 language server extension for the Zed editor, power... |
+| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 105 | 2026-12-09 | True Dark Theme for Zed IDE |
 | [casoon/zed-godot-enhanced](https://github.com/casoon/zed-godot-enhanced) | 3 | 2026-12-09 | Godot support for the Zed editor: GDScript and GDShader lang... |
 | [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-09 | Zed extension that formats and lints HTML templates with djL... |
 | [briar-systems/mach-zed](https://github.com/briar-systems/mach-zed) | 0 | 2026-12-08 | Mach language support for Zed including syntax highlighting,... |
 | [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-08 | Phalcon Volt template support for Zed: syntax highlighting a... |
 | [pataruco/zed-mjml](https://github.com/pataruco/zed-mjml) | 4 | 2026-12-08 | MJML syntax support for Zed |
 | [Chukwunonso-Iyitor/tailwind-v4-theme](https://github.com/Chukwunonso-Iyitor/tailwind-v4-theme) | 0 | 2026-12-08 | Dark and light themes for Zed inspired by the Tailwind CSS v... |
-| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 105 | 2026-12-08 | True Dark Theme for Zed IDE |
 | [hasirciogluhq/xl-zed](https://github.com/hasirciogluhq/xl-zed) | 0 | 2026-12-08 | Zed extension for xlang: syntax highlighting, language decla... |
 | [cr7hibiki/marathon-carbon-zed](https://github.com/cr7hibiki/marathon-carbon-zed) | 0 | 2026-12-08 | A dark and light theme for Zed: six-step graphite layering a... |
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-07 | Zed editor support for Carve, a modern light markup language |
@@ -139,12 +140,12 @@ cd website && npm install && npm run dev
 | [tcagriz/hadal-zed](https://github.com/tcagriz/hadal-zed) | 0 | 2026-12-06 | Hadal Abyss dark theme for Zed, based on the VS Code Abyss p... |
 | [FollowTheProcess/zed-txtar](https://github.com/FollowTheProcess/zed-txtar) | 1 | 2026-12-06 | A Zed extension providing syntax highlighting for txtar file... |
 | [jack2000-dev/clear-glass-theme](https://github.com/jack2000-dev/clear-glass-theme) | 0 | 2026-12-06 | Clean, glassy macOS Graphite light and dark themes for Zed w... |
-| [ChemisTechlabs/zed-firebase-security-rules](https://github.com/ChemisTechlabs/zed-firebase-security-rules) | 4 | 2026-12-06 | A Firebase Security Rules language syntax highlight extensio... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-09T18:44 | 1 | 809 | 2566 |
 | 2026-12-09T12:49 | 0 | 809 | 2565 |
 | 2026-12-09T06:55 | 0 | 811 | 2565 |
 | 2026-12-09T00:53 | 1 | 810 | 2565 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-08T00:51 | 0 | 810 | 2563 |
 | 2026-12-07T18:44 | 0 | 810 | 2563 |
 | 2026-12-07T12:45 | 2 | 808 | 2563 |
-| 2026-12-07T06:57 | 1 | 808 | 2562 |
 
 ---
 

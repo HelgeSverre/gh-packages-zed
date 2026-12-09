@@ -159,7 +159,7 @@
     "license": "MIT",
     "created_at": "2024-02-22T02:32:46Z",
     "updated_at": "2026-11-21T10:34:39Z",
-    "pushed_at": "2026-12-08T12:25:42Z",
+    "pushed_at": "2026-12-09T13:46:00Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -207,7 +207,7 @@
     "name": "zed-extensions/ruby",
     "url": "https://github.com/zed-extensions/ruby",
     "description": "The Ruby language support for Zed editor",
-    "stars": 141,
+    "stars": 142,
     "forks": 35,
     "topics": [
       "ruby",
@@ -217,7 +217,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2024-10-11T18:22:02Z",
-    "updated_at": "2026-12-07T09:33:11Z",
+    "updated_at": "2026-12-09T16:08:11Z",
     "pushed_at": "2026-11-28T06:33:23Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
@@ -5361,7 +5361,7 @@
     "license": "MPL-2.0",
     "created_at": "2025-01-04T04:36:16Z",
     "updated_at": "2026-11-21T02:56:04Z",
-    "pushed_at": "2026-11-30T11:42:47Z",
+    "pushed_at": "2026-12-09T12:49:31Z",
     "discovered_at": "2026-05-19T19:54:12.054Z",
     "official": false
   },
@@ -6513,7 +6513,7 @@
     "url": "https://github.com/wnkz/monoglow.nvim",
     "description": "🎆 A dark, mostly monochrome colorscheme with a touch of glowing.",
     "stars": 177,
-    "forks": 14,
+    "forks": 13,
     "topics": [
       "ghostty-theme",
       "neovim",
@@ -17724,7 +17724,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-09T06:55:48Z",
+    "pushed_at": "2026-12-09T12:49:41Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -31279,7 +31279,7 @@
     "name": "aefly/orng",
     "url": "https://github.com/aefly/orng",
     "description": "🍊 Your editor called — it wants more orange. Bold accents, crisp contrast, dark & light.",
-    "stars": 1,
+    "stars": 0,
     "forks": 0,
     "topics": [
       "zed",
@@ -31288,7 +31288,7 @@
     "language": null,
     "license": "MIT",
     "created_at": "2026-07-02T02:24:26Z",
-    "updated_at": "2026-12-09T04:58:07Z",
+    "updated_at": "2026-12-09T16:09:06Z",
     "pushed_at": "2026-08-21T10:05:15Z",
     "discovered_at": "2026-07-02T00:39:46.448Z",
     "official": true
@@ -34976,7 +34976,7 @@
     "name": "grunmin/dsh-acp-enhanced",
     "url": "https://github.com/grunmin/dsh-acp-enhanced",
     "description": "Enhanced ACP (Agent Client Protocol) server for DeepSeek Harness (dsh) — drop-in bridge for the Zed editor: block-level streaming, usage/stat telemetry, model & reasoning-effort switching, permission presets, session resume & archive. Install: dsh plugin add",
-    "stars": 9,
+    "stars": 8,
     "forks": 4,
     "topics": [
       "acp",
@@ -34992,7 +34992,7 @@
     "language": "JavaScript",
     "license": "MIT",
     "created_at": "2026-08-14T00:48:20Z",
-    "updated_at": "2026-12-09T09:16:59Z",
+    "updated_at": "2026-12-09T18:09:18Z",
     "pushed_at": "2026-11-24T23:56:16Z",
     "discovered_at": "2026-08-15T18:51:44.196Z",
     "official": false
@@ -36501,7 +36501,7 @@
     "license": "MIT",
     "created_at": "2026-09-07T16:00:35Z",
     "updated_at": "2026-11-16T01:20:52Z",
-    "pushed_at": "2026-12-09T01:36:26Z",
+    "pushed_at": "2026-12-09T18:43:09Z",
     "discovered_at": "2026-09-07T18:46:27.369Z",
     "official": false
   },
@@ -36535,7 +36535,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-09-03T18:54:22Z",
     "updated_at": "2026-12-07T21:01:14Z",
-    "pushed_at": "2026-12-08T17:23:24Z",
+    "pushed_at": "2026-12-09T15:41:50Z",
     "discovered_at": "2026-09-09T01:10:37.044Z",
     "official": false
   },
@@ -41140,7 +41140,7 @@
     "license": "MIT",
     "created_at": "2026-10-20T14:21:20Z",
     "updated_at": "2026-11-25T14:55:47Z",
-    "pushed_at": "2026-12-08T11:20:34Z",
+    "pushed_at": "2026-12-09T15:41:41Z",
     "discovered_at": "2026-10-20T18:50:37.100Z",
     "official": false
   },
@@ -43495,7 +43495,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-14T10:31:30Z",
     "updated_at": "2026-11-18T17:12:17Z",
-    "pushed_at": "2026-12-02T17:06:25Z",
+    "pushed_at": "2026-12-09T17:05:26Z",
     "discovered_at": "2026-11-15T06:43:55.459Z",
     "official": false
   },
@@ -43999,7 +43999,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-20T19:34:35Z",
     "updated_at": "2026-11-20T19:34:50Z",
-    "pushed_at": "2026-11-23T13:05:38Z",
+    "pushed_at": "2026-12-09T13:20:44Z",
     "discovered_at": "2026-11-21T00:51:13.839Z",
     "official": false
   },
@@ -45965,6 +45965,32 @@
     "updated_at": "2026-11-01T21:01:48Z",
     "pushed_at": "2026-11-01T20:07:01Z",
     "discovered_at": "2026-12-09T00:53:38.148Z",
+    "official": false
+  },
+  "magomedov-dev/nixos-config": {
+    "name": "magomedov-dev/nixos-config",
+    "url": "https://github.com/magomedov-dev/nixos-config",
+    "description": "Декларативная NixOS-конфигурация: flake + home-manager, GNOME 50 Wayland-only, gruvbox-material-hard, Zed + nixvim, Ghostty + fish + zellij",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "dotfiles",
+      "gnome",
+      "gruvbox",
+      "home-manager",
+      "nix-flakes",
+      "nixos",
+      "nixos-config",
+      "nixvim",
+      "wayland",
+      "zed-editor"
+    ],
+    "language": "Nix",
+    "license": "MIT",
+    "created_at": "2026-12-09T17:27:33Z",
+    "updated_at": "2026-12-09T17:28:24Z",
+    "pushed_at": "2026-12-09T17:28:16Z",
+    "discovered_at": "2026-12-09T18:44:06.807Z",
     "official": false
   }
 }
