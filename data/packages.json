@@ -1097,7 +1097,7 @@
     "name": "kennyheard/zed-theme-zen",
     "url": "https://github.com/kennyheard/zed-theme-zen",
     "description": "A Zed theme designed for clarity and focus.",
-    "stars": 5,
+    "stars": 6,
     "forks": 1,
     "topics": [
       "zed",
@@ -1107,7 +1107,7 @@
     "language": null,
     "license": "MIT",
     "created_at": "2025-08-13T13:42:09Z",
-    "updated_at": "2026-10-09T09:29:19Z",
+    "updated_at": "2026-12-09T06:27:31Z",
     "pushed_at": "2026-09-22T22:07:04Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
@@ -5083,7 +5083,7 @@
     "name": "Dylanmurzello/zed-android-port",
     "url": "https://github.com/Dylanmurzello/zed-android-port",
     "description": "Native Android port of the Zed code editor,  gpui rendering through Vulkan, integrated Termux for LSPs and tooling, remote SSH support. Runs as an APK on tablets and Android desktop modes.",
-    "stars": 291,
+    "stars": 292,
     "forks": 30,
     "topics": [
       "android",
@@ -5110,7 +5110,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-05-07T00:12:10Z",
-    "updated_at": "2026-12-08T23:07:03Z",
+    "updated_at": "2026-12-09T06:21:39Z",
     "pushed_at": "2026-12-03T00:38:59Z",
     "discovered_at": "2026-05-19T19:54:12.053Z",
     "official": false
@@ -17724,7 +17724,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-08T18:44:20Z",
+    "pushed_at": "2026-12-09T00:54:07Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -31279,7 +31279,7 @@
     "name": "aefly/orng",
     "url": "https://github.com/aefly/orng",
     "description": "🍊 Your editor called — it wants more orange. Bold accents, crisp contrast, dark & light.",
-    "stars": 0,
+    "stars": 1,
     "forks": 0,
     "topics": [
       "zed",
@@ -31288,7 +31288,7 @@
     "language": null,
     "license": "MIT",
     "created_at": "2026-07-02T02:24:26Z",
-    "updated_at": "2026-08-21T10:06:48Z",
+    "updated_at": "2026-12-09T04:58:07Z",
     "pushed_at": "2026-08-21T10:05:15Z",
     "discovered_at": "2026-07-02T00:39:46.448Z",
     "official": true
@@ -36501,7 +36501,7 @@
     "license": "MIT",
     "created_at": "2026-09-07T16:00:35Z",
     "updated_at": "2026-11-16T01:20:52Z",
-    "pushed_at": "2026-12-08T23:52:15Z",
+    "pushed_at": "2026-12-09T01:36:26Z",
     "discovered_at": "2026-09-07T18:46:27.369Z",
     "official": false
   },
@@ -39489,7 +39489,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-08T21:44:34Z",
+    "pushed_at": "2026-12-09T06:13:59Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -42233,7 +42233,7 @@
     "license": "MIT",
     "created_at": "2026-11-01T01:34:22Z",
     "updated_at": "2026-11-16T15:05:06Z",
-    "pushed_at": "2026-12-06T16:54:19Z",
+    "pushed_at": "2026-12-09T04:01:21Z",
     "discovered_at": "2026-11-01T12:43:52.373Z",
     "official": false
   },
@@ -42837,8 +42837,8 @@
     "name": "WenYin-Community/ZedG",
     "url": "https://github.com/WenYin-Community/ZedG",
     "description": "Simplified Chinese build of the Zed editor, auto-translated and rebuilt via CI.",
-    "stars": 40,
-    "forks": 5,
+    "stars": 41,
+    "forks": 6,
     "topics": [
       "ai-translation",
       "chinese",
@@ -42860,8 +42860,8 @@
     "language": "Python",
     "license": "MIT",
     "created_at": "2026-11-02T13:18:49Z",
-    "updated_at": "2026-12-07T03:13:27Z",
-    "pushed_at": "2026-12-08T06:58:01Z",
+    "updated_at": "2026-12-09T06:25:45Z",
+    "pushed_at": "2026-12-09T05:16:34Z",
     "discovered_at": "2026-11-07T06:44:02.081Z",
     "official": false
   },
@@ -44591,7 +44591,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-11-24T09:54:29Z",
     "updated_at": "2026-11-30T06:59:52Z",
-    "pushed_at": "2026-12-08T14:49:50Z",
+    "pushed_at": "2026-12-09T06:21:53Z",
     "discovered_at": "2026-11-24T12:43:54.031Z",
     "official": false
   },
@@ -45467,7 +45467,7 @@
     "license": "MIT",
     "created_at": "2026-05-26T09:59:19Z",
     "updated_at": "2026-12-02T21:32:51Z",
-    "pushed_at": "2026-12-07T05:35:04Z",
+    "pushed_at": "2026-12-09T05:40:45Z",
     "discovered_at": "2026-12-01T18:51:01.485Z",
     "official": false
   },

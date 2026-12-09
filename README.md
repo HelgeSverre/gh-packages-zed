@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **1998** |
 | In official registry | 1380 |
 | Discovered via topics | 618 |
-| Last updated | 2026-12-09 00:53 UTC |
+| Last updated | 2026-12-09 06:55 UTC |
 
 ### By capability
 
@@ -120,6 +120,7 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-09 | Zed extension that formats and lints HTML templates with djL... |
 | [briar-systems/mach-zed](https://github.com/briar-systems/mach-zed) | 0 | 2026-12-08 | Mach language support for Zed including syntax highlighting,... |
 | [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-08 | Phalcon Volt template support for Zed: syntax highlighting a... |
 | [casoon/zed-godot-enhanced](https://github.com/casoon/zed-godot-enhanced) | 3 | 2026-12-08 | Zed Godot Enhanced ExtensionComplete Godot support for Zed E... |
@@ -136,7 +137,6 @@ cd website && npm install && npm run dev
 | [kevcamel/vscode_dark_modern.zed](https://github.com/kevcamel/vscode_dark_modern.zed) | 66 | 2026-12-07 | VS Code Dark Modern theme for Zed |
 | [peteruithoven/total](https://github.com/peteruithoven/total) | 0 | 2026-12-06 | Zed extension that adds up a list of numbers or prices |
 | [tcagriz/hadal-zed](https://github.com/tcagriz/hadal-zed) | 0 | 2026-12-06 | Hadal Abyss dark theme for Zed, based on the VS Code Abyss p... |
-| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-06 | Zed extension that formats and lints HTML templates with djL... |
 | [FollowTheProcess/zed-txtar](https://github.com/FollowTheProcess/zed-txtar) | 1 | 2026-12-06 | A Zed extension providing syntax highlighting for txtar file... |
 | [jack2000-dev/clear-glass-theme](https://github.com/jack2000-dev/clear-glass-theme) | 0 | 2026-12-06 | Clean, glassy macOS Graphite light and dark themes for Zed w... |
 | [ChemisTechlabs/zed-firebase-security-rules](https://github.com/ChemisTechlabs/zed-firebase-security-rules) | 4 | 2026-12-06 | A Firebase Security Rules language syntax highlight extensio... |
@@ -145,6 +145,7 @@ cd website && npm install && npm run dev
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-09T06:55 | 0 | 811 | 2565 |
 | 2026-12-09T00:53 | 1 | 810 | 2565 |
 | 2026-12-08T18:43 | 0 | 811 | 2565 |
 | 2026-12-08T12:44 | 1 | 810 | 2565 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-07T12:45 | 2 | 808 | 2563 |
 | 2026-12-07T06:57 | 1 | 808 | 2562 |
 | 2026-12-07T00:54 | 6 | 803 | 2562 |
-| 2026-12-06T18:43 | 0 | 806 | 2558 |
 
 ---
 
