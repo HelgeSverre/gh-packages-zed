@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **1998** |
 | In official registry | 1380 |
 | Discovered via topics | 618 |
-| Last updated | 2026-12-10 12:51 UTC |
+| Last updated | 2026-12-10 18:47 UTC |
 
 ### By capability
 
@@ -108,7 +108,7 @@ cd website && npm install && npm run dev
 | [zed-extensions/postgres-context-server](https://github.com/zed-extensions/postgres-context-server) | 198 | An extension providing a Model Context Server extension for PostgreSQL |
 | [zed-extensions/java](https://github.com/zed-extensions/java) | 188 | Extension for Zed to support Java |
 | [zed-extensions/vue](https://github.com/zed-extensions/vue) | 187 | Vue support |
-| [huacnlee/zed-theme-macos-classic](https://github.com/huacnlee/zed-theme-macos-classic) | 179 | A macOS native style theme for Zed, let it same like native app in macOS. |
+| [huacnlee/zed-theme-macos-classic](https://github.com/huacnlee/zed-theme-macos-classic) | 180 | A macOS native style theme for Zed, let it same like native app in macOS. |
 | [zed-extensions/git_firefly](https://github.com/zed-extensions/git_firefly) | 161 |  |
 | [zed-extensions/swift](https://github.com/zed-extensions/swift) | 149 | Extension for Zed to support Swift |
 | [thedadams/zed-comment](https://github.com/thedadams/zed-comment) | 148 | A comment extension for the Zed editor |
@@ -120,6 +120,8 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 225 | 2026-12-10 | Zed plugin for automatic time tracking and metrics generated... |
+| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 105 | 2026-12-10 | True Dark Theme for Zed IDE |
 | [hisyam-zayd/mermaid-preview](https://github.com/hisyam-zayd/mermaid-preview) | 0 | 2026-12-10 | Interactive live preview for Mermaid diagrams in Zed — zero-... |
 | [chaliidesigns/chalii-zed](https://github.com/chaliidesigns/chalii-zed) | 0 | 2026-12-10 | Chalii themes for Zed — premium light and dark with warm ora... |
 | [husur/gradle-catalog-lsp](https://github.com/husur/gradle-catalog-lsp) | 0 | 2026-12-10 | Zed extension: shows newer versions of the libraries and plu... |
@@ -129,7 +131,6 @@ cd website && npm install && npm run dev
 | [ManuLinares/c3-zed](https://github.com/ManuLinares/c3-zed) | 6 | 2026-12-10 | Language support for Zed editor |
 | [mahdirra/erosion](https://github.com/mahdirra/erosion) | 0 | 2026-12-09 | A collection of themes combining different visual influences... |
 | [adrijshikhar/zed-htmx](https://github.com/adrijshikhar/zed-htmx) | 0 | 2026-12-09 | HTMX 2.0 language server extension for the Zed editor, power... |
-| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 105 | 2026-12-09 | True Dark Theme for Zed IDE |
 | [casoon/zed-godot-enhanced](https://github.com/casoon/zed-godot-enhanced) | 3 | 2026-12-09 | Godot support for the Zed editor: GDScript and GDShader lang... |
 | [briar-systems/mach-zed](https://github.com/briar-systems/mach-zed) | 0 | 2026-12-08 | Mach language support for Zed including syntax highlighting,... |
 | [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-08 | Phalcon Volt template support for Zed: syntax highlighting a... |
@@ -139,12 +140,12 @@ cd website && npm install && npm run dev
 | [cr7hibiki/marathon-carbon-zed](https://github.com/cr7hibiki/marathon-carbon-zed) | 0 | 2026-12-08 | A dark and light theme for Zed: six-step graphite layering a... |
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-07 | Zed editor support for Carve, a modern light markup language |
 | [pngdrift/zed-actionscript](https://github.com/pngdrift/zed-actionscript) | 3 | 2026-12-07 | ActionScript language support for Zed editor |
-| [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 225 | 2026-12-07 | Zed plugin for automatic time tracking and metrics generated... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-10T18:47 | 1 | 811 | 2568 |
 | 2026-12-10T12:51 | 2 | 809 | 2567 |
 | 2026-12-10T06:55 | 0 | 810 | 2566 |
 | 2026-12-10T01:00 | 0 | 810 | 2566 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-09T00:53 | 1 | 810 | 2565 |
 | 2026-12-08T18:43 | 0 | 811 | 2565 |
 | 2026-12-08T12:44 | 1 | 810 | 2565 |
-| 2026-12-08T06:47 | 1 | 810 | 2564 |
 
 ---
 
