@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **1998** |
 | In official registry | 1380 |
 | Discovered via topics | 618 |
-| Last updated | 2026-12-10 01:00 UTC |
+| Last updated | 2026-12-10 06:55 UTC |
 
 ### By capability
 
@@ -120,7 +120,9 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
-| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-09 | Zed extension that formats and lints HTML templates with djL... |
+| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-10 | Zed extension that formats and lints HTML templates with djL... |
+| [zed-extensions/ruby](https://github.com/zed-extensions/ruby) | 142 | 2026-12-10 | The Ruby language support for Zed editor |
+| [ManuLinares/c3-zed](https://github.com/ManuLinares/c3-zed) | 6 | 2026-12-10 | Language support for Zed editor |
 | [adrijshikhar/zed-htmx](https://github.com/adrijshikhar/zed-htmx) | 0 | 2026-12-09 | HTMX 2.0 language server extension for the Zed editor, power... |
 | [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 105 | 2026-12-09 | True Dark Theme for Zed IDE |
 | [casoon/zed-godot-enhanced](https://github.com/casoon/zed-godot-enhanced) | 3 | 2026-12-09 | Godot support for the Zed editor: GDScript and GDShader lang... |
@@ -138,13 +140,12 @@ cd website && npm install && npm run dev
 | [kevcamel/vscode_dark_modern.zed](https://github.com/kevcamel/vscode_dark_modern.zed) | 66 | 2026-12-07 | VS Code Dark Modern theme for Zed |
 | [peteruithoven/total](https://github.com/peteruithoven/total) | 0 | 2026-12-06 | Zed extension that adds up a list of numbers or prices |
 | [tcagriz/hadal-zed](https://github.com/tcagriz/hadal-zed) | 0 | 2026-12-06 | Hadal Abyss dark theme for Zed, based on the VS Code Abyss p... |
-| [FollowTheProcess/zed-txtar](https://github.com/FollowTheProcess/zed-txtar) | 1 | 2026-12-06 | A Zed extension providing syntax highlighting for txtar file... |
-| [jack2000-dev/clear-glass-theme](https://github.com/jack2000-dev/clear-glass-theme) | 0 | 2026-12-06 | Clean, glassy macOS Graphite light and dark themes for Zed w... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-10T06:55 | 0 | 810 | 2566 |
 | 2026-12-10T01:00 | 0 | 810 | 2566 |
 | 2026-12-09T18:44 | 1 | 809 | 2566 |
 | 2026-12-09T12:49 | 0 | 809 | 2565 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-08T12:44 | 1 | 810 | 2565 |
 | 2026-12-08T06:47 | 1 | 810 | 2564 |
 | 2026-12-08T00:51 | 0 | 810 | 2563 |
-| 2026-12-07T18:44 | 0 | 810 | 2563 |
 
 ---
 
