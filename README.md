@@ -17,15 +17,15 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **1998** |
 | In official registry | 1380 |
 | Discovered via topics | 618 |
-| Last updated | 2026-12-10 06:55 UTC |
+| Last updated | 2026-12-10 12:51 UTC |
 
 ### By capability
 
 | Type | Count |
 |------|-------|
-| Themes | 858 |
+| Themes | 859 |
 | Grammars | 677 |
-| Language Servers | 654 |
+| Language Servers | 653 |
 | Context Servers | 154 |
 | Snippets | 99 |
 | Slash Commands | 63 |
@@ -70,6 +70,7 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Description |
 |---|---|---|
+| [mahdirra/erosion](https://github.com/mahdirra/erosion) | 0 | A collection of themes combining different visual influences. |
 | [tolga-boop/zed-odile-direct](https://github.com/tolga-boop/zed-odile-direct) | 0 | Zed extension: Odile Direct MCP context server (an AI agent reaches a business b... |
 | [hasirciogluhq/xl-zed](https://github.com/hasirciogluhq/xl-zed) | 0 | Zed extension for xlang: syntax highlighting, language declaration and toolchain... |
 | [cr7hibiki/marathon-carbon-zed](https://github.com/cr7hibiki/marathon-carbon-zed) | 0 | A dark and light theme for Zed: six-step graphite layering and a dual acid/viole... |
@@ -89,7 +90,6 @@ cd website && npm install && npm run dev
 | [tcagriz/hadal-zed](https://github.com/tcagriz/hadal-zed) | 0 | Hadal Abyss dark theme for Zed, based on the VS Code Abyss palette |
 | [TheGiraffe3/zed-bzw-highlighter](https://github.com/TheGiraffe3/zed-bzw-highlighter) | 0 | A Zed extension that provides a language highlighter for BZFlag map files. |
 | [WenYin-Community/zed-sync](https://github.com/WenYin-Community/zed-sync) | 0 | Bidirectional Zed settings and extension-list sync for GitHub Gist and WebDAV, w... |
-| [Seregams/zed-dependency-guard](https://github.com/Seregams/zed-dependency-guard) | 0 | Outdated dependencies and known vulnerabilities inline in package.json and compo... |
 
 ## Top starred (under 500)
 
@@ -97,7 +97,7 @@ cd website && npm install && npm run dev
 |---|---|---|
 | [biomejs/biome-zed](https://github.com/biomejs/biome-zed) | 466 | Biome extension for Zed |
 | [xhyrom/zed-discord-presence](https://github.com/xhyrom/zed-discord-presence) | 415 | extension for zed that adds support for discord rich presence using lsp |
-| [jenslys/zed-catppuccin-blur](https://github.com/jenslys/zed-catppuccin-blur) | 345 | Catppuccin Theme but as blurred variants + custom ones |
+| [jenslys/zed-catppuccin-blur](https://github.com/jenslys/zed-catppuccin-blur) | 346 | Catppuccin Theme but as blurred variants + custom ones |
 | [oxc-project/oxc-zed](https://github.com/oxc-project/oxc-zed) | 256 | Oxc extension for Zed |
 | [catppuccin/zed-icons](https://github.com/catppuccin/zed-icons) | 240 | 🦊 Soothing pastel icons for Zed |
 | [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 225 | Zed plugin for automatic time tracking and metrics generated from your programmi... |
@@ -120,9 +120,14 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [hisyam-zayd/mermaid-preview](https://github.com/hisyam-zayd/mermaid-preview) | 0 | 2026-12-10 | Interactive live preview for Mermaid diagrams in Zed — zero-... |
+| [chaliidesigns/chalii-zed](https://github.com/chaliidesigns/chalii-zed) | 0 | 2026-12-10 | Chalii themes for Zed — premium light and dark with warm ora... |
+| [husur/gradle-catalog-lsp](https://github.com/husur/gradle-catalog-lsp) | 0 | 2026-12-10 | Zed extension: shows newer versions of the libraries and plu... |
+| [husur/android-resources-lsp](https://github.com/husur/android-resources-lsp) | 0 | 2026-12-10 | Zed extension: shows the text of Android string resources (R... |
 | [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-10 | Zed extension that formats and lints HTML templates with djL... |
 | [zed-extensions/ruby](https://github.com/zed-extensions/ruby) | 142 | 2026-12-10 | The Ruby language support for Zed editor |
 | [ManuLinares/c3-zed](https://github.com/ManuLinares/c3-zed) | 6 | 2026-12-10 | Language support for Zed editor |
+| [mahdirra/erosion](https://github.com/mahdirra/erosion) | 0 | 2026-12-09 | A collection of themes combining different visual influences... |
 | [adrijshikhar/zed-htmx](https://github.com/adrijshikhar/zed-htmx) | 0 | 2026-12-09 | HTMX 2.0 language server extension for the Zed editor, power... |
 | [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 105 | 2026-12-09 | True Dark Theme for Zed IDE |
 | [casoon/zed-godot-enhanced](https://github.com/casoon/zed-godot-enhanced) | 3 | 2026-12-09 | Godot support for the Zed editor: GDScript and GDShader lang... |
@@ -135,16 +140,12 @@ cd website && npm install && npm run dev
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-07 | Zed editor support for Carve, a modern light markup language |
 | [pngdrift/zed-actionscript](https://github.com/pngdrift/zed-actionscript) | 3 | 2026-12-07 | ActionScript language support for Zed editor |
 | [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 225 | 2026-12-07 | Zed plugin for automatic time tracking and metrics generated... |
-| [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 21 | 2026-12-07 | Spring Boot language intelligence for Zed, powered by the of... |
-| [rskulles/zed-bazel](https://github.com/rskulles/zed-bazel) | 0 | 2026-12-07 | Bazel & Starlark extension for Zed with automatic starpls LS... |
-| [kevcamel/vscode_dark_modern.zed](https://github.com/kevcamel/vscode_dark_modern.zed) | 66 | 2026-12-07 | VS Code Dark Modern theme for Zed |
-| [peteruithoven/total](https://github.com/peteruithoven/total) | 0 | 2026-12-06 | Zed extension that adds up a list of numbers or prices |
-| [tcagriz/hadal-zed](https://github.com/tcagriz/hadal-zed) | 0 | 2026-12-06 | Hadal Abyss dark theme for Zed, based on the VS Code Abyss p... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-10T12:51 | 2 | 809 | 2567 |
 | 2026-12-10T06:55 | 0 | 810 | 2566 |
 | 2026-12-10T01:00 | 0 | 810 | 2566 |
 | 2026-12-09T18:44 | 1 | 809 | 2566 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-08T18:43 | 0 | 811 | 2565 |
 | 2026-12-08T12:44 | 1 | 810 | 2565 |
 | 2026-12-08T06:47 | 1 | 810 | 2564 |
-| 2026-12-08T00:51 | 0 | 810 | 2563 |
 
 ---
 

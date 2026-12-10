@@ -3370,7 +3370,7 @@
     "name": "jenslys/zed-catppuccin-blur",
     "url": "https://github.com/jenslys/zed-catppuccin-blur",
     "description": "Catppuccin Theme but as blurred variants + custom ones",
-    "stars": 345,
+    "stars": 346,
     "forks": 16,
     "topics": [
       "catppuccin",
@@ -3382,7 +3382,7 @@
     "language": "Python",
     "license": "MIT",
     "created_at": "2024-07-12T16:43:02Z",
-    "updated_at": "2026-12-08T06:02:52Z",
+    "updated_at": "2026-12-10T11:30:22Z",
     "pushed_at": "2026-09-19T12:23:12Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
@@ -5083,7 +5083,7 @@
     "name": "Dylanmurzello/zed-android-port",
     "url": "https://github.com/Dylanmurzello/zed-android-port",
     "description": "Native Android port of the Zed code editor,  gpui rendering through Vulkan, integrated Termux for LSPs and tooling, remote SSH support. Runs as an APK on tablets and Android desktop modes.",
-    "stars": 293,
+    "stars": 294,
     "forks": 30,
     "topics": [
       "android",
@@ -5110,7 +5110,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-05-07T00:12:10Z",
-    "updated_at": "2026-12-09T21:13:48Z",
+    "updated_at": "2026-12-10T09:39:40Z",
     "pushed_at": "2026-12-03T00:38:59Z",
     "discovered_at": "2026-05-19T19:54:12.053Z",
     "official": false
@@ -17724,7 +17724,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-10T01:00:53Z",
+    "pushed_at": "2026-12-10T06:56:09Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -27447,7 +27447,7 @@
     "language": null,
     "license": "MIT",
     "created_at": "2024-05-17T15:44:22Z",
-    "updated_at": "2026-12-03T15:29:36Z",
+    "updated_at": "2026-12-10T11:15:15Z",
     "pushed_at": "2026-12-07T03:35:49Z",
     "discovered_at": "2026-05-20T03:49:49.286Z",
     "official": false
@@ -30890,7 +30890,7 @@
     "license": "MIT",
     "created_at": "2026-05-02T07:08:10Z",
     "updated_at": "2026-12-07T02:09:36Z",
-    "pushed_at": "2026-12-07T02:06:43Z",
+    "pushed_at": "2026-12-10T09:21:02Z",
     "discovered_at": "2026-06-22T00:44:44.144Z",
     "official": false
   },
@@ -32430,7 +32430,7 @@
     "name": "luceat-lux-vestra/zed-spring-tools",
     "url": "https://github.com/luceat-lux-vestra/zed-spring-tools",
     "description": "Spring Boot language intelligence for Zed, powered by the official standalone Spring Tools language server. Complements Zed's Java extension. Registry publication pending.",
-    "stars": 21,
+    "stars": 22,
     "forks": 3,
     "topics": [
       "java",
@@ -32445,7 +32445,7 @@
     "language": "JavaScript",
     "license": "Apache-2.0",
     "created_at": "2026-07-17T11:35:16Z",
-    "updated_at": "2026-12-07T02:07:18Z",
+    "updated_at": "2026-12-10T07:50:42Z",
     "pushed_at": "2026-12-07T12:22:57Z",
     "discovered_at": "2026-07-17T13:05:18.546Z",
     "official": false
@@ -33052,26 +33052,6 @@
     "updated_at": "2026-08-29T15:55:03Z",
     "pushed_at": "2026-08-29T15:54:43Z",
     "discovered_at": "2026-07-28T07:34:46.548Z",
-    "official": false
-  },
-  "brendan-corrigan/zed-emmylua": {
-    "name": "brendan-corrigan/zed-EmmyLua",
-    "url": "https://github.com/brendan-corrigan/zed-EmmyLua",
-    "description": "Zed extension for the EmmyLua language server and debugger.",
-    "stars": 0,
-    "forks": 0,
-    "topics": [
-      "emmylua",
-      "lua",
-      "zed",
-      "zed-extension"
-    ],
-    "language": "Rust",
-    "license": "Apache-2.0",
-    "created_at": "2025-07-26T12:25:56Z",
-    "updated_at": "2025-07-27T10:24:26Z",
-    "pushed_at": "2025-07-27T10:24:22Z",
-    "discovered_at": "2026-07-28T07:34:46.549Z",
     "official": false
   },
   "vetr0s/zed_odin_template": {
@@ -39489,7 +39469,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-10T06:04:47Z",
+    "pushed_at": "2026-12-10T09:52:47Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -41831,7 +41811,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-10-28T15:00:02Z",
     "updated_at": "2026-11-09T10:51:25Z",
-    "pushed_at": "2026-11-26T07:07:09Z",
+    "pushed_at": "2026-12-10T07:05:55Z",
     "discovered_at": "2026-10-29T12:46:50.748Z",
     "official": false
   },
@@ -41865,7 +41845,7 @@
     "license": "MIT",
     "created_at": "2026-10-29T09:01:07Z",
     "updated_at": "2026-10-29T11:51:50Z",
-    "pushed_at": "2026-12-06T06:59:53Z",
+    "pushed_at": "2026-12-10T11:23:49Z",
     "discovered_at": "2026-10-29T12:46:50.748Z",
     "official": false
   },
@@ -41973,7 +41953,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-10-29T15:51:54Z",
     "updated_at": "2026-10-29T15:54:41Z",
-    "pushed_at": "2026-11-19T07:07:02Z",
+    "pushed_at": "2026-12-10T07:05:48Z",
     "discovered_at": "2026-10-29T18:44:18.672Z",
     "official": false
   },
@@ -42068,7 +42048,7 @@
     "name": "pridees/zed-vim-keymapping",
     "url": "https://github.com/pridees/zed-vim-keymapping",
     "description": "Zed LazyVim curated configured keymap ",
-    "stars": 4,
+    "stars": 5,
     "forks": 1,
     "topics": [
       "lazyvim",
@@ -42079,7 +42059,7 @@
     "language": "JavaScript",
     "license": "MIT",
     "created_at": "2026-10-30T14:39:26Z",
-    "updated_at": "2026-11-30T16:44:57Z",
+    "updated_at": "2026-12-10T09:57:40Z",
     "pushed_at": "2026-12-01T15:59:33Z",
     "discovered_at": "2026-10-31T18:43:55.773Z",
     "official": false
@@ -42458,7 +42438,7 @@
     "license": "MIT",
     "created_at": "2026-05-06T12:56:51Z",
     "updated_at": "2026-11-05T15:51:31Z",
-    "pushed_at": "2026-11-05T15:51:26Z",
+    "pushed_at": "2026-12-10T09:29:56Z",
     "discovered_at": "2026-11-04T12:44:01.919Z",
     "official": false
   },
@@ -42488,7 +42468,7 @@
     "license": "MIT",
     "created_at": "2021-07-23T12:37:58Z",
     "updated_at": "2026-11-06T20:48:06Z",
-    "pushed_at": "2026-11-05T15:54:18Z",
+    "pushed_at": "2026-12-10T09:32:50Z",
     "discovered_at": "2026-11-04T12:44:01.921Z",
     "official": false
   },
@@ -42861,7 +42841,7 @@
     "license": "MIT",
     "created_at": "2026-11-02T13:18:49Z",
     "updated_at": "2026-12-09T06:25:45Z",
-    "pushed_at": "2026-12-09T05:16:34Z",
+    "pushed_at": "2026-12-10T11:34:22Z",
     "discovered_at": "2026-11-07T06:44:02.081Z",
     "official": false
   },
@@ -44935,7 +44915,7 @@
     "name": "miskiewiczm/foxberry",
     "url": "https://github.com/miskiewiczm/foxberry",
     "description": "A light Nord theme for the terminal, editors, prompt and slides",
-    "stars": 108,
+    "stars": 109,
     "forks": 3,
     "topics": [
       "colorscheme",
@@ -44948,8 +44928,8 @@
     "language": "HTML",
     "license": "MIT",
     "created_at": "2026-11-22T22:06:59Z",
-    "updated_at": "2026-12-07T12:28:34Z",
-    "pushed_at": "2026-12-09T23:53:32Z",
+    "updated_at": "2026-12-10T09:06:54Z",
+    "pushed_at": "2026-12-10T11:12:51Z",
     "discovered_at": "2026-11-28T00:51:43.323Z",
     "official": false
   },
@@ -45314,7 +45294,7 @@
     "name": "alibi85/blade-runner-zed",
     "url": "https://github.com/alibi85/blade-runner-zed",
     "description": "Neon-noir Blade Runner theme for Zed with multi-tier sbix glow typography (Meslo Glow).",
-    "stars": 6,
+    "stars": 7,
     "forks": 0,
     "topics": [
       "blade-runner",
@@ -45330,7 +45310,7 @@
     "language": null,
     "license": "MIT",
     "created_at": "2026-11-30T04:13:41Z",
-    "updated_at": "2026-12-07T11:08:04Z",
+    "updated_at": "2026-12-10T08:20:25Z",
     "pushed_at": "2026-12-02T20:05:00Z",
     "discovered_at": "2026-12-01T01:09:39.878Z",
     "official": false
@@ -45991,6 +45971,57 @@
     "updated_at": "2026-12-09T17:28:24Z",
     "pushed_at": "2026-12-09T17:28:16Z",
     "discovered_at": "2026-12-09T18:44:06.807Z",
+    "official": false
+  },
+  "mahdirra/erosion": {
+    "name": "mahdirra/erosion",
+    "url": "https://github.com/mahdirra/erosion",
+    "description": "A collection of themes combining different visual influences.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "color-scheme",
+      "dark-theme",
+      "editor-theme",
+      "light-theme",
+      "syntax-highlighting",
+      "zed-extension",
+      "zed-theme"
+    ],
+    "language": null,
+    "license": "MIT",
+    "created_at": "2026-12-09T21:03:50Z",
+    "updated_at": "2026-12-10T12:01:26Z",
+    "pushed_at": "2026-12-09T22:43:05Z",
+    "discovered_at": "2026-12-10T12:51:47.393Z",
+    "official": false
+  },
+  "niceduckdev/dotfiles": {
+    "name": "niceduckdev/dotfiles",
+    "url": "https://github.com/niceduckdev/dotfiles",
+    "description": "My dotfiles for my macOS and NixOS installs",
+    "stars": 3,
+    "forks": 0,
+    "topics": [
+      "gitconfig",
+      "gnome-desktop",
+      "kitty-terminal",
+      "macbook-pro",
+      "nixos",
+      "nixos-dotfiles",
+      "nvim",
+      "nvim-config",
+      "nvim-configs",
+      "nvim-lua",
+      "zed",
+      "zed-editor"
+    ],
+    "language": "Lua",
+    "license": null,
+    "created_at": "2024-06-24T17:33:14Z",
+    "updated_at": "2026-12-10T10:27:00Z",
+    "pushed_at": "2026-12-10T10:27:17Z",
+    "discovered_at": "2026-12-10T12:51:47.395Z",
     "official": false
   }
 }
