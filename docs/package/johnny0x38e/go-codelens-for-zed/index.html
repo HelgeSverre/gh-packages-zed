@@ -1,0 +1,187 @@
+<!DOCTYPE html><html lang="en" class="h-full antialiased"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Go CodeLens - Zed Extension Safari</title><meta name="description" content="Shows symbol reference counts and interface implementation relationships for Go code in Zed, with click-to-navigate support."><link rel="canonical" href="https://helgesverre.github.io/gh-packages-zed/package/johnny0x38e/go-codelens-for-zed/"><!-- Open Graph --><meta property="og:type" content="website"><meta property="og:title" content="Go CodeLens - Zed Extension Safari"><meta property="og:description" content="Shows symbol reference counts and interface implementation relationships for Go code in Zed, with click-to-navigate support."><meta property="og:url" content="https://helgesverre.github.io/gh-packages-zed/package/johnny0x38e/go-codelens-for-zed/"><meta property="og:image" content="https://helgesverre.github.io/gh-packages-zed/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Zed Extension Safari"><!-- Twitter Card --><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Go CodeLens - Zed Extension Safari"><meta name="twitter:description" content="Shows symbol reference counts and interface implementation relationships for Go code in Zed, with click-to-navigate support."><meta name="twitter:image" content="https://helgesverre.github.io/gh-packages-zed/og-image.png"><link rel="icon" type="image/png" href="/gh-packages-zed/favicon.png"><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="animate"><script type="module" src="/gh-packages-zed/_astro/ClientRouter.astro_astro_type_script_index_0_lang.ClVLs1kt.js"></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Go CodeLens","description":"Shows symbol reference counts and interface implementation relationships for Go code in Zed, with click-to-navigate support.","applicationCategory":"DeveloperApplication","operatingSystem":"macOS, Linux, Windows","url":"https://zed.dev/extensions/go-codelens","codeRepository":"https://github.com/johnny0x38e/go-codelens-for-zed","author":[{"@type":"Person","name":"Johnny Huang"}],"softwareVersion":"0.3.4","license":"MIT","keywords":"language-server","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script><script>
+        (function () {
+            try {
+                var params = new URLSearchParams(window.location.search);
+                var override = params.get('zed-theme');
+                var stored = localStorage.getItem('zed-theme');
+                var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+                var theme = (override === 'light' || override === 'dark')
+                    ? override
+                    : (stored || (prefersDark ? 'dark' : 'light'));
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'light');
+            }
+        })();
+    </script><link rel="stylesheet" href="/gh-packages-zed/_astro/Layout.CGDlMdWE.css"><script type="module" src="/gh-packages-zed/_astro/page.B8i1Zz-u.js"></script></head> <body class="flex h-full flex-col scroll-smooth" style="background:var(--zed-bg);color:var(--zed-text);"> <a href="#main" class="skip-to-content">Skip to content</a> <button id="theme-toggle" type="button" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode" data-astro-transition-persist="astro-fhchcgd7-1"> <svg class="theme-toggle-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <circle cx="12" cy="12" r="4"></circle> <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path> </svg> <svg class="theme-toggle-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path> </svg> </button>  <script type="application/json" id="pkg-extras">{"url":"https://github.com/johnny0x38e/go-codelens-for-zed","language":"Go","license":"MIT","topics":["codelens","codelens-extension","golang","gopls","zed","zed-editor","zed-extension"],"extension":{"authors":["Johnny Huang"],"schema_version":1}}</script> <header class="zed-grid relative" style="border-bottom:1px solid var(--zed-border);"> <div class="max-w-6xl mx-auto px-4 py-8 sm:px-6 lg:px-8"> <nav class="text-sm font-mono mb-10"> <a href="/gh-packages-zed" class="transition hover:underline" style="color:var(--zed-blue-deep);">← All extensions</a> </nav> <div class="max-w-3xl mx-auto text-center"> <div class="font-mono text-xs mb-3" style="color:var(--zed-muted);"> johnny0x38e/go-codelens-for-zed </div> <h1 class="text-4xl sm:text-5xl font-semibold break-words leading-tight tracking-tight" style="color:var(--zed-blue-deep);"> Go CodeLens </h1> <p class="mt-4 text-base sm:text-lg text-pretty" style="color:var(--zed-text-muted);"> Shows symbol reference counts and interface implementation relationships for Go code in Zed, with click-to-navigate support. </p> <div class="mt-5 flex flex-wrap items-center justify-center gap-2"> <span class="cat-badge" data-cat="language-server">Language Server</span> </div> </div> </div> </header> <main id="main" class="flex-1 max-w-6xl mx-auto w-full px-4 py-8 sm:px-6 lg:px-8"> <div class="grid gap-6 lg:grid-cols-[320px_minmax(0,1fr)] lg:items-start"> <aside class="rounded-lg p-5 lg:sticky lg:top-6" style="background:var(--zed-surface);border:1px solid var(--zed-border);"> <div class="flex flex-col gap-3"> <a href="https://zed.dev/extensions/go-codelens" target="_blank" rel="noopener" class="zed-btn-primary inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md text-sm font-medium">
+Open on zed.dev
+<span aria-hidden="true">↗</span> </a> <a href="https://github.com/johnny0x38e/go-codelens-for-zed" target="_blank" rel="noopener" class="zed-btn-ghost inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md text-sm font-medium"> <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"> <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path> </svg>
+View source
+</a> </div> <h2 class="mt-6 text-xs uppercase font-mono" style="color:var(--zed-muted);">Details</h2> <dl class="mt-3"> <div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Version</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">v0.3.4</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Extension ID</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">go-codelens</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Language</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">Go</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">License</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">MIT</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Stars</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">3</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Updated</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">10/22/2026</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Schema</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">v1</dd> </div> <div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Authors</dt> <dd class="mt-1 text-sm" style="color:var(--zed-text);">Johnny Huang</dd> </div> </dl>  <h2 class="mt-5 text-xs uppercase font-mono" style="color:var(--zed-muted);">Topics</h2> <div class="mt-3 flex flex-wrap gap-1.5"> <span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> codelens </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> codelens-extension </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> golang </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> gopls </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> zed </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> zed-editor </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> zed-extension </span> </div>  </aside> <section class="min-w-0 rounded-lg p-5 sm:p-7" style="background:var(--zed-surface);border:1px solid var(--zed-border);"> <article class="prose readme-prose max-w-none"><h1 id="user-content-go-codelens-for-zed"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#go-codelens-for-zed"><span class="heading-anchor-icon">#</span></a>Go CodeLens for Zed</h1>
+<p><strong>English</strong> | <a href="https://github.com/johnny0x38e/go-codelens-for-zed/blob/HEAD/README.zh-CN.md" target="_blank" rel="noopener">简体中文</a></p>
+<p>Shows symbol reference counts and interface implementation relationships for Go code in Zed, with click-to-navigate support.</p>
+<p>Go CodeLens runs alongside <code>gopls</code> as an auxiliary language server. Completion, diagnostics, formatting, rename, and other Go editing features remain with <code>gopls</code>.</p>
+<p>The project was inspired by <a href="https://github.com/anirudhagarwal365/go-implementation-lens">Go Implementation Lens for Visual Studio Code</a>, created by <a href="https://github.com/anirudhagarwal365">Anirudh Agarwal</a>. This repository is an independent implementation for Zed, built on Go's type system.</p>
+<img src="https://raw.githubusercontent.com/johnny0x38e/go-codelens-for-zed/HEAD/assets/screenshot.png" alt="CodeLens">
+<h2 id="user-content-install-the-development-version"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#install-the-development-version"><span class="heading-anchor-icon">#</span></a>Install the development version</h2>
+<p>The extension is not yet available in Zed's extension registry. To try it locally:</p>
+<ol>
+<li>
+<p>Install Zed 1.14.2+, Go 1.27+, Rust with the <code>wasm32-wasip2</code> target, and just 1.56+.</p>
+</li>
+<li>
+<p>Clone this repository, then build and install the server:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">git</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> clone</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> https://github.com/johnny0x38e/go-codelens-for-zed.git</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">cd</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> go-codelens-for-zed</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">just</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> install</span></span></code></pre>
+<p>The server is installed to <code>~/.local/bin</code> by default; make sure Zed can find it on <code>PATH</code>.</p>
+</li>
+<li>
+<p>In Zed, run <code>zed: install dev extension</code> and select the cloned repository.</p>
+</li>
+</ol>
+<p>No explicit <code>language_servers</code> configuration is needed. If CodeLens is not visible, enable <code>"code_lens": "on"</code> in Zed's <code>settings.json</code>.</p>
+<p>After changing the extension, run <code>zed: rebuild dev extension</code>.</p>
+<h2 id="user-content-features"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#features"><span class="heading-anchor-icon">#</span></a>Features</h2>
+<ul>
+<li><code>0 references</code>, <code>1 reference</code>, or <code>N references</code> on interfaces, functions, and methods.</li>
+<li>Reference counts on used named types, package-level variables, constants, named struct fields, and type parameters; unused declarations in these categories are hidden.</li>
+<li><code>N implementations</code> on named interfaces and explicit interface methods, with accurate navigation targets.</li>
+<li><code>Implements: Interface</code> on named types and <code>Implements: Interface.Method</code> on receiver methods; a declaration that satisfies several interfaces shows all of them.</li>
+<li>Handles internal and external <code>_test.go</code> test packages.</li>
+<li>Uses the nearest <code>go.work</code> file (Go's workspace file) for multi-module projects; single-module projects need no work file.</li>
+</ul>
+<p>Relationships use Go's type information, including pointer receivers and promoted methods. Counts exclude declaration sites and merge duplicate locations from production and test packages.</p>
+<h2 id="user-content-how-it-works"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#how-it-works"><span class="heading-anchor-icon">#</span></a>How it works</h2>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span>Zed</span></span>
+<span class="line"><span>├── gopls                    primary Go language server</span></span>
+<span class="line"><span>└── Go CodeLens extension</span></span>
+<span class="line"><span>    ├── src/lib.rs           Rust/WebAssembly adapter</span></span>
+<span class="line"><span>    └── go-codelens-ls       auxiliary CodeLens language server (separate process)</span></span></code></pre>
+<p>The Rust/WebAssembly adapter uses <code>go-codelens-ls</code> from the project's <code>PATH</code>. If absent, it downloads the matching GitHub Release binary, verifies it against <code>SHA256SUMS</code>, and caches it in Zed's extension work directory.</p>
+<p>The native server (<code>server/cmd/go-codelens-ls</code>) loads Go type information for the module or <code>go.work</code> workspace and returns standard LSP CodeLens results. It writes no logs, indexes, or persistent caches by default. Set <code>GO_CODELENS_TRACE</code> to trace LSP method calls.</p>
+<h2 id="user-content-development-and-build"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#development-and-build"><span class="heading-anchor-icon">#</span></a>Development and build</h2>
+<p>Requirements: Zed 1.14.2+, Go 1.27+, Rust with <code>wasm32-wasip2</code>, just 1.56+, and golangci-lint.</p>
+<p>Build and install the CodeLens server for the current host with <code>just install</code> (default <code>~/.local/bin</code>; set <code>GO_CODELENS_BIN_DIR</code> if Zed uses another directory). Marketplace installs need no local tools: when there is no <code>PATH</code> override, Zed downloads the matching binary.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Command</th><th>Purpose</th></tr></thead><tbody><tr><td><code>just build</code> / <code>just build linux amd64</code></td><td>Build the host server or a specific target</td></tr><tr><td><code>just build-wasm</code></td><td>Build the WebAssembly adapter</td></tr><tr><td><code>just install</code></td><td>Build and install the host server</td></tr><tr><td><code>just fmt</code></td><td>Format Go, Rust, and the justfile</td></tr><tr><td><code>just test</code> / <code>just race</code></td><td>Run tests / the race detector</td></tr><tr><td><code>just vet</code> / <code>just lint</code></td><td>Run <code>go vet</code> / lint Go and Rust</td></tr><tr><td><code>just check</code></td><td>Run the complete local verification suite</td></tr><tr><td><code>just bench</code></td><td>Run tests, benchmarks, and profiling</td></tr><tr><td><code>just set-version 0.3.3</code></td><td>Update release versions</td></tr><tr><td><code>just check-version</code></td><td>Check release version consistency</td></tr></tbody></table>
+<p><code>just build [os] [arch] [output]</code> accepts the same targets and output path as the build scripts; relative paths start at the repository root:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">just</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> build</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> windows</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> arm64</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">just</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> build</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> linux</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> amd64</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> bin/custom-server</span></span></code></pre>
+<p>On Windows, <code>just</code> runs tasks through Git Bash's <code>sh</code>, so <code>sh</code> must be on <code>PATH</code>; build and install call PowerShell 7 (<code>pwsh</code>) directly, and version checks also need <code>awk</code>.</p>
+<p>Supported targets:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Operating system</th><th>Architecture</th><th>Release target identifier</th></tr></thead><tbody><tr><td>macOS</td><td>arm64</td><td><code>aarch64-apple-darwin</code></td></tr><tr><td>macOS</td><td>x86-64</td><td><code>x86_64-apple-darwin</code></td></tr><tr><td>Linux</td><td>arm64</td><td><code>aarch64-unknown-linux-gnu</code></td></tr><tr><td>Linux</td><td>x86-64</td><td><code>x86_64-unknown-linux-gnu</code></td></tr><tr><td>Windows</td><td>arm64</td><td><code>aarch64-pc-windows-msvc</code></td></tr><tr><td>Windows</td><td>x86-64</td><td><code>x86_64-pc-windows-msvc</code></td></tr></tbody></table>
+<p><code>just check</code> runs the full suite. Tasks set <code>GOWORK=off</code>, use <code>TMPDIR</code>/<code>TEMP</code>/<code>/tmp</code> for temporary files, and put <code>GOCACHE</code> in <code>go-build-cache</code> under that directory (an existing <code>GOCACHE</code> is kept). Race sets <code>GOMAXPROCS=1</code> for the Go 1.27 <code>go/types</code> issue in <code>AGENTS.md</code>; <code>BENCHMARK_OUTPUT_DIR</code> selects another output directory.</p>
+<p><code>just set-version 0.3.3</code> updates the version fields in <code>extension.toml</code>, <code>Cargo.toml</code>, and <code>Cargo.lock</code> and restores them if validation fails. Builds inject the version; direct <code>go build</code> or <code>go run</code> reports <code>dev</code>. CI runs tests and builds that do not need a C compiler on all six targets, the race detector on Linux amd64, and Rust/WebAssembly checks. A matching <code>v&#x3C;version></code> tag publishes six executables and <code>SHA256SUMS</code>; the extension downloads only files for its own version.</p>
+<p>A <code>v&#x3C;version></code> tag also opens a registry update PR through <a href="https://github.com/huacnlee/zed-extension-action">huacnlee/zed-extension-action</a>. Configure a repository secret named <code>COMMITTER_TOKEN</code> with a classic GitHub personal access token that has <code>repo</code> and <code>workflow</code> scopes. The action opens the PR; a maintainer still reviews and merges it. This automation takes effect after the extension is accepted into <code>zed-industries/extensions</code>.</p>
+<h2 id="user-content-current-zed-limitations"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#current-zed-limitations"><span class="heading-anchor-icon">#</span></a>Current Zed limitations</h2>
+<ul>
+<li>As of Zed 1.16.2, clicking a multi-target CodeLens always opens Zed's multibuffer; that path ignores <code>lsp_results_location</code>, so <code>"picker"</code> does not affect CodeLens clicks. Picker results still work through Zed navigation, such as cmd-clicking a symbol or binding <code>editor: find all references</code> with <code>"open_results_in": "picker"</code>; changing CodeLens clicks needs support from Zed itself.</li>
+<li>CodeLens font styling follows Zed's editor settings; the LSP and extension APIs do not support per-entry fonts.</li>
+<li>Zed's extension API does not expose the VS Code extension's custom gutter decorations or tree-view sidebar; relationship data is shown as clickable CodeLens entries.</li>
+<li>Dependencies outside the selected module or <code>go.work</code> workspace provide type information but no CodeLens entries. Empty interfaces report zero useful implementations.</li>
+<li>Marketplace versions need a matching <code>v&#x3C;version></code> GitHub Release with all six executables and <code>SHA256SUMS</code>; a development copy can use a <code>go-codelens-ls</code> on <code>PATH</code> before that release exists.</li>
+</ul>
+<h2 id="user-content-license"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#license"><span class="heading-anchor-icon">#</span></a>License</h2>
+<p>Go CodeLens for Zed is available under the <a href="https://github.com/johnny0x38e/go-codelens-for-zed/blob/HEAD/LICENSE" target="_blank" rel="noopener">MIT License</a>.</p></article> </section> </div> </main> <footer class="mt-auto zed-blue-band"> <div class="max-w-6xl mx-auto px-4 py-6 sm:px-6 lg:px-8 text-sm" style="color:var(--zed-on-accent-muted);"> <a href="/gh-packages-zed" class="hover:underline transition" style="color:white;">
+← Back to extension list
+</a> </div> </footer>  <script>
+    (function () {
+        var btn = document.getElementById('theme-toggle');
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+            var current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+            var next = current === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', next);
+            try { localStorage.setItem('zed-theme', next); } catch (e) {}
+        });
+    })();
+</script> </body> </html>

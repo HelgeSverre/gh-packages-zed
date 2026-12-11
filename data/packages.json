@@ -148,7 +148,7 @@
     "name": "Imgkl/the-dark-side",
     "url": "https://github.com/Imgkl/the-dark-side",
     "description": "True Dark Theme for Zed IDE",
-    "stars": 105,
+    "stars": 106,
     "forks": 6,
     "topics": [
       "things-i-built-for-myself",
@@ -158,7 +158,7 @@
     "language": null,
     "license": "MIT",
     "created_at": "2024-02-22T02:32:46Z",
-    "updated_at": "2026-11-21T10:34:39Z",
+    "updated_at": "2026-12-11T02:03:55Z",
     "pushed_at": "2026-12-10T16:00:34Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
@@ -199,7 +199,7 @@
     "license": "MIT",
     "created_at": "2024-08-27T10:31:46Z",
     "updated_at": "2026-11-27T05:36:04Z",
-    "pushed_at": "2026-12-10T17:02:31Z",
+    "pushed_at": "2026-12-11T02:33:15Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -17724,7 +17724,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-10T18:47:35Z",
+    "pushed_at": "2026-12-11T00:59:45Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -34345,7 +34345,7 @@
     "name": "santi020k/santi020k-theme",
     "url": "https://github.com/santi020k/santi020k-theme",
     "description": "Calm violet themes and design tokens for VS Code, Zed, Chrome, Codex, terminals, and the web.",
-    "stars": 0,
+    "stars": 1,
     "forks": 0,
     "topics": [
       "astro",
@@ -34362,7 +34362,7 @@
     "language": "JavaScript",
     "license": "MIT",
     "created_at": "2026-04-28T16:41:12Z",
-    "updated_at": "2026-10-26T03:52:13Z",
+    "updated_at": "2026-12-11T04:41:16Z",
     "pushed_at": "2026-12-08T21:15:06Z",
     "discovered_at": "2026-08-11T01:04:41.365Z",
     "official": true
@@ -35262,7 +35262,7 @@
     "name": "santi020k/dep-beacon",
     "url": "https://github.com/santi020k/dep-beacon",
     "description": "Dependency intelligence and OSV security signals for npm manifests in VS Code and Zed.",
-    "stars": 1,
+    "stars": 2,
     "forks": 0,
     "topics": [
       "dependencies",
@@ -35277,7 +35277,7 @@
     "language": "TypeScript",
     "license": "MIT",
     "created_at": "2026-06-22T23:16:08Z",
-    "updated_at": "2026-11-04T20:30:20Z",
+    "updated_at": "2026-12-11T04:41:51Z",
     "pushed_at": "2026-12-07T17:09:58Z",
     "discovered_at": "2026-08-21T18:55:51.713Z",
     "official": true
@@ -36481,7 +36481,7 @@
     "license": "MIT",
     "created_at": "2026-09-07T16:00:35Z",
     "updated_at": "2026-11-16T01:20:52Z",
-    "pushed_at": "2026-12-11T00:30:12Z",
+    "pushed_at": "2026-12-11T04:31:13Z",
     "discovered_at": "2026-09-07T18:46:27.369Z",
     "official": false
   },
@@ -39469,7 +39469,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-10T21:11:06Z",
+    "pushed_at": "2026-12-11T03:01:03Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -42514,7 +42514,7 @@
     "license": "MIT",
     "created_at": "2026-11-02T16:43:40Z",
     "updated_at": "2026-11-10T10:55:36Z",
-    "pushed_at": "2026-12-10T05:34:08Z",
+    "pushed_at": "2026-12-11T05:50:43Z",
     "discovered_at": "2026-11-04T18:44:22.632Z",
     "official": false
   },
@@ -44571,7 +44571,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-11-24T09:54:29Z",
     "updated_at": "2026-11-30T06:59:52Z",
-    "pushed_at": "2026-12-09T07:37:10Z",
+    "pushed_at": "2026-12-11T04:10:55Z",
     "discovered_at": "2026-11-24T12:43:54.031Z",
     "official": false
   },
@@ -46043,6 +46043,48 @@
     "updated_at": "2026-12-10T12:51:48Z",
     "pushed_at": "2026-12-10T13:10:01Z",
     "discovered_at": "2026-12-10T18:47:05.248Z",
+    "official": false
+  },
+  "johnny0x38e/go-codelens-for-zed": {
+    "name": "johnny0x38e/go-codelens-for-zed",
+    "url": "https://github.com/johnny0x38e/go-codelens-for-zed",
+    "description": "Shows symbol reference counts and interface implementation relationships for Go code in Zed, with click-to-navigate support.",
+    "stars": 3,
+    "forks": 1,
+    "topics": [
+      "codelens",
+      "codelens-extension",
+      "golang",
+      "gopls",
+      "zed",
+      "zed-editor",
+      "zed-extension"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "created_at": "2026-08-07T10:32:55Z",
+    "updated_at": "2026-12-11T06:36:54Z",
+    "pushed_at": "2026-10-22T13:57:01Z",
+    "discovered_at": "2026-12-11T06:55:37.583Z",
+    "official": false
+  },
+  "johnny0x38e/gorgeous-theme-for-zed": {
+    "name": "johnny0x38e/gorgeous-theme-for-zed",
+    "url": "https://github.com/johnny0x38e/gorgeous-theme-for-zed",
+    "description": "Dark theme family inspired by JetBrains IDEs and Xcode, adapted and optimized for Zed",
+    "stars": 1,
+    "forks": 0,
+    "topics": [
+      "zed",
+      "zed-editor",
+      "zed-theme"
+    ],
+    "language": null,
+    "license": "MIT",
+    "created_at": "2026-08-07T14:41:43Z",
+    "updated_at": "2026-12-11T06:37:29Z",
+    "pushed_at": "2026-11-14T17:11:35Z",
+    "discovered_at": "2026-12-11T06:55:37.583Z",
     "official": false
   }
 }

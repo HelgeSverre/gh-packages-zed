@@ -1,34 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-11-16T07:00:31.172Z",
-      "fetched": 1089,
-      "unique": 836,
-      "new": 1,
-      "updated": 759,
-      "archived": 0,
-      "total": 2471,
-      "queries": {
-        "@official-registry": 105,
-        "topic:zed-extension": 500,
-        "topic:zed-extensions": 8,
-        "topic:zed-editor": 212,
-        "topic:zed-plugin": 0,
-        "topic:zed-theme": 248,
-        "topic:zed-themes": 7,
-        "topic:zed-icon-theme": 7,
-        "topic:zed-language": 2,
-        "topic:zed-grammar": 0,
-        "topic:zed-lsp": 0,
-        "topic:zed-snippets": 0,
-        "topic:zed-slash-command": 0,
-        "topic:zed-context-server": 0,
-        "topic:zed+language:Rust": 0,
-        "zed-+in:name+language:Rust": 0,
-        "zed+extension+in:name": 0
-      }
-    },
-    {
       "timestamp": "2026-11-16T12:56:52.058Z",
       "fetched": 1088,
       "unique": 835,
@@ -2799,8 +2771,36 @@
         "zed-+in:name+language:Rust": 0,
         "zed+extension+in:name": 0
       }
+    },
+    {
+      "timestamp": "2026-12-11T06:55:38.463Z",
+      "fetched": 1136,
+      "unique": 892,
+      "new": 2,
+      "updated": 812,
+      "archived": 0,
+      "total": 2570,
+      "queries": {
+        "@official-registry": 106,
+        "topic:zed-extension": 500,
+        "topic:zed-extensions": 8,
+        "topic:zed-editor": 227,
+        "topic:zed-plugin": 0,
+        "topic:zed-theme": 278,
+        "topic:zed-themes": 7,
+        "topic:zed-icon-theme": 7,
+        "topic:zed-language": 3,
+        "topic:zed-grammar": 0,
+        "topic:zed-lsp": 0,
+        "topic:zed-snippets": 0,
+        "topic:zed-slash-command": 0,
+        "topic:zed-context-server": 0,
+        "topic:zed+language:Rust": 0,
+        "zed-+in:name+language:Rust": 0,
+        "zed+extension+in:name": 0
+      }
     }
   ],
-  "total_discovered": 2568,
-  "last_run": "2026-12-11T00:59:16.002Z"
+  "total_discovered": 2570,
+  "last_run": "2026-12-11T06:55:38.463Z"
 }
