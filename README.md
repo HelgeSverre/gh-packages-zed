@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **1998** |
 | In official registry | 1380 |
 | Discovered via topics | 618 |
-| Last updated | 2026-12-10 18:47 UTC |
+| Last updated | 2026-12-11 00:59 UTC |
 
 ### By capability
 
@@ -120,19 +120,19 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [briar-systems/mach-zed](https://github.com/briar-systems/mach-zed) | 0 | 2026-12-10 | Mach language support for Zed including syntax highlighting,... |
+| [casoon/zed-godot-enhanced](https://github.com/casoon/zed-godot-enhanced) | 3 | 2026-12-10 | Godot support for the Zed editor: GDScript and GDShader lang... |
+| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-10 | Zed extension that formats and lints HTML templates with djL... |
 | [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 225 | 2026-12-10 | Zed plugin for automatic time tracking and metrics generated... |
 | [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 105 | 2026-12-10 | True Dark Theme for Zed IDE |
 | [hisyam-zayd/mermaid-preview](https://github.com/hisyam-zayd/mermaid-preview) | 0 | 2026-12-10 | Interactive live preview for Mermaid diagrams in Zed — zero-... |
 | [chaliidesigns/chalii-zed](https://github.com/chaliidesigns/chalii-zed) | 0 | 2026-12-10 | Chalii themes for Zed — premium light and dark with warm ora... |
 | [husur/gradle-catalog-lsp](https://github.com/husur/gradle-catalog-lsp) | 0 | 2026-12-10 | Zed extension: shows newer versions of the libraries and plu... |
 | [husur/android-resources-lsp](https://github.com/husur/android-resources-lsp) | 0 | 2026-12-10 | Zed extension: shows the text of Android string resources (R... |
-| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-10 | Zed extension that formats and lints HTML templates with djL... |
 | [zed-extensions/ruby](https://github.com/zed-extensions/ruby) | 142 | 2026-12-10 | The Ruby language support for Zed editor |
 | [ManuLinares/c3-zed](https://github.com/ManuLinares/c3-zed) | 6 | 2026-12-10 | Language support for Zed editor |
 | [mahdirra/erosion](https://github.com/mahdirra/erosion) | 0 | 2026-12-09 | A collection of themes combining different visual influences... |
 | [adrijshikhar/zed-htmx](https://github.com/adrijshikhar/zed-htmx) | 0 | 2026-12-09 | HTMX 2.0 language server extension for the Zed editor, power... |
-| [casoon/zed-godot-enhanced](https://github.com/casoon/zed-godot-enhanced) | 3 | 2026-12-09 | Godot support for the Zed editor: GDScript and GDShader lang... |
-| [briar-systems/mach-zed](https://github.com/briar-systems/mach-zed) | 0 | 2026-12-08 | Mach language support for Zed including syntax highlighting,... |
 | [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-08 | Phalcon Volt template support for Zed: syntax highlighting a... |
 | [pataruco/zed-mjml](https://github.com/pataruco/zed-mjml) | 4 | 2026-12-08 | MJML syntax support for Zed |
 | [Chukwunonso-Iyitor/tailwind-v4-theme](https://github.com/Chukwunonso-Iyitor/tailwind-v4-theme) | 0 | 2026-12-08 | Dark and light themes for Zed inspired by the Tailwind CSS v... |
@@ -145,6 +145,7 @@ cd website && npm install && npm run dev
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-11T00:59 | 0 | 812 | 2568 |
 | 2026-12-10T18:47 | 1 | 811 | 2568 |
 | 2026-12-10T12:51 | 2 | 809 | 2567 |
 | 2026-12-10T06:55 | 0 | 810 | 2566 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-09T06:55 | 0 | 811 | 2565 |
 | 2026-12-09T00:53 | 1 | 810 | 2565 |
 | 2026-12-08T18:43 | 0 | 811 | 2565 |
-| 2026-12-08T12:44 | 1 | 810 | 2565 |
 
 ---
 
