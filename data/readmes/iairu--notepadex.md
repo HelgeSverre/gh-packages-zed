@@ -1,0 +1,161 @@
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/brand/logo/lockup-on-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="docs/brand/logo/lockup-on-light.svg">
+    <img alt="NotepadEX" src="docs/brand/logo/lockup-on-light.svg" height="72">
+  </picture>
+</h1>
+
+<p align="center"><strong>Notepad, rebuilt in Rust and made to be extended.</strong></p>
+
+<p align="center">
+  A fast, native source code editor with familiar menus, dialogs and shortcuts.<br>
+  For Windows, macOS, Linux and the browser.
+</p>
+
+<p align="center">
+  <a href="https://github.com/iairu/notepadex/actions/workflows/ci.yml"><img alt="Build" src="https://github.com/iairu/notepadex/actions/workflows/ci.yml/badge.svg?branch=main"></a>
+  <a href="https://github.com/iairu/notepadex/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/iairu/notepadex?include_prereleases&label=release&color=1a1a1a"></a>
+  <img alt="Windows, macOS, Linux, web" src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20web-1a1a1a">
+  <img alt="Built with Rust" src="https://img.shields.io/badge/built%20with-Rust-1a1a1a">
+  <a href="https://github.com/iairu/notepadex/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/iairu/notepadex?style=flat&logo=github&color=1a1a1a"></a>
+  <a href="LICENSE"><img alt="GPL-3.0 license" src="https://img.shields.io/badge/license-GPL--3.0-1a1a1a"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/iairu/notepadex/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/iairu/notepadex?label=latest%20release"></a>
+</p>
+
+<p align="center">
+  <a href="#project-status">Status</a> ·
+  <a href="#download">Download</a> ·
+  <a href="#build-from-source">Build from source</a> ·
+  <a href="#how-it-compares">Compare</a> ·
+  <a href="#roadmap">Roadmap</a> ·
+  <a href="#contributing">Contributing</a> ·
+  <a href="https://github.com/iairu/notepadex/issues">Report a problem</a>
+</p>
+
+<p align="center">
+  <a href="https://www.notepadex.com/downloads/latest/"><strong>Download the latest version</strong></a> ·
+  <a href="https://www.notepadex.com/app/">Open the web app</a> ·
+  <a href="https://www.notepadex.com/">Website</a>
+</p>
+
+<p align="center">
+  <a href="https://www.notepadex.com/"><img alt="NotepadEX with the Catppuccin Mocha theme: a CSS file with syntax highlighting and word wrap, the menu bar, toolbar and tabs, and the command palette open in the title bar" src="website/static/shots/hero-1100.png" width="880"></a>
+</p>
+
+NotepadEX is a source code editor written from the ground up in Rust. The EX stands for *extensible* and *extended*: the first goal is a complete, familiar classic editor, and the second is to build new features and new platforms on top of that.
+
+## Project status
+
+**NotepadEX is in early development.** The [latest build](https://github.com/iairu/notepadex/releases/latest) is out for Windows, macOS, Linux and the web. Most of the menus, dialogs and shortcuts are in place, and work continues.
+
+Claude and other AI assistants can work with the open documents through NotepadEX's built-in MCP server, which is off until you turn it on in Preferences > MCP Server. See [docs/MCP.md](docs/MCP.md).
+
+## How it compares
+
+NotepadEX compared with nine other editors and note apps, as the share of 66 features in 7 areas that each one has built in (partial counts half; plugins and extensions count nothing). The full matrix, with notes on every cell and the list of NotepadEX's open gaps, is on [notepadex.com/compare](https://www.notepadex.com/compare/).
+
+| Product | All | Platform | Editing | Code tools | AI | Notes | Files and sync | Customizing |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|
+| **NotepadEX** | **67%** | 94% | 81% | 86% | 17% | 15% | 64% | 93% |
+| VS Code | 67% | 72% | 75% | 100% | 100% | 15% | 57% | 86% |
+| Zed | 66% | 67% | 78% | 100% | 100% | 15% | 64% | 64% |
+| Obsidian | 58% | 56% | 56% | 9% | 0% | 92% | 79% | 79% |
+| Logseq | 48% | 72% | 31% | 9% | 0% | 77% | 64% | 64% |
+| Sublime Text | 47% | 61% | 91% | 32% | 0% | 4% | 43% | 57% |
+| OneNote | 46% | 67% | 19% | 0% | 67% | 73% | 100% | 43% |
+| Notepad++ | 44% | 56% | 72% | 23% | 0% | 8% | 29% | 100% |
+| Typora | 33% | 33% | 28% | 9% | 0% | 46% | 43% | 57% |
+| Notepad | 20% | 33% | 16% | 0% | 33% | 27% | 14% | 36% |
+
+NotepadEX covers nearly everything Notepad++ and Sublime Text do, and adds a web app, a command palette, language servers, a terminal, git, a compare view, breadcrumbs, a debugger, WSL support, an image viewer, a PDF viewer, a Markdown preview, Zed's tasks and runnables, Prettier and formatter commands, a local history of every save, Zed extensions and a built-in MCP server. It now ties VS Code for first place (both 44.5 of 66) and is ahead of Zed. Zed and VS Code are still ahead on AI, SSH and containers, and the note apps on rich text, links between notes and tables. Checked on 11 December 2026.
+
+## Goals
+
+1. **A complete classic editor.** Every feature, every dialog and every menu entry, down to where each control sits in the Preferences window.
+2. **Extended.** Once that is complete, new features on top.
+3. **Everywhere.** Windows is the first platform. Ports to other platforms follow.
+
+## Download
+
+Every push to `main` that passes CI is published as a new release, and the links below always lead to the newest one. All releases are on the [releases page](https://github.com/iairu/notepadex/releases) and the [website](https://www.notepadex.com/downloads/). Each file has a `.sha256` beside it to check the download.
+
+| Platform | File | How |
+| --- | --- | --- |
+| Windows | [Installer (`.msi`)](https://www.notepadex.com/downloads/latest/windows-msi/) | Not code-signed yet, so SmartScreen asks once: More info, Run anyway. |
+| Windows, portable | [Portable (`.zip`)](https://www.notepadex.com/downloads/latest/windows-zip/) | Unzip anywhere and run `notepadex.exe`. |
+| macOS (Apple silicon and Intel) | [Disk image (`.dmg`)](https://www.notepadex.com/downloads/latest/macos-dmg/) or [app (`.zip`)](https://www.notepadex.com/downloads/latest/macos-zip/) | Drag NotepadEX to Applications. It is not notarized, so open it the first time with right-click, Open. |
+| Linux (Debian, Ubuntu) | [Package (`.deb`)](https://www.notepadex.com/downloads/latest/linux-deb/) | `sudo apt install ./notepadex_*_amd64.deb` |
+| Linux, portable | [Portable (`.tar.gz`)](https://www.notepadex.com/downloads/latest/linux-tar/) | Unpack and run `./notepadex`, or `packaging/linux/install.sh` to add it to the menu. |
+| Web | [Web app (`.zip`)](https://www.notepadex.com/downloads/latest/web-zip/) | The web app as static files, to host yourself. Or [open it](https://www.notepadex.com/app/) on the website. |
+
+On Windows, `notepadex` also works from WSL shells, and files inside WSL distros get the distro's git, language servers and shell: see [docs/WSL.md](docs/WSL.md).
+
+## Build from source
+
+You need [Rust](https://rustup.rs/) (the stable toolchain) on Windows 10 or later, with the MSVC build tools that `rustup` offers to install.
+
+```sh
+git clone https://github.com/iairu/notepadex
+cd notepadex
+cargo build --release
+```
+
+The program is written to `target/release/`. On Windows the NotepadEX icon is built into `notepadex.exe`. On Linux, `packaging/linux/install.sh` adds the launcher entry and icon; on macOS, `packaging/macos/make-app.sh` makes `NotepadEX.app` (see [packaging/README.md](packaging/README.md)).
+
+To run the same checks as the build server before sending a change:
+
+```sh
+cargo fmt --all -- --check
+cargo clippy --workspace --all-targets -- -D warnings
+cargo test --workspace --all-targets
+```
+
+## Roadmap
+
+- [ ] Complete the editor: menus, dialogs, Preferences, syntax highlighting, search, macros, plugins, localisation
+- [x] First public release (v0.2.1: Windows, macOS, Linux, web)
+- [ ] New features beyond the classic editor
+- [ ] Ports to other platforms
+
+## Contributing
+
+Problems and ideas are welcome in the [issue tracker](https://github.com/iairu/notepadex/issues). For a bug, please say what you expected and what NotepadEX did instead.
+
+Open pull requests against the `develop` branch; they are squash-merged there. `develop` is merged into `main` once it has gathered 10 or more commits and its CI passes.
+
+Pull requests are checked automatically with the basic checks: formatting, Clippy with warnings as errors, and the tests. Pushes to `develop` and `main` also build the web app and the Windows release with its installer tests, and only those two branches produce app artifacts.
+
+### Releasing
+
+Every push to `main` is released automatically by the [release workflow](.github/workflows/release.yml), once CI has passed on that commit. It builds the Windows .zip and .msi, the macOS .dmg and .zip, the Linux .tar.gz and .deb and the web app, tags the commit and publishes a GitHub release with notes generated from the merged pull requests. Nothing is released when CI fails.
+
+The version is the newest release's with the patch number raised by one (0.2.6, then 0.2.7, and so on). For a new minor or major version, set it in `Cargo.toml` (for example `0.3.0`) and merge that through `develop` to `main`; the next release uses it.
+
+The website follows on its own: [`website/build.mjs`](website/build.mjs) reads the published releases from GitHub, makes a download page for any release that has no hand-written one in `website/content/downloads/`, and points every download button and the `notepadex.com/downloads/latest/...` links at the newest release. After publishing, the release workflow rebuilds the site through a Vercel deploy hook (the `VERCEL_DEPLOY_HOOK` secret).
+
+A release can also be made by hand by pushing a tag that matches `Cargo.toml`: `git tag v0.3.0 && git push origin v0.3.0`. A tag with a hyphen, such as `v0.3.0-beta.1`, is published as a pre-release.
+
+## Credits
+
+The editing model follows [Scintilla](https://www.scintilla.org/) and Lexilla by Neil Hodgson.
+
+Syntax highlighting uses [tree-sitter](https://tree-sitter.github.io/) and its grammars, with the highlight queries of [zedex](https://github.com/iairu/zedex) (from [Zed](https://zed.dev)) and, for a few languages, of [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) (Apache-2.0); the colours come from the Style Configurator themes.
+
+## Star history
+
+<a href="https://star-history.com/#iairu/notepadex&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=iairu/notepadex&type=Date&theme=dark">
+    <img alt="Star history chart for iairu/notepadex" src="https://api.star-history.com/svg?repos=iairu/notepadex&type=Date" width="640">
+  </picture>
+</a>
+
+If NotepadEX is useful to you, a ⭐ helps other people find it.
+
+## License
+
+NotepadEX is free software under the [GNU General Public License, version 3](LICENSE), the same license as Notepad++, which it derives from.
