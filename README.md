@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2000** |
 | In official registry | 1380 |
 | Discovered via topics | 620 |
-| Last updated | 2026-12-11 18:45 UTC |
+| Last updated | 2026-12-12 00:59 UTC |
 
 ### By capability
 
@@ -120,14 +120,14 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
-| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 106 | 2026-12-11 | True Dark Theme for Zed IDE |
+| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-11 | Zed extension that formats and lints HTML templates with djL... |
 | [0xdea/zed-highlight](https://github.com/0xdea/zed-highlight) | 5 | 2026-12-11 | A Zed extension that allows to highlight all occurrences of ... |
+| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 106 | 2026-12-11 | True Dark Theme for Zed IDE |
 | [livetennisapi/zed-livetennis-mcp](https://github.com/livetennisapi/zed-livetennis-mcp) | 1 | 2026-12-11 | Zed extension that runs the Live Tennis MCP server. Real-tim... |
 | [alibi85/blade-runner-zed](https://github.com/alibi85/blade-runner-zed) | 7 | 2026-12-11 | Neon-noir Blade Runner theme for Zed with multi-tier sbix gl... |
 | [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 225 | 2026-12-11 | Zed plugin for automatic time tracking and metrics generated... |
 | [briar-systems/mach-zed](https://github.com/briar-systems/mach-zed) | 0 | 2026-12-10 | Mach language support for Zed including syntax highlighting,... |
 | [casoon/zed-godot-enhanced](https://github.com/casoon/zed-godot-enhanced) | 3 | 2026-12-10 | Godot support for the Zed editor: GDScript and GDShader lang... |
-| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-10 | Zed extension that formats and lints HTML templates with djL... |
 | [hisyam-zayd/mermaid-preview](https://github.com/hisyam-zayd/mermaid-preview) | 0 | 2026-12-10 | Interactive live preview for Mermaid diagrams in Zed — zero-... |
 | [chaliidesigns/chalii-zed](https://github.com/chaliidesigns/chalii-zed) | 0 | 2026-12-10 | Chalii themes for Zed — premium light and dark with warm ora... |
 | [husur/gradle-catalog-lsp](https://github.com/husur/gradle-catalog-lsp) | 0 | 2026-12-10 | Zed extension: shows newer versions of the libraries and plu... |
@@ -145,6 +145,7 @@ cd website && npm install && npm run dev
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-12T00:59 | 3 | 817 | 2577 |
 | 2026-12-11T18:45 | 0 | 817 | 2574 |
 | 2026-12-11T12:50 | 4 | 814 | 2574 |
 | 2026-12-11T06:55 | 2 | 812 | 2570 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-10T06:55 | 0 | 810 | 2566 |
 | 2026-12-10T01:00 | 0 | 810 | 2566 |
 | 2026-12-09T18:44 | 1 | 809 | 2566 |
-| 2026-12-09T12:49 | 0 | 809 | 2565 |
 
 ---
 

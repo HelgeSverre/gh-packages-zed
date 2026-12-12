@@ -75,7 +75,7 @@
     "license": "MIT",
     "created_at": "2026-05-03T17:39:17Z",
     "updated_at": "2026-11-08T15:27:40Z",
-    "pushed_at": "2026-12-11T16:40:51Z",
+    "pushed_at": "2026-12-11T20:22:34Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -5056,7 +5056,7 @@
     "license": "MIT",
     "created_at": "2026-03-09T04:35:59Z",
     "updated_at": "2026-12-10T13:30:40Z",
-    "pushed_at": "2026-12-10T22:20:00Z",
+    "pushed_at": "2026-12-11T23:12:30Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false
   },
@@ -5274,7 +5274,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-05-14T10:16:29Z",
     "updated_at": "2026-11-30T07:13:55Z",
-    "pushed_at": "2026-09-24T08:45:57Z",
+    "pushed_at": "2026-12-11T21:21:45Z",
     "discovered_at": "2026-05-19T19:54:12.054Z",
     "official": false
   },
@@ -17724,7 +17724,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-11T12:50:51Z",
+    "pushed_at": "2026-12-11T18:45:51Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -36514,7 +36514,7 @@
     "language": "Rust",
     "license": "Apache-2.0",
     "created_at": "2026-09-03T18:54:22Z",
-    "updated_at": "2026-12-11T13:11:57Z",
+    "updated_at": "2026-12-11T20:21:27Z",
     "pushed_at": "2026-12-11T14:33:34Z",
     "discovered_at": "2026-09-09T01:10:37.044Z",
     "official": false
@@ -39469,7 +39469,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-11T03:01:03Z",
+    "pushed_at": "2026-12-11T19:22:00Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -41656,7 +41656,7 @@
     "license": "MIT",
     "created_at": "2023-01-13T17:23:42Z",
     "updated_at": "2026-11-07T11:27:21Z",
-    "pushed_at": "2026-11-07T11:27:17Z",
+    "pushed_at": "2026-12-12T00:52:54Z",
     "discovered_at": "2026-10-27T18:44:22.102Z",
     "official": false
   },
@@ -42213,7 +42213,7 @@
     "license": "MIT",
     "created_at": "2026-11-01T01:34:22Z",
     "updated_at": "2026-11-16T15:05:06Z",
-    "pushed_at": "2026-12-10T21:53:12Z",
+    "pushed_at": "2026-12-11T20:36:15Z",
     "discovered_at": "2026-11-01T12:43:52.373Z",
     "official": false
   },
@@ -43686,7 +43686,7 @@
     "license": "MIT",
     "created_at": "2026-11-14T19:57:04Z",
     "updated_at": "2026-11-19T07:52:27Z",
-    "pushed_at": "2026-12-01T19:12:29Z",
+    "pushed_at": "2026-12-11T20:55:29Z",
     "discovered_at": "2026-11-17T12:43:56.886Z",
     "official": false
   },
@@ -44166,7 +44166,7 @@
     "name": "TheExeDEV/lunaut",
     "url": "https://github.com/TheExeDEV/lunaut",
     "description": "Fast Luau language server written in C++ for VS Code, Zed. Roblox and Rojo support, Studio plugin, prioritized .d.luau definitions, Luau FFlags, typed self, auto-updates.",
-    "stars": 2,
+    "stars": 3,
     "forks": 0,
     "topics": [
       "cpp",
@@ -44183,7 +44183,7 @@
     "language": "C++",
     "license": "MIT",
     "created_at": "2026-11-05T16:40:16Z",
-    "updated_at": "2026-11-27T22:23:35Z",
+    "updated_at": "2026-12-11T21:45:55Z",
     "pushed_at": "2026-12-06T22:44:35Z",
     "discovered_at": "2026-11-23T12:44:56.586Z",
     "official": false
@@ -44571,7 +44571,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-11-24T09:54:29Z",
     "updated_at": "2026-11-30T06:59:52Z",
-    "pushed_at": "2026-12-11T11:18:17Z",
+    "pushed_at": "2026-12-11T19:08:14Z",
     "discovered_at": "2026-11-24T12:43:54.031Z",
     "official": false
   },
@@ -44929,7 +44929,7 @@
     "license": "MIT",
     "created_at": "2026-11-22T22:06:59Z",
     "updated_at": "2026-12-10T09:06:54Z",
-    "pushed_at": "2026-12-11T15:24:51Z",
+    "pushed_at": "2026-12-11T22:18:24Z",
     "discovered_at": "2026-11-28T00:51:43.323Z",
     "official": false
   },
@@ -46119,7 +46119,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-12-08T18:02:31Z",
     "updated_at": "2026-12-11T08:11:46Z",
-    "pushed_at": "2026-12-11T17:39:13Z",
+    "pushed_at": "2026-12-11T21:56:43Z",
     "discovered_at": "2026-12-11T12:50:16.651Z",
     "official": false
   },
@@ -46147,7 +46147,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-12-11T12:43:13Z",
     "updated_at": "2026-12-11T12:43:50Z",
-    "pushed_at": "2026-12-11T12:44:01Z",
+    "pushed_at": "2026-12-12T00:28:06Z",
     "discovered_at": "2026-12-11T12:50:16.651Z",
     "official": false
   },
@@ -46175,7 +46175,7 @@
     "license": null,
     "created_at": "2026-12-11T11:31:12Z",
     "updated_at": "2026-12-11T11:31:23Z",
-    "pushed_at": "2026-12-11T11:31:31Z",
+    "pushed_at": "2026-12-12T00:27:59Z",
     "discovered_at": "2026-12-11T12:50:16.651Z",
     "official": false
   },
@@ -46213,6 +46213,71 @@
     "updated_at": "2026-12-11T12:33:29Z",
     "pushed_at": "2026-12-11T11:29:35Z",
     "discovered_at": "2026-12-11T12:50:16.651Z",
+    "official": false
+  },
+  "telmoni/telmoni": {
+    "name": "telmoni/telmoni",
+    "url": "https://github.com/telmoni/telmoni",
+    "description": "Use several coding agents in one conversation in your terminal or Zed. The Telmoni CLI previews each handoff and lets you return to an agent’s session.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "agent-client-protocol",
+      "ai-agents",
+      "cli",
+      "coding-agents",
+      "multi-agent",
+      "rust",
+      "telmoni",
+      "zed-editor"
+    ],
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "created_at": "2026-11-29T03:30:50Z",
+    "updated_at": "2026-12-11T19:50:30Z",
+    "pushed_at": "2026-12-11T19:48:45Z",
+    "discovered_at": "2026-12-12T00:59:25.324Z",
+    "official": false
+  },
+  "telmoni/skills": {
+    "name": "telmoni/skills",
+    "url": "https://github.com/telmoni/skills",
+    "description": "An agent skill for setting up the Telmoni CLI, connecting your coding agents, and troubleshooting chats in the terminal or Zed.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "agent-client-protocol",
+      "agent-skills",
+      "coding-agents",
+      "telmoni",
+      "zed-editor"
+    ],
+    "language": null,
+    "license": "Apache-2.0",
+    "created_at": "2026-11-11T14:36:31Z",
+    "updated_at": "2026-12-11T19:50:35Z",
+    "pushed_at": "2026-12-11T19:14:03Z",
+    "discovered_at": "2026-12-12T00:59:25.324Z",
+    "official": false
+  },
+  "vlvdp/gruvbox-zwart": {
+    "name": "vlvdp/gruvbox-zwart",
+    "url": "https://github.com/vlvdp/gruvbox-zwart",
+    "description": "Donker, warm kleurthema voor de editor Zed",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "gruvbox",
+      "theme",
+      "zed",
+      "zed-theme"
+    ],
+    "language": null,
+    "license": "MIT",
+    "created_at": "2026-12-11T21:18:02Z",
+    "updated_at": "2026-12-11T21:18:51Z",
+    "pushed_at": "2026-12-11T21:18:07Z",
+    "discovered_at": "2026-12-12T00:59:25.324Z",
     "official": false
   }
 }
