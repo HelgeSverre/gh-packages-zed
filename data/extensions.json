@@ -2778,7 +2778,7 @@
     "name": "tfuxu/zed-blueprint",
     "url": "https://github.com/tfuxu/zed-blueprint",
     "description": "Blueprint (.blp) language support for Zed editor",
-    "stars": 12,
+    "stars": 13,
     "forks": 5,
     "topics": [
       "blueprint",
@@ -2792,7 +2792,7 @@
     "language": "Tree-sitter Query",
     "license": "GPL-3.0",
     "created_at": "2024-07-26T23:55:00Z",
-    "updated_at": "2026-11-04T10:03:55Z",
+    "updated_at": "2026-12-12T09:04:11Z",
     "pushed_at": "2026-09-04T20:45:17Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true,
@@ -69467,7 +69467,7 @@
     "license": "MIT",
     "created_at": "2026-12-12T06:47:31Z",
     "updated_at": "2026-12-12T06:50:39Z",
-    "pushed_at": "2026-12-12T06:50:48Z",
+    "pushed_at": "2026-12-12T07:52:10Z",
     "discovered_at": "2026-12-12T06:51:59.832Z",
     "official": false,
     "extension": {
@@ -69569,6 +69569,186 @@
       ],
       "categories": [
         "grammar"
+      ]
+    }
+  },
+  "phumwiwat/zed-fivem-redm-snippets": {
+    "name": "PHUMWIWAT/zed-fivem-redm-snippets",
+    "url": "https://github.com/PHUMWIWAT/zed-fivem-redm-snippets",
+    "description": "A Zed extension for FiveM and RedM Lua: snippets while you type, plus CitizenFX native definitions for Lua Language Server.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "cfx",
+      "citizenfx",
+      "fivem",
+      "gta5",
+      "lua",
+      "lua-language-server",
+      "luals",
+      "natives",
+      "rdr2",
+      "redm",
+      "snippets",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Lua",
+    "license": "MIT",
+    "created_at": "2026-10-11T09:09:29Z",
+    "updated_at": "2026-12-12T12:29:35Z",
+    "pushed_at": "2026-12-12T12:38:06Z",
+    "discovered_at": "2026-12-12T12:47:20.057Z",
+    "official": false,
+    "extension": {
+      "id": "fivem-redm-native-snippets",
+      "name": "FiveM RedM Snippets",
+      "description": "Lua snippets and native definitions for FiveM and RedM.",
+      "version": "0.0.6",
+      "schema_version": 1,
+      "authors": [
+        "PHUMWIWAT <phumwiwat2547@gmail.com>"
+      ],
+      "repository": "https://github.com/PHUMWIWAT/zed-fivem-redm-snippets",
+      "snippets": [
+        "./snippets/lua.json"
+      ],
+      "sections": [
+        "language_servers"
+      ],
+      "categories": [
+        "language-server",
+        "snippets"
+      ]
+    }
+  },
+  "phumwiwat/zed-esx-legacy-snippets": {
+    "name": "PHUMWIWAT/zed-esx-legacy-snippets",
+    "url": "https://github.com/PHUMWIWAT/zed-esx-legacy-snippets",
+    "description": "ESX Legacy Lua snippets for the Zed editor: autocomplete for common ESX functions, events and callbacks in FiveM scripts.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "esx",
+      "esx-legacy",
+      "fivem",
+      "fivem-script",
+      "gta5",
+      "lua",
+      "roleplay",
+      "snippets",
+      "zed",
+      "zed-extension"
+    ],
+    "language": null,
+    "license": "MIT",
+    "created_at": "2026-10-11T08:38:29Z",
+    "updated_at": "2026-12-12T12:28:45Z",
+    "pushed_at": "2026-12-12T12:36:20Z",
+    "discovered_at": "2026-12-12T12:47:20.057Z",
+    "official": false,
+    "extension": {
+      "id": "esx-legacy-snippets",
+      "name": "ESX Legacy Snippets",
+      "description": "Snippets for ESX Legacy Lua.",
+      "version": "0.0.2",
+      "schema_version": 1,
+      "authors": [
+        "PHUMWIWAT <phumwiwat2547@gmail.com>"
+      ],
+      "repository": "https://github.com/PHUMWIWAT/zed-esx-legacy-snippets",
+      "snippets": [
+        "./snippets/lua.json"
+      ],
+      "sections": [],
+      "categories": [
+        "snippets"
+      ]
+    }
+  },
+  "justbtwlarp/zed-pixel-icon": {
+    "name": "justbtwlarp/zed-pixel-icon",
+    "url": "https://github.com/justbtwlarp/zed-pixel-icon",
+    "description": "Pixel-art file and folder icons for the Zed project panel.",
+    "stars": 1,
+    "forks": 0,
+    "topics": [
+      "file-icons",
+      "icon-theme",
+      "pixel-art",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "created_at": "2026-11-15T06:25:38Z",
+    "updated_at": "2026-11-15T07:49:13Z",
+    "pushed_at": "2026-11-15T06:25:49Z",
+    "discovered_at": "2026-12-12T12:47:20.057Z",
+    "official": false,
+    "extension": {
+      "id": "zed-pixel-icon",
+      "name": "Zed Pixel Icon",
+      "description": "Pixel-art file and folder icons for the Zed project panel, ported from Jerry's Pixel Icons.",
+      "version": "0.1.0",
+      "schema_version": 1,
+      "authors": [
+        "qwecold"
+      ],
+      "repository": "https://github.com/qwecold/zed-pixel-icon",
+      "snippets": null,
+      "sections": [],
+      "categories": [
+        "theme"
+      ]
+    }
+  },
+  "metif12/zed-vlang": {
+    "name": "metif12/zed-vlang",
+    "url": "https://github.com/metif12/zed-vlang",
+    "description": "V language support for the Zed editor: grammar, VLS language server, snippets, tasks and VSS stylesheets",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "syntax-highlighting",
+      "tree-sitter",
+      "v",
+      "vlang",
+      "vls",
+      "zed",
+      "zed-editor"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "created_at": "2026-10-15T06:31:08Z",
+    "updated_at": "2026-12-12T10:30:04Z",
+    "pushed_at": "2026-12-12T12:01:51Z",
+    "discovered_at": "2026-12-12T12:47:20.058Z",
+    "official": false,
+    "extension": {
+      "id": "vlang",
+      "name": "V language support",
+      "description": "V language support for Zed: syntax highlighting, VLS language server, snippets and tasks",
+      "version": "0.8.0",
+      "schema_version": 1,
+      "authors": [
+        "metif12 <metif12@gmail.com>"
+      ],
+      "repository": "https://github.com/metif12/zed-vlang",
+      "snippets": [
+        "./snippets/v.json",
+        "./snippets/vss.json"
+      ],
+      "sections": [
+        "grammars",
+        "language_servers",
+        "context_servers"
+      ],
+      "categories": [
+        "grammar",
+        "language-server",
+        "context-server",
+        "snippets"
       ]
     }
   }

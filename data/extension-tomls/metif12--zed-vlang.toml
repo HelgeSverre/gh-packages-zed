@@ -1,0 +1,29 @@
+id = "vlang"
+name = "V language support"
+version = "0.8.0"
+schema_version = 1
+authors = ["metif12 <metif12@gmail.com>"]
+description = "V language support for Zed: syntax highlighting, VLS language server, snippets and tasks"
+repository = "https://github.com/metif12/zed-vlang"
+snippets = ["./snippets/v.json", "./snippets/vss.json"]
+
+[grammars.v]
+repository = "https://github.com/metif12/tree-sitter-v"
+rev = "dc9a2b7d59b17bb9683e48caee3e8368e8e12a9d"
+
+# VSS (ui2 stylesheet) intentionally has no grammar entry here: it reuses Zed
+# core's built-in CSS grammar. An extension grammar named `css` is ignored
+# ("a native grammar with this name is already registered"), and the CSS
+# parser's wasm exports tree_sitter_css, so it cannot be registered under
+# another name either. The queries in languages/vss are validated against
+# tree-sitter-css v0.25.0 (see scripts/check-extension.py).
+
+[language_servers.vls]
+name = "VLS"
+languages = ["V"]
+
+[context_servers.vls]
+name = "VLS"
+
+[context_servers.v]
+name = "V Compiler"

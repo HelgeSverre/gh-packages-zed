@@ -1,0 +1,15 @@
+id = "fivem-redm-native-snippets"
+name = "FiveM RedM Snippets"
+version = "0.0.6"
+schema_version = 1
+authors = ["PHUMWIWAT <phumwiwat2547@gmail.com>"]
+description = "Lua snippets and native definitions for FiveM and RedM."
+repository = "https://github.com/PHUMWIWAT/zed-fivem-redm-snippets"
+
+snippets = ["./snippets/lua.json"]
+
+# Not attached to Lua. Zed would try to launch this server for .lua files.
+# The server entry only exists so natives can be added to lua-language-server.
+[language_servers.fivem-redm]
+name = "FiveM RedM"
+languages = ["FiveMRedM"]
