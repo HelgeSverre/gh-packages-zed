@@ -1759,5 +1759,62 @@
     "discovered_at": "2026-05-19T19:54:12.054Z",
     "archived_at": "2026-11-28T18:43:53.556Z",
     "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
+  },
+  "jasonjmcghee/livelove": {
+    "name": "jasonjmcghee/livelove",
+    "url": "https://github.com/jasonjmcghee/livelove",
+    "description": "Love2D LSP (VS Code / Neovim / Zed / etc.) extension for live coding and live variable tracking",
+    "stars": 202,
+    "forks": 3,
+    "topics": [
+      "interpretability",
+      "language-server-protocol",
+      "live",
+      "live-coding",
+      "love2d",
+      "lsp",
+      "neovim-plugin",
+      "nvim-plugin",
+      "observability",
+      "vscode-extension",
+      "zed-extension"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "created_at": "2025-04-05T04:57:15Z",
+    "updated_at": "2026-12-07T16:59:25Z",
+    "pushed_at": "2025-08-12T15:01:39Z",
+    "discovered_at": "2026-05-19T19:19:12.409Z",
+    "official": false,
+    "archived_at": "2026-12-12T06:51:59.834Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 486 days ago"
+  },
+  "droodotfoo/lspbridge": {
+    "name": "DROOdotFOO/LSPbridge",
+    "url": "https://github.com/DROOdotFOO/LSPbridge",
+    "description": "Universal bridge for exporting IDE diagnostics to AI assistants. Privacy-first Rust CLI with IDE extensions for VS Code, Neovim, and Zed.",
+    "stars": 5,
+    "forks": 0,
+    "topics": [
+      "ai-tools",
+      "claude-ai",
+      "language-server-protocol",
+      "lsp",
+      "neovim-plugin",
+      "privacy-focused",
+      "rust-lang",
+      "tokio",
+      "vscode",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2025-07-26T16:07:39Z",
+    "updated_at": "2026-07-29T09:20:35Z",
+    "pushed_at": "2025-08-09T01:36:04Z",
+    "discovered_at": "2026-05-19T19:19:12.409Z",
+    "official": false,
+    "archived_at": "2026-12-12T06:51:59.834Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 490 days ago"
   }
 }

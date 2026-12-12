@@ -1,0 +1,11 @@
+id = "blyx"
+name = "Blyx"
+version = "0.1.0"
+schema_version = 1
+authors = ["Rahul Chaube <rahulchaube900@gmail.com>"]
+description = "Blyx programming language support for Zed (Tree-sitter syntax highlighting, brackets, indentation, and symbol outline)."
+repository = "https://github.com/Rahulchaube1/zed-blyx"
+
+[grammars.blyx]
+repository = "https://github.com/Rahulchaube1/tree-sitter-blyx"
+rev = "3dffd165796acaeba144694d32c78c350a4c05ff"

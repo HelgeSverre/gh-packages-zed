@@ -1,0 +1,283 @@
+<!DOCTYPE html><html lang="en" class="h-full antialiased"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>CNAB (240 / 400 / 150 / 750) - Zed Extension Safari</title><meta name="description" content="Extensão para o editor Zed para ler, inspecionar nome/posição das colunas (1-based FEBRABAN) e validar arquivos bancários CNAB 240, 400, 150 e 750 (Pix)."><link rel="canonical" href="https://helgesverre.github.io/gh-packages-zed/package/publi0/zed-cnab/"><!-- Open Graph --><meta property="og:type" content="website"><meta property="og:title" content="CNAB (240 / 400 / 150 / 750) - Zed Extension Safari"><meta property="og:description" content="Extensão para o editor Zed para ler, inspecionar nome/posição das colunas (1-based FEBRABAN) e validar arquivos bancários CNAB 240, 400, 150 e 750 (Pix)."><meta property="og:url" content="https://helgesverre.github.io/gh-packages-zed/package/publi0/zed-cnab/"><meta property="og:image" content="https://helgesverre.github.io/gh-packages-zed/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Zed Extension Safari"><!-- Twitter Card --><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="CNAB (240 / 400 / 150 / 750) - Zed Extension Safari"><meta name="twitter:description" content="Extensão para o editor Zed para ler, inspecionar nome/posição das colunas (1-based FEBRABAN) e validar arquivos bancários CNAB 240, 400, 150 e 750 (Pix)."><meta name="twitter:image" content="https://helgesverre.github.io/gh-packages-zed/og-image.png"><link rel="icon" type="image/png" href="/gh-packages-zed/favicon.png"><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="animate"><script type="module" src="/gh-packages-zed/_astro/ClientRouter.astro_astro_type_script_index_0_lang.ClVLs1kt.js"></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"CNAB (240 / 400 / 150 / 750)","description":"Extensão para o editor Zed para ler, inspecionar nome/posição das colunas (1-based FEBRABAN) e validar arquivos bancários CNAB 240, 400, 150 e 750 (Pix).","applicationCategory":"DeveloperApplication","operatingSystem":"macOS, Linux, Windows","url":"https://zed.dev/extensions/cnab","codeRepository":"https://github.com/publi0/zed-cnab","author":[{"@type":"Person","name":"Felipe Canton Públio"}],"softwareVersion":"1.2.2","license":"MIT","keywords":"language-server","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script><script>
+        (function () {
+            try {
+                var params = new URLSearchParams(window.location.search);
+                var override = params.get('zed-theme');
+                var stored = localStorage.getItem('zed-theme');
+                var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+                var theme = (override === 'light' || override === 'dark')
+                    ? override
+                    : (stored || (prefersDark ? 'dark' : 'light'));
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'light');
+            }
+        })();
+    </script><link rel="stylesheet" href="/gh-packages-zed/_astro/Layout.CGDlMdWE.css"><script type="module" src="/gh-packages-zed/_astro/page.B8i1Zz-u.js"></script></head> <body class="flex h-full flex-col scroll-smooth" style="background:var(--zed-bg);color:var(--zed-text);"> <a href="#main" class="skip-to-content">Skip to content</a> <button id="theme-toggle" type="button" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode" data-astro-transition-persist="astro-fhchcgd7-1"> <svg class="theme-toggle-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <circle cx="12" cy="12" r="4"></circle> <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path> </svg> <svg class="theme-toggle-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path> </svg> </button>  <script type="application/json" id="pkg-extras">{"url":"https://github.com/publi0/zed-cnab","language":"Go","license":"MIT","topics":["brasil","cnab","cnab150","cnab240","cnab400","cnab750","febraban","lsp","pix","zed","zed-extension"],"extension":{"authors":["Felipe Canton Públio"],"schema_version":1}}</script> <header class="zed-grid relative" style="border-bottom:1px solid var(--zed-border);"> <div class="max-w-6xl mx-auto px-4 py-8 sm:px-6 lg:px-8"> <nav class="text-sm font-mono mb-10"> <a href="/gh-packages-zed" class="transition hover:underline" style="color:var(--zed-blue-deep);">← All extensions</a> </nav> <div class="max-w-3xl mx-auto text-center"> <div class="font-mono text-xs mb-3" style="color:var(--zed-muted);"> publi0/zed-cnab </div> <h1 class="text-4xl sm:text-5xl font-semibold break-words leading-tight tracking-tight" style="color:var(--zed-blue-deep);"> CNAB (240 / 400 / 150 / 750) </h1> <p class="mt-4 text-base sm:text-lg text-pretty" style="color:var(--zed-text-muted);"> Leitura, inspeção de colunas/posições (1-based FEBRABAN) e validação completa para arquivos bancários CNAB 240, 400, 150 e 750 (Pix). </p> <div class="mt-5 flex flex-wrap items-center justify-center gap-2"> <span class="cat-badge" data-cat="language-server">Language Server</span> </div> </div> </div> </header> <main id="main" class="flex-1 max-w-6xl mx-auto w-full px-4 py-8 sm:px-6 lg:px-8"> <div class="grid gap-6 lg:grid-cols-[320px_minmax(0,1fr)] lg:items-start"> <aside class="rounded-lg p-5 lg:sticky lg:top-6" style="background:var(--zed-surface);border:1px solid var(--zed-border);"> <div class="flex flex-col gap-3"> <a href="https://zed.dev/extensions/cnab" target="_blank" rel="noopener" class="zed-btn-primary inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md text-sm font-medium">
+Open on zed.dev
+<span aria-hidden="true">↗</span> </a> <a href="https://github.com/publi0/zed-cnab" target="_blank" rel="noopener" class="zed-btn-ghost inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md text-sm font-medium"> <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"> <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path> </svg>
+View source
+</a> </div> <h2 class="mt-6 text-xs uppercase font-mono" style="color:var(--zed-muted);">Details</h2> <dl class="mt-3"> <div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Version</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">v1.2.2</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Extension ID</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">cnab</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Language</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">Go</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">License</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">MIT</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Stars</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">0</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Updated</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">4h ago</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Schema</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">v1</dd> </div> <div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Authors</dt> <dd class="mt-1 text-sm" style="color:var(--zed-text);">Felipe Canton Públio</dd> </div> </dl>  <h2 class="mt-5 text-xs uppercase font-mono" style="color:var(--zed-muted);">Topics</h2> <div class="mt-3 flex flex-wrap gap-1.5"> <span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> brasil </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> cnab </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> cnab150 </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> cnab240 </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> cnab400 </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> cnab750 </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> febraban </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> lsp </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> pix </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> zed </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> zed-extension </span> </div>  </aside> <section class="min-w-0 rounded-lg p-5 sm:p-7" style="background:var(--zed-surface);border:1px solid var(--zed-border);"> <article class="prose readme-prose max-w-none"><h1 id="user-content-zed-cnab--extensão-cnab-para-o-editor-zed"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#zed-cnab--extensão-cnab-para-o-editor-zed"><span class="heading-anchor-icon">#</span></a>zed-cnab — Extensão CNAB para o Editor Zed</h1>
+<p>Extensão completa em português para o editor <strong><a href="https://zed.dev">Zed</a></strong> dedicada à leitura, inspeção visual de colunas/posições (<strong>1-based FEBRABAN</strong>) e validação bancária de arquivos <strong>CNAB</strong> brasileiros em todos os seus padrões (<strong>CNAB 240, CNAB 400, CNAB 150 e CNAB 750 Pix</strong>).</p>
+<p><img src="https://raw.githubusercontent.com/publi0/zed-cnab/HEAD/docs/images/zed-hover-colunas.png" alt="Hover de coluna, posições 1-based, breadcrumbs e destaque semântico no Zed"></p>
+<hr>
+<h2 id="user-content-principais-recursos"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#principais-recursos"><span class="heading-anchor-icon">#</span></a>Principais Recursos</h2>
+<h3 id="user-content-1-nome-da-coluna-e-posição-exata-em-tempo-real"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#1-nome-da-coluna-e-posição-exata-em-tempo-real"><span class="heading-anchor-icon">#</span></a>1. Nome da Coluna e Posição Exata em Tempo Real</h3>
+<ul>
+<li><strong>Cartão de Hover (<code>K</code> ou mouse):</strong> exibe o <strong>Nome da Coluna</strong>, a <strong>Posição FEBRABAN 1-based (<code>086–100</code>)</strong>, a <strong>posição exata do cursor (<code>char 6/15</code>)</strong>, visualização explícita de espaços (<code>·</code>), o <strong>valor decodificado</strong> (<code>R$ 1.250,50</code>, <code>2,00%</code>, <code>01310-100</code>, <code>25/12/2026</code>, datas sentinela <code>À Vista</code> / <code>Contra Apresentação</code>, CPF/CNPJ formatado, nome do banco/PSP), <strong>Linha Digitável de 47 dígitos + Fator de Vencimento</strong> (com desambiguação pré/pós-22/02/2025), <strong>decodificação par-a-par de ocorrências <code>C047-A/B/C</code> conforme o movimento, <code>G059</code> (inclusive <code>00</code>) e rejeições CNAB 400 de Itaú e Bradesco</strong>, tabela de reconciliação em Headers/Trailers e navegador de colunas vizinhas (<code>◀ anterior · atual · próxima ▶</code>).</li>
+<li><strong>Breadcrumbs ao vivo (<code>DocumentSymbol</code>):</strong> mover o cursor atualiza a barra superior do Zed com <code>Lote 0001 — Cobrança › L3 [3 SEG-P] › Valor Nominal do Título [086–100]</code>.</li>
+<li><strong>Inlay Hints:</strong> badge de largura fixa no início de cada linha (<code>[3 SEG-P   ]</code>, preservando o alinhamento vertical da coluna 1) + resumo legível ao final da linha no modo padrão <code>"summary"</code>. Para inspeção inline de colunas, alterne para <code>"key_fields"</code> ou <code>"all_fields"</code> (<code>Nome[ini–fim]:</code>).</li>
+<li><strong>Contraste Semântico &#x26; Navegação:</strong> <code>Semantic Tokens</code> (<code>full</code> até 5.000 linhas + <code>range</code> sob demanda para arquivos de 100.000+ linhas) alternando contraste mesmo entre colunas adjacentes do mesmo tipo, <code>Document Highlight</code> na coluna sob o cursor, <strong>Go to Definition (<code>gd</code>)</strong> (<code>Q/R/S/Y → P</code>, <code>U → T</code>, <code>B/C → A</code>, <code>J-52 → J</code>, <code>Trailer → Header</code>, <code>Reg 2/3/4/5 → Reg 1</code> por <code>TxId</code>), <strong>Find References (<code>gr</code>)</strong> por <code>Nosso Número</code>, <code>TxId</code> ou <code>Lote</code>, <code>Expand Selection</code> (<code>coluna → linha → lote → arquivo</code>) e <code>Folding</code> de lotes e grupos de segmentos.</li>
+</ul>
+<h3 id="user-content-2-validação-bancária-profunda--quick-fixes-seguros-cmd--ctrl"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#2-validação-bancária-profunda--quick-fixes-seguros-cmd--ctrl"><span class="heading-anchor-icon">#</span></a>2. Validação Bancária Profunda &#x26; Quick Fixes Seguros (<code>Cmd+.</code> / <code>Ctrl+.</code>)</h3>
+<p><img src="https://raw.githubusercontent.com/publi0/zed-cnab/HEAD/docs/images/zed-validacao-quickfix.png" alt="Validação em tempo real e ações de Quick Fix / Fix All no Zed"></p>
+<ul>
+<li><strong>Integridade de arquivo e encoding:</strong> detecção de <strong>UTF-8 BOM (<code>U+FEFF</code>)</strong> com remoção em 1 clique (<code>CNAB007</code>), detecção de arquivos <strong>ISO-8859-1 / Windows-1252 (<code>U+FFFD</code>)</strong> (<code>CNAB008</code>), comprimento exato por linha, mistura <code>CRLF</code>/<code>LF</code> e acentuação.</li>
+<li><strong>Dígitos verificadores reais:</strong>
+<ul>
+<li><strong>CPF</strong> (Módulo 11), <strong>CNPJ numérico</strong> e <strong>CNPJ alfanumérico 2026</strong> (Módulo 11 Receita Federal).</li>
+<li><strong>DV do Nosso Número Bradesco (<code>237</code>, Módulo 11)</strong> e <strong>DAC da Conta Itaú (<code>341</code>, Módulo 10)</strong>.</li>
+<li><strong>Código de Barras Boleto</strong> (DAC Módulo 11 + cruzamento de valor e vencimento pré/pós-2025 contra o Segmento <code>J</code>) e <strong>Concessionária/Tributo</strong> (DAC Módulo 10/11).</li>
+<li><strong>CRC-16 CCITT</strong> de payload EMV Pix Copia-e-Cola, validação de <strong>Chave Pix</strong> (CPF, CNPJ alfanumérico, e-mail até 77 chars, telefone E.164, EVP UUID), <strong>TxId</strong> (estático <code>1..25</code>/<code>***</code> e dinâmico <code>26..35</code>) e <strong><code>EndToEndId</code></strong>.</li>
+</ul>
+</li>
+<li><strong>Reconciliação estrutural e financeira:</strong> contagem de lotes, sequenciais, pareamento (<code>P→Q</code>, <code>T→U</code>, <code>A→B</code>, <code>J→J-52</code>), duplicidade de <code>Nosso Número</code> (240 e 400) e <code>TxId</code> (750), totais de Cobrança por carteira (<code>1..4</code> em Remessa), Pagamentos, Extrato (<code>Débitos</code>/<code>Créditos</code>), CNAB 150 (<code>E</code>/<code>F</code> efetivados/<code>G</code>) e CNAB 750 (<code>1</code>/<code>5</code>).</li>
+<li><strong><code>Fix All</code> atômico e guarda de largura fixa:</strong> nenhum Quick Fix ou <code>Fix All</code> pode encolher ou deslocar colunas (inclusive com texto acentuado NFD como <code>JOSÉ</code>), combinando remoção de BOM + campos adjacentes + normalização ASCII + pad/trim em um único passo por linha.</li>
+<li><strong>Formatador seguro (<code>Format Document</code>):</strong> restaura espaços à direita removidos acidentalmente por outros editores e remove BOM UTF-8, sem alterar dados financeiros.</li>
+</ul>
+<h3 id="user-content-3-cli-integrada-cnab-lsp"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#3-cli-integrada-cnab-lsp"><span class="heading-anchor-icon">#</span></a>3. CLI Integrada (<code>cnab-lsp</code>)</h3>
+<p><img src="https://raw.githubusercontent.com/publi0/zed-cnab/HEAD/docs/images/cli-inspect-check.png" alt="Inspeção de posições 1-based e decodificação de rejeições C047 no terminal"></p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">cnab-lsp</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> summary</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> examples/cnab240_cobranca_itau_remessa.rem</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">cnab-lsp</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> check</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> examples/cnab240_com_erros_validacao.rem</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">cnab-lsp</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> check</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> --no-strict-ascii</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> examples/cnab240_com_erros_validacao.rem</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">cnab-lsp</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> inspect</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> examples/cnab240_cobranca_retorno_rejeicao.ret</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> 3</span></span></code></pre>
+<hr>
+<h2 id="user-content-layouts-e-bancos-suportados"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#layouts-e-bancos-suportados"><span class="heading-anchor-icon">#</span></a>Layouts e Bancos Suportados</h2>
+<ul>
+<li><strong>CNAB 240</strong> — Cobrança (<code>P</code>, <code>Q</code>, <code>R</code>, <code>S</code> tipos 1/2/3, <code>T</code>, <code>U</code>, <code>Y</code> inclusive <code>Y-03</code> Boleto Híbrido Pix), Pagamentos / SISPAG / Pix (<code>A</code>, <code>B</code>, <code>B Pix</code>, <code>C</code>, <code>J</code>, <code>J-52</code> boleto e Pix, <code>N</code>, <code>O</code>, <code>W</code>, <code>Z</code>), Extrato / Conciliação (<code>E</code>), Alegação (<code>G</code>, <code>H</code>) e controles (<code>0</code>, <code>1</code>, <code>2</code>, <code>4</code>, <code>5</code>, <code>9</code>), incluindo o dialeto de 14 dígitos do Itaú no Header de Lote Cobrança.</li>
+<li><strong>CNAB 400</strong> — Layouts dedicados (Remessa e Retorno) para <strong>Itaú (<code>341</code>)</strong>, <strong>Bradesco (<code>237</code>)</strong> e <strong>Banco do Brasil (<code>001</code> — Tipo <code>1</code> convênio 6 dígitos e Tipo <code>7</code> convênio 7 dígitos)</strong>, Remessa e Trailer dedicados para <strong>Santander (<code>033</code>)</strong>, Headers dedicados para <strong>Sicredi (<code>748</code> — data <code>AAAAMMDD</code>)</strong> e <strong>Sicoob (<code>756</code>)</strong>, além de <strong>FEBRABAN Genérico</strong> honestamente identificado (<code>1 DET-GEN</code> / <code>1 DET-RET</code>) para detalhes de bancos sem layout próprio (ex.: Caixa <code>104</code>, Banrisul, retorno Santander, detalhes Sicredi/Sicoob), tabelas próprias de rejeição Itaú/Bradesco e registros complementares (<code>2</code> Mensagens/Multa, <code>3</code> Rateio, <code>4</code> QR Code Pix com CRC-16 EMV, <code>5</code> Complemento).</li>
+<li><strong>CNAB 150</strong> — Débito Automático e Arrecadação SIACC FEBRABAN (todos os registros: <code>A</code>, <code>B</code>, <code>C</code>, <code>D</code>, <code>E</code>, <code>F</code>, <code>G</code> Arrecadação com Código de Barras, <code>H</code>, <code>I</code>, <code>J</code>, <code>K</code>, <code>L</code>, <code>T</code>, <code>X</code>, <code>Z</code>, na convenção oficial <code>1=CNPJ, 2=CPF</code>).</li>
+<li><strong>CNAB 750 (Pix em Lote)</strong> — Base FEBRABAN Pix (<code>0</code>, <code>1</code>, <code>2</code>, <code>3</code>, <code>4</code>, <code>5</code> Liquidação com <code>EndToEndId</code>, <code>9</code> Trailer), com ISPB <code>00000000</code> (Banco do Brasil), TxId estático e dinâmico, conta alfanumérica <code>X(20)</code> e validação de Chave Pix. <em>(Nota: PSPs individuais podem variar campos opcionais após a posição 250 — consulte o manual do seu PSP para campos proprietários.)</em></li>
+</ul>
+<hr>
+<h2 id="user-content-exemplos-incluídos"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#exemplos-incluídos"><span class="heading-anchor-icon">#</span></a>Exemplos Incluídos</h2>
+<p>O diretório <a href="https://github.com/publi0/zed-cnab/blob/HEAD/examples/" target="_blank" rel="noopener"><code>examples/</code></a> traz <strong>11 arquivos prontos</strong> para abrir no Zed ou testar na CLI:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Arquivo</th><th>Layout</th><th>Banco / PSP</th><th>Cenário demonstrado</th></tr></thead><tbody><tr><td><a href="https://github.com/publi0/zed-cnab/blob/HEAD/examples/cnab240_cobranca_itau_remessa.rem" target="_blank" rel="noopener"><code>cnab240_cobranca_itau_remessa.rem</code></a></td><td>CNAB 240</td><td>Itaú (<code>341</code>)</td><td>Remessa de Cobrança (<code>P</code>/<code>Q</code>/<code>R</code>) válida com 2 títulos e reconciliação de lote</td></tr><tr><td><a href="https://github.com/publi0/zed-cnab/blob/HEAD/examples/cnab240_cobranca_bb_retorno.ret" target="_blank" rel="noopener"><code>cnab240_cobranca_bb_retorno.ret</code></a></td><td>CNAB 240</td><td>Banco do Brasil (<code>001</code>)</td><td>Retorno de Cobrança (<code>T</code>/<code>U</code>) com liquidação</td></tr><tr><td><a href="https://github.com/publi0/zed-cnab/blob/HEAD/examples/cnab240_cobranca_retorno_rejeicao.ret" target="_blank" rel="noopener"><code>cnab240_cobranca_retorno_rejeicao.ret</code></a></td><td>CNAB 240</td><td>Itaú (<code>341</code>)</td><td>Retorno de Cobrança rejeitado (<code>03</code>) com decodificação de motivos <code>C047</code> (<code>16</code>, <code>20</code>, <code>46</code>)</td></tr><tr><td><a href="https://github.com/publi0/zed-cnab/blob/HEAD/examples/cnab240_pagamentos_bradesco_remessa.rem" target="_blank" rel="noopener"><code>cnab240_pagamentos_bradesco_remessa.rem</code></a></td><td>CNAB 240</td><td>Bradesco (<code>237</code>)</td><td>Remessa de Pagamentos com 2 lotes: TED (<code>A</code>/<code>B</code>) + Boleto (<code>J</code>/<code>J-52</code>) com Linha Digitável e fator pós-2025</td></tr><tr><td><a href="https://github.com/publi0/zed-cnab/blob/HEAD/examples/cnab240_com_erros_validacao.rem" target="_blank" rel="noopener"><code>cnab240_com_erros_validacao.rem</code></a></td><td>CNAB 240</td><td>Itaú (<code>341</code>)</td><td>Arquivo de demonstração com 6 erros e 3 avisos (data inválida, CPF, sequencial, acentos, trailer) para testar Quick Fixes e <code>Fix All</code></td></tr><tr><td><a href="https://github.com/publi0/zed-cnab/blob/HEAD/examples/cnab400_cobranca_bradesco_remessa.rem" target="_blank" rel="noopener"><code>cnab400_cobranca_bradesco_remessa.rem</code></a></td><td>CNAB 400</td><td>Bradesco (<code>237</code>)</td><td>Remessa de Cobrança Bradesco com DV do Nosso Número válido (<code>Módulo 11</code>)</td></tr><tr><td><a href="https://github.com/publi0/zed-cnab/blob/HEAD/examples/cnab400_cobranca_itau_retorno.ret" target="_blank" rel="noopener"><code>cnab400_cobranca_itau_retorno.ret</code></a></td><td>CNAB 400</td><td>Itaú (<code>341</code>)</td><td>Retorno de Cobrança Itaú com DAC da conta (<code>Módulo 10</code>) e espécie <code>01 = DM</code></td></tr><tr><td><a href="https://github.com/publi0/zed-cnab/blob/HEAD/examples/cnab400_cobranca_santander_remessa.rem" target="_blank" rel="noopener"><code>cnab400_cobranca_santander_remessa.rem</code></a></td><td>CNAB 400</td><td>Santander (<code>033</code>)</td><td>Remessa de Cobrança Santander com Detalhe e Trailer dedicados</td></tr><tr><td><a href="https://github.com/publi0/zed-cnab/blob/HEAD/examples/cnab150_debito_automatico.rem" target="_blank" rel="noopener"><code>cnab150_debito_automatico.rem</code></a></td><td>CNAB 150</td><td>Banco do Brasil (<code>001</code>)</td><td>Remessa de Débito Automático (<code>A</code>/<code>E</code>/<code>Z</code>) com CPF (<code>2</code>) e CNPJ (<code>1</code>)</td></tr><tr><td><a href="https://github.com/publi0/zed-cnab/blob/HEAD/examples/cnab150_arrecadacao_retorno.ret" target="_blank" rel="noopener"><code>cnab150_arrecadacao_retorno.ret</code></a></td><td>CNAB 150</td><td>Banco do Brasil (<code>001</code>)</td><td>Retorno de Arrecadação com Registro <code>G</code> e código de barras de concessionária (<code>Módulo 10</code>)</td></tr><tr><td><a href="https://github.com/publi0/zed-cnab/blob/HEAD/examples/cnab750_pix_remessa.rem" target="_blank" rel="noopener"><code>cnab750_pix_remessa.rem</code></a></td><td>CNAB 750</td><td>Itaú (<code>ISPB 60701190</code>)</td><td>Remessa Pix em Lote (<code>0</code>/<code>1</code>/<code>2</code>/<code>9</code>) com TxId dinâmico e chave Pix</td></tr></tbody></table>
+<p>Além disso, <a href="https://github.com/publi0/zed-cnab/blob/HEAD/server/internal/cnab/testdata/README.md" target="_blank" rel="noopener"><code>server/internal/cnab/testdata/</code></a> inclui 3 arquivos reais anonimizados de retorno bancário (Bradesco 400, BB 400 Tipo 7 e Caixa 240 SIGCB) usados como testes golden externos independentes.</p>
+<hr>
+<blockquote>
+<h3 id="user-content-️-configuração-obrigatória-no-zed-leia-antes-de-salvar-um-cnab"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#️-configuração-obrigatória-no-zed-leia-antes-de-salvar-um-cnab"><span class="heading-anchor-icon">#</span></a>⚠️ CONFIGURAÇÃO OBRIGATÓRIA NO ZED (LEIA ANTES DE SALVAR UM CNAB!)</h3>
+<p>Por padrão, o Zed <strong>remove espaços à direita ao salvar</strong> (<code>remove_trailing_whitespace_on_save: true</code>) e mantém <code>semantic_tokens</code> e <code>inlay_hints</code> desligados. Como arquivos CNAB dependem de espaços à direita para manter a largura fixa (<code>150</code> / <code>240</code> / <code>400</code> / <code>750</code>), <strong>adicione obrigatoriamente o bloco abaixo ao seu <code>settings.json</code> do Zed</strong> (também disponível em <a href="https://github.com/publi0/zed-cnab/blob/HEAD/zed-settings-example.json" target="_blank" rel="noopener"><code>zed-settings-example.json</code></a>).</p>
+<p>Se algum editor já tiver removido espaços à direita de um arquivo CNAB, use <strong><code>Format Document</code></strong> no Zed para recompor a largura oficial sem tocar nos dados financeiros.</p>
+</blockquote>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">{</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">  "languages"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">    "CNAB"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "remove_trailing_whitespace_on_save"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">false</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "ensure_final_newline_on_save"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">false</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "format_on_save"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"off"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "soft_wrap"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"none"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "semantic_tokens"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"full"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "inlay_hints"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">        "enabled"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">true</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">        "show_type_hints"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">true</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">        "show_parameter_hints"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">true</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">        "show_other_hints"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">true</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      },</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "show_edit_predictions"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">false</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  },</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">  "diagnostics"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">    "inline"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "enabled"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">true</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  },</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">  "lsp"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">    "cnab-lsp"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "settings"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">        "inlayHintsMode"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"summary"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">        "showLineBadge"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">true</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">        "showEndSummary"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">true</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">        "strictAscii"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">true</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">        "maxDiagnostics"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">500</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+<hr>
+<h2 id="user-content-instalação-no-zed"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#instalação-no-zed"><span class="heading-anchor-icon">#</span></a>Instalação no Zed</h2>
+<h3 id="user-content-1-compilar-e-instalar-o-servidor-cnab-lsp"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#1-compilar-e-instalar-o-servidor-cnab-lsp"><span class="heading-anchor-icon">#</span></a>1. Compilar e instalar o servidor <code>cnab-lsp</code></h3>
+<p>Requer <strong>Go 1.24+</strong> (zero dependências externas):</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">git</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> clone</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> https://github.com/publi0/zed-cnab.git</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">cd</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> zed-cnab</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">make</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> install</span></span></code></pre>
+<p>Instala o binário em <code>~/.local/bin/cnab-lsp</code> (ou <code>sudo make install PREFIX=/usr/local</code>).</p>
+<blockquote>
+<p><strong>Nota para macOS / Linux GUI:</strong> quando o Zed é aberto pelo Dock ou lançador gráfico, <code>~/.local/bin</code> pode não estar no <code>PATH</code>. Nesse caso, informe o caminho absoluto no <code>settings.json</code>:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#032F62;--shiki-dark:#9ECBFF">"lsp"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: { </span><span style="color:#005CC5;--shiki-dark:#79B8FF">"cnab-lsp"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: { </span><span style="color:#005CC5;--shiki-dark:#79B8FF">"binary"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: { </span><span style="color:#005CC5;--shiki-dark:#79B8FF">"path"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"/Users/seu-usuario/.local/bin/cnab-lsp"</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> } } }</span></span></code></pre>
+</blockquote>
+<h3 id="user-content-2-instalar-a-extensão-no-zed-dev-extension"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#2-instalar-a-extensão-no-zed-dev-extension"><span class="heading-anchor-icon">#</span></a>2. Instalar a extensão no Zed (Dev Extension)</h3>
+<ol>
+<li>Abra o <strong>Zed</strong> e execute <strong><code>zed: extensions</code></strong> (<code>Cmd+Shift+P</code> / <code>Ctrl+Shift+P</code>).</li>
+<li>Clique em <strong>Install Dev Extension</strong> e selecione a pasta <code>zed-cnab/</code>.
+<em>(Requer <code>rustup</code> com o target <code>wasm32-wasip2</code> instalado: <code>rustup target add wasm32-wasip2</code>.)</em></li>
+</ol>
+<h3 id="user-content-3-arquivos-txt-e-extensões-customizadas"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#3-arquivos-txt-e-extensões-customizadas"><span class="heading-anchor-icon">#</span></a>3. Arquivos <code>.txt</code> e extensões customizadas</h3>
+<p>As extensões <code>.rem</code>, <code>.ret</code>, <code>.cnab</code>, <code>.cnab240</code>, <code>.cnab400</code>, <code>.cnab150</code>, <code>.cnab750</code>, <code>.c240</code>, <code>.c400</code>, <code>.cb240</code>, <code>.cb400</code>, <code>.feb</code>, <code>.pag</code> (além de arquivos sem extensão com cabeçalho CNAB) são reconhecidas automaticamente. Para arquivos <strong><code>.txt</code></strong>, selecione <code>CNAB</code> no rodapé do Zed ou adicione ao <code>settings.json</code>:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#032F62;--shiki-dark:#9ECBFF">"file_types"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">  "CNAB"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: [</span><span style="color:#032F62;--shiki-dark:#9ECBFF">"*.rem"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"*.REM"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"*.ret"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"*.RET"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"CB*.txt"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"CNAB*.txt"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">]</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+<hr>
+<h2 id="user-content-configurações-lspcnab-lspsettings"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#configurações-lspcnab-lspsettings"><span class="heading-anchor-icon">#</span></a>Configurações (<code>lsp.cnab-lsp.settings</code>)</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Opção</th><th>Valores</th><th>Padrão</th><th>Descrição</th></tr></thead><tbody><tr><td><code>inlayHintsMode</code></td><td><code>"summary"</code>, <code>"key_fields"</code>, <code>"all_fields"</code>, <code>"off"</code></td><td><code>"summary"</code></td><td><code>"summary"</code> mantém alinhamento vertical perfeito; <code>"key_fields"</code> e <code>"all_fields"</code> exibem <code>Nome[ini–fim]:</code> inline para inspeção.</td></tr><tr><td><code>showLineBadge</code></td><td><code>true</code> / <code>false</code></td><td><code>true</code></td><td>Badge de largura fixa no início de cada linha (<code>[3 SEG-P   ]</code>).</td></tr><tr><td><code>showEndSummary</code></td><td><code>true</code> / <code>false</code></td><td><code>true</code></td><td>Resumo decodificado no final de cada linha.</td></tr><tr><td><code>strictAscii</code></td><td><code>true</code> / <code>false</code></td><td><code>true</code></td><td>Alerta acentos/não-ASCII (<code>CNAB004</code>/<code>CNAB011</code>) com Quick Fix que preserva caixa e largura fixa.</td></tr><tr><td><code>forceLayout</code></td><td><code>""</code>, <code>"CNAB240"</code>, <code>"CNAB400"</code>, <code>"CNAB150"</code>, <code>"CNAB750"</code></td><td><code>""</code></td><td>Sobrepõe a detecção automática de layout (aceita também <code>"240"</code>, <code>"400"</code>, <code>"150"</code>, <code>"750"</code>).</td></tr><tr><td><code>forceBank</code></td><td><code>""</code>, <code>"001"</code>, <code>"033"</code>, <code>"237"</code>, <code>"341"</code>, <code>"748"</code>, <code>"756"</code></td><td><code>""</code></td><td>Sobrepõe o código COMPE de 3 dígitos (útil em layouts CNAB 400).</td></tr><tr><td><code>maxDiagnostics</code></td><td>inteiro (<code>0</code> = ilimitado)</td><td><code>500</code></td><td>Limite de diagnósticos enviados ao editor em arquivos muito grandes.</td></tr></tbody></table>
+<hr>
+<h2 id="user-content-testes-e-desenvolvimento"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#testes-e-desenvolvimento"><span class="heading-anchor-icon">#</span></a>Testes e Desenvolvimento</h2>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">make</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> test</span><span style="color:#6A737D;--shiki-dark:#6A737D">           # go vet + go test -v -race ./... (incluindo invariantes de tiling e goldens externos)</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">make</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> check-examples</span><span style="color:#6A737D;--shiki-dark:#6A737D"> # valida todos os 11 exemplos com a CLI</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">make</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> bench</span><span style="color:#6A737D;--shiki-dark:#6A737D">          # benchmarks de 10.000 linhas e edição incremental em 100.000 linhas</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">make</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> wasm</span><span style="color:#6A737D;--shiki-dark:#6A737D">           # compila o wrapper Rust para wasm32-wasip2</span></span></code></pre>
+<h2 id="user-content-licença"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#licença"><span class="heading-anchor-icon">#</span></a>Licença</h2>
+<p><a href="https://github.com/publi0/zed-cnab/blob/HEAD/LICENSE" target="_blank" rel="noopener">MIT</a></p></article> </section> </div> </main> <footer class="mt-auto zed-blue-band"> <div class="max-w-6xl mx-auto px-4 py-6 sm:px-6 lg:px-8 text-sm" style="color:var(--zed-on-accent-muted);"> <a href="/gh-packages-zed" class="hover:underline transition" style="color:white;">
+← Back to extension list
+</a> </div> </footer>  <script>
+    (function () {
+        var btn = document.getElementById('theme-toggle');
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+            var current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+            var next = current === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', next);
+            try { localStorage.setItem('zed-theme', next); } catch (e) {}
+        });
+    })();
+</script> </body> </html>

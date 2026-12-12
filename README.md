@@ -3,7 +3,7 @@
 A searchable, browsable directory of every Zed editor extension and theme on GitHub — pulled from the [official zed-industries/extensions registry](https://github.com/zed-industries/extensions) plus topic-tagged repos, parsed from each project's `extension.toml`, and refreshed every 6 hours.
 
 [![discover](https://img.shields.io/github/actions/workflow/status/HelgeSverre/gh-packages-zed/discover.yml?style=flat-square&labelColor=24292f&label=discover)](https://github.com/HelgeSverre/gh-packages-zed/actions/workflows/discover.yml)
-[![extensions](https://img.shields.io/badge/extensions-2000-0969da?style=flat-square&labelColor=24292f)](https://helgesverre.github.io/gh-packages-zed/)
+[![extensions](https://img.shields.io/badge/extensions-2003-0969da?style=flat-square&labelColor=24292f)](https://helgesverre.github.io/gh-packages-zed/)
 ![astro](https://img.shields.io/badge/astro-6-8250df?style=flat-square&labelColor=24292f)
 ![updated](https://img.shields.io/badge/updated-every%206h-9a6700?style=flat-square&labelColor=24292f)
 [![license](https://img.shields.io/badge/license-MIT-1a7f37?style=flat-square&labelColor=24292f)](./LICENSE)
@@ -14,18 +14,18 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 
 | | Count |
 |---|---|
-| Total tracked | **2000** |
+| Total tracked | **2003** |
 | In official registry | 1380 |
-| Discovered via topics | 620 |
-| Last updated | 2026-12-12 00:59 UTC |
+| Discovered via topics | 623 |
+| Last updated | 2026-12-12 06:52 UTC |
 
 ### By capability
 
 | Type | Count |
 |------|-------|
 | Themes | 860 |
-| Grammars | 677 |
-| Language Servers | 654 |
+| Grammars | 678 |
+| Language Servers | 656 |
 | Context Servers | 154 |
 | Snippets | 99 |
 | Slash Commands | 63 |
@@ -70,6 +70,9 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Description |
 |---|---|---|
+| [harena-mihaja/zed-42-header](https://github.com/harena-mihaja/zed-42-header) | 0 | 42 school file header for the Zed editor, powered by a small Rust language serve... |
+| [publi0/zed-cnab](https://github.com/publi0/zed-cnab) | 0 | Extensão para o editor Zed para ler, inspecionar nome/posição das colunas (1-bas... |
+| [Rahulchaube1/zed-blyx](https://github.com/Rahulchaube1/zed-blyx) | 0 | Official Blyx programming language extension for the Zed editor (Tree-sitter syn... |
 | [johnny0x38e/go-codelens-for-zed](https://github.com/johnny0x38e/go-codelens-for-zed) | 3 | Shows symbol reference counts and interface implementation relationships for Go ... |
 | [johnny0x38e/gorgeous-theme-for-zed](https://github.com/johnny0x38e/gorgeous-theme-for-zed) | 1 | Dark theme family inspired by JetBrains IDEs and Xcode, adapted and optimized fo... |
 | [mahdirra/erosion](https://github.com/mahdirra/erosion) | 0 | A collection of themes combining different visual influences. |
@@ -87,9 +90,6 @@ cd website && npm install && npm run dev
 | [peteruithoven/plan](https://github.com/peteruithoven/plan) | 0 |  |
 | [coredumped7893/zed-zener](https://github.com/coredumped7893/zed-zener) | 0 | Zed extension for Zener (.zen) PCB design files: syntax highlighting, snippets a... |
 | [AbineshDev01/catppuccin-glass-theme](https://github.com/AbineshDev01/catppuccin-glass-theme) | 0 | Catppuccin themes for Zed with optional frosted-glass (blurred) variants |
-| [personalusevictor/cozy-theme](https://github.com/personalusevictor/cozy-theme) | 0 | A calmer theme for Zed |
-| [theastraway/zed-mind](https://github.com/theastraway/zed-mind) | 0 | MIND for Zed: MCP context server extension giving the Zed Agent Panel persistent... |
-| [tcagriz/hadal-zed](https://github.com/tcagriz/hadal-zed) | 0 | Hadal Abyss dark theme for Zed, based on the VS Code Abyss palette |
 
 ## Top starred (under 500)
 
@@ -120,7 +120,11 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
-| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-11 | Zed extension that formats and lints HTML templates with djL... |
+| [harena-mihaja/zed-42-header](https://github.com/harena-mihaja/zed-42-header) | 0 | 2026-12-12 | 42 school file header for the Zed editor, powered by a small... |
+| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-12 | Zed extension that formats and lints HTML templates with djL... |
+| [publi0/zed-cnab](https://github.com/publi0/zed-cnab) | 0 | 2026-12-12 | Extensão para o editor Zed para ler, inspecionar nome/posiçã... |
+| [Rahulchaube1/zed-blyx](https://github.com/Rahulchaube1/zed-blyx) | 0 | 2026-12-12 | Official Blyx programming language extension for the Zed edi... |
+| [pataruco/zed-mjml](https://github.com/pataruco/zed-mjml) | 4 | 2026-12-12 | MJML syntax support for Zed |
 | [0xdea/zed-highlight](https://github.com/0xdea/zed-highlight) | 5 | 2026-12-11 | A Zed extension that allows to highlight all occurrences of ... |
 | [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 106 | 2026-12-11 | True Dark Theme for Zed IDE |
 | [livetennisapi/zed-livetennis-mcp](https://github.com/livetennisapi/zed-livetennis-mcp) | 1 | 2026-12-11 | Zed extension that runs the Live Tennis MCP server. Real-tim... |
@@ -136,15 +140,12 @@ cd website && npm install && npm run dev
 | [ManuLinares/c3-zed](https://github.com/ManuLinares/c3-zed) | 6 | 2026-12-10 | Language support for Zed editor |
 | [mahdirra/erosion](https://github.com/mahdirra/erosion) | 0 | 2026-12-09 | A collection of themes combining different visual influences... |
 | [adrijshikhar/zed-htmx](https://github.com/adrijshikhar/zed-htmx) | 0 | 2026-12-09 | HTMX 2.0 language server extension for the Zed editor, power... |
-| [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-08 | Phalcon Volt template support for Zed: syntax highlighting a... |
-| [pataruco/zed-mjml](https://github.com/pataruco/zed-mjml) | 4 | 2026-12-08 | MJML syntax support for Zed |
-| [Chukwunonso-Iyitor/tailwind-v4-theme](https://github.com/Chukwunonso-Iyitor/tailwind-v4-theme) | 0 | 2026-12-08 | Dark and light themes for Zed inspired by the Tailwind CSS v... |
-| [hasirciogluhq/xl-zed](https://github.com/hasirciogluhq/xl-zed) | 0 | 2026-12-08 | Zed extension for xlang: syntax highlighting, language decla... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-12T06:52 | 3 | 818 | 2578 |
 | 2026-12-12T00:59 | 3 | 817 | 2577 |
 | 2026-12-11T18:45 | 0 | 817 | 2574 |
 | 2026-12-11T12:50 | 4 | 814 | 2574 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-10T12:51 | 2 | 809 | 2567 |
 | 2026-12-10T06:55 | 0 | 810 | 2566 |
 | 2026-12-10T01:00 | 0 | 810 | 2566 |
-| 2026-12-09T18:44 | 1 | 809 | 2566 |
 
 ---
 
