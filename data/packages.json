@@ -159,7 +159,7 @@
     "license": "MIT",
     "created_at": "2024-02-22T02:32:46Z",
     "updated_at": "2026-12-11T02:03:55Z",
-    "pushed_at": "2026-12-11T17:11:57Z",
+    "pushed_at": "2026-12-12T16:06:52Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -3924,11 +3924,11 @@
       "tree-sitter",
       "zed-extension"
     ],
-    "language": "Tree-sitter Query",
+    "language": "Rust",
     "license": "MIT",
     "created_at": "2025-08-08T15:41:46Z",
-    "updated_at": "2026-07-20T08:51:07Z",
-    "pushed_at": "2026-07-13T10:44:15Z",
+    "updated_at": "2026-12-12T14:49:48Z",
+    "pushed_at": "2026-12-12T13:49:45Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -3946,11 +3946,11 @@
       "yarn-spinner",
       "zed-extension"
     ],
-    "language": "Tree-sitter Query",
+    "language": "Rust",
     "license": "MIT",
     "created_at": "2025-08-01T12:51:04Z",
-    "updated_at": "2026-07-13T10:44:17Z",
-    "pushed_at": "2026-07-13T10:44:13Z",
+    "updated_at": "2026-12-12T14:49:45Z",
+    "pushed_at": "2026-12-12T18:19:09Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -15328,7 +15328,7 @@
     "license": "MIT",
     "created_at": "2025-07-09T20:39:03Z",
     "updated_at": "2026-08-19T19:45:04Z",
-    "pushed_at": "2026-12-10T22:33:59Z",
+    "pushed_at": "2026-12-12T15:45:30Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -17671,7 +17671,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-12T06:52:31Z",
+    "pushed_at": "2026-12-12T12:47:55Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -31709,7 +31709,7 @@
     "language": "Python",
     "license": "MIT",
     "created_at": "2026-06-22T16:59:52Z",
-    "updated_at": "2026-12-06T08:10:43Z",
+    "updated_at": "2026-12-12T14:42:26Z",
     "pushed_at": "2026-12-06T07:42:30Z",
     "discovered_at": "2026-07-07T19:19:42.542Z",
     "official": false
@@ -31803,7 +31803,7 @@
     "license": "MIT",
     "created_at": "2026-06-01T12:22:18Z",
     "updated_at": "2026-11-12T16:39:44Z",
-    "pushed_at": "2026-12-07T20:17:22Z",
+    "pushed_at": "2026-12-12T18:02:03Z",
     "discovered_at": "2026-07-09T13:39:01.645Z",
     "official": true
   },
@@ -32393,7 +32393,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-07-17T11:35:16Z",
     "updated_at": "2026-12-11T11:47:58Z",
-    "pushed_at": "2026-12-07T12:22:57Z",
+    "pushed_at": "2026-12-12T13:24:39Z",
     "discovered_at": "2026-07-17T13:05:18.546Z",
     "official": false
   },
@@ -32876,7 +32876,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-05-17T07:32:27Z",
     "updated_at": "2026-10-17T16:07:55Z",
-    "pushed_at": "2026-12-05T18:19:26Z",
+    "pushed_at": "2026-12-12T13:56:29Z",
     "discovered_at": "2026-07-26T01:12:51.640Z",
     "official": false
   },
@@ -43498,11 +43498,11 @@
       "zed",
       "zed-extension"
     ],
-    "language": "Tree-sitter Query",
+    "language": "Shell",
     "license": "MIT",
     "created_at": "2026-11-16T06:27:04Z",
-    "updated_at": "2026-11-21T15:49:48Z",
-    "pushed_at": "2026-11-22T19:55:19Z",
+    "updated_at": "2026-12-12T14:35:28Z",
+    "pushed_at": "2026-12-12T13:35:25Z",
     "discovered_at": "2026-11-16T07:00:30.569Z",
     "official": false
   },
@@ -44131,7 +44131,7 @@
     "license": "MIT",
     "created_at": "2026-11-05T16:40:16Z",
     "updated_at": "2026-12-11T21:45:55Z",
-    "pushed_at": "2026-12-06T22:44:35Z",
+    "pushed_at": "2026-12-12T14:58:56Z",
     "discovered_at": "2026-11-23T12:44:56.586Z",
     "official": false
   },
@@ -44518,7 +44518,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-11-24T09:54:29Z",
     "updated_at": "2026-11-30T06:59:52Z",
-    "pushed_at": "2026-12-12T10:42:29Z",
+    "pushed_at": "2026-12-12T17:51:57Z",
     "discovered_at": "2026-11-24T12:43:54.031Z",
     "official": false
   },
@@ -44862,7 +44862,7 @@
     "name": "miskiewiczm/foxberry",
     "url": "https://github.com/miskiewiczm/foxberry",
     "description": "A light Nord theme for the terminal, editors, prompt and slides",
-    "stars": 109,
+    "stars": 110,
     "forks": 3,
     "topics": [
       "colorscheme",
@@ -44875,7 +44875,7 @@
     "language": "HTML",
     "license": "MIT",
     "created_at": "2026-11-22T22:06:59Z",
-    "updated_at": "2026-12-10T09:06:54Z",
+    "updated_at": "2026-12-12T15:37:22Z",
     "pushed_at": "2026-12-11T22:18:24Z",
     "discovered_at": "2026-11-28T00:51:43.323Z",
     "official": false
@@ -44927,7 +44927,7 @@
     "license": "MIT",
     "created_at": "2026-11-28T10:39:57Z",
     "updated_at": "2026-12-01T18:44:01Z",
-    "pushed_at": "2026-12-01T17:50:53Z",
+    "pushed_at": "2026-12-12T13:41:31Z",
     "discovered_at": "2026-11-28T12:43:49.998Z",
     "official": false
   },
@@ -45214,7 +45214,7 @@
     "license": "MIT",
     "created_at": "2026-11-25T11:11:17Z",
     "updated_at": "2026-11-30T14:09:17Z",
-    "pushed_at": "2026-11-30T14:15:23Z",
+    "pushed_at": "2026-12-12T15:46:49Z",
     "discovered_at": "2026-11-30T18:44:05.165Z",
     "official": false
   },
@@ -45415,7 +45415,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-11-21T18:54:18Z",
     "updated_at": "2026-12-01T14:38:22Z",
-    "pushed_at": "2026-12-06T18:43:29Z",
+    "pushed_at": "2026-12-12T18:17:09Z",
     "discovered_at": "2026-12-01T18:51:01.485Z",
     "official": false
   },
@@ -46319,7 +46319,7 @@
     "license": "MIT",
     "created_at": "2026-10-11T09:09:29Z",
     "updated_at": "2026-12-12T12:29:35Z",
-    "pushed_at": "2026-12-12T12:38:06Z",
+    "pushed_at": "2026-12-12T16:30:03Z",
     "discovered_at": "2026-12-12T12:47:20.057Z",
     "official": false
   },
@@ -46389,8 +46389,35 @@
     "license": "MIT",
     "created_at": "2026-10-15T06:31:08Z",
     "updated_at": "2026-12-12T10:30:04Z",
-    "pushed_at": "2026-12-12T12:01:51Z",
+    "pushed_at": "2026-12-12T13:31:37Z",
     "discovered_at": "2026-12-12T12:47:20.058Z",
+    "official": false
+  },
+  "arifbalik/dtective": {
+    "name": "arifbalik/dtective",
+    "url": "https://github.com/arifbalik/dtective",
+    "description": "{{●}} Devicetree Tools",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "cli",
+      "devicetree",
+      "dts",
+      "embedded",
+      "kconfig",
+      "language-server",
+      "rust",
+      "tui",
+      "vscode-extension",
+      "zed-extension",
+      "zephyr"
+    ],
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "created_at": "2026-12-12T13:10:34Z",
+    "updated_at": "2026-12-12T18:12:30Z",
+    "pushed_at": "2026-12-12T18:43:25Z",
+    "discovered_at": "2026-12-12T18:45:11.074Z",
     "official": false
   }
 }
