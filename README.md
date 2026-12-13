@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2007** |
 | In official registry | 1380 |
 | Discovered via topics | 627 |
-| Last updated | 2026-12-12 18:45 UTC |
+| Last updated | 2026-12-13 01:02 UTC |
 
 ### By capability
 
@@ -120,9 +120,11 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
-| [yuna0x0/zed-yarn-spinner](https://github.com/yuna0x0/zed-yarn-spinner) | 1 | 2026-12-12 | Yarn Spinner language support for Zed |
-| [tcagriz/hadal-zed](https://github.com/tcagriz/hadal-zed) | 0 | 2026-12-12 | Hadal Abyss dark theme for Zed, based on the VS Code Abyss p... |
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-12 | Zed editor support for Carve, a modern light markup language |
+| [DankDown10256/licensr](https://github.com/DankDown10256/licensr) | 2 | 2026-12-12 | Licensr is a Zed IDE extension to write licenses for your pr... |
+| [yuna0x0/zed-yarn-spinner](https://github.com/yuna0x0/zed-yarn-spinner) | 1 | 2026-12-12 | Yarn Spinner language support for Zed |
+| [baneeishaque/mcp-server-gistpad](https://github.com/baneeishaque/mcp-server-gistpad) | 0 | 2026-12-12 | GitHub Gists in Zed: browse, create, edit, and comment on gi... |
+| [tcagriz/hadal-zed](https://github.com/tcagriz/hadal-zed) | 0 | 2026-12-12 | Hadal Abyss dark theme for Zed, based on the VS Code Abyss p... |
 | [PHUMWIWAT/zed-fivem-redm-snippets](https://github.com/PHUMWIWAT/zed-fivem-redm-snippets) | 0 | 2026-12-12 | A Zed extension for FiveM and RedM Lua: snippets while you t... |
 | [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 106 | 2026-12-12 | True Dark Theme for Zed IDE |
 | [gram-lang/zed-gram](https://github.com/gram-lang/zed-gram) | 0 | 2026-12-12 | [MIRROR] Zed editor extension for the Gram recipe language (... |
@@ -138,13 +140,12 @@ cd website && npm install && npm run dev
 | [pataruco/zed-mjml](https://github.com/pataruco/zed-mjml) | 4 | 2026-12-12 | MJML syntax support for Zed |
 | [0xdea/zed-highlight](https://github.com/0xdea/zed-highlight) | 5 | 2026-12-11 | A Zed extension that allows to highlight all occurrences of ... |
 | [livetennisapi/zed-livetennis-mcp](https://github.com/livetennisapi/zed-livetennis-mcp) | 1 | 2026-12-11 | Zed extension that runs the Live Tennis MCP server. Real-tim... |
-| [alibi85/blade-runner-zed](https://github.com/alibi85/blade-runner-zed) | 7 | 2026-12-11 | Neon-noir Blade Runner theme for Zed with multi-tier sbix gl... |
-| [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 225 | 2026-12-11 | Zed plugin for automatic time tracking and metrics generated... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-13T01:02 | 1 | 821 | 2584 |
 | 2026-12-12T18:45 | 1 | 822 | 2583 |
 | 2026-12-12T12:47 | 4 | 819 | 2582 |
 | 2026-12-12T06:52 | 3 | 818 | 2578 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-11T06:55 | 2 | 812 | 2570 |
 | 2026-12-11T00:59 | 0 | 812 | 2568 |
 | 2026-12-10T18:47 | 1 | 811 | 2568 |
-| 2026-12-10T12:51 | 2 | 809 | 2567 |
 
 ---
 
