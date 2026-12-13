@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2008** |
 | In official registry | 1380 |
 | Discovered via topics | 628 |
-| Last updated | 2026-12-13 06:52 UTC |
+| Last updated | 2026-12-13 12:47 UTC |
 
 ### By capability
 
@@ -120,10 +120,11 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
-| [ManSio/mscodebase-intelligence](https://github.com/ManSio/mscodebase-intelligence) | 4 | 2026-12-13 | Local-first code intelligence over MCP: BM25/FTS5 + AST grap... |
+| [plumlang/zed-plum](https://github.com/plumlang/zed-plum) | 0 | 2026-12-13 | Plumlang support for the Zed editor: syntax highlighting, ou... |
 | [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 23 | 2026-12-13 | Spring Boot language intelligence for Zed, powered by the of... |
-| [felixtensor/zed-mlir](https://github.com/felixtensor/zed-mlir) | 11 | 2026-12-13 | MLIR Extension for Zed |
 | [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-13 | Zed extension that formats and lints HTML templates with djL... |
+| [ManSio/mscodebase-intelligence](https://github.com/ManSio/mscodebase-intelligence) | 4 | 2026-12-13 | Local-first code intelligence over MCP: BM25/FTS5 + AST grap... |
+| [felixtensor/zed-mlir](https://github.com/felixtensor/zed-mlir) | 11 | 2026-12-13 | MLIR Extension for Zed |
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-12 | Zed editor support for Carve, a modern light markup language |
 | [DankDown10256/licensr](https://github.com/DankDown10256/licensr) | 2 | 2026-12-12 | Licensr is a Zed IDE extension to write licenses for your pr... |
 | [yuna0x0/zed-yarn-spinner](https://github.com/yuna0x0/zed-yarn-spinner) | 1 | 2026-12-12 | Yarn Spinner language support for Zed |
@@ -139,12 +140,12 @@ cd website && npm install && npm run dev
 | [harena-mihaja/zed-42-header](https://github.com/harena-mihaja/zed-42-header) | 0 | 2026-12-12 | 42 school file header for the Zed editor, powered by a small... |
 | [publi0/zed-cnab](https://github.com/publi0/zed-cnab) | 0 | 2026-12-12 | Extensão para o editor Zed para ler, inspecionar nome/posiçã... |
 | [Rahulchaube1/zed-blyx](https://github.com/Rahulchaube1/zed-blyx) | 0 | 2026-12-12 | Official Blyx programming language extension for the Zed edi... |
-| [pataruco/zed-mjml](https://github.com/pataruco/zed-mjml) | 4 | 2026-12-12 | MJML syntax support for Zed |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-13T12:47 | 0 | 822 | 2586 |
 | 2026-12-13T06:52 | 3 | 820 | 2586 |
 | 2026-12-13T01:02 | 1 | 821 | 2584 |
 | 2026-12-12T18:45 | 1 | 822 | 2583 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-11T18:45 | 0 | 817 | 2574 |
 | 2026-12-11T12:50 | 4 | 814 | 2574 |
 | 2026-12-11T06:55 | 2 | 812 | 2570 |
-| 2026-12-11T00:59 | 0 | 812 | 2568 |
 
 ---
 
