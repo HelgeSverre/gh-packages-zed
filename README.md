@@ -3,7 +3,7 @@
 A searchable, browsable directory of every Zed editor extension and theme on GitHub — pulled from the [official zed-industries/extensions registry](https://github.com/zed-industries/extensions) plus topic-tagged repos, parsed from each project's `extension.toml`, and refreshed every 6 hours.
 
 [![discover](https://img.shields.io/github/actions/workflow/status/HelgeSverre/gh-packages-zed/discover.yml?style=flat-square&labelColor=24292f&label=discover)](https://github.com/HelgeSverre/gh-packages-zed/actions/workflows/discover.yml)
-[![extensions](https://img.shields.io/badge/extensions-2008-0969da?style=flat-square&labelColor=24292f)](https://helgesverre.github.io/gh-packages-zed/)
+[![extensions](https://img.shields.io/badge/extensions-2009-0969da?style=flat-square&labelColor=24292f)](https://helgesverre.github.io/gh-packages-zed/)
 ![astro](https://img.shields.io/badge/astro-6-8250df?style=flat-square&labelColor=24292f)
 ![updated](https://img.shields.io/badge/updated-every%206h-9a6700?style=flat-square&labelColor=24292f)
 [![license](https://img.shields.io/badge/license-MIT-1a7f37?style=flat-square&labelColor=24292f)](./LICENSE)
@@ -14,16 +14,16 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 
 | | Count |
 |---|---|
-| Total tracked | **2008** |
+| Total tracked | **2009** |
 | In official registry | 1380 |
-| Discovered via topics | 628 |
-| Last updated | 2026-12-13 12:47 UTC |
+| Discovered via topics | 629 |
+| Last updated | 2026-12-13 18:45 UTC |
 
 ### By capability
 
 | Type | Count |
 |------|-------|
-| Themes | 861 |
+| Themes | 862 |
 | Grammars | 679 |
 | Language Servers | 658 |
 | Context Servers | 155 |
@@ -70,6 +70,7 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Description |
 |---|---|---|
+| [wachi35676/transparency-themes](https://github.com/wachi35676/transparency-themes) | 0 | Windows backdrop materials for Zed: Mica, Mica Alt, Acrylic, Glass, Frosted and ... |
 | [vxnu20/core-debug](https://github.com/vxnu20/core-debug) | 0 | Microcontroller debugging for Zed with OpenOCD and GDB |
 | [metif12/zed-vlang](https://github.com/metif12/zed-vlang) | 0 | V language support for the Zed editor: grammar, VLS language server, snippets, t... |
 | [PHUMWIWAT/zed-fivem-redm-snippets](https://github.com/PHUMWIWAT/zed-fivem-redm-snippets) | 0 | A Zed extension for FiveM and RedM Lua: snippets while you type, plus CitizenFX ... |
@@ -89,7 +90,6 @@ cd website && npm install && npm run dev
 | [jack2000-dev/clear-glass-theme](https://github.com/jack2000-dev/clear-glass-theme) | 0 | Clean, glassy macOS Graphite light and dark themes for Zed with GitHub Default s... |
 | [peteruithoven/duration](https://github.com/peteruithoven/duration) | 0 | Zed extension to calculate duration |
 | [peteruithoven/list](https://github.com/peteruithoven/list) | 0 |  |
-| [peteruithoven/convert](https://github.com/peteruithoven/convert) | 0 |  |
 
 ## Top starred (under 500)
 
@@ -120,6 +120,9 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [wachi35676/transparency-themes](https://github.com/wachi35676/transparency-themes) | 0 | 2026-12-13 | Windows backdrop materials for Zed: Mica, Mica Alt, Acrylic,... |
+| [zed-extensions/ruby](https://github.com/zed-extensions/ruby) | 142 | 2026-12-13 | The Ruby language support for Zed editor |
+| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 106 | 2026-12-13 | True Dark Theme for Zed IDE |
 | [plumlang/zed-plum](https://github.com/plumlang/zed-plum) | 0 | 2026-12-13 | Plumlang support for the Zed editor: syntax highlighting, ou... |
 | [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 23 | 2026-12-13 | Spring Boot language intelligence for Zed, powered by the of... |
 | [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-13 | Zed extension that formats and lints HTML templates with djL... |
@@ -131,20 +134,18 @@ cd website && npm install && npm run dev
 | [baneeishaque/mcp-server-gistpad](https://github.com/baneeishaque/mcp-server-gistpad) | 0 | 2026-12-12 | GitHub Gists in Zed: browse, create, edit, and comment on gi... |
 | [tcagriz/hadal-zed](https://github.com/tcagriz/hadal-zed) | 0 | 2026-12-12 | Hadal Abyss dark theme for Zed, based on the VS Code Abyss p... |
 | [PHUMWIWAT/zed-fivem-redm-snippets](https://github.com/PHUMWIWAT/zed-fivem-redm-snippets) | 0 | 2026-12-12 | A Zed extension for FiveM and RedM Lua: snippets while you t... |
-| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 106 | 2026-12-12 | True Dark Theme for Zed IDE |
 | [gram-lang/zed-gram](https://github.com/gram-lang/zed-gram) | 0 | 2026-12-12 | [MIRROR] Zed editor extension for the Gram recipe language (... |
 | [yuna0x0/zed-ink](https://github.com/yuna0x0/zed-ink) | 5 | 2026-12-12 | Ink language support for Zed |
 | [dynotable/zed-dynotable](https://github.com/dynotable/zed-dynotable) | 0 | 2026-12-12 | DynoTable for Zed: SQL and PartiQL for DynamoDB, with comple... |
 | [metif12/zed-vlang](https://github.com/metif12/zed-vlang) | 0 | 2026-12-12 | V language support for the Zed editor: grammar, VLS language... |
 | [PHUMWIWAT/zed-esx-legacy-snippets](https://github.com/PHUMWIWAT/zed-esx-legacy-snippets) | 0 | 2026-12-12 | ESX Legacy Lua snippets for the Zed editor: autocomplete for... |
 | [harena-mihaja/zed-42-header](https://github.com/harena-mihaja/zed-42-header) | 0 | 2026-12-12 | 42 school file header for the Zed editor, powered by a small... |
-| [publi0/zed-cnab](https://github.com/publi0/zed-cnab) | 0 | 2026-12-12 | Extensão para o editor Zed para ler, inspecionar nome/posiçã... |
-| [Rahulchaube1/zed-blyx](https://github.com/Rahulchaube1/zed-blyx) | 0 | 2026-12-12 | Official Blyx programming language extension for the Zed edi... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-13T18:45 | 1 | 822 | 2587 |
 | 2026-12-13T12:47 | 0 | 822 | 2586 |
 | 2026-12-13T06:52 | 3 | 820 | 2586 |
 | 2026-12-13T01:02 | 1 | 821 | 2584 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-12T00:59 | 3 | 817 | 2577 |
 | 2026-12-11T18:45 | 0 | 817 | 2574 |
 | 2026-12-11T12:50 | 4 | 814 | 2574 |
-| 2026-12-11T06:55 | 2 | 812 | 2570 |
 
 ---
 

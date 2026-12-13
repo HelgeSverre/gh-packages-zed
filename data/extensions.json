@@ -144,7 +144,7 @@
     "license": "MIT",
     "created_at": "2024-02-22T02:32:46Z",
     "updated_at": "2026-12-11T02:03:55Z",
-    "pushed_at": "2026-12-12T16:06:52Z",
+    "pushed_at": "2026-12-13T15:03:25Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true,
     "extension": {
@@ -256,7 +256,7 @@
     "license": "NOASSERTION",
     "created_at": "2024-10-11T18:22:02Z",
     "updated_at": "2026-12-09T16:08:11Z",
-    "pushed_at": "2026-12-10T04:11:02Z",
+    "pushed_at": "2026-12-13T17:43:10Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true,
     "extension": {
@@ -69788,6 +69788,45 @@
       ],
       "categories": [
         "debug-adapter"
+      ]
+    }
+  },
+  "wachi35676/transparency-themes": {
+    "name": "wachi35676/transparency-themes",
+    "url": "https://github.com/wachi35676/transparency-themes",
+    "description": "Windows backdrop materials for Zed: Mica, Mica Alt, Acrylic, Glass, Frosted and Solid, in dark and light.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "acrylic",
+      "mica",
+      "theme",
+      "transparency",
+      "zed",
+      "zed-extension",
+      "zed-theme"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "created_at": "2026-12-13T17:39:27Z",
+    "updated_at": "2026-12-13T17:39:36Z",
+    "pushed_at": "2026-12-13T17:54:55Z",
+    "discovered_at": "2026-12-13T18:45:30.717Z",
+    "official": false,
+    "extension": {
+      "id": "transparency-themes",
+      "name": "Transparency Themes",
+      "description": "Windows backdrop materials for Zed: Acrylic, Glass, Frosted and Solid, each in dark and light.",
+      "version": "0.1.0",
+      "schema_version": 1,
+      "authors": [
+        "Muhammad Wasif Ali Wasif"
+      ],
+      "repository": "https://github.com/wachi35676/transparency-themes",
+      "snippets": null,
+      "sections": [],
+      "categories": [
+        "theme"
       ]
     }
   }

@@ -159,7 +159,7 @@
     "license": "MIT",
     "created_at": "2024-02-22T02:32:46Z",
     "updated_at": "2026-12-11T02:03:55Z",
-    "pushed_at": "2026-12-12T16:06:52Z",
+    "pushed_at": "2026-12-13T15:03:25Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -218,7 +218,7 @@
     "license": "NOASSERTION",
     "created_at": "2024-10-11T18:22:02Z",
     "updated_at": "2026-12-09T16:08:11Z",
-    "pushed_at": "2026-12-10T04:11:02Z",
+    "pushed_at": "2026-12-13T17:43:10Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -17652,7 +17652,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-13T06:52:56Z",
+    "pushed_at": "2026-12-13T12:48:20Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -34291,7 +34291,7 @@
     "license": "MIT",
     "created_at": "2026-04-28T16:41:12Z",
     "updated_at": "2026-12-11T04:41:16Z",
-    "pushed_at": "2026-12-08T21:15:06Z",
+    "pushed_at": "2026-12-13T18:32:54Z",
     "discovered_at": "2026-08-11T01:04:41.365Z",
     "official": true
   },
@@ -39397,7 +39397,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-12T10:14:47Z",
+    "pushed_at": "2026-12-13T15:54:47Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -41382,7 +41382,7 @@
     "license": "GPL-3.0",
     "created_at": "2024-09-30T17:41:34Z",
     "updated_at": "2026-10-31T01:12:02Z",
-    "pushed_at": "2026-12-06T18:47:57Z",
+    "pushed_at": "2026-12-13T18:37:26Z",
     "discovered_at": "2026-10-26T01:14:17.224Z",
     "official": false
   },
@@ -43984,7 +43984,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-21T22:47:11Z",
     "updated_at": "2026-11-22T18:12:18Z",
-    "pushed_at": "2026-12-13T12:19:25Z",
+    "pushed_at": "2026-12-13T17:54:09Z",
     "discovered_at": "2026-11-22T00:52:50.657Z",
     "official": false
   },
@@ -44857,7 +44857,7 @@
     "license": "MIT",
     "created_at": "2026-11-22T22:06:59Z",
     "updated_at": "2026-12-12T15:37:22Z",
-    "pushed_at": "2026-12-11T22:18:24Z",
+    "pushed_at": "2026-12-13T15:22:21Z",
     "discovered_at": "2026-11-28T00:51:43.323Z",
     "official": false
   },
@@ -44952,7 +44952,7 @@
     "license": "MIT",
     "created_at": "2026-11-28T18:47:11Z",
     "updated_at": "2026-11-28T20:18:45Z",
-    "pushed_at": "2026-12-08T18:41:30Z",
+    "pushed_at": "2026-12-13T18:37:16Z",
     "discovered_at": "2026-11-29T00:53:56.276Z",
     "official": false
   },
@@ -46377,7 +46377,7 @@
   "arifbalik/dtective": {
     "name": "arifbalik/dtective",
     "url": "https://github.com/arifbalik/dtective",
-    "description": "{{●}} devicetree tools",
+    "description": "{{●}} browse and debug devicetrees",
     "stars": 0,
     "forks": 0,
     "topics": [
@@ -46396,8 +46396,8 @@
     "language": "Rust",
     "license": "Apache-2.0",
     "created_at": "2026-12-12T13:10:34Z",
-    "updated_at": "2026-12-12T22:33:09Z",
-    "pushed_at": "2026-12-13T12:45:40Z",
+    "updated_at": "2026-12-13T14:35:52Z",
+    "pushed_at": "2026-12-13T15:02:23Z",
     "discovered_at": "2026-12-12T18:45:11.074Z",
     "official": false
   },
@@ -46517,6 +46517,29 @@
     "updated_at": "2026-12-13T05:39:19Z",
     "pushed_at": "2026-12-13T06:03:49Z",
     "discovered_at": "2026-12-13T06:52:20.103Z",
+    "official": false
+  },
+  "wachi35676/transparency-themes": {
+    "name": "wachi35676/transparency-themes",
+    "url": "https://github.com/wachi35676/transparency-themes",
+    "description": "Windows backdrop materials for Zed: Mica, Mica Alt, Acrylic, Glass, Frosted and Solid, in dark and light.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "acrylic",
+      "mica",
+      "theme",
+      "transparency",
+      "zed",
+      "zed-extension",
+      "zed-theme"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "created_at": "2026-12-13T17:39:27Z",
+    "updated_at": "2026-12-13T17:39:36Z",
+    "pushed_at": "2026-12-13T17:54:55Z",
+    "discovered_at": "2026-12-13T18:45:30.717Z",
     "official": false
   }
 }
