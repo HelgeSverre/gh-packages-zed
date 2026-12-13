@@ -3448,7 +3448,7 @@
     "name": "zarifpour/zed-solidity",
     "url": "https://github.com/zarifpour/zed-solidity",
     "description": "💠 Solidity language support for Zed.",
-    "stars": 70,
+    "stars": 71,
     "forks": 12,
     "topics": [
       "blockchain",
@@ -3465,7 +3465,7 @@
     "language": "Solidity",
     "license": "MIT",
     "created_at": "2024-02-25T07:38:40Z",
-    "updated_at": "2026-11-23T12:00:15Z",
+    "updated_at": "2026-12-13T06:25:10Z",
     "pushed_at": "2026-03-22T18:01:22Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true,
@@ -21973,7 +21973,7 @@
     "url": "https://github.com/pranavmangal/zed-vscode-icons",
     "description": "VSCode icons for Zed",
     "stars": 4,
-    "forks": 2,
+    "forks": 3,
     "topics": [
       "icon-theme",
       "icons",
@@ -53368,7 +53368,7 @@
     "license": "MIT",
     "created_at": "2026-06-22T16:59:52Z",
     "updated_at": "2026-12-12T14:42:26Z",
-    "pushed_at": "2026-12-06T07:42:30Z",
+    "pushed_at": "2026-12-13T06:26:18Z",
     "discovered_at": "2026-07-07T19:19:42.542Z",
     "official": false,
     "extension": {
@@ -54304,7 +54304,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-07-17T11:35:16Z",
     "updated_at": "2026-12-11T11:47:58Z",
-    "pushed_at": "2026-12-12T13:24:39Z",
+    "pushed_at": "2026-12-13T04:43:14Z",
     "discovered_at": "2026-07-17T13:05:18.546Z",
     "official": false,
     "extension": {
@@ -58909,11 +58909,11 @@
       "zed",
       "zed-extension"
     ],
-    "language": "Tree-sitter Query",
+    "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-03-09T03:40:37Z",
-    "updated_at": "2026-11-15T14:31:45Z",
-    "pushed_at": "2026-12-06T08:03:55Z",
+    "updated_at": "2026-12-13T04:58:50Z",
+    "pushed_at": "2026-12-13T04:00:22Z",
     "discovered_at": "2026-08-31T18:46:32.811Z",
     "official": true,
     "extension": {
@@ -65725,7 +65725,7 @@
     "license": "MIT",
     "created_at": "2026-11-01T01:34:22Z",
     "updated_at": "2026-11-16T15:05:06Z",
-    "pushed_at": "2026-12-12T03:49:17Z",
+    "pushed_at": "2026-12-13T03:17:39Z",
     "discovered_at": "2026-11-01T12:43:52.373Z",
     "official": false,
     "extension": {
@@ -69749,6 +69749,45 @@
         "language-server",
         "context-server",
         "snippets"
+      ]
+    }
+  },
+  "vxnu20/core-debug": {
+    "name": "vxnu20/core-debug",
+    "url": "https://github.com/vxnu20/core-debug",
+    "description": "Microcontroller debugging for Zed with OpenOCD and GDB",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "debug",
+      "debugging",
+      "microcontroller",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-12-11T16:45:59Z",
+    "updated_at": "2026-12-13T04:15:19Z",
+    "pushed_at": "2026-12-11T18:04:50Z",
+    "discovered_at": "2026-12-13T06:52:20.102Z",
+    "official": false,
+    "extension": {
+      "id": "core-debugger",
+      "name": "Core Debug",
+      "description": "Microcontroller debugging (ARM Cortex-M and friends) with OpenOCD and GDB",
+      "version": "0.2.0",
+      "schema_version": 1,
+      "authors": [
+        "vxnu20"
+      ],
+      "repository": "https://github.com/vxnu20/core-debug",
+      "snippets": null,
+      "sections": [
+        "debug_adapters"
+      ],
+      "categories": [
+        "debug-adapter"
       ]
     }
   }

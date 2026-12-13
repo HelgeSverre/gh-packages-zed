@@ -2216,7 +2216,7 @@
     "name": "zarifpour/zed-solidity",
     "url": "https://github.com/zarifpour/zed-solidity",
     "description": "💠 Solidity language support for Zed.",
-    "stars": 70,
+    "stars": 71,
     "forks": 12,
     "topics": [
       "blockchain",
@@ -2233,7 +2233,7 @@
     "language": "Solidity",
     "license": "MIT",
     "created_at": "2024-02-25T07:38:40Z",
-    "updated_at": "2026-11-23T12:00:15Z",
+    "updated_at": "2026-12-13T06:25:10Z",
     "pushed_at": "2026-03-22T18:01:22Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
@@ -4494,25 +4494,6 @@
     "created_at": "2024-12-27T15:55:03Z",
     "updated_at": "2026-01-10T05:39:58Z",
     "pushed_at": "2025-09-15T12:31:17Z",
-    "discovered_at": "2026-05-19T19:19:12.409Z",
-    "official": false
-  },
-  "mfabing/zed-php-lint-extension": {
-    "name": "mfabing/Zed-php-lint-extension",
-    "url": "https://github.com/mfabing/Zed-php-lint-extension",
-    "description": "A **Zed extension** that runs `php -l` (PHP’s built-in syntax checker) automatically whenever you save a PHP file. It reports syntax errors as diagnostics and highlights the offending line in your editor.",
-    "stars": 0,
-    "forks": 0,
-    "topics": [
-      "linter",
-      "php",
-      "zed-extension"
-    ],
-    "language": "TypeScript",
-    "license": null,
-    "created_at": "2025-09-11T15:32:10Z",
-    "updated_at": "2025-09-11T15:34:32Z",
-    "pushed_at": "2025-09-11T15:34:29Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false
   },
@@ -14502,7 +14483,7 @@
     "url": "https://github.com/pranavmangal/zed-vscode-icons",
     "description": "VSCode icons for Zed",
     "stars": 4,
-    "forks": 2,
+    "forks": 3,
     "topics": [
       "icon-theme",
       "icons",
@@ -17671,7 +17652,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-12T18:45:47Z",
+    "pushed_at": "2026-12-13T01:03:38Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -31710,7 +31691,7 @@
     "license": "MIT",
     "created_at": "2026-06-22T16:59:52Z",
     "updated_at": "2026-12-12T14:42:26Z",
-    "pushed_at": "2026-12-06T07:42:30Z",
+    "pushed_at": "2026-12-13T06:26:18Z",
     "discovered_at": "2026-07-07T19:19:42.542Z",
     "official": false
   },
@@ -32393,7 +32374,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-07-17T11:35:16Z",
     "updated_at": "2026-12-11T11:47:58Z",
-    "pushed_at": "2026-12-12T13:24:39Z",
+    "pushed_at": "2026-12-13T04:43:14Z",
     "discovered_at": "2026-07-17T13:05:18.546Z",
     "official": false
   },
@@ -35856,11 +35837,11 @@
       "zed",
       "zed-extension"
     ],
-    "language": "Tree-sitter Query",
+    "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-03-09T03:40:37Z",
-    "updated_at": "2026-11-15T14:31:45Z",
-    "pushed_at": "2026-12-06T08:03:55Z",
+    "updated_at": "2026-12-13T04:58:50Z",
+    "pushed_at": "2026-12-13T04:00:22Z",
     "discovered_at": "2026-08-31T18:46:32.811Z",
     "official": true
   },
@@ -42160,7 +42141,7 @@
     "license": "MIT",
     "created_at": "2026-11-01T01:34:22Z",
     "updated_at": "2026-11-16T15:05:06Z",
-    "pushed_at": "2026-12-12T03:49:17Z",
+    "pushed_at": "2026-12-13T03:17:39Z",
     "discovered_at": "2026-11-01T12:43:52.373Z",
     "official": false
   },
@@ -42242,7 +42223,7 @@
     "name": "alonsodomin/blueforest-theme",
     "url": "https://github.com/alonsodomin/blueforest-theme",
     "description": "The BlueForest theme",
-    "stars": 1,
+    "stars": 2,
     "forks": 1,
     "topics": [
       "bat-theme",
@@ -42269,7 +42250,7 @@
     "language": "Nix",
     "license": "MPL-2.0",
     "created_at": "2017-08-17T11:05:21Z",
-    "updated_at": "2026-12-05T00:13:03Z",
+    "updated_at": "2026-12-13T06:18:02Z",
     "pushed_at": "2026-12-07T00:47:45Z",
     "discovered_at": "2026-11-02T00:51:13.513Z",
     "official": false
@@ -46424,7 +46405,7 @@
     "name": "sandboxws/rustim",
     "url": "https://github.com/sandboxws/rustim",
     "description": "Rust's runtime, with a syntax you can read at a glance. Rustim compiles to plain Rust source: rustc checks every borrow, every crate works, and errors point at your .rim lines.",
-    "stars": 0,
+    "stars": 1,
     "forks": 0,
     "topics": [
       "alternative-syntax",
@@ -46451,9 +46432,91 @@
     "language": "Rust",
     "license": "MIT",
     "created_at": "2026-12-12T19:15:51Z",
-    "updated_at": "2026-12-12T19:17:19Z",
+    "updated_at": "2026-12-13T01:45:46Z",
     "pushed_at": "2026-12-12T22:54:18Z",
     "discovered_at": "2026-12-13T01:02:58.667Z",
+    "official": false
+  },
+  "cloudhub66/zed": {
+    "name": "cloudhub66/zed",
+    "url": "https://github.com/cloudhub66/zed",
+    "description": "Collaborates on code with syntax-aware editing, AI assistance and multiplayer buffers in the Zed code editor.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "portable",
+      "zed",
+      "zed-camera",
+      "zed-config",
+      "zed-demo",
+      "zed-desktop",
+      "zed-editor-lite",
+      "zed-editor-theme",
+      "zed-extension",
+      "zed-extensions",
+      "zed-f9p",
+      "zed-icon-theme",
+      "zed-industries",
+      "zed-pkg",
+      "zed-review",
+      "zed-theme",
+      "zed-themes",
+      "zed-tutorial",
+      "zed-windows",
+      "zed-windows-11"
+    ],
+    "language": "Rust",
+    "license": "NOASSERTION",
+    "created_at": "2026-12-13T03:10:10Z",
+    "updated_at": "2026-12-13T03:18:24Z",
+    "pushed_at": "2026-12-13T03:16:27Z",
+    "discovered_at": "2026-12-13T06:52:20.102Z",
+    "official": false
+  },
+  "vxnu20/core-debug": {
+    "name": "vxnu20/core-debug",
+    "url": "https://github.com/vxnu20/core-debug",
+    "description": "Microcontroller debugging for Zed with OpenOCD and GDB",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "debug",
+      "debugging",
+      "microcontroller",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-12-11T16:45:59Z",
+    "updated_at": "2026-12-13T04:15:19Z",
+    "pushed_at": "2026-12-11T18:04:50Z",
+    "discovered_at": "2026-12-13T06:52:20.102Z",
+    "official": false
+  },
+  "maarao/omarchy-amber-haze": {
+    "name": "maarao/omarchy-amber-haze",
+    "url": "https://github.com/maarao/omarchy-amber-haze",
+    "description": "Personal Omarchy dotfiles with a shared wallpaper across Foot, Zed, T3 Code and Helium. Native blur, per-app installs and wallpaper sync.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "dotfiles",
+      "foot-terminal",
+      "helium-browser",
+      "hyprland",
+      "linux-desktop",
+      "omarchy",
+      "t3-code",
+      "wayland",
+      "zed-editor"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "created_at": "2026-12-13T05:05:57Z",
+    "updated_at": "2026-12-13T05:39:19Z",
+    "pushed_at": "2026-12-13T06:03:49Z",
+    "discovered_at": "2026-12-13T06:52:20.103Z",
     "official": false
   }
 }

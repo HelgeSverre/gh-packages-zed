@@ -1816,5 +1816,26 @@
     "official": false,
     "archived_at": "2026-12-12T06:51:59.834Z",
     "archive_reason": "Stale: not seen in search results and last pushed 490 days ago"
+  },
+  "mfabing/zed-php-lint-extension": {
+    "name": "mfabing/Zed-php-lint-extension",
+    "url": "https://github.com/mfabing/Zed-php-lint-extension",
+    "description": "A **Zed extension** that runs `php -l` (PHP’s built-in syntax checker) automatically whenever you save a PHP file. It reports syntax errors as diagnostics and highlights the offending line in your editor.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "linter",
+      "php",
+      "zed-extension"
+    ],
+    "language": "TypeScript",
+    "license": null,
+    "created_at": "2025-09-11T15:32:10Z",
+    "updated_at": "2025-09-11T15:34:32Z",
+    "pushed_at": "2025-09-11T15:34:29Z",
+    "discovered_at": "2026-05-19T19:19:12.409Z",
+    "official": false,
+    "archived_at": "2026-12-13T06:52:20.104Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 457 days ago"
   }
 }

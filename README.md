@@ -3,7 +3,7 @@
 A searchable, browsable directory of every Zed editor extension and theme on GitHub — pulled from the [official zed-industries/extensions registry](https://github.com/zed-industries/extensions) plus topic-tagged repos, parsed from each project's `extension.toml`, and refreshed every 6 hours.
 
 [![discover](https://img.shields.io/github/actions/workflow/status/HelgeSverre/gh-packages-zed/discover.yml?style=flat-square&labelColor=24292f&label=discover)](https://github.com/HelgeSverre/gh-packages-zed/actions/workflows/discover.yml)
-[![extensions](https://img.shields.io/badge/extensions-2007-0969da?style=flat-square&labelColor=24292f)](https://helgesverre.github.io/gh-packages-zed/)
+[![extensions](https://img.shields.io/badge/extensions-2008-0969da?style=flat-square&labelColor=24292f)](https://helgesverre.github.io/gh-packages-zed/)
 ![astro](https://img.shields.io/badge/astro-6-8250df?style=flat-square&labelColor=24292f)
 ![updated](https://img.shields.io/badge/updated-every%206h-9a6700?style=flat-square&labelColor=24292f)
 [![license](https://img.shields.io/badge/license-MIT-1a7f37?style=flat-square&labelColor=24292f)](./LICENSE)
@@ -14,10 +14,10 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 
 | | Count |
 |---|---|
-| Total tracked | **2007** |
+| Total tracked | **2008** |
 | In official registry | 1380 |
-| Discovered via topics | 627 |
-| Last updated | 2026-12-13 01:02 UTC |
+| Discovered via topics | 628 |
+| Last updated | 2026-12-13 06:52 UTC |
 
 ### By capability
 
@@ -29,7 +29,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Context Servers | 155 |
 | Snippets | 102 |
 | Slash Commands | 63 |
-| Debug Adapters | 41 |
+| Debug Adapters | 42 |
 | Docs Providers | 16 |
 
 ## How it works
@@ -70,6 +70,7 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Description |
 |---|---|---|
+| [vxnu20/core-debug](https://github.com/vxnu20/core-debug) | 0 | Microcontroller debugging for Zed with OpenOCD and GDB |
 | [metif12/zed-vlang](https://github.com/metif12/zed-vlang) | 0 | V language support for the Zed editor: grammar, VLS language server, snippets, t... |
 | [PHUMWIWAT/zed-fivem-redm-snippets](https://github.com/PHUMWIWAT/zed-fivem-redm-snippets) | 0 | A Zed extension for FiveM and RedM Lua: snippets while you type, plus CitizenFX ... |
 | [PHUMWIWAT/zed-esx-legacy-snippets](https://github.com/PHUMWIWAT/zed-esx-legacy-snippets) | 0 | ESX Legacy Lua snippets for the Zed editor: autocomplete for common ESX function... |
@@ -89,7 +90,6 @@ cd website && npm install && npm run dev
 | [peteruithoven/duration](https://github.com/peteruithoven/duration) | 0 | Zed extension to calculate duration |
 | [peteruithoven/list](https://github.com/peteruithoven/list) | 0 |  |
 | [peteruithoven/convert](https://github.com/peteruithoven/convert) | 0 |  |
-| [peteruithoven/calc](https://github.com/peteruithoven/calc) | 0 | Zed extension that calculates inline expressions |
 
 ## Top starred (under 500)
 
@@ -120,6 +120,10 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [ManSio/mscodebase-intelligence](https://github.com/ManSio/mscodebase-intelligence) | 4 | 2026-12-13 | Local-first code intelligence over MCP: BM25/FTS5 + AST grap... |
+| [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 23 | 2026-12-13 | Spring Boot language intelligence for Zed, powered by the of... |
+| [felixtensor/zed-mlir](https://github.com/felixtensor/zed-mlir) | 11 | 2026-12-13 | MLIR Extension for Zed |
+| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-13 | Zed extension that formats and lints HTML templates with djL... |
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-12 | Zed editor support for Carve, a modern light markup language |
 | [DankDown10256/licensr](https://github.com/DankDown10256/licensr) | 2 | 2026-12-12 | Licensr is a Zed IDE extension to write licenses for your pr... |
 | [yuna0x0/zed-yarn-spinner](https://github.com/yuna0x0/zed-yarn-spinner) | 1 | 2026-12-12 | Yarn Spinner language support for Zed |
@@ -131,20 +135,17 @@ cd website && npm install && npm run dev
 | [yuna0x0/zed-ink](https://github.com/yuna0x0/zed-ink) | 5 | 2026-12-12 | Ink language support for Zed |
 | [dynotable/zed-dynotable](https://github.com/dynotable/zed-dynotable) | 0 | 2026-12-12 | DynoTable for Zed: SQL and PartiQL for DynamoDB, with comple... |
 | [metif12/zed-vlang](https://github.com/metif12/zed-vlang) | 0 | 2026-12-12 | V language support for the Zed editor: grammar, VLS language... |
-| [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 23 | 2026-12-12 | Spring Boot language intelligence for Zed, powered by the of... |
 | [PHUMWIWAT/zed-esx-legacy-snippets](https://github.com/PHUMWIWAT/zed-esx-legacy-snippets) | 0 | 2026-12-12 | ESX Legacy Lua snippets for the Zed editor: autocomplete for... |
 | [harena-mihaja/zed-42-header](https://github.com/harena-mihaja/zed-42-header) | 0 | 2026-12-12 | 42 school file header for the Zed editor, powered by a small... |
-| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-12 | Zed extension that formats and lints HTML templates with djL... |
 | [publi0/zed-cnab](https://github.com/publi0/zed-cnab) | 0 | 2026-12-12 | Extensão para o editor Zed para ler, inspecionar nome/posiçã... |
 | [Rahulchaube1/zed-blyx](https://github.com/Rahulchaube1/zed-blyx) | 0 | 2026-12-12 | Official Blyx programming language extension for the Zed edi... |
 | [pataruco/zed-mjml](https://github.com/pataruco/zed-mjml) | 4 | 2026-12-12 | MJML syntax support for Zed |
-| [0xdea/zed-highlight](https://github.com/0xdea/zed-highlight) | 5 | 2026-12-11 | A Zed extension that allows to highlight all occurrences of ... |
-| [livetennisapi/zed-livetennis-mcp](https://github.com/livetennisapi/zed-livetennis-mcp) | 1 | 2026-12-11 | Zed extension that runs the Live Tennis MCP server. Real-tim... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-13T06:52 | 3 | 820 | 2586 |
 | 2026-12-13T01:02 | 1 | 821 | 2584 |
 | 2026-12-12T18:45 | 1 | 822 | 2583 |
 | 2026-12-12T12:47 | 4 | 819 | 2582 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-11T12:50 | 4 | 814 | 2574 |
 | 2026-12-11T06:55 | 2 | 812 | 2570 |
 | 2026-12-11T00:59 | 0 | 812 | 2568 |
-| 2026-12-10T18:47 | 1 | 811 | 2568 |
 
 ---
 
