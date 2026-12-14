@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2009** |
 | In official registry | 1380 |
 | Discovered via topics | 629 |
-| Last updated | 2026-12-14 01:03 UTC |
+| Last updated | 2026-12-14 07:05 UTC |
 
 ### By capability
 
@@ -120,13 +120,14 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 24 | 2026-12-14 | Spring Boot language intelligence for Zed, powered by the of... |
+| [danfq/takatime-zed](https://github.com/danfq/takatime-zed) | 0 | 2026-12-14 | takatime extension for zed |
 | [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-13 | Phalcon Volt template support for Zed: syntax highlighting a... |
 | [funsaized/kanagawa-zed-theme](https://github.com/funsaized/kanagawa-zed-theme) | 3 | 2026-12-13 | 🌊 Kanagawa Wave dark theme with blur/transparency effects f... |
 | [zed-extensions/ruby](https://github.com/zed-extensions/ruby) | 142 | 2026-12-13 | The Ruby language support for Zed editor |
 | [wachi35676/transparency-themes](https://github.com/wachi35676/transparency-themes) | 0 | 2026-12-13 | Windows backdrop materials for Zed: Mica, Mica Alt, Acrylic,... |
 | [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 106 | 2026-12-13 | True Dark Theme for Zed IDE |
 | [plumlang/zed-plum](https://github.com/plumlang/zed-plum) | 0 | 2026-12-13 | Plumlang support for the Zed editor: syntax highlighting, ou... |
-| [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 23 | 2026-12-13 | Spring Boot language intelligence for Zed, powered by the of... |
 | [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-13 | Zed extension that formats and lints HTML templates with djL... |
 | [ManSio/mscodebase-intelligence](https://github.com/ManSio/mscodebase-intelligence) | 4 | 2026-12-13 | Local-first code intelligence over MCP: BM25/FTS5 + AST grap... |
 | [felixtensor/zed-mlir](https://github.com/felixtensor/zed-mlir) | 11 | 2026-12-13 | MLIR Extension for Zed |
@@ -139,12 +140,12 @@ cd website && npm install && npm run dev
 | [gram-lang/zed-gram](https://github.com/gram-lang/zed-gram) | 0 | 2026-12-12 | [MIRROR] Zed editor extension for the Gram recipe language (... |
 | [yuna0x0/zed-ink](https://github.com/yuna0x0/zed-ink) | 5 | 2026-12-12 | Ink language support for Zed |
 | [dynotable/zed-dynotable](https://github.com/dynotable/zed-dynotable) | 0 | 2026-12-12 | DynoTable for Zed: SQL and PartiQL for DynamoDB, with comple... |
-| [metif12/zed-vlang](https://github.com/metif12/zed-vlang) | 0 | 2026-12-12 | V language support for the Zed editor: grammar, VLS language... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-14T07:05 | 0 | 823 | 2588 |
 | 2026-12-14T01:03 | 1 | 823 | 2588 |
 | 2026-12-13T18:45 | 1 | 822 | 2587 |
 | 2026-12-13T12:47 | 0 | 822 | 2586 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-12T12:47 | 4 | 819 | 2582 |
 | 2026-12-12T06:52 | 3 | 818 | 2578 |
 | 2026-12-12T00:59 | 3 | 817 | 2577 |
-| 2026-12-11T18:45 | 0 | 817 | 2574 |
 
 ---
 
