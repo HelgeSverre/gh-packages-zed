@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2009** |
 | In official registry | 1380 |
 | Discovered via topics | 629 |
-| Last updated | 2026-12-14 07:05 UTC |
+| Last updated | 2026-12-14 12:51 UTC |
 
 ### By capability
 
@@ -121,8 +121,10 @@ cd website && npm install && npm run dev
 | Package | Stars | Last push | Description |
 |---|---|---|---|
 | [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 24 | 2026-12-14 | Spring Boot language intelligence for Zed, powered by the of... |
+| [faxforagents/zed-extension](https://github.com/faxforagents/zed-extension) | 0 | 2026-12-14 | Zed extension (id faxforagents-mcp-server) that runs the Fax... |
+| [alibi85/blade-runner-zed](https://github.com/alibi85/blade-runner-zed) | 7 | 2026-12-14 | Neon-noir Blade Runner theme for Zed with multi-tier sbix gl... |
+| [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-14 | Phalcon Volt template support for Zed: syntax highlighting a... |
 | [danfq/takatime-zed](https://github.com/danfq/takatime-zed) | 0 | 2026-12-14 | takatime extension for zed |
-| [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-13 | Phalcon Volt template support for Zed: syntax highlighting a... |
 | [funsaized/kanagawa-zed-theme](https://github.com/funsaized/kanagawa-zed-theme) | 3 | 2026-12-13 | 🌊 Kanagawa Wave dark theme with blur/transparency effects f... |
 | [zed-extensions/ruby](https://github.com/zed-extensions/ruby) | 142 | 2026-12-13 | The Ruby language support for Zed editor |
 | [wachi35676/transparency-themes](https://github.com/wachi35676/transparency-themes) | 0 | 2026-12-13 | Windows backdrop materials for Zed: Mica, Mica Alt, Acrylic,... |
@@ -138,13 +140,12 @@ cd website && npm install && npm run dev
 | [tcagriz/hadal-zed](https://github.com/tcagriz/hadal-zed) | 0 | 2026-12-12 | Hadal Abyss dark theme for Zed, based on the VS Code Abyss p... |
 | [PHUMWIWAT/zed-fivem-redm-snippets](https://github.com/PHUMWIWAT/zed-fivem-redm-snippets) | 0 | 2026-12-12 | A Zed extension for FiveM and RedM Lua: snippets while you t... |
 | [gram-lang/zed-gram](https://github.com/gram-lang/zed-gram) | 0 | 2026-12-12 | [MIRROR] Zed editor extension for the Gram recipe language (... |
-| [yuna0x0/zed-ink](https://github.com/yuna0x0/zed-ink) | 5 | 2026-12-12 | Ink language support for Zed |
-| [dynotable/zed-dynotable](https://github.com/dynotable/zed-dynotable) | 0 | 2026-12-12 | DynoTable for Zed: SQL and PartiQL for DynamoDB, with comple... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-14T12:51 | 0 | 823 | 2588 |
 | 2026-12-14T07:05 | 0 | 823 | 2588 |
 | 2026-12-14T01:03 | 1 | 823 | 2588 |
 | 2026-12-13T18:45 | 1 | 822 | 2587 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-12T18:45 | 1 | 822 | 2583 |
 | 2026-12-12T12:47 | 4 | 819 | 2582 |
 | 2026-12-12T06:52 | 3 | 818 | 2578 |
-| 2026-12-12T00:59 | 3 | 817 | 2577 |
 
 ---
 
