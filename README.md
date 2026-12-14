@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2009** |
 | In official registry | 1380 |
 | Discovered via topics | 629 |
-| Last updated | 2026-12-14 12:51 UTC |
+| Last updated | 2026-12-14 18:47 UTC |
 
 ### By capability
 
@@ -101,7 +101,7 @@ cd website && npm install && npm run dev
 | [oxc-project/oxc-zed](https://github.com/oxc-project/oxc-zed) | 256 | Oxc extension for Zed |
 | [catppuccin/zed-icons](https://github.com/catppuccin/zed-icons) | 240 | 🦊 Soothing pastel icons for Zed |
 | [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 225 | Zed plugin for automatic time tracking and metrics generated from your programmi... |
-| [GDQuest/zed-gdscript](https://github.com/GDQuest/zed-gdscript) | 218 | Zed support for the Godot game engine and the GDScript language |
+| [GDQuest/zed-gdscript](https://github.com/GDQuest/zed-gdscript) | 217 | Zed support for the Godot game engine and the GDScript language |
 | [zed-extensions/typst](https://github.com/zed-extensions/typst) | 213 | Typst extension for zed |
 | [zed-extensions/tsgo](https://github.com/zed-extensions/tsgo) | 207 | Extension for Zed to support TypeScript Native |
 | [cange/nightfox.zed](https://github.com/cange/nightfox.zed) | 199 | 🦊 Zed editor theme ported from Neovim |
@@ -120,15 +120,16 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 106 | 2026-12-14 | True Dark Theme for Zed IDE |
+| [livetennisapi/zed-livetennis-mcp](https://github.com/livetennisapi/zed-livetennis-mcp) | 1 | 2026-12-14 | Zed extension that runs the Live Tennis MCP server. Real-tim... |
+| [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-14 | Phalcon Volt template support for Zed: syntax highlighting a... |
 | [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 24 | 2026-12-14 | Spring Boot language intelligence for Zed, powered by the of... |
 | [faxforagents/zed-extension](https://github.com/faxforagents/zed-extension) | 0 | 2026-12-14 | Zed extension (id faxforagents-mcp-server) that runs the Fax... |
 | [alibi85/blade-runner-zed](https://github.com/alibi85/blade-runner-zed) | 7 | 2026-12-14 | Neon-noir Blade Runner theme for Zed with multi-tier sbix gl... |
-| [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-14 | Phalcon Volt template support for Zed: syntax highlighting a... |
 | [danfq/takatime-zed](https://github.com/danfq/takatime-zed) | 0 | 2026-12-14 | takatime extension for zed |
 | [funsaized/kanagawa-zed-theme](https://github.com/funsaized/kanagawa-zed-theme) | 3 | 2026-12-13 | 🌊 Kanagawa Wave dark theme with blur/transparency effects f... |
 | [zed-extensions/ruby](https://github.com/zed-extensions/ruby) | 142 | 2026-12-13 | The Ruby language support for Zed editor |
 | [wachi35676/transparency-themes](https://github.com/wachi35676/transparency-themes) | 0 | 2026-12-13 | Windows backdrop materials for Zed: Mica, Mica Alt, Acrylic,... |
-| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 106 | 2026-12-13 | True Dark Theme for Zed IDE |
 | [plumlang/zed-plum](https://github.com/plumlang/zed-plum) | 0 | 2026-12-13 | Plumlang support for the Zed editor: syntax highlighting, ou... |
 | [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-13 | Zed extension that formats and lints HTML templates with djL... |
 | [ManSio/mscodebase-intelligence](https://github.com/ManSio/mscodebase-intelligence) | 4 | 2026-12-13 | Local-first code intelligence over MCP: BM25/FTS5 + AST grap... |
@@ -139,12 +140,12 @@ cd website && npm install && npm run dev
 | [baneeishaque/mcp-server-gistpad](https://github.com/baneeishaque/mcp-server-gistpad) | 0 | 2026-12-12 | GitHub Gists in Zed: browse, create, edit, and comment on gi... |
 | [tcagriz/hadal-zed](https://github.com/tcagriz/hadal-zed) | 0 | 2026-12-12 | Hadal Abyss dark theme for Zed, based on the VS Code Abyss p... |
 | [PHUMWIWAT/zed-fivem-redm-snippets](https://github.com/PHUMWIWAT/zed-fivem-redm-snippets) | 0 | 2026-12-12 | A Zed extension for FiveM and RedM Lua: snippets while you t... |
-| [gram-lang/zed-gram](https://github.com/gram-lang/zed-gram) | 0 | 2026-12-12 | [MIRROR] Zed editor extension for the Gram recipe language (... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-14T18:47 | 0 | 823 | 2588 |
 | 2026-12-14T12:51 | 0 | 823 | 2588 |
 | 2026-12-14T07:05 | 0 | 823 | 2588 |
 | 2026-12-14T01:03 | 1 | 823 | 2588 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-13T01:02 | 1 | 821 | 2584 |
 | 2026-12-12T18:45 | 1 | 822 | 2583 |
 | 2026-12-12T12:47 | 4 | 819 | 2582 |
-| 2026-12-12T06:52 | 3 | 818 | 2578 |
 
 ---
 

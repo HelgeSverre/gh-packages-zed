@@ -127,7 +127,7 @@
     "name": "GDQuest/zed-gdscript",
     "url": "https://github.com/GDQuest/zed-gdscript",
     "description": "Zed support for the Godot game engine and the GDScript language",
-    "stars": 218,
+    "stars": 217,
     "forks": 27,
     "topics": [
       "code-editor",
@@ -139,7 +139,7 @@
     "language": "Tree-sitter Query",
     "license": "MIT",
     "created_at": "2024-02-26T18:14:41Z",
-    "updated_at": "2026-12-08T18:18:42Z",
+    "updated_at": "2026-12-14T18:30:09Z",
     "pushed_at": "2026-09-10T12:07:53Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
@@ -159,7 +159,7 @@
     "license": "MIT",
     "created_at": "2024-02-22T02:32:46Z",
     "updated_at": "2026-12-11T02:03:55Z",
-    "pushed_at": "2026-12-13T15:03:25Z",
+    "pushed_at": "2026-12-14T16:25:02Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -17652,7 +17652,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-14T07:05:59Z",
+    "pushed_at": "2026-12-14T12:51:59Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -32944,7 +32944,7 @@
     "license": "MIT",
     "created_at": "2026-07-24T03:26:21Z",
     "updated_at": "2026-11-09T00:14:39Z",
-    "pushed_at": "2026-12-11T16:16:00Z",
+    "pushed_at": "2026-12-14T14:00:51Z",
     "discovered_at": "2026-07-27T19:05:58.027Z",
     "official": true
   },
@@ -42276,7 +42276,7 @@
     "license": "MIT",
     "created_at": "2026-11-02T21:19:09Z",
     "updated_at": "2026-11-09T04:29:21Z",
-    "pushed_at": "2026-12-14T07:12:27Z",
+    "pushed_at": "2026-12-14T13:02:48Z",
     "discovered_at": "2026-11-03T00:49:46.905Z",
     "official": false
   },
@@ -43614,7 +43614,7 @@
     "license": "MIT",
     "created_at": "2026-11-14T19:57:04Z",
     "updated_at": "2026-11-19T07:52:27Z",
-    "pushed_at": "2026-12-11T20:55:29Z",
+    "pushed_at": "2026-12-14T18:41:24Z",
     "discovered_at": "2026-11-17T12:43:56.886Z",
     "official": false
   },
@@ -43836,8 +43836,8 @@
     "language": "Go",
     "license": "MIT",
     "created_at": "2026-11-18T22:02:35Z",
-    "updated_at": "2026-11-20T17:40:16Z",
-    "pushed_at": "2026-11-19T22:13:06Z",
+    "updated_at": "2026-12-14T18:03:30Z",
+    "pushed_at": "2026-12-14T18:03:32Z",
     "discovered_at": "2026-11-19T00:51:11.887Z",
     "official": false
   },
@@ -46378,7 +46378,7 @@
     "name": "arifbalik/dtective",
     "url": "https://github.com/arifbalik/dtective",
     "description": "{{●}} browse and debug devicetrees",
-    "stars": 0,
+    "stars": 1,
     "forks": 0,
     "topics": [
       "cli",
@@ -46396,8 +46396,8 @@
     "language": "Rust",
     "license": "Apache-2.0",
     "created_at": "2026-12-12T13:10:34Z",
-    "updated_at": "2026-12-13T14:35:52Z",
-    "pushed_at": "2026-12-13T15:02:23Z",
+    "updated_at": "2026-12-14T16:48:27Z",
+    "pushed_at": "2026-12-14T14:53:29Z",
     "discovered_at": "2026-12-12T18:45:11.074Z",
     "official": false
   },
@@ -46405,7 +46405,7 @@
     "name": "sandboxws/rustim",
     "url": "https://github.com/sandboxws/rustim",
     "description": "Rust's runtime, with a syntax you can read at a glance. Rustim compiles to plain Rust source: rustc checks every borrow, every crate works, and errors point at your .rim lines.",
-    "stars": 2,
+    "stars": 3,
     "forks": 0,
     "topics": [
       "alternative-syntax",
@@ -46432,7 +46432,7 @@
     "language": "Rust",
     "license": "MIT",
     "created_at": "2026-12-12T19:15:51Z",
-    "updated_at": "2026-12-13T07:24:52Z",
+    "updated_at": "2026-12-14T15:02:45Z",
     "pushed_at": "2026-12-14T07:43:34Z",
     "discovered_at": "2026-12-13T01:02:58.667Z",
     "official": false
@@ -46441,7 +46441,7 @@
     "name": "cloudhub66/zed",
     "url": "https://github.com/cloudhub66/zed",
     "description": "Collaborates on code with syntax-aware editing, AI assistance and multiplayer buffers in the Zed code editor.",
-    "stars": 0,
+    "stars": 12,
     "forks": 0,
     "topics": [
       "portable",
@@ -46468,7 +46468,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-12-13T03:10:10Z",
-    "updated_at": "2026-12-13T03:18:24Z",
+    "updated_at": "2026-12-14T18:32:23Z",
     "pushed_at": "2026-12-13T03:16:27Z",
     "discovered_at": "2026-12-13T06:52:20.102Z",
     "official": false
