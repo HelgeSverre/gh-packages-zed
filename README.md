@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2009** |
 | In official registry | 1380 |
 | Discovered via topics | 629 |
-| Last updated | 2026-12-15 12:50 UTC |
+| Last updated | 2026-12-15 18:48 UTC |
 
 ### By capability
 
@@ -120,6 +120,8 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [plumlang/zed-plum](https://github.com/plumlang/zed-plum) | 0 | 2026-12-15 | Plumlang support for the Zed editor: syntax highlighting, ou... |
+| [amber-lang/amber-zed](https://github.com/amber-lang/amber-zed) | 8 | 2026-12-15 | 🔌 Amber language support for Zed code editor |
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-15 | Zed editor support for Carve, a modern light markup language |
 | [uncenter/zed-tera](https://github.com/uncenter/zed-tera) | 19 | 2026-12-15 | ⛩️ Zed extension for the Tera templating language. |
 | [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-15 | Zed extension that formats and lints HTML templates with djL... |
@@ -133,18 +135,17 @@ cd website && npm install && npm run dev
 | [funsaized/kanagawa-zed-theme](https://github.com/funsaized/kanagawa-zed-theme) | 3 | 2026-12-13 | 🌊 Kanagawa Wave dark theme with blur/transparency effects f... |
 | [zed-extensions/ruby](https://github.com/zed-extensions/ruby) | 142 | 2026-12-13 | The Ruby language support for Zed editor |
 | [wachi35676/transparency-themes](https://github.com/wachi35676/transparency-themes) | 0 | 2026-12-13 | Windows backdrop materials for Zed: Mica, Mica Alt, Acrylic,... |
-| [plumlang/zed-plum](https://github.com/plumlang/zed-plum) | 0 | 2026-12-13 | Plumlang support for the Zed editor: syntax highlighting, ou... |
 | [ManSio/mscodebase-intelligence](https://github.com/ManSio/mscodebase-intelligence) | 4 | 2026-12-13 | Local-first code intelligence over MCP: BM25/FTS5 + AST grap... |
 | [felixtensor/zed-mlir](https://github.com/felixtensor/zed-mlir) | 11 | 2026-12-13 | MLIR Extension for Zed |
 | [DankDown10256/licensr](https://github.com/DankDown10256/licensr) | 2 | 2026-12-12 | Licensr is a Zed IDE extension to write licenses for your pr... |
 | [yuna0x0/zed-yarn-spinner](https://github.com/yuna0x0/zed-yarn-spinner) | 1 | 2026-12-12 | Yarn Spinner language support for Zed |
 | [baneeishaque/mcp-server-gistpad](https://github.com/baneeishaque/mcp-server-gistpad) | 0 | 2026-12-12 | GitHub Gists in Zed: browse, create, edit, and comment on gi... |
-| [tcagriz/hadal-zed](https://github.com/tcagriz/hadal-zed) | 0 | 2026-12-12 | Hadal Abyss dark theme for Zed, based on the VS Code Abyss p... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-15T18:48 | 0 | 827 | 2592 |
 | 2026-12-15T12:50 | 1 | 826 | 2592 |
 | 2026-12-15T06:56 | 2 | 824 | 2591 |
 | 2026-12-15T00:58 | 2 | 822 | 2589 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-14T01:03 | 1 | 823 | 2588 |
 | 2026-12-13T18:45 | 1 | 822 | 2587 |
 | 2026-12-13T12:47 | 0 | 822 | 2586 |
-| 2026-12-13T06:52 | 3 | 820 | 2586 |
 
 ---
 
