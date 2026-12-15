@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2009** |
 | In official registry | 1380 |
 | Discovered via topics | 629 |
-| Last updated | 2026-12-15 06:56 UTC |
+| Last updated | 2026-12-15 12:50 UTC |
 
 ### By capability
 
@@ -100,9 +100,9 @@ cd website && npm install && npm run dev
 | [jenslys/zed-catppuccin-blur](https://github.com/jenslys/zed-catppuccin-blur) | 346 | Catppuccin Theme but as blurred variants + custom ones |
 | [oxc-project/oxc-zed](https://github.com/oxc-project/oxc-zed) | 256 | Oxc extension for Zed |
 | [catppuccin/zed-icons](https://github.com/catppuccin/zed-icons) | 240 | 🦊 Soothing pastel icons for Zed |
-| [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 225 | Zed plugin for automatic time tracking and metrics generated from your programmi... |
+| [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 226 | Zed plugin for automatic time tracking and metrics generated from your programmi... |
 | [GDQuest/zed-gdscript](https://github.com/GDQuest/zed-gdscript) | 217 | Zed support for the Godot game engine and the GDScript language |
-| [zed-extensions/typst](https://github.com/zed-extensions/typst) | 214 | Typst extension for zed |
+| [zed-extensions/typst](https://github.com/zed-extensions/typst) | 215 | Typst extension for zed |
 | [zed-extensions/tsgo](https://github.com/zed-extensions/tsgo) | 207 | Extension for Zed to support TypeScript Native |
 | [cange/nightfox.zed](https://github.com/cange/nightfox.zed) | 199 | 🦊 Zed editor theme ported from Neovim |
 | [zed-extensions/postgres-context-server](https://github.com/zed-extensions/postgres-context-server) | 198 | An extension providing a Model Context Server extension for PostgreSQL |
@@ -145,6 +145,7 @@ cd website && npm install && npm run dev
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-15T12:50 | 1 | 826 | 2592 |
 | 2026-12-15T06:56 | 2 | 824 | 2591 |
 | 2026-12-15T00:58 | 2 | 822 | 2589 |
 | 2026-12-14T18:47 | 0 | 823 | 2588 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-13T18:45 | 1 | 822 | 2587 |
 | 2026-12-13T12:47 | 0 | 822 | 2586 |
 | 2026-12-13T06:52 | 3 | 820 | 2586 |
-| 2026-12-13T01:02 | 1 | 821 | 2584 |
 
 ---
 
