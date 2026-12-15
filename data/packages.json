@@ -2343,7 +2343,7 @@
     "name": "chopratejas/headroom-zed",
     "url": "https://github.com/chopratejas/headroom-zed",
     "description": "Zed extension for Headroom — context compression for AI agents",
-    "stars": 67,
+    "stars": 66,
     "forks": 15,
     "topics": [
       "ai-agents",
@@ -2360,7 +2360,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-03-18T16:55:33Z",
-    "updated_at": "2026-11-22T10:22:22Z",
+    "updated_at": "2026-12-15T05:17:31Z",
     "pushed_at": "2026-03-18T16:55:38Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false
@@ -3442,11 +3442,11 @@
       "zed",
       "zed-extension"
     ],
-    "language": "Tree-sitter Query",
+    "language": "Just",
     "license": "MIT",
     "created_at": "2024-11-12T02:09:59Z",
-    "updated_at": "2026-11-05T22:29:30Z",
-    "pushed_at": "2026-11-05T22:29:39Z",
+    "updated_at": "2026-12-15T04:22:59Z",
+    "pushed_at": "2026-12-15T03:23:04Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -4984,7 +4984,7 @@
     "license": "MIT",
     "created_at": "2026-03-09T04:35:59Z",
     "updated_at": "2026-12-10T13:30:40Z",
-    "pushed_at": "2026-12-13T21:14:39Z",
+    "pushed_at": "2026-12-15T01:12:22Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false
   },
@@ -5011,7 +5011,7 @@
     "name": "Dylanmurzello/zed-android-port",
     "url": "https://github.com/Dylanmurzello/zed-android-port",
     "description": "Native Android port of the Zed code editor,  gpui rendering through Vulkan, integrated Termux for LSPs and tooling, remote SSH support. Runs as an APK on tablets and Android desktop modes.",
-    "stars": 299,
+    "stars": 300,
     "forks": 31,
     "topics": [
       "android",
@@ -5038,7 +5038,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-05-07T00:12:10Z",
-    "updated_at": "2026-12-13T22:27:03Z",
+    "updated_at": "2026-12-15T03:53:24Z",
     "pushed_at": "2026-12-03T00:38:59Z",
     "discovered_at": "2026-05-19T19:54:12.053Z",
     "official": false
@@ -8331,13 +8331,13 @@
     "name": "zed-extensions/typst",
     "url": "https://github.com/zed-extensions/typst",
     "description": "Typst extension for zed",
-    "stars": 213,
+    "stars": 214,
     "forks": 24,
     "topics": [],
     "language": "Rust",
     "license": "Apache-2.0",
     "created_at": "2024-04-27T19:27:52Z",
-    "updated_at": "2026-12-07T00:55:26Z",
+    "updated_at": "2026-12-15T01:32:03Z",
     "pushed_at": "2026-08-22T09:27:03Z",
     "discovered_at": "2026-05-19T20:07:54.613Z",
     "official": false
@@ -17617,7 +17617,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-14T18:48:14Z",
+    "pushed_at": "2026-12-15T00:59:15Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -31749,7 +31749,7 @@
     "license": "MIT",
     "created_at": "2026-06-01T12:22:18Z",
     "updated_at": "2026-11-12T16:39:44Z",
-    "pushed_at": "2026-12-12T23:00:59Z",
+    "pushed_at": "2026-12-15T05:55:53Z",
     "discovered_at": "2026-07-09T13:39:01.645Z",
     "official": true
   },
@@ -34850,7 +34850,7 @@
     "url": "https://github.com/grunmin/dsh-acp-enhanced",
     "description": "Enhanced ACP (Agent Client Protocol) server for DeepSeek Harness (dsh) — drop-in bridge for the Zed editor: block-level streaming, usage/stat telemetry, model & reasoning-effort switching, permission presets, session resume & archive. Install: dsh plugin add",
     "stars": 8,
-    "forks": 4,
+    "forks": 3,
     "topics": [
       "acp",
       "agent-client-protocol",
@@ -36374,7 +36374,7 @@
     "license": "MIT",
     "created_at": "2026-09-07T16:00:35Z",
     "updated_at": "2026-11-16T01:20:52Z",
-    "pushed_at": "2026-12-14T22:09:16Z",
+    "pushed_at": "2026-12-15T04:50:07Z",
     "discovered_at": "2026-09-07T18:46:27.369Z",
     "official": false
   },
@@ -39362,7 +39362,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-14T11:04:18Z",
+    "pushed_at": "2026-12-15T02:02:55Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -42106,7 +42106,7 @@
     "license": "MIT",
     "created_at": "2026-11-01T01:34:22Z",
     "updated_at": "2026-11-16T15:05:06Z",
-    "pushed_at": "2026-12-13T10:43:24Z",
+    "pushed_at": "2026-12-15T02:53:10Z",
     "discovered_at": "2026-11-01T12:43:52.373Z",
     "official": false
   },
@@ -44608,7 +44608,7 @@
     "license": "MIT",
     "created_at": "2026-09-20T10:17:32Z",
     "updated_at": "2026-12-08T05:09:09Z",
-    "pushed_at": "2026-11-25T17:15:43Z",
+    "pushed_at": "2026-12-15T06:09:06Z",
     "discovered_at": "2026-11-25T18:44:04.609Z",
     "official": false
   },
@@ -44808,7 +44808,7 @@
     "name": "miskiewiczm/foxberry",
     "url": "https://github.com/miskiewiczm/foxberry",
     "description": "A light Nord theme for the terminal, editors, prompt and slides",
-    "stars": 111,
+    "stars": 110,
     "forks": 3,
     "topics": [
       "colorscheme",
@@ -44821,7 +44821,7 @@
     "language": "HTML",
     "license": "MIT",
     "created_at": "2026-11-22T22:06:59Z",
-    "updated_at": "2026-12-14T11:34:53Z",
+    "updated_at": "2026-12-15T06:48:38Z",
     "pushed_at": "2026-12-13T15:22:21Z",
     "discovered_at": "2026-11-28T00:51:43.323Z",
     "official": false
@@ -46343,7 +46343,7 @@
     "name": "arifbalik/dtective",
     "url": "https://github.com/arifbalik/dtective",
     "description": "{{●}} browse and debug devicetrees",
-    "stars": 1,
+    "stars": 2,
     "forks": 0,
     "topics": [
       "cli",
@@ -46361,7 +46361,7 @@
     "language": "Rust",
     "license": "Apache-2.0",
     "created_at": "2026-12-12T13:10:34Z",
-    "updated_at": "2026-12-14T16:48:27Z",
+    "updated_at": "2026-12-15T06:20:14Z",
     "pushed_at": "2026-12-14T14:53:29Z",
     "discovered_at": "2026-12-12T18:45:11.074Z",
     "official": false
@@ -46398,7 +46398,7 @@
     "license": "MIT",
     "created_at": "2026-12-12T19:15:51Z",
     "updated_at": "2026-12-14T15:02:45Z",
-    "pushed_at": "2026-12-14T22:43:11Z",
+    "pushed_at": "2026-12-15T01:34:48Z",
     "discovered_at": "2026-12-13T01:02:58.667Z",
     "official": false
   },
@@ -46406,7 +46406,7 @@
     "name": "cloudhub66/zed",
     "url": "https://github.com/cloudhub66/zed",
     "description": "Collaborates on code with syntax-aware editing, AI assistance and multiplayer buffers in the Zed code editor.",
-    "stars": 28,
+    "stars": 53,
     "forks": 0,
     "topics": [
       "portable",
@@ -46433,7 +46433,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-12-13T03:10:10Z",
-    "updated_at": "2026-12-15T00:42:34Z",
+    "updated_at": "2026-12-15T06:38:08Z",
     "pushed_at": "2026-12-13T03:16:27Z",
     "discovered_at": "2026-12-13T06:52:20.102Z",
     "official": false
@@ -46597,6 +46597,50 @@
     "updated_at": "2026-12-14T20:58:54Z",
     "pushed_at": "2026-12-14T21:00:20Z",
     "discovered_at": "2026-12-15T00:58:37.994Z",
+    "official": false
+  },
+  "kakarrot-dev/claude-cream": {
+    "name": "kakarrot-dev/claude-cream",
+    "url": "https://github.com/kakarrot-dev/claude-cream",
+    "description": "Warm ivory + amber themes for Codex, Cursor / VS Code, Zed, Typora, Obsidian, Ghostty, websites, and image generation.",
+    "stars": 28,
+    "forks": 2,
+    "topics": [
+      "codex",
+      "color-theme",
+      "cursor",
+      "ghostty",
+      "obsidian-theme",
+      "typora-theme",
+      "vscode-theme",
+      "zed-editor"
+    ],
+    "language": "CSS",
+    "license": "MIT",
+    "created_at": "2026-03-30T08:29:18Z",
+    "updated_at": "2026-12-15T05:40:45Z",
+    "pushed_at": "2026-12-15T05:32:24Z",
+    "discovered_at": "2026-12-15T06:56:10.992Z",
+    "official": false
+  },
+  "satriazoid/vs-code-zed-like-setup": {
+    "name": "satriazoid/VS-Code-Zed-Like-Setup",
+    "url": "https://github.com/satriazoid/VS-Code-Zed-Like-Setup",
+    "description": "Konfigurasi VS Code minimalis terinspirasi Zed Editor: clean UI, no tabs/status bar, smooth scroll, terminal split-view, dan Discord Rich Presence tanpa status bar berisik.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "vscode",
+      "vscode-theme",
+      "zed",
+      "zed-theme"
+    ],
+    "language": null,
+    "license": null,
+    "created_at": "2026-08-12T03:14:54Z",
+    "updated_at": "2026-12-15T04:03:47Z",
+    "pushed_at": "2026-08-21T12:02:04Z",
+    "discovered_at": "2026-12-15T06:56:10.992Z",
     "official": false
   }
 }
