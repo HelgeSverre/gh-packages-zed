@@ -1837,5 +1837,42 @@
     "official": false,
     "archived_at": "2026-12-13T06:52:20.104Z",
     "archive_reason": "Stale: not seen in search results and last pushed 457 days ago"
+  },
+  "epistates/opensesame": {
+    "name": "Epistates/opensesame",
+    "url": "https://github.com/Epistates/opensesame",
+    "description": "A cross-platform library for opening files in text editors with line:column positioning support",
+    "stars": 7,
+    "forks": 0,
+    "topics": [
+      "api",
+      "builder-pattern",
+      "cli",
+      "cross-platform",
+      "developer-tools",
+      "devtools",
+      "editor-integration",
+      "emacs",
+      "helix",
+      "jetbrains",
+      "line-column",
+      "neovim",
+      "open-file",
+      "positioning",
+      "rust",
+      "rust-library",
+      "text-editor",
+      "vim",
+      "vscode",
+      "zed"
+    ],
+    "language": "Rust",
+    "license": null,
+    "created_at": "2025-12-08T01:05:59Z",
+    "updated_at": "2026-04-13T23:38:21Z",
+    "pushed_at": "2025-12-14T23:23:23Z",
+    "discovered_at": "2026-05-19T19:54:12.054Z",
+    "archived_at": "2026-12-15T00:58:37.995Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
   }
 }

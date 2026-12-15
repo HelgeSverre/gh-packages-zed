@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2009** |
 | In official registry | 1380 |
 | Discovered via topics | 629 |
-| Last updated | 2026-12-14 18:47 UTC |
+| Last updated | 2026-12-15 00:58 UTC |
 
 ### By capability
 
@@ -120,7 +120,7 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
-| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 106 | 2026-12-14 | True Dark Theme for Zed IDE |
+| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2026-12-14 | True Dark Theme for Zed IDE |
 | [livetennisapi/zed-livetennis-mcp](https://github.com/livetennisapi/zed-livetennis-mcp) | 1 | 2026-12-14 | Zed extension that runs the Live Tennis MCP server. Real-tim... |
 | [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-14 | Phalcon Volt template support for Zed: syntax highlighting a... |
 | [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 24 | 2026-12-14 | Spring Boot language intelligence for Zed, powered by the of... |
@@ -145,6 +145,7 @@ cd website && npm install && npm run dev
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-15T00:58 | 2 | 822 | 2589 |
 | 2026-12-14T18:47 | 0 | 823 | 2588 |
 | 2026-12-14T12:51 | 0 | 823 | 2588 |
 | 2026-12-14T07:05 | 0 | 823 | 2588 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-13T06:52 | 3 | 820 | 2586 |
 | 2026-12-13T01:02 | 1 | 821 | 2584 |
 | 2026-12-12T18:45 | 1 | 822 | 2583 |
-| 2026-12-12T12:47 | 4 | 819 | 2582 |
 
 ---
 
