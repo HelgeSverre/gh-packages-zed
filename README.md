@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2009** |
 | In official registry | 1380 |
 | Discovered via topics | 629 |
-| Last updated | 2026-12-16 12:44 UTC |
+| Last updated | 2026-12-16 18:44 UTC |
 
 ### By capability
 
@@ -120,10 +120,11 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [adrijshikhar/zed-htmx](https://github.com/adrijshikhar/zed-htmx) | 0 | 2026-12-16 | HTMX 2.0 language server extension for the Zed editor, power... |
+| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2026-12-16 | True Dark Theme for Zed IDE |
 | [emirror-de/papercolor-zed](https://github.com/emirror-de/papercolor-zed) | 5 | 2026-12-16 | The original PaperColor Theme, inspired by Google Material D... |
 | [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 24 | 2026-12-16 | Spring Boot language intelligence for Zed, powered by the of... |
 | [dvigo/modern-dark-pro-zed](https://github.com/dvigo/modern-dark-pro-zed) | 0 | 2026-12-15 | A modern, clean, and professional Zed theme family with Mono... |
-| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2026-12-15 | True Dark Theme for Zed IDE |
 | [faxforagents/zed-extension](https://github.com/faxforagents/zed-extension) | 0 | 2026-12-15 | Zed extension (id faxforagents-mcp-server) that runs the Fax... |
 | [amber-lang/amber-zed](https://github.com/amber-lang/amber-zed) | 8 | 2026-12-15 | 🔌 Amber language support for Zed code editor |
 | [plumlang/zed-plum](https://github.com/plumlang/zed-plum) | 0 | 2026-12-15 | Plumlang support for the Zed editor: syntax highlighting, ou... |
@@ -139,12 +140,12 @@ cd website && npm install && npm run dev
 | [wachi35676/transparency-themes](https://github.com/wachi35676/transparency-themes) | 0 | 2026-12-13 | Windows backdrop materials for Zed: Mica, Mica Alt, Acrylic,... |
 | [ManSio/mscodebase-intelligence](https://github.com/ManSio/mscodebase-intelligence) | 4 | 2026-12-13 | Local-first code intelligence over MCP: BM25/FTS5 + AST grap... |
 | [felixtensor/zed-mlir](https://github.com/felixtensor/zed-mlir) | 11 | 2026-12-13 | MLIR Extension for Zed |
-| [DankDown10256/licensr](https://github.com/DankDown10256/licensr) | 2 | 2026-12-12 | Licensr is a Zed IDE extension to write licenses for your pr... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-16T18:44 | 2 | 828 | 2597 |
 | 2026-12-16T12:44 | 3 | 826 | 2595 |
 | 2026-12-16T06:45 | 0 | 828 | 2593 |
 | 2026-12-16T00:51 | 2 | 826 | 2593 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-15T00:58 | 2 | 822 | 2589 |
 | 2026-12-14T18:47 | 0 | 823 | 2588 |
 | 2026-12-14T12:51 | 0 | 823 | 2588 |
-| 2026-12-14T07:05 | 0 | 823 | 2588 |
 
 ---
 

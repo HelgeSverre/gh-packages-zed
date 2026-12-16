@@ -159,7 +159,7 @@
     "license": "MIT",
     "created_at": "2024-02-22T02:32:46Z",
     "updated_at": "2026-12-14T22:08:14Z",
-    "pushed_at": "2026-12-15T20:54:34Z",
+    "pushed_at": "2026-12-16T12:54:56Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -712,7 +712,7 @@
     "name": "vitallium/zed-modus-themes",
     "url": "https://github.com/vitallium/zed-modus-themes",
     "description": "Port of Modus Themes (https://protesilaos.com/emacs/modus-themes) for Zed",
-    "stars": 56,
+    "stars": 57,
     "forks": 3,
     "topics": [
       "zed",
@@ -722,7 +722,7 @@
     "language": "Jsonnet",
     "license": "GPL-3.0",
     "created_at": "2024-12-28T17:27:06Z",
-    "updated_at": "2026-09-29T12:08:21Z",
+    "updated_at": "2026-12-16T13:47:42Z",
     "pushed_at": "2026-09-24T05:17:39Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
@@ -2343,7 +2343,7 @@
     "name": "chopratejas/headroom-zed",
     "url": "https://github.com/chopratejas/headroom-zed",
     "description": "Zed extension for Headroom — context compression for AI agents",
-    "stars": 66,
+    "stars": 67,
     "forks": 15,
     "topics": [
       "ai-agents",
@@ -2360,7 +2360,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-03-18T16:55:33Z",
-    "updated_at": "2026-12-15T05:17:31Z",
+    "updated_at": "2026-12-16T15:12:39Z",
     "pushed_at": "2026-03-18T16:55:38Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false
@@ -2986,7 +2986,7 @@
     "url": "https://github.com/ankddev/zed-jetbrains-newui-icons",
     "description": "JetBrains New UI Icons Theme for Zed editor.",
     "stars": 30,
-    "forks": 11,
+    "forks": 10,
     "topics": [
       "icons",
       "jetbrains",
@@ -4964,7 +4964,7 @@
     "license": "MIT",
     "created_at": "2026-03-09T04:35:59Z",
     "updated_at": "2026-12-10T13:30:40Z",
-    "pushed_at": "2026-12-16T02:11:32Z",
+    "pushed_at": "2026-12-16T17:01:25Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false
   },
@@ -4972,7 +4972,7 @@
     "name": "arindampradhan/excalidraw-zed-extension",
     "url": "https://github.com/arindampradhan/excalidraw-zed-extension",
     "description": "Excalidraw Preview for Zed, please zed support webview natively 🙏",
-    "stars": 15,
+    "stars": 16,
     "forks": 1,
     "topics": [
       "excalidraw",
@@ -4982,7 +4982,7 @@
     "language": "Rust",
     "license": null,
     "created_at": "2026-04-09T10:00:15Z",
-    "updated_at": "2026-11-04T19:42:46Z",
+    "updated_at": "2026-12-16T12:53:55Z",
     "pushed_at": "2026-04-10T16:03:44Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false
@@ -14350,7 +14350,7 @@
     "name": "davccavalcante/oxocarbon-theme-for-zed",
     "url": "https://github.com/davccavalcante/oxocarbon-theme-for-zed",
     "description": "The \"Oxocarbon Theme for Zed\" brings the sleek, modern aesthetics inspired by IBM Carbon Design System to your Zed editor. This theme is meticulously crafted to offer a refined and professional visual experience, available in multiple dark variations. The Oxocarbon Theme transforms your coding environment with its distinct, elegant style.",
-    "stars": 24,
+    "stars": 25,
     "forks": 3,
     "topics": [
       "davidccavalcante",
@@ -14369,7 +14369,7 @@
     "language": null,
     "license": "CC0-1.0",
     "created_at": "2024-08-01T01:36:49Z",
-    "updated_at": "2026-10-15T11:51:26Z",
+    "updated_at": "2026-12-16T12:44:48Z",
     "pushed_at": "2025-02-24T01:59:01Z",
     "discovered_at": "2026-05-19T20:15:46.472Z",
     "official": false
@@ -14594,7 +14594,7 @@
     "url": "https://github.com/Codextor/zed-material-theme",
     "description": "Material Theme for Zed",
     "stars": 26,
-    "forks": 8,
+    "forks": 7,
     "topics": [
       "dark-theme",
       "material-design",
@@ -17576,7 +17576,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-16T06:45:28Z",
+    "pushed_at": "2026-12-16T12:44:47Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -27293,13 +27293,13 @@
     "name": "kevcamel/vscode_dark_modern.zed",
     "url": "https://github.com/kevcamel/vscode_dark_modern.zed",
     "description": "VS Code Dark Modern theme for Zed",
-    "stars": 66,
+    "stars": 67,
     "forks": 23,
     "topics": [],
     "language": null,
     "license": "MIT",
     "created_at": "2024-05-17T15:44:22Z",
-    "updated_at": "2026-12-10T11:15:15Z",
+    "updated_at": "2026-12-16T14:04:24Z",
     "pushed_at": "2026-12-07T03:35:49Z",
     "discovered_at": "2026-05-20T03:49:49.286Z",
     "official": false
@@ -29009,7 +29009,7 @@
     "license": "MIT",
     "created_at": "2026-05-31T18:45:13Z",
     "updated_at": "2026-11-08T05:03:40Z",
-    "pushed_at": "2026-11-12T20:03:09Z",
+    "pushed_at": "2026-12-16T15:38:18Z",
     "discovered_at": "2026-06-01T00:42:32.383Z",
     "official": false
   },
@@ -31005,7 +31005,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-04-30T15:29:50Z",
     "updated_at": "2026-11-07T10:28:41Z",
-    "pushed_at": "2026-12-16T10:46:55Z",
+    "pushed_at": "2026-12-16T12:44:44Z",
     "discovered_at": "2026-06-26T18:36:57.330Z",
     "official": false
   },
@@ -35546,7 +35546,7 @@
     "url": "https://github.com/mpiton/zed-depsy",
     "description": "Dependi extension for the Zed editor — manage and update dependencies inline",
     "stars": 41,
-    "forks": 7,
+    "forks": 8,
     "topics": [
       "cargo",
       "crates-io",
@@ -36333,7 +36333,7 @@
     "license": "MIT",
     "created_at": "2026-09-07T16:00:35Z",
     "updated_at": "2026-11-16T01:20:52Z",
-    "pushed_at": "2026-12-16T02:51:09Z",
+    "pushed_at": "2026-12-16T18:41:08Z",
     "discovered_at": "2026-09-07T18:46:27.369Z",
     "official": false
   },
@@ -43327,7 +43327,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-14T10:31:30Z",
     "updated_at": "2026-11-18T17:12:17Z",
-    "pushed_at": "2026-12-09T17:05:26Z",
+    "pushed_at": "2026-12-16T17:05:17Z",
     "discovered_at": "2026-11-15T06:43:55.459Z",
     "official": false
   },
@@ -44632,7 +44632,7 @@
     "name": "heritage-themes/heritage-themes",
     "url": "https://github.com/heritage-themes/heritage-themes",
     "description": "Colour themes drawn from cultures' colour traditions, for 36 editors and IDEs, 26 terminal emulators, shells, prompts and multiplexers, and bat, delta, lazygit and btop",
-    "stars": 1,
+    "stars": 2,
     "forks": 1,
     "topics": [
       "alacritty-theme",
@@ -44659,7 +44659,7 @@
     "language": "Python",
     "license": "MIT",
     "created_at": "2026-10-13T21:48:32Z",
-    "updated_at": "2026-12-07T21:54:21Z",
+    "updated_at": "2026-12-16T12:50:55Z",
     "pushed_at": "2026-11-28T14:23:36Z",
     "discovered_at": "2026-11-26T00:52:38.453Z",
     "official": false
@@ -46367,7 +46367,7 @@
     "name": "cloudhub66/zed",
     "url": "https://github.com/cloudhub66/zed",
     "description": "Collaborates on code with syntax-aware editing, AI assistance and multiplayer buffers in the Zed code editor.",
-    "stars": 136,
+    "stars": 151,
     "forks": 0,
     "topics": [
       "portable",
@@ -46394,7 +46394,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-12-13T03:10:10Z",
-    "updated_at": "2026-12-16T11:26:18Z",
+    "updated_at": "2026-12-16T18:14:33Z",
     "pushed_at": "2026-12-13T03:16:27Z",
     "discovered_at": "2026-12-13T06:52:20.102Z",
     "official": false
@@ -46762,6 +46762,55 @@
     "updated_at": "2026-12-16T11:37:38Z",
     "pushed_at": "2026-12-16T11:38:58Z",
     "discovered_at": "2026-12-16T12:44:01.355Z",
+    "official": false
+  },
+  "rakh1mbayev/zed-setup": {
+    "name": "rakh1mbayev/zed-setup",
+    "url": "https://github.com/rakh1mbayev/zed-setup",
+    "description": "Clean JetBrains-like Zed setup for Windows + WSL: no AI, one-command setup, terminal project switching, language modules",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "developer-tools",
+      "dotfiles",
+      "windows",
+      "wsl",
+      "zed",
+      "zed-editor"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "created_at": "2026-12-16T13:09:17Z",
+    "updated_at": "2026-12-16T13:23:18Z",
+    "pushed_at": "2026-12-16T13:23:16Z",
+    "discovered_at": "2026-12-16T18:44:15.531Z",
+    "official": false
+  },
+  "youngcoder45/editor-configs": {
+    "name": "youngcoder45/editor-configs",
+    "url": "https://github.com/youngcoder45/editor-configs",
+    "description": "Personal development environment configurations for VS Code and Zed, designed for a fast, consistent, and distraction-free coding workflow across machines.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "configuration",
+      "developer-tools",
+      "development-environment",
+      "dotfiles",
+      "editor-config",
+      "productivity",
+      "settings",
+      "visual-studio-code",
+      "vscode",
+      "zed",
+      "zed-editor"
+    ],
+    "language": null,
+    "license": null,
+    "created_at": "2026-03-23T11:03:40Z",
+    "updated_at": "2026-12-16T17:33:10Z",
+    "pushed_at": "2026-03-23T11:05:35Z",
+    "discovered_at": "2026-12-16T18:44:15.531Z",
     "official": false
   }
 }
