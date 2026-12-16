@@ -17,15 +17,15 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2009** |
 | In official registry | 1380 |
 | Discovered via topics | 629 |
-| Last updated | 2026-12-15 18:48 UTC |
+| Last updated | 2026-12-16 00:51 UTC |
 
 ### By capability
 
 | Type | Count |
 |------|-------|
-| Themes | 862 |
-| Grammars | 679 |
-| Language Servers | 658 |
+| Themes | 863 |
+| Grammars | 678 |
+| Language Servers | 657 |
 | Context Servers | 155 |
 | Snippets | 102 |
 | Slash Commands | 63 |
@@ -70,6 +70,7 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Description |
 |---|---|---|
+| [dvigo/modern-dark-pro-zed](https://github.com/dvigo/modern-dark-pro-zed) | 0 | A modern, clean, and professional Zed theme family with Monokai, Night, and Drac... |
 | [wachi35676/transparency-themes](https://github.com/wachi35676/transparency-themes) | 0 | Windows backdrop materials for Zed: Mica, Mica Alt, Acrylic, Glass, Frosted and ... |
 | [vxnu20/core-debug](https://github.com/vxnu20/core-debug) | 0 | Microcontroller debugging for Zed with OpenOCD and GDB |
 | [metif12/zed-vlang](https://github.com/metif12/zed-vlang) | 0 | V language support for the Zed editor: grammar, VLS language server, snippets, t... |
@@ -89,7 +90,6 @@ cd website && npm install && npm run dev
 | [Chukwunonso-Iyitor/tailwind-v4-theme](https://github.com/Chukwunonso-Iyitor/tailwind-v4-theme) | 0 | Dark and light themes for Zed inspired by the Tailwind CSS v4 website, with sky-... |
 | [jack2000-dev/clear-glass-theme](https://github.com/jack2000-dev/clear-glass-theme) | 0 | Clean, glassy macOS Graphite light and dark themes for Zed with GitHub Default s... |
 | [peteruithoven/duration](https://github.com/peteruithoven/duration) | 0 | Zed extension to calculate duration |
-| [peteruithoven/list](https://github.com/peteruithoven/list) | 0 |  |
 
 ## Top starred (under 500)
 
@@ -97,7 +97,7 @@ cd website && npm install && npm run dev
 |---|---|---|
 | [biomejs/biome-zed](https://github.com/biomejs/biome-zed) | 466 | Biome extension for Zed |
 | [xhyrom/zed-discord-presence](https://github.com/xhyrom/zed-discord-presence) | 415 | extension for zed that adds support for discord rich presence using lsp |
-| [jenslys/zed-catppuccin-blur](https://github.com/jenslys/zed-catppuccin-blur) | 346 | Catppuccin Theme but as blurred variants + custom ones |
+| [jenslys/zed-catppuccin-blur](https://github.com/jenslys/zed-catppuccin-blur) | 347 | Catppuccin Theme but as blurred variants + custom ones |
 | [oxc-project/oxc-zed](https://github.com/oxc-project/oxc-zed) | 256 | Oxc extension for Zed |
 | [catppuccin/zed-icons](https://github.com/catppuccin/zed-icons) | 240 | 🦊 Soothing pastel icons for Zed |
 | [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 226 | Zed plugin for automatic time tracking and metrics generated from your programmi... |
@@ -120,16 +120,17 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
-| [plumlang/zed-plum](https://github.com/plumlang/zed-plum) | 0 | 2026-12-15 | Plumlang support for the Zed editor: syntax highlighting, ou... |
+| [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 24 | 2026-12-16 | Spring Boot language intelligence for Zed, powered by the of... |
+| [dvigo/modern-dark-pro-zed](https://github.com/dvigo/modern-dark-pro-zed) | 0 | 2026-12-15 | A modern, clean, and professional Zed theme family with Mono... |
+| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2026-12-15 | True Dark Theme for Zed IDE |
+| [faxforagents/zed-extension](https://github.com/faxforagents/zed-extension) | 0 | 2026-12-15 | Zed extension (id faxforagents-mcp-server) that runs the Fax... |
 | [amber-lang/amber-zed](https://github.com/amber-lang/amber-zed) | 8 | 2026-12-15 | 🔌 Amber language support for Zed code editor |
+| [plumlang/zed-plum](https://github.com/plumlang/zed-plum) | 0 | 2026-12-15 | Plumlang support for the Zed editor: syntax highlighting, ou... |
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-15 | Zed editor support for Carve, a modern light markup language |
 | [uncenter/zed-tera](https://github.com/uncenter/zed-tera) | 19 | 2026-12-15 | ⛩️ Zed extension for the Tera templating language. |
 | [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-15 | Zed extension that formats and lints HTML templates with djL... |
-| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2026-12-14 | True Dark Theme for Zed IDE |
 | [livetennisapi/zed-livetennis-mcp](https://github.com/livetennisapi/zed-livetennis-mcp) | 1 | 2026-12-14 | Zed extension that runs the Live Tennis MCP server. Real-tim... |
 | [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-14 | Phalcon Volt template support for Zed: syntax highlighting a... |
-| [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 24 | 2026-12-14 | Spring Boot language intelligence for Zed, powered by the of... |
-| [faxforagents/zed-extension](https://github.com/faxforagents/zed-extension) | 0 | 2026-12-14 | Zed extension (id faxforagents-mcp-server) that runs the Fax... |
 | [alibi85/blade-runner-zed](https://github.com/alibi85/blade-runner-zed) | 7 | 2026-12-14 | Neon-noir Blade Runner theme for Zed with multi-tier sbix gl... |
 | [danfq/takatime-zed](https://github.com/danfq/takatime-zed) | 0 | 2026-12-14 | takatime extension for zed |
 | [funsaized/kanagawa-zed-theme](https://github.com/funsaized/kanagawa-zed-theme) | 3 | 2026-12-13 | 🌊 Kanagawa Wave dark theme with blur/transparency effects f... |
@@ -139,12 +140,12 @@ cd website && npm install && npm run dev
 | [felixtensor/zed-mlir](https://github.com/felixtensor/zed-mlir) | 11 | 2026-12-13 | MLIR Extension for Zed |
 | [DankDown10256/licensr](https://github.com/DankDown10256/licensr) | 2 | 2026-12-12 | Licensr is a Zed IDE extension to write licenses for your pr... |
 | [yuna0x0/zed-yarn-spinner](https://github.com/yuna0x0/zed-yarn-spinner) | 1 | 2026-12-12 | Yarn Spinner language support for Zed |
-| [baneeishaque/mcp-server-gistpad](https://github.com/baneeishaque/mcp-server-gistpad) | 0 | 2026-12-12 | GitHub Gists in Zed: browse, create, edit, and comment on gi... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-16T00:51 | 2 | 826 | 2593 |
 | 2026-12-15T18:48 | 0 | 827 | 2592 |
 | 2026-12-15T12:50 | 1 | 826 | 2592 |
 | 2026-12-15T06:56 | 2 | 824 | 2591 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-14T07:05 | 0 | 823 | 2588 |
 | 2026-12-14T01:03 | 1 | 823 | 2588 |
 | 2026-12-13T18:45 | 1 | 822 | 2587 |
-| 2026-12-13T12:47 | 0 | 822 | 2586 |
 
 ---
 

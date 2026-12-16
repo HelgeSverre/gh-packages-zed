@@ -159,7 +159,7 @@
     "license": "MIT",
     "created_at": "2024-02-22T02:32:46Z",
     "updated_at": "2026-12-14T22:08:14Z",
-    "pushed_at": "2026-12-14T16:25:02Z",
+    "pushed_at": "2026-12-15T20:54:34Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -2020,7 +2020,7 @@
     "name": "Sercali-co/Sercali-Zed-Theme",
     "url": "https://github.com/Sercali-co/Sercali-Zed-Theme",
     "description": "A Gilded Void theme family for Zed: deep neutral basalts with Gold, Teal, and Malachite accents.",
-    "stars": 5,
+    "stars": 6,
     "forks": 0,
     "topics": [
       "sercali",
@@ -2030,7 +2030,7 @@
     "language": null,
     "license": "MIT",
     "created_at": "2025-12-10T17:22:00Z",
-    "updated_at": "2026-11-05T12:31:31Z",
+    "updated_at": "2026-12-15T23:37:20Z",
     "pushed_at": "2026-07-31T12:28:40Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false
@@ -2208,7 +2208,7 @@
     "license": "MIT",
     "created_at": "2024-07-11T07:59:54Z",
     "updated_at": "2026-03-22T21:46:22Z",
-    "pushed_at": "2026-12-15T15:51:26Z",
+    "pushed_at": "2026-12-15T19:10:40Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false
   },
@@ -3370,7 +3370,7 @@
     "name": "jenslys/zed-catppuccin-blur",
     "url": "https://github.com/jenslys/zed-catppuccin-blur",
     "description": "Catppuccin Theme but as blurred variants + custom ones",
-    "stars": 346,
+    "stars": 347,
     "forks": 16,
     "topics": [
       "catppuccin",
@@ -3382,7 +3382,7 @@
     "language": "Python",
     "license": "MIT",
     "created_at": "2024-07-12T16:43:02Z",
-    "updated_at": "2026-12-10T11:30:22Z",
+    "updated_at": "2026-12-15T23:41:56Z",
     "pushed_at": "2026-09-19T12:23:12Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
@@ -4455,26 +4455,6 @@
     "created_at": "2024-08-01T18:33:11Z",
     "updated_at": "2025-09-17T10:43:26Z",
     "pushed_at": "2025-09-17T10:43:23Z",
-    "discovered_at": "2026-05-19T19:19:12.409Z",
-    "official": false
-  },
-  "blacktop/zed-codeql": {
-    "name": "blacktop/zed-codeql",
-    "url": "https://github.com/blacktop/zed-codeql",
-    "description": "CodeQL language support for Zed",
-    "stars": 1,
-    "forks": 0,
-    "topics": [
-      "codeql",
-      "rust",
-      "source-analysis",
-      "zed-extension"
-    ],
-    "language": "Rust",
-    "license": "MIT",
-    "created_at": "2025-09-13T21:19:15Z",
-    "updated_at": "2026-10-19T02:58:22Z",
-    "pushed_at": "2025-09-16T22:20:16Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false
   },
@@ -14287,7 +14267,7 @@
     "name": "HarshNarayanJha/zed-sequoia-theme",
     "url": "https://github.com/HarshNarayanJha/zed-sequoia-theme",
     "description": "Black, elegant, modern, monochrome or colourful theme for Zed.",
-    "stars": 6,
+    "stars": 7,
     "forks": 1,
     "topics": [
       "ide-theme",
@@ -14299,7 +14279,7 @@
     "language": null,
     "license": "MIT",
     "created_at": "2025-03-03T17:01:20Z",
-    "updated_at": "2026-11-29T14:16:40Z",
+    "updated_at": "2026-12-15T23:41:56Z",
     "pushed_at": "2026-05-26T03:59:08Z",
     "discovered_at": "2026-05-19T20:15:46.472Z",
     "official": true
@@ -17617,7 +17597,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-15T12:51:20Z",
+    "pushed_at": "2026-12-15T18:49:24Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -31046,7 +31026,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-04-30T15:29:50Z",
     "updated_at": "2026-11-07T10:28:41Z",
-    "pushed_at": "2026-12-15T11:31:25Z",
+    "pushed_at": "2026-12-15T22:19:12Z",
     "discovered_at": "2026-06-26T18:36:57.330Z",
     "official": false
   },
@@ -32339,7 +32319,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-07-17T11:35:16Z",
     "updated_at": "2026-12-14T01:52:12Z",
-    "pushed_at": "2026-12-14T12:22:24Z",
+    "pushed_at": "2026-12-16T00:21:33Z",
     "discovered_at": "2026-07-17T13:05:18.546Z",
     "official": false
   },
@@ -36374,7 +36354,7 @@
     "license": "MIT",
     "created_at": "2026-09-07T16:00:35Z",
     "updated_at": "2026-11-16T01:20:52Z",
-    "pushed_at": "2026-12-15T04:50:07Z",
+    "pushed_at": "2026-12-15T23:53:38Z",
     "discovered_at": "2026-09-07T18:46:27.369Z",
     "official": false
   },
@@ -39362,7 +39342,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-15T02:02:55Z",
+    "pushed_at": "2026-12-15T21:33:43Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -41933,7 +41913,7 @@
     "license": "MIT",
     "created_at": "2026-10-31T01:51:05Z",
     "updated_at": "2026-11-12T13:40:04Z",
-    "pushed_at": "2026-12-14T10:58:36Z",
+    "pushed_at": "2026-12-15T20:00:29Z",
     "discovered_at": "2026-10-31T06:43:56.751Z",
     "official": false
   },
@@ -43949,7 +43929,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-21T22:47:11Z",
     "updated_at": "2026-11-22T18:12:18Z",
-    "pushed_at": "2026-12-15T09:52:39Z",
+    "pushed_at": "2026-12-15T19:44:17Z",
     "discovered_at": "2026-11-22T00:52:50.657Z",
     "official": false
   },
@@ -44917,7 +44897,7 @@
     "license": "MIT",
     "created_at": "2026-11-28T18:47:11Z",
     "updated_at": "2026-11-28T20:18:45Z",
-    "pushed_at": "2026-12-13T18:37:16Z",
+    "pushed_at": "2026-12-15T20:15:19Z",
     "discovered_at": "2026-11-29T00:53:56.276Z",
     "official": false
   },
@@ -46014,7 +45994,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-12-08T18:02:31Z",
     "updated_at": "2026-12-12T03:52:18Z",
-    "pushed_at": "2026-12-13T09:17:00Z",
+    "pushed_at": "2026-12-15T18:57:10Z",
     "discovered_at": "2026-12-11T12:50:16.651Z",
     "official": false
   },
@@ -46408,7 +46388,7 @@
     "name": "cloudhub66/zed",
     "url": "https://github.com/cloudhub66/zed",
     "description": "Collaborates on code with syntax-aware editing, AI assistance and multiplayer buffers in the Zed code editor.",
-    "stars": 88,
+    "stars": 104,
     "forks": 0,
     "topics": [
       "portable",
@@ -46435,7 +46415,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-12-13T03:10:10Z",
-    "updated_at": "2026-12-15T18:05:54Z",
+    "updated_at": "2026-12-16T00:24:09Z",
     "pushed_at": "2026-12-13T03:16:27Z",
     "discovered_at": "2026-12-13T06:52:20.102Z",
     "official": false
@@ -46637,11 +46617,11 @@
       "zed",
       "zed-theme"
     ],
-    "language": null,
+    "language": "PowerShell",
     "license": null,
     "created_at": "2026-08-12T03:14:54Z",
-    "updated_at": "2026-12-15T04:03:47Z",
-    "pushed_at": "2026-08-21T12:02:04Z",
+    "updated_at": "2026-12-15T22:34:56Z",
+    "pushed_at": "2026-12-15T22:34:52Z",
     "discovered_at": "2026-12-15T06:56:10.992Z",
     "official": false
   },
@@ -46665,6 +46645,54 @@
     "updated_at": "2026-12-15T08:58:33Z",
     "pushed_at": "2026-12-15T08:58:29Z",
     "discovered_at": "2026-12-15T12:50:43.030Z",
+    "official": false
+  },
+  "dvigo/modern-dark-pro-zed": {
+    "name": "dvigo/modern-dark-pro-zed",
+    "url": "https://github.com/dvigo/modern-dark-pro-zed",
+    "description": "A modern, clean, and professional Zed theme family with Monokai, Night, and Dracula variants",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "dark-theme",
+      "dracula",
+      "monokai",
+      "zed",
+      "zed-editor-theme",
+      "zed-extension",
+      "zed-theme",
+      "zed-themes"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "created_at": "2026-12-15T19:43:10Z",
+    "updated_at": "2026-12-15T22:06:35Z",
+    "pushed_at": "2026-12-15T22:06:00Z",
+    "discovered_at": "2026-12-16T00:51:45.245Z",
+    "official": false
+  },
+  "zzqdeco/llm2zeta": {
+    "name": "zzqDeco/llm2zeta",
+    "url": "https://github.com/zzqDeco/llm2zeta",
+    "description": "Lightweight Go package and HTTP bridge connecting Zed Edit Predictions (Zeta) to /v1/completions, /v1/messages, /v1/responses, and /v1/chat/completions",
+    "stars": 1,
+    "forks": 0,
+    "topics": [
+      "anthropic-api",
+      "edit-predictions",
+      "go",
+      "llm-proxy",
+      "openai-api",
+      "zed",
+      "zed-editor",
+      "zeta"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "created_at": "2026-12-13T11:30:54Z",
+    "updated_at": "2026-12-15T22:04:34Z",
+    "pushed_at": "2026-12-15T22:07:14Z",
+    "discovered_at": "2026-12-16T00:51:45.246Z",
     "official": false
   }
 }
