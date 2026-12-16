@@ -2857,7 +2857,7 @@
     "license": "MIT",
     "created_at": "2025-08-13T12:28:06Z",
     "updated_at": "2026-09-13T08:27:28Z",
-    "pushed_at": "2026-09-13T08:27:24Z",
+    "pushed_at": "2026-12-16T12:21:59Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -7759,27 +7759,6 @@
     "created_at": "2025-12-30T13:14:50Z",
     "updated_at": "2026-01-20T21:12:21Z",
     "pushed_at": "2025-12-30T17:21:12Z",
-    "discovered_at": "2026-05-19T19:54:12.054Z"
-  },
-  "ssenthilnathan3/dist-space": {
-    "name": "ssenthilnathan3/dist-space",
-    "url": "https://github.com/ssenthilnathan3/dist-space",
-    "description": "A distributed, deterministic workspace engine that synchronizes code edits across humans and AI agents, maintains a bounded operation log, resolves concurrent edits, and exposes real-time snapshots and context for tools.",
-    "stars": 0,
-    "forks": 0,
-    "topics": [
-      "agentic-ai",
-      "ai",
-      "codespace",
-      "rust",
-      "state-mach",
-      "zed"
-    ],
-    "language": "Rust",
-    "license": null,
-    "created_at": "2025-11-18T13:55:37Z",
-    "updated_at": "2025-12-16T12:43:40Z",
-    "pushed_at": "2025-12-16T12:43:36Z",
     "discovered_at": "2026-05-19T19:54:12.054Z"
   },
   "davidlee18/zed_norminette": {
@@ -14615,7 +14594,7 @@
     "url": "https://github.com/Codextor/zed-material-theme",
     "description": "Material Theme for Zed",
     "stars": 26,
-    "forks": 7,
+    "forks": 8,
     "topics": [
       "dark-theme",
       "material-design",
@@ -17597,7 +17576,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-16T00:52:21Z",
+    "pushed_at": "2026-12-16T06:45:28Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -31026,7 +31005,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-04-30T15:29:50Z",
     "updated_at": "2026-11-07T10:28:41Z",
-    "pushed_at": "2026-12-15T22:19:12Z",
+    "pushed_at": "2026-12-16T10:46:55Z",
     "discovered_at": "2026-06-26T18:36:57.330Z",
     "official": false
   },
@@ -31800,7 +31779,7 @@
     "name": "hyyan/zed-test-coverage-highlight",
     "url": "https://github.com/hyyan/zed-test-coverage-highlight",
     "description": "Zed extension that highlights test coverage in the editor. Renders lcov, JaCoCo, Cobertura and Clover reports as colored lines, with a coverage code lens and hover.",
-    "stars": 16,
+    "stars": 17,
     "forks": 2,
     "topics": [
       "clover",
@@ -31815,7 +31794,7 @@
     "language": "TypeScript",
     "license": "MIT",
     "created_at": "2026-07-10T08:40:40Z",
-    "updated_at": "2026-11-29T15:49:39Z",
+    "updated_at": "2026-12-16T10:46:41Z",
     "pushed_at": "2026-09-28T04:52:10Z",
     "discovered_at": "2026-07-10T13:22:23.420Z",
     "official": true
@@ -39342,7 +39321,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-15T21:33:43Z",
+    "pushed_at": "2026-12-16T09:38:01Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -42690,7 +42669,7 @@
     "name": "WenYin-Community/ZedG",
     "url": "https://github.com/WenYin-Community/ZedG",
     "description": "Simplified Chinese build of the Zed editor, auto-translated and rebuilt via CI.",
-    "stars": 44,
+    "stars": 45,
     "forks": 6,
     "topics": [
       "ai-translation",
@@ -42713,8 +42692,8 @@
     "language": "Python",
     "license": "MIT",
     "created_at": "2026-11-02T13:18:49Z",
-    "updated_at": "2026-12-16T04:17:53Z",
-    "pushed_at": "2026-12-15T15:13:35Z",
+    "updated_at": "2026-12-16T09:30:25Z",
+    "pushed_at": "2026-12-16T09:25:32Z",
     "discovered_at": "2026-11-07T06:44:02.081Z",
     "official": false
   },
@@ -43929,7 +43908,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-21T22:47:11Z",
     "updated_at": "2026-11-22T18:12:18Z",
-    "pushed_at": "2026-12-15T19:44:17Z",
+    "pushed_at": "2026-12-16T09:29:43Z",
     "discovered_at": "2026-11-22T00:52:50.657Z",
     "official": false
   },
@@ -44057,7 +44036,7 @@
     "license": "MIT",
     "created_at": "2026-11-05T16:40:16Z",
     "updated_at": "2026-12-11T21:45:55Z",
-    "pushed_at": "2026-12-12T14:58:56Z",
+    "pushed_at": "2026-12-16T08:17:47Z",
     "discovered_at": "2026-11-23T12:44:56.586Z",
     "official": false
   },
@@ -44541,7 +44520,7 @@
     "license": "MIT",
     "created_at": "2026-10-07T08:27:27Z",
     "updated_at": "2026-12-06T08:04:15Z",
-    "pushed_at": "2026-12-16T04:50:53Z",
+    "pushed_at": "2026-12-16T08:45:52Z",
     "discovered_at": "2026-11-25T06:48:03.463Z",
     "official": false
   },
@@ -44773,13 +44752,13 @@
     "name": "joansebgarcia/zed-symbols",
     "url": "https://github.com/joansebgarcia/zed-symbols",
     "description": "Symbols Icons for Zed.",
-    "stars": 27,
+    "stars": 26,
     "forks": 6,
     "topics": [],
     "language": "TypeScript",
     "license": "MIT",
     "created_at": "2025-02-08T03:55:18Z",
-    "updated_at": "2026-11-05T05:05:04Z",
+    "updated_at": "2026-12-16T12:26:47Z",
     "pushed_at": "2026-06-16T04:45:38Z",
     "discovered_at": "2026-11-27T18:44:20.088Z",
     "official": false
@@ -46388,7 +46367,7 @@
     "name": "cloudhub66/zed",
     "url": "https://github.com/cloudhub66/zed",
     "description": "Collaborates on code with syntax-aware editing, AI assistance and multiplayer buffers in the Zed code editor.",
-    "stars": 125,
+    "stars": 136,
     "forks": 0,
     "topics": [
       "portable",
@@ -46415,7 +46394,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-12-13T03:10:10Z",
-    "updated_at": "2026-12-16T06:42:30Z",
+    "updated_at": "2026-12-16T11:26:18Z",
     "pushed_at": "2026-12-13T03:16:27Z",
     "discovered_at": "2026-12-13T06:52:20.102Z",
     "official": false
@@ -46693,6 +46672,96 @@
     "updated_at": "2026-12-15T22:04:34Z",
     "pushed_at": "2026-12-16T03:42:10Z",
     "discovered_at": "2026-12-16T00:51:45.246Z",
+    "official": false
+  },
+  "ershubhamkrsahu/zed-cph": {
+    "name": "ershubhamkrsahu/zed-cph",
+    "url": "https://github.com/ershubhamkrsahu/zed-cph",
+    "description": "Fast, zero-idle Competitive Programming Helper (CPH) for Zed editor — Competitive Companion listener + native Rust I/O runner for C++, Python & Java",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "competitive-companion",
+      "competitive-programming",
+      "cph",
+      "cpp",
+      "egui",
+      "java",
+      "linux",
+      "python",
+      "rust",
+      "wayland",
+      "zed",
+      "zed-editor"
+    ],
+    "language": "Rust",
+    "license": null,
+    "created_at": "2026-12-15T13:01:46Z",
+    "updated_at": "2026-12-16T10:10:20Z",
+    "pushed_at": "2026-12-16T09:19:54Z",
+    "discovered_at": "2026-12-16T12:44:01.355Z",
+    "official": false
+  },
+  "kakarrot-dev/inkshade": {
+    "name": "kakarrot-dev/inkshade",
+    "url": "https://github.com/kakarrot-dev/inkshade",
+    "description": "Inkshade brings warm ivory and charcoal themes to Codex, Cursor, VS Code, Zed, Typora, Obsidian and Ghostty.",
+    "stars": 29,
+    "forks": 2,
+    "topics": [
+      "codex",
+      "color-theme",
+      "cursor",
+      "dark-theme",
+      "ghostty",
+      "light-theme",
+      "obsidian-theme",
+      "typora-theme",
+      "vscode-theme",
+      "zed-editor"
+    ],
+    "language": "CSS",
+    "license": "MIT",
+    "created_at": "2026-03-30T08:29:18Z",
+    "updated_at": "2026-12-16T09:00:51Z",
+    "pushed_at": "2026-12-16T09:09:03Z",
+    "discovered_at": "2026-12-16T12:44:01.355Z",
+    "official": false
+  },
+  "bottomranger/coffeecup-html-editor": {
+    "name": "BottomRanger/coffeecup-html-editor",
+    "url": "https://github.com/BottomRanger/coffeecup-html-editor",
+    "description": "Coffeecup Html Editor 2026 pre-configured environment for professional video editing, screen recording, and visual effects solution deployment.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "2026-coffeecup-html-editor",
+      "ai-native",
+      "chrome-extension",
+      "coffee-shop-website",
+      "coffeecup-html-editor-2026",
+      "coffeecup-html-editor-guide",
+      "coffeecup-html-editor-install",
+      "coffeecup-html-editor-setup",
+      "developer-tools",
+      "eps",
+      "guide-coffeecup-html-editor",
+      "install-coffeecup-html-editor",
+      "open-source",
+      "png-to-webp",
+      "python",
+      "setup-coffeecup-html-editor",
+      "social-media-graphics",
+      "software-engineering",
+      "zed-theme",
+      "zendesk"
+    ],
+    "language": "HTML",
+    "license": null,
+    "created_at": "2026-06-10T12:35:29Z",
+    "updated_at": "2026-12-16T11:37:38Z",
+    "pushed_at": "2026-12-16T11:38:58Z",
+    "discovered_at": "2026-12-16T12:44:01.355Z",
     "official": false
   }
 }
