@@ -159,7 +159,7 @@
     "license": "MIT",
     "created_at": "2024-02-22T02:32:46Z",
     "updated_at": "2026-12-14T22:08:14Z",
-    "pushed_at": "2026-12-16T12:54:56Z",
+    "pushed_at": "2026-12-17T07:49:14Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -369,7 +369,7 @@
     "name": "BenjaminHalko/flow-icons-zed",
     "url": "https://github.com/BenjaminHalko/flow-icons-zed",
     "description": "🌼 Flow Icons ported to Zed",
-    "stars": 42,
+    "stars": 43,
     "forks": 7,
     "topics": [
       "flow",
@@ -382,7 +382,7 @@
     "language": "JavaScript",
     "license": null,
     "created_at": "2025-12-03T23:34:48Z",
-    "updated_at": "2026-12-02T15:54:50Z",
+    "updated_at": "2026-12-17T10:32:46Z",
     "pushed_at": "2026-10-16T02:41:09Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false
@@ -2666,7 +2666,7 @@
     "url": "https://github.com/orien/pony-zed",
     "description": "🐴 Pony language support for the Zed editor.",
     "stars": 2,
-    "forks": 0,
+    "forks": 1,
     "topics": [
       "pony-language",
       "ponylang",
@@ -5154,7 +5154,7 @@
     "name": "moabualruz/claude-code-cli-acp",
     "url": "https://github.com/moabualruz/claude-code-cli-acp",
     "description": "ACP adapter for the real Claude Code CLI: Rust PTY bridge for Zed and other Agent Client Protocol clients.",
-    "stars": 22,
+    "stars": 23,
     "forks": 4,
     "topics": [
       "acp",
@@ -5181,7 +5181,7 @@
     "language": "Rust",
     "license": "Apache-2.0",
     "created_at": "2026-05-14T10:16:29Z",
-    "updated_at": "2026-11-30T07:13:55Z",
+    "updated_at": "2026-12-17T11:07:36Z",
     "pushed_at": "2026-12-12T22:22:39Z",
     "discovered_at": "2026-05-19T19:54:12.054Z",
     "official": false
@@ -6249,7 +6249,7 @@
     "license": "MIT",
     "created_at": "2026-01-28T21:25:58Z",
     "updated_at": "2026-06-08T17:30:56Z",
-    "pushed_at": "2026-06-08T17:31:08Z",
+    "pushed_at": "2026-12-17T08:03:14Z",
     "discovered_at": "2026-05-19T19:54:12.054Z",
     "official": true
   },
@@ -17576,7 +17576,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-17T00:49:29Z",
+    "pushed_at": "2026-12-17T06:45:47Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -23773,13 +23773,13 @@
     "name": "gabeins/zed-plantuml",
     "url": "https://github.com/gabeins/zed-plantuml",
     "description": "PlantUML support for Zed",
-    "stars": 18,
+    "stars": 19,
     "forks": 5,
     "topics": [],
     "language": "Tree-sitter Query",
     "license": "MIT",
     "created_at": "2024-10-16T15:51:04Z",
-    "updated_at": "2026-12-16T20:12:27Z",
+    "updated_at": "2026-12-17T12:15:26Z",
     "pushed_at": "2026-02-23T13:14:51Z",
     "discovered_at": "2026-05-20T00:39:45.722Z",
     "official": false
@@ -32282,7 +32282,7 @@
     "name": "luceat-lux-vestra/zed-spring-tools",
     "url": "https://github.com/luceat-lux-vestra/zed-spring-tools",
     "description": "Spring Boot language intelligence for Zed, powered by the official standalone Spring Tools language server. Complements Zed's Java extension. Registry publication pending.",
-    "stars": 24,
+    "stars": 25,
     "forks": 3,
     "topics": [
       "java",
@@ -32297,7 +32297,7 @@
     "language": "JavaScript",
     "license": "Apache-2.0",
     "created_at": "2026-07-17T11:35:16Z",
-    "updated_at": "2026-12-14T01:52:12Z",
+    "updated_at": "2026-12-17T10:11:41Z",
     "pushed_at": "2026-12-16T00:56:14Z",
     "discovered_at": "2026-07-17T13:05:18.546Z",
     "official": false
@@ -35564,7 +35564,7 @@
     "license": "MIT",
     "created_at": "2025-12-13T09:32:42Z",
     "updated_at": "2026-11-23T07:47:57Z",
-    "pushed_at": "2026-12-12T20:02:19Z",
+    "pushed_at": "2026-12-17T09:39:51Z",
     "discovered_at": "2026-08-28T16:48:20.309Z",
     "official": true
   },
@@ -39321,7 +39321,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-17T02:51:44Z",
+    "pushed_at": "2026-12-17T09:10:30Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -41805,7 +41805,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-10-29T15:51:54Z",
     "updated_at": "2026-10-29T15:54:41Z",
-    "pushed_at": "2026-12-10T07:05:48Z",
+    "pushed_at": "2026-12-17T07:05:52Z",
     "discovered_at": "2026-10-29T18:44:18.672Z",
     "official": false
   },
@@ -42200,7 +42200,7 @@
     "license": "MIT",
     "created_at": "2026-11-02T21:19:09Z",
     "updated_at": "2026-11-09T04:29:21Z",
-    "pushed_at": "2026-12-17T00:32:40Z",
+    "pushed_at": "2026-12-17T10:25:50Z",
     "discovered_at": "2026-11-03T00:49:46.905Z",
     "official": false
   },
@@ -42669,7 +42669,7 @@
     "name": "WenYin-Community/ZedG",
     "url": "https://github.com/WenYin-Community/ZedG",
     "description": "Simplified Chinese build of the Zed editor, auto-translated and rebuilt via CI.",
-    "stars": 45,
+    "stars": 46,
     "forks": 6,
     "topics": [
       "ai-translation",
@@ -42692,7 +42692,7 @@
     "language": "Python",
     "license": "MIT",
     "created_at": "2026-11-02T13:18:49Z",
-    "updated_at": "2026-12-16T09:30:25Z",
+    "updated_at": "2026-12-17T08:08:26Z",
     "pushed_at": "2026-12-17T04:20:29Z",
     "discovered_at": "2026-11-07T06:44:02.081Z",
     "official": false
@@ -43908,7 +43908,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-21T22:47:11Z",
     "updated_at": "2026-11-22T18:12:18Z",
-    "pushed_at": "2026-12-16T09:29:43Z",
+    "pushed_at": "2026-12-17T09:33:49Z",
     "discovered_at": "2026-11-22T00:52:50.657Z",
     "official": false
   },
@@ -45973,7 +45973,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-12-08T18:02:31Z",
     "updated_at": "2026-12-12T03:52:18Z",
-    "pushed_at": "2026-12-15T18:57:10Z",
+    "pushed_at": "2026-12-17T12:39:49Z",
     "discovered_at": "2026-12-11T12:50:16.651Z",
     "official": false
   },
@@ -46367,7 +46367,7 @@
     "name": "cloudhub66/zed",
     "url": "https://github.com/cloudhub66/zed",
     "description": "Collaborates on code with syntax-aware editing, AI assistance and multiplayer buffers in the Zed code editor.",
-    "stars": 177,
+    "stars": 189,
     "forks": 0,
     "topics": [
       "cli",
@@ -46394,7 +46394,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-12-13T03:10:10Z",
-    "updated_at": "2026-12-17T06:11:34Z",
+    "updated_at": "2026-12-17T12:39:25Z",
     "pushed_at": "2026-12-13T03:16:27Z",
     "discovered_at": "2026-12-13T06:52:20.102Z",
     "official": false
@@ -46670,7 +46670,7 @@
     "license": "MIT",
     "created_at": "2026-12-13T11:30:54Z",
     "updated_at": "2026-12-15T22:04:34Z",
-    "pushed_at": "2026-12-16T03:42:10Z",
+    "pushed_at": "2026-12-17T10:32:43Z",
     "discovered_at": "2026-12-16T00:51:45.246Z",
     "official": false
   },
@@ -46705,14 +46705,16 @@
   "kakarrot-dev/inkshade": {
     "name": "kakarrot-dev/inkshade",
     "url": "https://github.com/kakarrot-dev/inkshade",
-    "description": "Inkshade brings warm ivory and charcoal themes to Codex, Cursor, VS Code, Zed, Typora, Obsidian and Ghostty.",
+    "description": "Warm light and dark themes for Codex, Cursor, VS Code, Zed, Typora, Obsidian and Ghostty, with shared color tokens for your own projects.",
     "stars": 29,
     "forks": 2,
     "topics": [
       "codex",
+      "color-palette",
       "color-theme",
       "cursor",
       "dark-theme",
+      "design-tokens",
       "ghostty",
       "light-theme",
       "obsidian-theme",
@@ -46723,8 +46725,8 @@
     "language": "CSS",
     "license": "MIT",
     "created_at": "2026-03-30T08:29:18Z",
-    "updated_at": "2026-12-16T09:00:51Z",
-    "pushed_at": "2026-12-16T09:09:03Z",
+    "updated_at": "2026-12-17T07:47:38Z",
+    "pushed_at": "2026-12-17T07:53:30Z",
     "discovered_at": "2026-12-16T12:44:01.355Z",
     "official": false
   },

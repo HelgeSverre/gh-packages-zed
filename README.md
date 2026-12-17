@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2009** |
 | In official registry | 1380 |
 | Discovered via topics | 629 |
-| Last updated | 2026-12-17 06:45 UTC |
+| Last updated | 2026-12-17 12:44 UTC |
 
 ### By capability
 
@@ -120,12 +120,14 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
-| [FollowTheProcess/zed-txtar](https://github.com/FollowTheProcess/zed-txtar) | 1 | 2026-12-17 | A Zed extension providing syntax highlighting for txtar file... |
 | [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-17 | Phalcon Volt template support for Zed: syntax highlighting a... |
+| [Smyrnis/united-gnome-theme](https://github.com/Smyrnis/united-gnome-theme) | 1 | 2026-12-17 | Theme Extension for the Zed Editor |
+| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2026-12-17 | True Dark Theme for Zed IDE |
+| [husur/android-resources-lsp](https://github.com/husur/android-resources-lsp) | 0 | 2026-12-17 | Zed extension: shows the text of Android string resources (R... |
+| [FollowTheProcess/zed-txtar](https://github.com/FollowTheProcess/zed-txtar) | 1 | 2026-12-17 | A Zed extension providing syntax highlighting for txtar file... |
 | [adrijshikhar/zed-htmx](https://github.com/adrijshikhar/zed-htmx) | 0 | 2026-12-16 | HTMX 2.0 language server extension for the Zed editor, power... |
-| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2026-12-16 | True Dark Theme for Zed IDE |
 | [emirror-de/papercolor-zed](https://github.com/emirror-de/papercolor-zed) | 5 | 2026-12-16 | The original PaperColor Theme, inspired by Google Material D... |
-| [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 24 | 2026-12-16 | Spring Boot language intelligence for Zed, powered by the of... |
+| [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 25 | 2026-12-16 | Spring Boot language intelligence for Zed, powered by the of... |
 | [dvigo/modern-dark-pro-zed](https://github.com/dvigo/modern-dark-pro-zed) | 0 | 2026-12-15 | A modern, clean, and professional Zed theme family with Mono... |
 | [faxforagents/zed-extension](https://github.com/faxforagents/zed-extension) | 0 | 2026-12-15 | Zed extension (id faxforagents-mcp-server) that runs the Fax... |
 | [amber-lang/amber-zed](https://github.com/amber-lang/amber-zed) | 8 | 2026-12-15 | 🔌 Amber language support for Zed code editor |
@@ -138,13 +140,12 @@ cd website && npm install && npm run dev
 | [danfq/takatime-zed](https://github.com/danfq/takatime-zed) | 0 | 2026-12-14 | takatime extension for zed |
 | [funsaized/kanagawa-zed-theme](https://github.com/funsaized/kanagawa-zed-theme) | 3 | 2026-12-13 | 🌊 Kanagawa Wave dark theme with blur/transparency effects f... |
 | [zed-extensions/ruby](https://github.com/zed-extensions/ruby) | 143 | 2026-12-13 | The Ruby language support for Zed editor |
-| [wachi35676/transparency-themes](https://github.com/wachi35676/transparency-themes) | 0 | 2026-12-13 | Windows backdrop materials for Zed: Mica, Mica Alt, Acrylic,... |
-| [ManSio/mscodebase-intelligence](https://github.com/ManSio/mscodebase-intelligence) | 4 | 2026-12-13 | Local-first code intelligence over MCP: BM25/FTS5 + AST grap... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-17T12:44 | 0 | 832 | 2599 |
 | 2026-12-17T06:45 | 0 | 832 | 2599 |
 | 2026-12-17T00:48 | 2 | 830 | 2599 |
 | 2026-12-16T18:44 | 2 | 828 | 2597 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-15T18:48 | 0 | 827 | 2592 |
 | 2026-12-15T12:50 | 1 | 826 | 2592 |
 | 2026-12-15T06:56 | 2 | 824 | 2591 |
-| 2026-12-15T00:58 | 2 | 822 | 2589 |
 
 ---
 
