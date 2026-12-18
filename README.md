@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2010** |
 | In official registry | 1380 |
 | Discovered via topics | 630 |
-| Last updated | 2026-12-18 06:46 UTC |
+| Last updated | 2026-12-18 12:43 UTC |
 
 ### By capability
 
@@ -120,12 +120,13 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [moritosh/antora-zed](https://github.com/moritosh/antora-zed) | 1 | 2026-12-18 | Antora support for the Zed editor, powered by antora-ls |
+| [danfq/takatime-zed](https://github.com/danfq/takatime-zed) | 0 | 2026-12-18 | takatime extension for zed |
+| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2026-12-18 | True Dark Theme for Zed IDE |
 | [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-18 | Phalcon Volt template support for Zed: syntax highlighting a... |
-| [moritosh/antora-zed](https://github.com/moritosh/antora-zed) | 1 | 2026-12-17 | Antora support for the Zed editor, powered by antora-ls |
 | [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 2 | 2026-12-17 | Zed extension that formats and lints HTML templates with djL... |
 | [emirror-de/papercolor-zed](https://github.com/emirror-de/papercolor-zed) | 5 | 2026-12-17 | The original PaperColor Theme, inspired by Google Material D... |
 | [Smyrnis/united-gnome-theme](https://github.com/Smyrnis/united-gnome-theme) | 1 | 2026-12-17 | Theme Extension for the Zed Editor |
-| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2026-12-17 | True Dark Theme for Zed IDE |
 | [husur/android-resources-lsp](https://github.com/husur/android-resources-lsp) | 0 | 2026-12-17 | Zed extension: shows the text of Android string resources (R... |
 | [FollowTheProcess/zed-txtar](https://github.com/FollowTheProcess/zed-txtar) | 1 | 2026-12-17 | A Zed extension providing syntax highlighting for txtar file... |
 | [adrijshikhar/zed-htmx](https://github.com/adrijshikhar/zed-htmx) | 0 | 2026-12-16 | HTMX 2.0 language server extension for the Zed editor, power... |
@@ -138,13 +139,13 @@ cd website && npm install && npm run dev
 | [uncenter/zed-tera](https://github.com/uncenter/zed-tera) | 19 | 2026-12-15 | ⛩️ Zed extension for the Tera templating language. |
 | [livetennisapi/zed-livetennis-mcp](https://github.com/livetennisapi/zed-livetennis-mcp) | 1 | 2026-12-14 | Zed extension that runs the Live Tennis MCP server. Real-tim... |
 | [alibi85/blade-runner-zed](https://github.com/alibi85/blade-runner-zed) | 9 | 2026-12-14 | Neon-noir Blade Runner theme for Zed with multi-tier sbix gl... |
-| [danfq/takatime-zed](https://github.com/danfq/takatime-zed) | 0 | 2026-12-14 | takatime extension for zed |
 | [funsaized/kanagawa-zed-theme](https://github.com/funsaized/kanagawa-zed-theme) | 3 | 2026-12-13 | 🌊 Kanagawa Wave dark theme with blur/transparency effects f... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-18T12:43 | 0 | 834 | 2603 |
 | 2026-12-18T06:46 | 2 | 832 | 2603 |
 | 2026-12-18T00:48 | 0 | 834 | 2601 |
 | 2026-12-17T18:44 | 2 | 832 | 2601 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-16T18:44 | 2 | 828 | 2597 |
 | 2026-12-16T12:44 | 3 | 826 | 2595 |
 | 2026-12-16T06:45 | 0 | 828 | 2593 |
-| 2026-12-16T00:51 | 2 | 826 | 2593 |
 
 ---
 
