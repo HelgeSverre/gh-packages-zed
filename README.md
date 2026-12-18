@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2009** |
 | In official registry | 1380 |
 | Discovered via topics | 629 |
-| Last updated | 2026-12-17 18:44 UTC |
+| Last updated | 2026-12-18 00:48 UTC |
 
 ### By capability
 
@@ -101,7 +101,7 @@ cd website && npm install && npm run dev
 | [oxc-project/oxc-zed](https://github.com/oxc-project/oxc-zed) | 256 | Oxc extension for Zed |
 | [catppuccin/zed-icons](https://github.com/catppuccin/zed-icons) | 240 | 🦊 Soothing pastel icons for Zed |
 | [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 226 | Zed plugin for automatic time tracking and metrics generated from your programmi... |
-| [GDQuest/zed-gdscript](https://github.com/GDQuest/zed-gdscript) | 217 | Zed support for the Godot game engine and the GDScript language |
+| [GDQuest/zed-gdscript](https://github.com/GDQuest/zed-gdscript) | 218 | Zed support for the Godot game engine and the GDScript language |
 | [zed-extensions/typst](https://github.com/zed-extensions/typst) | 215 | Typst extension for zed |
 | [zed-extensions/tsgo](https://github.com/zed-extensions/tsgo) | 207 | Extension for Zed to support TypeScript Native |
 | [cange/nightfox.zed](https://github.com/cange/nightfox.zed) | 199 | 🦊 Zed editor theme ported from Neovim |
@@ -120,8 +120,10 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
-| [emirror-de/papercolor-zed](https://github.com/emirror-de/papercolor-zed) | 5 | 2026-12-17 | The original PaperColor Theme, inspired by Google Material D... |
 | [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-17 | Phalcon Volt template support for Zed: syntax highlighting a... |
+| [moritosh/antora-zed](https://github.com/moritosh/antora-zed) | 1 | 2026-12-17 | Antora support for the Zed editor, powered by antora-ls |
+| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-17 | Zed extension that formats and lints HTML templates with djL... |
+| [emirror-de/papercolor-zed](https://github.com/emirror-de/papercolor-zed) | 5 | 2026-12-17 | The original PaperColor Theme, inspired by Google Material D... |
 | [Smyrnis/united-gnome-theme](https://github.com/Smyrnis/united-gnome-theme) | 1 | 2026-12-17 | Theme Extension for the Zed Editor |
 | [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2026-12-17 | True Dark Theme for Zed IDE |
 | [husur/android-resources-lsp](https://github.com/husur/android-resources-lsp) | 0 | 2026-12-17 | Zed extension: shows the text of Android string resources (R... |
@@ -134,17 +136,16 @@ cd website && npm install && npm run dev
 | [plumlang/zed-plum](https://github.com/plumlang/zed-plum) | 0 | 2026-12-15 | Plumlang support for the Zed editor: syntax highlighting, ou... |
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-15 | Zed editor support for Carve, a modern light markup language |
 | [uncenter/zed-tera](https://github.com/uncenter/zed-tera) | 19 | 2026-12-15 | ⛩️ Zed extension for the Tera templating language. |
-| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-15 | Zed extension that formats and lints HTML templates with djL... |
 | [livetennisapi/zed-livetennis-mcp](https://github.com/livetennisapi/zed-livetennis-mcp) | 1 | 2026-12-14 | Zed extension that runs the Live Tennis MCP server. Real-tim... |
 | [alibi85/blade-runner-zed](https://github.com/alibi85/blade-runner-zed) | 9 | 2026-12-14 | Neon-noir Blade Runner theme for Zed with multi-tier sbix gl... |
 | [danfq/takatime-zed](https://github.com/danfq/takatime-zed) | 0 | 2026-12-14 | takatime extension for zed |
 | [funsaized/kanagawa-zed-theme](https://github.com/funsaized/kanagawa-zed-theme) | 3 | 2026-12-13 | 🌊 Kanagawa Wave dark theme with blur/transparency effects f... |
-| [zed-extensions/ruby](https://github.com/zed-extensions/ruby) | 143 | 2026-12-13 | The Ruby language support for Zed editor |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-18T00:48 | 0 | 834 | 2601 |
 | 2026-12-17T18:44 | 2 | 832 | 2601 |
 | 2026-12-17T12:44 | 0 | 832 | 2599 |
 | 2026-12-17T06:45 | 0 | 832 | 2599 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-16T06:45 | 0 | 828 | 2593 |
 | 2026-12-16T00:51 | 2 | 826 | 2593 |
 | 2026-12-15T18:48 | 0 | 827 | 2592 |
-| 2026-12-15T12:50 | 1 | 826 | 2592 |
 
 ---
 
