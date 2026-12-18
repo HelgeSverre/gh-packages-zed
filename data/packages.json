@@ -218,7 +218,7 @@
     "license": "NOASSERTION",
     "created_at": "2024-10-11T18:22:02Z",
     "updated_at": "2026-12-16T23:18:04Z",
-    "pushed_at": "2026-12-13T18:53:09Z",
+    "pushed_at": "2026-12-18T15:02:13Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -4440,24 +4440,6 @@
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false
   },
-  "gor4/zed-oblivion": {
-    "name": "Gor4/Zed-Oblivion",
-    "url": "https://github.com/Gor4/Zed-Oblivion",
-    "description": "Dark Oblivion theme for Zed Editor",
-    "stars": 0,
-    "forks": 0,
-    "topics": [
-      "zed",
-      "zed-extension"
-    ],
-    "language": null,
-    "license": null,
-    "created_at": "2024-08-01T18:33:11Z",
-    "updated_at": "2025-09-17T10:43:26Z",
-    "pushed_at": "2025-09-17T10:43:23Z",
-    "discovered_at": "2026-05-19T19:19:12.409Z",
-    "official": false
-  },
   "gc-victor/gitingest-zed-extension": {
     "name": "gc-victor/gitingest-zed-extension",
     "url": "https://github.com/gc-victor/gitingest-zed-extension",
@@ -4991,7 +4973,7 @@
     "name": "Dylanmurzello/zed-android-port",
     "url": "https://github.com/Dylanmurzello/zed-android-port",
     "description": "Native Android port of the Zed code editor,  gpui rendering through Vulkan, integrated Termux for LSPs and tooling, remote SSH support. Runs as an APK on tablets and Android desktop modes.",
-    "stars": 301,
+    "stars": 302,
     "forks": 31,
     "topics": [
       "android",
@@ -5018,7 +5000,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-05-07T00:12:10Z",
-    "updated_at": "2026-12-17T16:26:36Z",
+    "updated_at": "2026-12-18T16:39:39Z",
     "pushed_at": "2026-12-03T00:38:59Z",
     "discovered_at": "2026-05-19T19:54:12.053Z",
     "official": false
@@ -5634,7 +5616,7 @@
     "name": "AprilNEA/gpui-symbols",
     "url": "https://github.com/AprilNEA/gpui-symbols",
     "description": "SF Symbols for GPUI – Render Apple's 9000+ icons in Rust desktop apps with type-safe enums and native macOS rendering",
-    "stars": 23,
+    "stars": 24,
     "forks": 1,
     "topics": [
       "desktop-app",
@@ -5649,7 +5631,7 @@
     "language": "Rust",
     "license": "Apache-2.0",
     "created_at": "2026-01-20T14:53:11Z",
-    "updated_at": "2026-12-17T00:08:08Z",
+    "updated_at": "2026-12-18T18:24:23Z",
     "pushed_at": "2026-01-21T15:33:27Z",
     "discovered_at": "2026-05-19T19:54:12.054Z",
     "official": false
@@ -17576,7 +17558,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-18T06:47:09Z",
+    "pushed_at": "2026-12-18T12:44:36Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -32113,7 +32095,7 @@
     "name": "freshjuice-dev/zed-themes",
     "url": "https://github.com/freshjuice-dev/zed-themes",
     "description": "FreshJuice dark themes for Zed editor — fruit-named, high-contrast, warm palettes",
-    "stars": 1,
+    "stars": 2,
     "forks": 0,
     "topics": [
       "freshjuice",
@@ -32126,7 +32108,7 @@
     "language": null,
     "license": "MIT",
     "created_at": "2026-07-14T14:34:38Z",
-    "updated_at": "2026-07-17T19:00:59Z",
+    "updated_at": "2026-12-18T17:57:58Z",
     "pushed_at": "2026-08-08T22:23:16Z",
     "discovered_at": "2026-07-14T19:04:59.269Z",
     "official": true
@@ -32298,7 +32280,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-07-17T11:35:16Z",
     "updated_at": "2026-12-17T10:11:41Z",
-    "pushed_at": "2026-12-16T00:56:14Z",
+    "pushed_at": "2026-12-18T15:23:56Z",
     "discovered_at": "2026-07-17T13:05:18.546Z",
     "official": false
   },
@@ -35545,7 +35527,7 @@
     "name": "mpiton/zed-depsy",
     "url": "https://github.com/mpiton/zed-depsy",
     "description": "Dependi extension for the Zed editor — manage and update dependencies inline",
-    "stars": 41,
+    "stars": 42,
     "forks": 8,
     "topics": [
       "cargo",
@@ -35563,7 +35545,7 @@
     "language": "Rust",
     "license": "MIT",
     "created_at": "2025-12-13T09:32:42Z",
-    "updated_at": "2026-11-23T07:47:57Z",
+    "updated_at": "2026-12-18T13:25:33Z",
     "pushed_at": "2026-12-18T11:22:38Z",
     "discovered_at": "2026-08-28T16:48:20.309Z",
     "official": true
@@ -36329,11 +36311,11 @@
       "vscode",
       "zed-editor"
     ],
-    "language": "Shell",
+    "language": "Python",
     "license": "MIT",
     "created_at": "2026-09-07T16:00:35Z",
-    "updated_at": "2026-11-16T01:20:52Z",
-    "pushed_at": "2026-12-18T05:24:41Z",
+    "updated_at": "2026-12-18T14:51:42Z",
+    "pushed_at": "2026-12-18T17:53:29Z",
     "discovered_at": "2026-09-07T18:46:27.369Z",
     "official": false
   },
@@ -36771,7 +36753,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-08-28T14:03:54Z",
     "updated_at": "2026-09-18T02:36:17Z",
-    "pushed_at": "2026-12-18T05:09:52Z",
+    "pushed_at": "2026-12-18T13:33:30Z",
     "discovered_at": "2026-09-13T21:07:24.622Z",
     "official": false
   },
@@ -39321,7 +39303,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-18T08:05:41Z",
+    "pushed_at": "2026-12-18T15:37:19Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -41858,13 +41840,13 @@
     "name": "reuixiy7/zed-lean4",
     "url": "https://github.com/reuixiy7/zed-lean4",
     "description": "Lean 4 support for Zed, with proof goals, Unicode input, diagnostics, and snippets.",
-    "stars": 72,
+    "stars": 73,
     "forks": 17,
     "topics": [],
     "language": "Rust",
     "license": "Apache-2.0",
     "created_at": "2025-04-18T13:34:52Z",
-    "updated_at": "2026-12-18T10:35:26Z",
+    "updated_at": "2026-12-18T13:54:46Z",
     "pushed_at": "2026-12-01T05:51:33Z",
     "discovered_at": "2026-10-31T00:48:59.196Z",
     "official": false
@@ -42713,7 +42695,7 @@
     "license": "NOASSERTION",
     "created_at": "2025-10-08T21:11:35Z",
     "updated_at": "2026-12-09T10:41:09Z",
-    "pushed_at": "2026-12-10T21:57:36Z",
+    "pushed_at": "2026-12-18T12:51:56Z",
     "discovered_at": "2026-11-07T18:43:58.266Z",
     "official": false
   },
@@ -45973,7 +45955,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-12-08T18:02:31Z",
     "updated_at": "2026-12-12T03:52:18Z",
-    "pushed_at": "2026-12-17T14:25:03Z",
+    "pushed_at": "2026-12-18T18:38:54Z",
     "discovered_at": "2026-12-11T12:50:16.651Z",
     "official": false
   },
@@ -46934,26 +46916,6 @@
     "discovered_at": "2026-12-17T18:44:02.085Z",
     "official": false
   },
-  "blacktop/zed-codeql": {
-    "name": "blacktop/zed-codeql",
-    "url": "https://github.com/blacktop/zed-codeql",
-    "description": "CodeQL language support for Zed",
-    "stars": 1,
-    "forks": 0,
-    "topics": [
-      "codeql",
-      "rust",
-      "source-analysis",
-      "zed-extension"
-    ],
-    "language": "Rust",
-    "license": "MIT",
-    "created_at": "2025-09-13T21:19:15Z",
-    "updated_at": "2026-10-19T02:58:22Z",
-    "pushed_at": "2025-09-16T22:20:16Z",
-    "discovered_at": "2026-12-18T06:46:37.975Z",
-    "official": false
-  },
   "ershubhamkrsahu/cph_helper": {
     "name": "ershubhamkrsahu/cph_helper",
     "url": "https://github.com/ershubhamkrsahu/cph_helper",
@@ -46981,6 +46943,48 @@
     "updated_at": "2026-12-18T06:15:52Z",
     "pushed_at": "2026-12-18T10:06:48Z",
     "discovered_at": "2026-12-18T06:46:37.975Z",
+    "official": false
+  },
+  "sasindumendis/zed-material-refreshed-theme": {
+    "name": "sasindumendis/zed-material-refreshed-theme",
+    "url": "https://github.com/sasindumendis/zed-material-refreshed-theme",
+    "description": "Material Refreshed – an accessible, up-to-date take on Material Theme for Zed",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "material-theme",
+      "zed-extension",
+      "zed-theme"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "created_at": "2026-12-16T16:10:55Z",
+    "updated_at": "2026-12-18T16:33:57Z",
+    "pushed_at": "2026-12-18T18:29:25Z",
+    "discovered_at": "2026-12-18T18:44:15.482Z",
+    "official": false
+  },
+  "stuartaccent/claude-markers": {
+    "name": "stuartaccent/claude-markers",
+    "url": "https://github.com/stuartaccent/claude-markers",
+    "description": "Inline {{ claude: ... }} markers for Zed, powered by Claude Code.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "ai",
+      "claude",
+      "claude-code",
+      "golang",
+      "language-server",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "created_at": "2026-12-18T17:13:09Z",
+    "updated_at": "2026-12-18T17:25:11Z",
+    "pushed_at": "2026-12-18T17:29:46Z",
+    "discovered_at": "2026-12-18T18:44:15.482Z",
     "official": false
   }
 }

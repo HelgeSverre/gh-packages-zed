@@ -1892,10 +1892,10 @@
     "created_at": "2025-09-13T21:19:15Z",
     "updated_at": "2026-10-19T02:58:22Z",
     "pushed_at": "2025-09-16T22:20:16Z",
-    "discovered_at": "2026-05-19T19:19:12.409Z",
+    "discovered_at": "2026-12-18T06:46:37.975Z",
     "official": false,
-    "archived_at": "2026-12-16T00:51:45.247Z",
-    "archive_reason": "Stale: not seen in search results and last pushed 455 days ago"
+    "archived_at": "2026-12-18T18:44:15.484Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 457 days ago"
   },
   "ssenthilnathan3/dist-space": {
     "name": "ssenthilnathan3/dist-space",
@@ -1919,5 +1919,25 @@
     "discovered_at": "2026-05-19T19:54:12.054Z",
     "archived_at": "2026-12-16T12:44:01.356Z",
     "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
+  },
+  "gor4/zed-oblivion": {
+    "name": "Gor4/Zed-Oblivion",
+    "url": "https://github.com/Gor4/Zed-Oblivion",
+    "description": "Dark Oblivion theme for Zed Editor",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "zed",
+      "zed-extension"
+    ],
+    "language": null,
+    "license": null,
+    "created_at": "2024-08-01T18:33:11Z",
+    "updated_at": "2025-09-17T10:43:26Z",
+    "pushed_at": "2025-09-17T10:43:23Z",
+    "discovered_at": "2026-05-19T19:19:12.409Z",
+    "official": false,
+    "archived_at": "2026-12-18T18:44:15.484Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 457 days ago"
   }
 }

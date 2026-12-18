@@ -256,7 +256,7 @@
     "license": "NOASSERTION",
     "created_at": "2024-10-11T18:22:02Z",
     "updated_at": "2026-12-16T23:18:04Z",
-    "pushed_at": "2026-12-13T18:53:09Z",
+    "pushed_at": "2026-12-18T15:02:13Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true,
     "extension": {
@@ -53933,7 +53933,7 @@
     "name": "freshjuice-dev/zed-themes",
     "url": "https://github.com/freshjuice-dev/zed-themes",
     "description": "FreshJuice dark themes for Zed editor — fruit-named, high-contrast, warm palettes",
-    "stars": 1,
+    "stars": 2,
     "forks": 0,
     "topics": [
       "freshjuice",
@@ -53946,7 +53946,7 @@
     "language": null,
     "license": "MIT",
     "created_at": "2026-07-14T14:34:38Z",
-    "updated_at": "2026-07-17T19:00:59Z",
+    "updated_at": "2026-12-18T17:57:58Z",
     "pushed_at": "2026-08-08T22:23:16Z",
     "discovered_at": "2026-07-14T19:04:59.269Z",
     "official": true,
@@ -54264,7 +54264,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-07-17T11:35:16Z",
     "updated_at": "2026-12-17T10:11:41Z",
-    "pushed_at": "2026-12-16T00:56:14Z",
+    "pushed_at": "2026-12-18T15:23:56Z",
     "discovered_at": "2026-07-17T13:05:18.546Z",
     "official": false,
     "extension": {
@@ -65485,13 +65485,13 @@
     "name": "reuixiy7/zed-lean4",
     "url": "https://github.com/reuixiy7/zed-lean4",
     "description": "Lean 4 support for Zed, with proof goals, Unicode input, diagnostics, and snippets.",
-    "stars": 72,
+    "stars": 73,
     "forks": 17,
     "topics": [],
     "language": "Rust",
     "license": "Apache-2.0",
     "created_at": "2025-04-18T13:34:52Z",
-    "updated_at": "2026-12-18T10:35:26Z",
+    "updated_at": "2026-12-18T13:54:46Z",
     "pushed_at": "2026-12-01T05:51:33Z",
     "discovered_at": "2026-10-31T00:48:59.196Z",
     "official": false,
@@ -66298,7 +66298,7 @@
     "license": "NOASSERTION",
     "created_at": "2025-10-08T21:11:35Z",
     "updated_at": "2026-12-09T10:41:09Z",
-    "pushed_at": "2026-12-10T21:57:36Z",
+    "pushed_at": "2026-12-18T12:51:56Z",
     "discovered_at": "2026-11-07T18:43:58.266Z",
     "official": false,
     "extension": {
@@ -69832,42 +69832,78 @@
       ]
     }
   },
-  "blacktop/zed-codeql": {
-    "name": "blacktop/zed-codeql",
-    "url": "https://github.com/blacktop/zed-codeql",
-    "description": "CodeQL language support for Zed",
-    "stars": 1,
+  "sasindumendis/zed-material-refreshed-theme": {
+    "name": "sasindumendis/zed-material-refreshed-theme",
+    "url": "https://github.com/sasindumendis/zed-material-refreshed-theme",
+    "description": "Material Refreshed – an accessible, up-to-date take on Material Theme for Zed",
+    "stars": 0,
     "forks": 0,
     "topics": [
-      "codeql",
-      "rust",
-      "source-analysis",
-      "zed-extension"
+      "material-theme",
+      "zed-extension",
+      "zed-theme"
     ],
-    "language": "Rust",
-    "license": "MIT",
-    "created_at": "2025-09-13T21:19:15Z",
-    "updated_at": "2026-10-19T02:58:22Z",
-    "pushed_at": "2025-09-16T22:20:16Z",
-    "discovered_at": "2026-12-18T06:46:37.975Z",
+    "language": "Python",
+    "license": "Apache-2.0",
+    "created_at": "2026-12-16T16:10:55Z",
+    "updated_at": "2026-12-18T16:33:57Z",
+    "pushed_at": "2026-12-18T18:29:25Z",
+    "discovered_at": "2026-12-18T18:44:15.482Z",
     "official": false,
     "extension": {
-      "id": "codeql",
-      "name": "CodeQL",
-      "description": "CodeQL language support with syntax highlighting and language server for Zed",
+      "id": "material-refreshed-theme",
+      "name": "Material Refreshed",
+      "description": "An accessible, up-to-date take on Material Theme for Zed",
+      "version": "0.1.1",
+      "schema_version": 1,
+      "authors": [
+        "Sasindu Mendis"
+      ],
+      "repository": "https://github.com/sasindumendis/zed-material-refreshed-theme",
+      "snippets": null,
+      "sections": [],
+      "categories": [
+        "theme"
+      ]
+    }
+  },
+  "stuartaccent/claude-markers": {
+    "name": "stuartaccent/claude-markers",
+    "url": "https://github.com/stuartaccent/claude-markers",
+    "description": "Inline {{ claude: ... }} markers for Zed, powered by Claude Code.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "ai",
+      "claude",
+      "claude-code",
+      "golang",
+      "language-server",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "created_at": "2026-12-18T17:13:09Z",
+    "updated_at": "2026-12-18T17:25:11Z",
+    "pushed_at": "2026-12-18T17:29:46Z",
+    "discovered_at": "2026-12-18T18:44:15.482Z",
+    "official": false,
+    "extension": {
+      "id": "claude-markers",
+      "name": "Claude Markers",
+      "description": "Write {{ claude: do something }} in a file and have Claude Code replace it with real code.",
       "version": "0.1.0",
       "schema_version": 1,
       "authors": [
-        "blacktop"
+        "Stuart George"
       ],
-      "repository": "https://github.com/blacktop/zed-codeql",
+      "repository": "https://github.com/stuartaccent/claude-markers",
       "snippets": null,
       "sections": [
-        "language_servers",
-        "grammars"
+        "language_servers"
       ],
       "categories": [
-        "grammar",
         "language-server"
       ]
     }
