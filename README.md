@@ -3,7 +3,7 @@
 A searchable, browsable directory of every Zed editor extension and theme on GitHub — pulled from the [official zed-industries/extensions registry](https://github.com/zed-industries/extensions) plus topic-tagged repos, parsed from each project's `extension.toml`, and refreshed every 6 hours.
 
 [![discover](https://img.shields.io/github/actions/workflow/status/HelgeSverre/gh-packages-zed/discover.yml?style=flat-square&labelColor=24292f&label=discover)](https://github.com/HelgeSverre/gh-packages-zed/actions/workflows/discover.yml)
-[![extensions](https://img.shields.io/badge/extensions-2009-0969da?style=flat-square&labelColor=24292f)](https://helgesverre.github.io/gh-packages-zed/)
+[![extensions](https://img.shields.io/badge/extensions-2010-0969da?style=flat-square&labelColor=24292f)](https://helgesverre.github.io/gh-packages-zed/)
 ![astro](https://img.shields.io/badge/astro-6-8250df?style=flat-square&labelColor=24292f)
 ![updated](https://img.shields.io/badge/updated-every%206h-9a6700?style=flat-square&labelColor=24292f)
 [![license](https://img.shields.io/badge/license-MIT-1a7f37?style=flat-square&labelColor=24292f)](./LICENSE)
@@ -14,18 +14,18 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 
 | | Count |
 |---|---|
-| Total tracked | **2009** |
+| Total tracked | **2010** |
 | In official registry | 1380 |
-| Discovered via topics | 629 |
-| Last updated | 2026-12-18 00:48 UTC |
+| Discovered via topics | 630 |
+| Last updated | 2026-12-18 06:46 UTC |
 
 ### By capability
 
 | Type | Count |
 |------|-------|
 | Themes | 863 |
-| Grammars | 678 |
-| Language Servers | 657 |
+| Grammars | 679 |
+| Language Servers | 658 |
 | Context Servers | 155 |
 | Snippets | 102 |
 | Slash Commands | 63 |
@@ -70,6 +70,7 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Description |
 |---|---|---|
+| [blacktop/zed-codeql](https://github.com/blacktop/zed-codeql) | 1 | CodeQL language support for Zed |
 | [dvigo/modern-dark-pro-zed](https://github.com/dvigo/modern-dark-pro-zed) | 0 | A modern, clean, and professional Zed theme family with Monokai, Night, and Drac... |
 | [wachi35676/transparency-themes](https://github.com/wachi35676/transparency-themes) | 0 | Windows backdrop materials for Zed: Mica, Mica Alt, Acrylic, Glass, Frosted and ... |
 | [vxnu20/core-debug](https://github.com/vxnu20/core-debug) | 0 | Microcontroller debugging for Zed with OpenOCD and GDB |
@@ -89,7 +90,6 @@ cd website && npm install && npm run dev
 | [rskulles/zed-bazel](https://github.com/rskulles/zed-bazel) | 0 | Bazel & Starlark extension for Zed with automatic starpls LSP, Tree-sitter highl... |
 | [Chukwunonso-Iyitor/tailwind-v4-theme](https://github.com/Chukwunonso-Iyitor/tailwind-v4-theme) | 0 | Dark and light themes for Zed inspired by the Tailwind CSS v4 website, with sky-... |
 | [jack2000-dev/clear-glass-theme](https://github.com/jack2000-dev/clear-glass-theme) | 0 | Clean, glassy macOS Graphite light and dark themes for Zed with GitHub Default s... |
-| [peteruithoven/duration](https://github.com/peteruithoven/duration) | 0 | Zed extension to calculate duration |
 
 ## Top starred (under 500)
 
@@ -110,7 +110,7 @@ cd website && npm install && npm run dev
 | [zed-extensions/vue](https://github.com/zed-extensions/vue) | 187 | Vue support |
 | [huacnlee/zed-theme-macos-classic](https://github.com/huacnlee/zed-theme-macos-classic) | 180 | A macOS native style theme for Zed, let it same like native app in macOS. |
 | [zed-extensions/git_firefly](https://github.com/zed-extensions/git_firefly) | 161 |  |
-| [zed-extensions/swift](https://github.com/zed-extensions/swift) | 149 | Extension for Zed to support Swift |
+| [zed-extensions/swift](https://github.com/zed-extensions/swift) | 150 | Extension for Zed to support Swift |
 | [thedadams/zed-comment](https://github.com/thedadams/zed-comment) | 148 | A comment extension for the Zed editor |
 | [slymax/zedokai](https://github.com/slymax/zedokai) | 145 | a theme for Zed based on the Monokai Pro color scheme |
 | [nathansbradshaw/zed-angular](https://github.com/nathansbradshaw/zed-angular) | 144 |  |
@@ -120,9 +120,9 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
-| [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-17 | Phalcon Volt template support for Zed: syntax highlighting a... |
+| [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-18 | Phalcon Volt template support for Zed: syntax highlighting a... |
 | [moritosh/antora-zed](https://github.com/moritosh/antora-zed) | 1 | 2026-12-17 | Antora support for the Zed editor, powered by antora-ls |
-| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 1 | 2026-12-17 | Zed extension that formats and lints HTML templates with djL... |
+| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 2 | 2026-12-17 | Zed extension that formats and lints HTML templates with djL... |
 | [emirror-de/papercolor-zed](https://github.com/emirror-de/papercolor-zed) | 5 | 2026-12-17 | The original PaperColor Theme, inspired by Google Material D... |
 | [Smyrnis/united-gnome-theme](https://github.com/Smyrnis/united-gnome-theme) | 1 | 2026-12-17 | Theme Extension for the Zed Editor |
 | [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2026-12-17 | True Dark Theme for Zed IDE |
@@ -145,6 +145,7 @@ cd website && npm install && npm run dev
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-18T06:46 | 2 | 832 | 2603 |
 | 2026-12-18T00:48 | 0 | 834 | 2601 |
 | 2026-12-17T18:44 | 2 | 832 | 2601 |
 | 2026-12-17T12:44 | 0 | 832 | 2599 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-16T12:44 | 3 | 826 | 2595 |
 | 2026-12-16T06:45 | 0 | 828 | 2593 |
 | 2026-12-16T00:51 | 2 | 826 | 2593 |
-| 2026-12-15T18:48 | 0 | 827 | 2592 |
 
 ---
 

@@ -460,7 +460,7 @@
     "name": "Frixuu/Zed-Haxe",
     "url": "https://github.com/Frixuu/Zed-Haxe",
     "description": "LSP support & syntax highlighting for Haxe.",
-    "stars": 24,
+    "stars": 25,
     "forks": 5,
     "topics": [
       "haxe",
@@ -470,7 +470,7 @@
     "language": "Rust",
     "license": "MIT",
     "created_at": "2024-08-31T20:23:39Z",
-    "updated_at": "2026-11-13T07:34:56Z",
+    "updated_at": "2026-12-18T02:09:30Z",
     "pushed_at": "2026-11-06T11:58:26Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
@@ -8365,13 +8365,13 @@
     "name": "zed-extensions/swift",
     "url": "https://github.com/zed-extensions/swift",
     "description": "Extension for Zed to support Swift",
-    "stars": 149,
+    "stars": 150,
     "forks": 29,
     "topics": [],
     "language": "Rust",
     "license": "Apache-2.0",
     "created_at": "2024-02-19T09:14:14Z",
-    "updated_at": "2026-11-19T22:59:56Z",
+    "updated_at": "2026-12-18T00:53:42Z",
     "pushed_at": "2026-07-22T13:08:23Z",
     "discovered_at": "2026-05-19T20:07:54.613Z",
     "official": false
@@ -17576,7 +17576,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-17T18:44:34Z",
+    "pushed_at": "2026-12-18T00:49:10Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -31005,7 +31005,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-04-30T15:29:50Z",
     "updated_at": "2026-11-07T10:28:41Z",
-    "pushed_at": "2026-12-17T23:53:23Z",
+    "pushed_at": "2026-12-18T03:07:38Z",
     "discovered_at": "2026-06-26T18:36:57.330Z",
     "official": false
   },
@@ -36333,7 +36333,7 @@
     "license": "MIT",
     "created_at": "2026-09-07T16:00:35Z",
     "updated_at": "2026-11-16T01:20:52Z",
-    "pushed_at": "2026-12-17T14:34:51Z",
+    "pushed_at": "2026-12-18T05:24:41Z",
     "discovered_at": "2026-09-07T18:46:27.369Z",
     "official": false
   },
@@ -36771,7 +36771,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-08-28T14:03:54Z",
     "updated_at": "2026-09-18T02:36:17Z",
-    "pushed_at": "2026-12-11T16:57:00Z",
+    "pushed_at": "2026-12-18T05:09:52Z",
     "discovered_at": "2026-09-13T21:07:24.622Z",
     "official": false
   },
@@ -39321,7 +39321,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-17T22:56:33Z",
+    "pushed_at": "2026-12-18T02:00:47Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -42039,7 +42039,7 @@
     "name": "djlint/djlint-zed",
     "url": "https://github.com/djlint/djlint-zed",
     "description": "Zed extension that formats and lints HTML templates with djLint. Supports Django, Jinja, Twig, Nunjucks, Liquid, Handlebars, Go templates, Mustache, Tera and Angular.",
-    "stars": 1,
+    "stars": 2,
     "forks": 0,
     "topics": [
       "django",
@@ -42064,7 +42064,7 @@
     "language": "Rust",
     "license": "MIT",
     "created_at": "2026-11-01T01:34:22Z",
-    "updated_at": "2026-11-16T15:05:06Z",
+    "updated_at": "2026-12-18T00:57:31Z",
     "pushed_at": "2026-12-17T18:53:55Z",
     "discovered_at": "2026-11-01T12:43:52.373Z",
     "official": false
@@ -42200,7 +42200,7 @@
     "license": "MIT",
     "created_at": "2026-11-02T21:19:09Z",
     "updated_at": "2026-11-09T04:29:21Z",
-    "pushed_at": "2026-12-17T23:17:15Z",
+    "pushed_at": "2026-12-18T05:14:37Z",
     "discovered_at": "2026-11-03T00:49:46.905Z",
     "official": false
   },
@@ -44767,7 +44767,7 @@
     "name": "miskiewiczm/foxberry",
     "url": "https://github.com/miskiewiczm/foxberry",
     "description": "A light Nord theme for the terminal, editors, prompt and slides",
-    "stars": 111,
+    "stars": 112,
     "forks": 3,
     "topics": [
       "colorscheme",
@@ -44780,8 +44780,8 @@
     "language": "HTML",
     "license": "MIT",
     "created_at": "2026-11-22T22:06:59Z",
-    "updated_at": "2026-12-17T05:43:15Z",
-    "pushed_at": "2026-12-17T22:11:34Z",
+    "updated_at": "2026-12-18T01:40:03Z",
+    "pushed_at": "2026-12-18T02:44:16Z",
     "discovered_at": "2026-11-28T00:51:43.323Z",
     "official": false
   },
@@ -46932,6 +46932,55 @@
     "updated_at": "2026-12-17T14:21:10Z",
     "pushed_at": "2026-12-17T14:21:04Z",
     "discovered_at": "2026-12-17T18:44:02.085Z",
+    "official": false
+  },
+  "blacktop/zed-codeql": {
+    "name": "blacktop/zed-codeql",
+    "url": "https://github.com/blacktop/zed-codeql",
+    "description": "CodeQL language support for Zed",
+    "stars": 1,
+    "forks": 0,
+    "topics": [
+      "codeql",
+      "rust",
+      "source-analysis",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2025-09-13T21:19:15Z",
+    "updated_at": "2026-10-19T02:58:22Z",
+    "pushed_at": "2025-09-16T22:20:16Z",
+    "discovered_at": "2026-12-18T06:46:37.975Z",
+    "official": false
+  },
+  "ershubhamkrsahu/cph_helper": {
+    "name": "ershubhamkrsahu/cph_helper",
+    "url": "https://github.com/ershubhamkrsahu/cph_helper",
+    "description": "Zero-idle Competitive Programming Helper (CPH) for Zed & VS Code — on-demand Competitive Companion listener + native Rust I/O runner for C++, Python & Java",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "competitive-companion",
+      "competitive-programming",
+      "cph",
+      "cpp",
+      "egui",
+      "java",
+      "linux",
+      "python",
+      "rust",
+      "vscode",
+      "wayland",
+      "zed",
+      "zed-editor"
+    ],
+    "language": "Rust",
+    "license": null,
+    "created_at": "2026-12-15T13:01:46Z",
+    "updated_at": "2026-12-18T06:15:52Z",
+    "pushed_at": "2026-12-18T06:19:39Z",
+    "discovered_at": "2026-12-18T06:46:37.975Z",
     "official": false
   }
 }
