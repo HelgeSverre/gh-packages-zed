@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2011** |
 | In official registry | 1380 |
 | Discovered via topics | 631 |
-| Last updated | 2026-12-18 18:44 UTC |
+| Last updated | 2026-12-19 00:48 UTC |
 
 ### By capability
 
@@ -120,6 +120,10 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 2 | 2026-12-19 | Zed extension that formats and lints HTML templates with djL... |
+| [0xdea/zed-highlight](https://github.com/0xdea/zed-highlight) | 5 | 2026-12-18 | A Zed extension that allows to highlight all occurrences of ... |
+| [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-18 | Phalcon Volt template support for Zed: syntax highlighting a... |
+| [FollowTheProcess/zed-txtar](https://github.com/FollowTheProcess/zed-txtar) | 1 | 2026-12-18 | A Zed extension providing syntax highlighting for txtar file... |
 | [sasindumendis/zed-material-refreshed-theme](https://github.com/sasindumendis/zed-material-refreshed-theme) | 0 | 2026-12-18 | Material Refreshed – an accessible, up-to-date take on Mater... |
 | [stuartaccent/claude-markers](https://github.com/stuartaccent/claude-markers) | 0 | 2026-12-18 | Inline {{ claude: ... }} markers for Zed, powered by Claude ... |
 | [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 25 | 2026-12-18 | Spring Boot language intelligence for Zed, powered by the of... |
@@ -128,23 +132,20 @@ cd website && npm install && npm run dev
 | [moritosh/antora-zed](https://github.com/moritosh/antora-zed) | 1 | 2026-12-18 | Antora support for the Zed editor, powered by antora-ls |
 | [danfq/takatime-zed](https://github.com/danfq/takatime-zed) | 0 | 2026-12-18 | takatime extension for zed |
 | [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2026-12-18 | True Dark Theme for Zed IDE |
-| [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-18 | Phalcon Volt template support for Zed: syntax highlighting a... |
-| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 2 | 2026-12-17 | Zed extension that formats and lints HTML templates with djL... |
 | [emirror-de/papercolor-zed](https://github.com/emirror-de/papercolor-zed) | 5 | 2026-12-17 | The original PaperColor Theme, inspired by Google Material D... |
 | [Smyrnis/united-gnome-theme](https://github.com/Smyrnis/united-gnome-theme) | 1 | 2026-12-17 | Theme Extension for the Zed Editor |
 | [husur/android-resources-lsp](https://github.com/husur/android-resources-lsp) | 0 | 2026-12-17 | Zed extension: shows the text of Android string resources (R... |
-| [FollowTheProcess/zed-txtar](https://github.com/FollowTheProcess/zed-txtar) | 1 | 2026-12-17 | A Zed extension providing syntax highlighting for txtar file... |
 | [adrijshikhar/zed-htmx](https://github.com/adrijshikhar/zed-htmx) | 0 | 2026-12-16 | HTMX 2.0 language server extension for the Zed editor, power... |
 | [dvigo/modern-dark-pro-zed](https://github.com/dvigo/modern-dark-pro-zed) | 0 | 2026-12-15 | A modern, clean, and professional Zed theme family with Mono... |
 | [faxforagents/zed-extension](https://github.com/faxforagents/zed-extension) | 0 | 2026-12-15 | Zed extension (id faxforagents-mcp-server) that runs the Fax... |
 | [amber-lang/amber-zed](https://github.com/amber-lang/amber-zed) | 8 | 2026-12-15 | 🔌 Amber language support for Zed code editor |
 | [plumlang/zed-plum](https://github.com/plumlang/zed-plum) | 0 | 2026-12-15 | Plumlang support for the Zed editor: syntax highlighting, ou... |
-| [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-15 | Zed editor support for Carve, a modern light markup language |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-19T00:48 | 1 | 831 | 2604 |
 | 2026-12-18T18:44 | 2 | 830 | 2603 |
 | 2026-12-18T12:43 | 0 | 834 | 2603 |
 | 2026-12-18T06:46 | 2 | 832 | 2603 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-17T06:45 | 0 | 832 | 2599 |
 | 2026-12-17T00:48 | 2 | 830 | 2599 |
 | 2026-12-16T18:44 | 2 | 828 | 2597 |
-| 2026-12-16T12:44 | 3 | 826 | 2595 |
 
 ---
 
