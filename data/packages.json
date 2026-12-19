@@ -186,7 +186,7 @@
     "name": "wakatime/zed-wakatime",
     "url": "https://github.com/wakatime/zed-wakatime",
     "description": "Zed plugin for automatic time tracking and metrics generated from your programming activity.",
-    "stars": 226,
+    "stars": 227,
     "forks": 30,
     "topics": [
       "extension",
@@ -198,7 +198,7 @@
     "language": "Rust",
     "license": "MIT",
     "created_at": "2024-08-27T10:31:46Z",
-    "updated_at": "2026-12-15T07:48:19Z",
+    "updated_at": "2026-12-19T01:55:06Z",
     "pushed_at": "2026-12-11T02:33:15Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
@@ -452,7 +452,7 @@
     "license": "MIT",
     "created_at": "2026-03-07T09:03:07Z",
     "updated_at": "2026-10-20T23:33:54Z",
-    "pushed_at": "2026-12-12T01:22:23Z",
+    "pushed_at": "2026-12-19T01:22:40Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -17558,7 +17558,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-18T18:44:46Z",
+    "pushed_at": "2026-12-19T00:48:24Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -21079,21 +21079,6 @@
     "pushed_at": "2026-02-25T18:09:16Z",
     "discovered_at": "2026-05-19T21:55:15.596Z",
     "official": true
-  },
-  "unsecretised/marble-theme": {
-    "name": "unsecretised/marble-theme",
-    "url": "https://github.com/unsecretised/marble-theme",
-    "description": "A zed theme with vibrant colour but pleasant to the eyes",
-    "stars": 1,
-    "forks": 0,
-    "topics": [],
-    "language": null,
-    "license": null,
-    "created_at": "2025-04-08T14:24:31Z",
-    "updated_at": "2025-12-19T02:40:12Z",
-    "pushed_at": "2025-12-19T02:40:08Z",
-    "discovered_at": "2026-05-19T21:55:15.596Z",
-    "official": false
   },
   "biaqat/mariana-theme-zed": {
     "name": "bIaqat/mariana-theme-zed",
@@ -30987,7 +30972,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-04-30T15:29:50Z",
     "updated_at": "2026-11-07T10:28:41Z",
-    "pushed_at": "2026-12-18T19:44:15Z",
+    "pushed_at": "2026-12-19T03:39:28Z",
     "discovered_at": "2026-06-26T18:36:57.330Z",
     "official": false
   },
@@ -32280,7 +32265,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-07-17T11:35:16Z",
     "updated_at": "2026-12-17T10:11:41Z",
-    "pushed_at": "2026-12-18T15:23:56Z",
+    "pushed_at": "2026-12-19T02:23:55Z",
     "discovered_at": "2026-07-17T13:05:18.546Z",
     "official": false
   },
@@ -36315,7 +36300,7 @@
     "license": "MIT",
     "created_at": "2026-09-07T16:00:35Z",
     "updated_at": "2026-12-18T14:51:42Z",
-    "pushed_at": "2026-12-19T00:31:32Z",
+    "pushed_at": "2026-12-19T05:07:48Z",
     "discovered_at": "2026-09-07T18:46:27.369Z",
     "official": false
   },
@@ -39303,7 +39288,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-18T23:08:57Z",
+    "pushed_at": "2026-12-19T02:17:47Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -42182,7 +42167,7 @@
     "license": "MIT",
     "created_at": "2026-11-02T21:19:09Z",
     "updated_at": "2026-11-09T04:29:21Z",
-    "pushed_at": "2026-12-18T19:32:55Z",
+    "pushed_at": "2026-12-19T01:43:25Z",
     "discovered_at": "2026-11-03T00:49:46.905Z",
     "official": false
   },
@@ -44018,7 +44003,7 @@
     "license": "MIT",
     "created_at": "2026-11-05T16:40:16Z",
     "updated_at": "2026-12-11T21:45:55Z",
-    "pushed_at": "2026-12-16T08:17:47Z",
+    "pushed_at": "2026-12-19T05:16:44Z",
     "discovered_at": "2026-11-23T12:44:56.586Z",
     "official": false
   },
@@ -46305,7 +46290,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-12-12T13:10:34Z",
     "updated_at": "2026-12-15T06:20:14Z",
-    "pushed_at": "2026-12-14T14:53:29Z",
+    "pushed_at": "2026-12-19T06:38:33Z",
     "discovered_at": "2026-12-12T18:45:11.074Z",
     "official": false
   },
@@ -46341,7 +46326,7 @@
     "license": "MIT",
     "created_at": "2026-12-12T19:15:51Z",
     "updated_at": "2026-12-14T15:02:45Z",
-    "pushed_at": "2026-12-15T01:34:48Z",
+    "pushed_at": "2026-12-19T01:01:52Z",
     "discovered_at": "2026-12-13T01:02:58.667Z",
     "official": false
   },
@@ -46941,7 +46926,7 @@
     "license": null,
     "created_at": "2026-12-15T13:01:46Z",
     "updated_at": "2026-12-18T06:15:52Z",
-    "pushed_at": "2026-12-18T10:06:48Z",
+    "pushed_at": "2026-12-19T05:56:35Z",
     "discovered_at": "2026-12-18T06:46:37.975Z",
     "official": false
   },
