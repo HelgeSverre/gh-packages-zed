@@ -75,7 +75,7 @@
     "license": "MIT",
     "created_at": "2026-05-03T17:39:17Z",
     "updated_at": "2026-11-08T15:27:40Z",
-    "pushed_at": "2026-12-18T20:04:03Z",
+    "pushed_at": "2026-12-19T08:17:42Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -159,7 +159,7 @@
     "license": "MIT",
     "created_at": "2024-02-22T02:32:46Z",
     "updated_at": "2026-12-14T22:08:14Z",
-    "pushed_at": "2026-12-18T07:23:02Z",
+    "pushed_at": "2026-12-19T07:04:37Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -4946,7 +4946,7 @@
     "license": "MIT",
     "created_at": "2026-03-09T04:35:59Z",
     "updated_at": "2026-12-16T21:21:28Z",
-    "pushed_at": "2026-12-18T12:24:53Z",
+    "pushed_at": "2026-12-19T11:50:04Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false
   },
@@ -8378,7 +8378,7 @@
     "url": "https://github.com/zed-extensions/kotlin",
     "description": "Kotlin support",
     "stars": 108,
-    "forks": 39,
+    "forks": 38,
     "topics": [],
     "language": "Tree-sitter Query",
     "license": "MIT",
@@ -17558,7 +17558,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-19T00:48:24Z",
+    "pushed_at": "2026-12-19T06:44:30Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -18786,13 +18786,13 @@
     "name": "zed-extensions/git_firefly",
     "url": "https://github.com/zed-extensions/git_firefly",
     "description": "",
-    "stars": 161,
+    "stars": 162,
     "forks": 6,
     "topics": [],
     "language": "Tree-sitter Query",
     "license": "Apache-2.0",
     "created_at": "2024-02-19T14:56:35Z",
-    "updated_at": "2026-12-03T16:23:34Z",
+    "updated_at": "2026-12-19T11:55:05Z",
     "pushed_at": "2026-07-28T23:40:00Z",
     "discovered_at": "2026-05-19T21:42:53.670Z",
     "official": false
@@ -32748,7 +32748,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-05-17T07:32:27Z",
     "updated_at": "2026-10-17T16:07:55Z",
-    "pushed_at": "2026-12-12T13:56:29Z",
+    "pushed_at": "2026-12-19T08:43:30Z",
     "discovered_at": "2026-07-26T01:12:51.640Z",
     "official": false
   },
@@ -37382,7 +37382,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-09-19T09:50:14Z",
     "updated_at": "2026-09-19T10:14:32Z",
-    "pushed_at": "2026-10-10T18:34:38Z",
+    "pushed_at": "2026-12-19T07:47:27Z",
     "discovered_at": "2026-09-19T11:30:45.335Z",
     "official": false
   },
@@ -39288,7 +39288,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-19T02:17:47Z",
+    "pushed_at": "2026-12-19T08:09:46Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -41224,7 +41224,7 @@
     "license": "BSD-3-Clause",
     "created_at": "2026-09-16T20:49:29Z",
     "updated_at": "2026-11-12T12:10:50Z",
-    "pushed_at": "2026-12-15T10:13:48Z",
+    "pushed_at": "2026-12-19T12:11:11Z",
     "discovered_at": "2026-10-26T01:14:17.224Z",
     "official": false
   },
@@ -42636,7 +42636,7 @@
     "name": "WenYin-Community/ZedG",
     "url": "https://github.com/WenYin-Community/ZedG",
     "description": "Simplified Chinese build of the Zed editor, auto-translated and rebuilt via CI.",
-    "stars": 46,
+    "stars": 47,
     "forks": 6,
     "topics": [
       "ai-translation",
@@ -42659,7 +42659,7 @@
     "language": "Python",
     "license": "MIT",
     "created_at": "2026-11-02T13:18:49Z",
-    "updated_at": "2026-12-17T08:08:26Z",
+    "updated_at": "2026-12-19T08:07:17Z",
     "pushed_at": "2026-12-19T00:02:54Z",
     "discovered_at": "2026-11-07T06:44:02.081Z",
     "official": false
@@ -43875,7 +43875,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-21T22:47:11Z",
     "updated_at": "2026-11-22T18:12:18Z",
-    "pushed_at": "2026-12-17T09:33:49Z",
+    "pushed_at": "2026-12-19T09:18:10Z",
     "discovered_at": "2026-11-22T00:52:50.657Z",
     "official": false
   },
@@ -44748,7 +44748,7 @@
     "license": "MIT",
     "created_at": "2026-11-22T22:06:59Z",
     "updated_at": "2026-12-18T11:11:50Z",
-    "pushed_at": "2026-12-19T00:25:26Z",
+    "pushed_at": "2026-12-19T08:12:51Z",
     "discovered_at": "2026-11-28T00:51:43.323Z",
     "official": false
   },
@@ -45912,7 +45912,7 @@
     "name": "iairu/notepadex",
     "url": "https://github.com/iairu/notepadex",
     "description": "A Notepad++ alternative rebuilt in Rust: a fast, native, open-source code editor for Windows, macOS, Linux and the web. Familiar menus, dialogs and shortcuts, plus tree-sitter syntax highlighting, language servers (LSP), Zed extensions, a command palette, terminal, git, Markdown preview and a built-in MCP server.",
-    "stars": 5,
+    "stars": 7,
     "forks": 0,
     "topics": [
       "code-editor",
@@ -45939,7 +45939,7 @@
     "language": "HTML",
     "license": "NOASSERTION",
     "created_at": "2026-12-08T18:02:31Z",
-    "updated_at": "2026-12-18T22:31:49Z",
+    "updated_at": "2026-12-19T11:56:23Z",
     "pushed_at": "2026-12-18T19:35:13Z",
     "discovered_at": "2026-12-11T12:50:16.651Z",
     "official": false
@@ -46290,7 +46290,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-12-12T13:10:34Z",
     "updated_at": "2026-12-15T06:20:14Z",
-    "pushed_at": "2026-12-19T06:38:33Z",
+    "pushed_at": "2026-12-19T07:51:52Z",
     "discovered_at": "2026-12-12T18:45:11.074Z",
     "official": false
   },
@@ -46993,6 +46993,61 @@
     "updated_at": "2026-11-16T09:11:16Z",
     "pushed_at": "2026-11-17T03:11:09Z",
     "discovered_at": "2026-12-19T00:48:01.171Z",
+    "official": false
+  },
+  "dmitryskibitsky/zed-laravel-query": {
+    "name": "DmitrySkibitsky/zed-laravel-query",
+    "url": "https://github.com/DmitrySkibitsky/zed-laravel-query",
+    "description": "Zed extension for Laravel: database-aware completion, hover, go-to and diagnostics in query builder, Eloquent, migrations and validation strings. Supports MySQL, MariaDB, PostgreSQL and SQLite.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "autocomplete",
+      "eloquent",
+      "language-server",
+      "laravel",
+      "lsp",
+      "mariadb",
+      "mysql",
+      "php",
+      "postgresql",
+      "sqlite",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "created_at": "2026-11-21T09:47:42Z",
+    "updated_at": "2026-12-19T10:23:21Z",
+    "pushed_at": "2026-12-05T19:42:38Z",
+    "discovered_at": "2026-12-19T12:43:47.639Z",
+    "official": false
+  },
+  "dmitryskibitsky/zed-blade-html": {
+    "name": "DmitrySkibitsky/zed-blade-html",
+    "url": "https://github.com/DmitrySkibitsky/zed-blade-html",
+    "description": "Zed extension: HTML completion, hover and linked tag editing in Laravel Blade templates, plus Vue components from web-types with go to definition.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "autocomplete",
+      "blade",
+      "html",
+      "language-server",
+      "laravel",
+      "laravel-blade",
+      "lsp",
+      "vue",
+      "web-types",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "created_at": "2026-11-21T01:00:25Z",
+    "updated_at": "2026-12-19T10:26:27Z",
+    "pushed_at": "2026-11-28T19:43:05Z",
+    "discovered_at": "2026-12-19T12:43:47.639Z",
     "official": false
   }
 }
