@@ -4973,7 +4973,7 @@
     "name": "Dylanmurzello/zed-android-port",
     "url": "https://github.com/Dylanmurzello/zed-android-port",
     "description": "Native Android port of the Zed code editor,  gpui rendering through Vulkan, integrated Termux for LSPs and tooling, remote SSH support. Runs as an APK on tablets and Android desktop modes.",
-    "stars": 302,
+    "stars": 303,
     "forks": 31,
     "topics": [
       "android",
@@ -5000,7 +5000,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-05-07T00:12:10Z",
-    "updated_at": "2026-12-18T16:39:39Z",
+    "updated_at": "2026-12-19T15:42:39Z",
     "pushed_at": "2026-12-03T00:38:59Z",
     "discovered_at": "2026-05-19T19:54:12.053Z",
     "official": false
@@ -17558,7 +17558,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-19T06:44:30Z",
+    "pushed_at": "2026-12-19T12:44:12Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -18786,13 +18786,13 @@
     "name": "zed-extensions/git_firefly",
     "url": "https://github.com/zed-extensions/git_firefly",
     "description": "",
-    "stars": 162,
+    "stars": 163,
     "forks": 6,
     "topics": [],
     "language": "Tree-sitter Query",
     "license": "Apache-2.0",
     "created_at": "2024-02-19T14:56:35Z",
-    "updated_at": "2026-12-19T11:55:05Z",
+    "updated_at": "2026-12-19T13:37:07Z",
     "pushed_at": "2026-07-28T23:40:00Z",
     "discovered_at": "2026-05-19T21:42:53.670Z",
     "official": false
@@ -24280,13 +24280,13 @@
     "name": "Kalmaegi/zed-rainbow-csv",
     "url": "https://github.com/Kalmaegi/zed-rainbow-csv",
     "description": "🌈Rainbow CSV - zed extension: Highlight CSV with different rainbow colors to make them more readable",
-    "stars": 65,
+    "stars": 66,
     "forks": 4,
     "topics": [],
     "language": "Tree-sitter Query",
     "license": "MIT",
     "created_at": "2024-04-12T13:06:46Z",
-    "updated_at": "2026-11-11T06:31:38Z",
+    "updated_at": "2026-12-19T13:39:32Z",
     "pushed_at": "2025-09-06T04:10:00Z",
     "discovered_at": "2026-05-20T02:57:03.419Z",
     "official": false
@@ -31675,7 +31675,7 @@
     "license": "MIT",
     "created_at": "2026-06-01T12:22:18Z",
     "updated_at": "2026-11-12T16:39:44Z",
-    "pushed_at": "2026-12-15T06:56:14Z",
+    "pushed_at": "2026-12-19T17:39:11Z",
     "discovered_at": "2026-07-09T13:39:01.645Z",
     "official": true
   },
@@ -31999,7 +31999,7 @@
     "name": "petercr/varlock-zed-extension",
     "url": "https://github.com/petercr/varlock-zed-extension",
     "description": "Zed port of the Varlock VS Code @env-spec extension for .env.schema files.",
-    "stars": 4,
+    "stars": 5,
     "forks": 1,
     "topics": [
       "rust",
@@ -32009,7 +32009,7 @@
     "language": "C",
     "license": "MIT",
     "created_at": "2026-05-18T00:14:32Z",
-    "updated_at": "2026-12-01T11:46:55Z",
+    "updated_at": "2026-12-19T15:34:55Z",
     "pushed_at": "2026-07-29T16:19:53Z",
     "discovered_at": "2026-07-13T19:07:05.045Z",
     "official": false
@@ -36300,7 +36300,7 @@
     "license": "MIT",
     "created_at": "2026-09-07T16:00:35Z",
     "updated_at": "2026-12-18T14:51:42Z",
-    "pushed_at": "2026-12-19T05:07:48Z",
+    "pushed_at": "2026-12-19T15:25:38Z",
     "discovered_at": "2026-09-07T18:46:27.369Z",
     "official": false
   },
@@ -39288,7 +39288,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-19T08:09:46Z",
+    "pushed_at": "2026-12-19T15:10:53Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -41127,7 +41127,7 @@
     "license": "MIT",
     "created_at": "2026-10-22T04:47:26Z",
     "updated_at": "2026-11-11T01:25:40Z",
-    "pushed_at": "2026-12-18T20:21:12Z",
+    "pushed_at": "2026-12-19T17:01:49Z",
     "discovered_at": "2026-10-23T18:50:43.969Z",
     "official": false
   },
@@ -46290,7 +46290,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-12-12T13:10:34Z",
     "updated_at": "2026-12-15T06:20:14Z",
-    "pushed_at": "2026-12-19T07:51:52Z",
+    "pushed_at": "2026-12-19T17:24:16Z",
     "discovered_at": "2026-12-12T18:45:11.074Z",
     "official": false
   },
@@ -47048,6 +47048,27 @@
     "updated_at": "2026-12-19T10:26:27Z",
     "pushed_at": "2026-11-28T19:43:05Z",
     "discovered_at": "2026-12-19T12:43:47.639Z",
+    "official": false
+  },
+  "qoretechnologies/zed-qore": {
+    "name": "qoretechnologies/zed-qore",
+    "url": "https://github.com/qoretechnologies/zed-qore",
+    "description": "Qore language extension for Zed (tree-sitter-qore + QLS)",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "lsp",
+      "qore",
+      "tree-sitter",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-12-19T18:03:47Z",
+    "updated_at": "2026-12-19T18:04:16Z",
+    "pushed_at": "2026-12-19T18:04:12Z",
+    "discovered_at": "2026-12-19T18:43:49.873Z",
     "official": false
   }
 }

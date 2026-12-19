@@ -30295,13 +30295,13 @@
     "name": "zed-extensions/git_firefly",
     "url": "https://github.com/zed-extensions/git_firefly",
     "description": "",
-    "stars": 162,
+    "stars": 163,
     "forks": 6,
     "topics": [],
     "language": "Tree-sitter Query",
     "license": "Apache-2.0",
     "created_at": "2024-02-19T14:56:35Z",
-    "updated_at": "2026-12-19T11:55:05Z",
+    "updated_at": "2026-12-19T13:37:07Z",
     "pushed_at": "2026-07-28T23:40:00Z",
     "discovered_at": "2026-05-19T21:42:53.670Z",
     "official": false,
@@ -41514,13 +41514,13 @@
     "name": "Kalmaegi/zed-rainbow-csv",
     "url": "https://github.com/Kalmaegi/zed-rainbow-csv",
     "description": "🌈Rainbow CSV - zed extension: Highlight CSV with different rainbow colors to make them more readable",
-    "stars": 65,
+    "stars": 66,
     "forks": 4,
     "topics": [],
     "language": "Tree-sitter Query",
     "license": "MIT",
     "created_at": "2024-04-12T13:06:46Z",
-    "updated_at": "2026-11-11T06:31:38Z",
+    "updated_at": "2026-12-19T13:39:32Z",
     "pushed_at": "2025-09-06T04:10:00Z",
     "discovered_at": "2026-05-20T02:57:03.419Z",
     "official": false,
@@ -53428,7 +53428,7 @@
     "license": "MIT",
     "created_at": "2026-06-01T12:22:18Z",
     "updated_at": "2026-11-12T16:39:44Z",
-    "pushed_at": "2026-12-15T06:56:14Z",
+    "pushed_at": "2026-12-19T17:39:11Z",
     "discovered_at": "2026-07-09T13:39:01.645Z",
     "official": true,
     "extension": {
@@ -53789,7 +53789,7 @@
     "name": "petercr/varlock-zed-extension",
     "url": "https://github.com/petercr/varlock-zed-extension",
     "description": "Zed port of the Varlock VS Code @env-spec extension for .env.schema files.",
-    "stars": 4,
+    "stars": 5,
     "forks": 1,
     "topics": [
       "rust",
@@ -53799,7 +53799,7 @@
     "language": "C",
     "license": "MIT",
     "created_at": "2026-05-18T00:14:32Z",
-    "updated_at": "2026-12-01T11:46:55Z",
+    "updated_at": "2026-12-19T15:34:55Z",
     "pushed_at": "2026-07-29T16:19:53Z",
     "discovered_at": "2026-07-13T19:07:05.045Z",
     "official": false,
@@ -69964,6 +69964,47 @@
         "language_servers"
       ],
       "categories": [
+        "language-server"
+      ]
+    }
+  },
+  "qoretechnologies/zed-qore": {
+    "name": "qoretechnologies/zed-qore",
+    "url": "https://github.com/qoretechnologies/zed-qore",
+    "description": "Qore language extension for Zed (tree-sitter-qore + QLS)",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "lsp",
+      "qore",
+      "tree-sitter",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-12-19T18:03:47Z",
+    "updated_at": "2026-12-19T18:04:16Z",
+    "pushed_at": "2026-12-19T18:04:12Z",
+    "discovered_at": "2026-12-19T18:43:49.873Z",
+    "official": false,
+    "extension": {
+      "id": "qore",
+      "name": "Qore",
+      "description": "Qore language support (tree-sitter-qore + QLS)",
+      "version": "0.1.0",
+      "schema_version": 1,
+      "authors": [
+        "Qore Technologies <info@qore.org>"
+      ],
+      "repository": "https://github.com/qoretechnologies/zed-qore",
+      "snippets": null,
+      "sections": [
+        "grammars",
+        "language_servers"
+      ],
+      "categories": [
+        "grammar",
         "language-server"
       ]
     }
