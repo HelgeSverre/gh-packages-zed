@@ -1956,5 +1956,26 @@
     "official": false,
     "archived_at": "2026-12-19T06:43:59.794Z",
     "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
+  },
+  "vitallium/zed-extension-template": {
+    "name": "vitallium/zed-extension-template",
+    "url": "https://github.com/vitallium/zed-extension-template",
+    "description": "A cargo-generate template for creating a new extension for Zed editor",
+    "stars": 12,
+    "forks": 2,
+    "topics": [
+      "cargo-generate",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2024-08-06T15:17:09Z",
+    "updated_at": "2026-11-04T17:06:05Z",
+    "pushed_at": "2025-10-11T16:13:34Z",
+    "discovered_at": "2026-05-19T19:19:12.409Z",
+    "official": false,
+    "archived_at": "2026-12-20T06:44:05.850Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 434 days ago"
   }
 }
