@@ -187,7 +187,7 @@
     "url": "https://github.com/wakatime/zed-wakatime",
     "description": "Zed plugin for automatic time tracking and metrics generated from your programming activity.",
     "stars": 227,
-    "forks": 30,
+    "forks": 31,
     "topics": [
       "extension",
       "wakatime",
@@ -17558,7 +17558,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-19T12:44:12Z",
+    "pushed_at": "2026-12-19T18:44:22Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -35512,7 +35512,7 @@
     "name": "mpiton/zed-depsy",
     "url": "https://github.com/mpiton/zed-depsy",
     "description": "Dependi extension for the Zed editor — manage and update dependencies inline",
-    "stars": 42,
+    "stars": 43,
     "forks": 8,
     "topics": [
       "cargo",
@@ -35530,8 +35530,8 @@
     "language": "Rust",
     "license": "MIT",
     "created_at": "2025-12-13T09:32:42Z",
-    "updated_at": "2026-12-18T13:25:33Z",
-    "pushed_at": "2026-12-18T11:22:38Z",
+    "updated_at": "2026-12-19T23:58:10Z",
+    "pushed_at": "2026-12-19T20:02:29Z",
     "discovered_at": "2026-08-28T16:48:20.309Z",
     "official": true
   },
@@ -39288,7 +39288,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-19T15:10:53Z",
+    "pushed_at": "2026-12-19T21:44:56Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -42981,7 +42981,7 @@
     "license": "MIT",
     "created_at": "2026-11-11T07:27:21Z",
     "updated_at": "2026-11-12T08:41:58Z",
-    "pushed_at": "2026-11-29T04:31:02Z",
+    "pushed_at": "2026-12-19T21:37:24Z",
     "discovered_at": "2026-11-11T12:43:59.701Z",
     "official": false
   },
@@ -44748,7 +44748,7 @@
     "license": "MIT",
     "created_at": "2026-11-22T22:06:59Z",
     "updated_at": "2026-12-18T11:11:50Z",
-    "pushed_at": "2026-12-19T08:12:51Z",
+    "pushed_at": "2026-12-19T22:28:49Z",
     "discovered_at": "2026-11-28T00:51:43.323Z",
     "official": false
   },
@@ -45913,7 +45913,7 @@
     "url": "https://github.com/iairu/notepadex",
     "description": "A Notepad++ alternative rebuilt in Rust: a fast, native, open-source code editor for Windows, macOS, Linux and the web. Familiar menus, dialogs and shortcuts, plus tree-sitter syntax highlighting, language servers (LSP), Zed extensions, a command palette, terminal, git, Markdown preview and a built-in MCP server.",
     "stars": 7,
-    "forks": 0,
+    "forks": 1,
     "topics": [
       "code-editor",
       "cross-platform",

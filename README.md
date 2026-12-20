@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2013** |
 | In official registry | 1380 |
 | Discovered via topics | 633 |
-| Last updated | 2026-12-19 18:43 UTC |
+| Last updated | 2026-12-20 00:48 UTC |
 
 ### By capability
 
@@ -120,6 +120,7 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [wiroai/Wiro-Zed](https://github.com/wiroai/Wiro-Zed) | 0 | 2026-12-19 | Wiro AI MCP server for the Zed editor: search, price and run... |
 | [qoretechnologies/zed-qore](https://github.com/qoretechnologies/zed-qore) | 0 | 2026-12-19 | Qore language extension for Zed (tree-sitter-qore + QLS) |
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-19 | Zed editor support for Carve, a modern light markup language |
 | [0xdea/zed-highlight](https://github.com/0xdea/zed-highlight) | 5 | 2026-12-19 | A Zed extension that allows to highlight all occurrences of ... |
@@ -139,12 +140,12 @@ cd website && npm install && npm run dev
 | [emirror-de/papercolor-zed](https://github.com/emirror-de/papercolor-zed) | 5 | 2026-12-17 | The original PaperColor Theme, inspired by Google Material D... |
 | [Smyrnis/united-gnome-theme](https://github.com/Smyrnis/united-gnome-theme) | 1 | 2026-12-17 | Theme Extension for the Zed Editor |
 | [husur/android-resources-lsp](https://github.com/husur/android-resources-lsp) | 0 | 2026-12-17 | Zed extension: shows the text of Android string resources (R... |
-| [adrijshikhar/zed-htmx](https://github.com/adrijshikhar/zed-htmx) | 0 | 2026-12-16 | HTMX 2.0 language server extension for the Zed editor, power... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-20T00:48 | 0 | 832 | 2606 |
 | 2026-12-19T18:43 | 1 | 831 | 2606 |
 | 2026-12-19T12:43 | 2 | 830 | 2605 |
 | 2026-12-19T06:43 | 0 | 831 | 2603 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-18T06:46 | 2 | 832 | 2603 |
 | 2026-12-18T00:48 | 0 | 834 | 2601 |
 | 2026-12-17T18:44 | 2 | 832 | 2601 |
-| 2026-12-17T12:44 | 0 | 832 | 2599 |
 
 ---
 
