@@ -2001,5 +2001,26 @@
     "official": false,
     "archived_at": "2026-12-21T00:59:07.366Z",
     "archive_reason": "Stale: not seen in search results and last pushed 419 days ago"
+  },
+  "shnarazk/zed-pharo": {
+    "name": "shnarazk/zed-pharo",
+    "url": "https://github.com/shnarazk/zed-pharo",
+    "description": "",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "pharo",
+      "tree-sitter",
+      "zed-extension"
+    ],
+    "language": "Tree-sitter Query",
+    "license": null,
+    "created_at": "2025-12-21T02:10:34Z",
+    "updated_at": "2025-12-21T05:28:33Z",
+    "pushed_at": "2025-12-21T02:53:08Z",
+    "discovered_at": "2026-05-19T19:19:12.409Z",
+    "official": false,
+    "archived_at": "2026-12-21T06:52:51.139Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
   }
 }

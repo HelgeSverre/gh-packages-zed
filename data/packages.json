@@ -61,7 +61,7 @@
     "name": "0xdea/zed-highlight",
     "url": "https://github.com/0xdea/zed-highlight",
     "description": "A Zed extension that allows to highlight all occurrences of selected words.",
-    "stars": 5,
+    "stars": 6,
     "forks": 0,
     "topics": [
       "code-review",
@@ -74,7 +74,7 @@
     "language": "Rust",
     "license": "MIT",
     "created_at": "2026-05-03T17:39:17Z",
-    "updated_at": "2026-11-08T15:27:40Z",
+    "updated_at": "2026-12-21T06:17:22Z",
     "pushed_at": "2026-12-19T08:17:42Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
@@ -3628,25 +3628,6 @@
     "created_at": "2025-11-19T17:31:53Z",
     "updated_at": "2026-07-19T17:10:16Z",
     "pushed_at": "2025-12-21T12:53:40Z",
-    "discovered_at": "2026-05-19T19:19:12.409Z",
-    "official": false
-  },
-  "shnarazk/zed-pharo": {
-    "name": "shnarazk/zed-pharo",
-    "url": "https://github.com/shnarazk/zed-pharo",
-    "description": "",
-    "stars": 0,
-    "forks": 0,
-    "topics": [
-      "pharo",
-      "tree-sitter",
-      "zed-extension"
-    ],
-    "language": "Tree-sitter Query",
-    "license": null,
-    "created_at": "2025-12-21T02:10:34Z",
-    "updated_at": "2025-12-21T05:28:33Z",
-    "pushed_at": "2025-12-21T02:53:08Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false
   },
@@ -17517,7 +17498,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-20T18:45:07Z",
+    "pushed_at": "2026-12-21T00:59:32Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -41136,7 +41117,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-10-13T22:54:13Z",
     "updated_at": "2026-12-02T06:20:44Z",
-    "pushed_at": "2026-12-01T09:45:47Z",
+    "pushed_at": "2026-12-21T01:04:56Z",
     "discovered_at": "2026-10-24T01:08:45.111Z",
     "official": true
   },
@@ -43793,7 +43774,7 @@
     "license": "MIT",
     "created_at": "2026-10-22T18:40:09Z",
     "updated_at": "2026-12-15T09:07:35Z",
-    "pushed_at": "2026-12-17T03:54:05Z",
+    "pushed_at": "2026-12-21T02:37:16Z",
     "discovered_at": "2026-11-21T00:51:13.841Z",
     "official": false
   },
@@ -45072,7 +45053,7 @@
     "name": "alibi85/blade-runner-zed",
     "url": "https://github.com/alibi85/blade-runner-zed",
     "description": "Neon-noir Blade Runner theme for Zed with multi-tier sbix glow typography (Meslo Glow).",
-    "stars": 10,
+    "stars": 11,
     "forks": 0,
     "topics": [
       "blade-runner",
@@ -45088,7 +45069,7 @@
     "language": "Python",
     "license": "MIT",
     "created_at": "2026-11-30T04:13:41Z",
-    "updated_at": "2026-12-20T08:15:40Z",
+    "updated_at": "2026-12-21T03:12:44Z",
     "pushed_at": "2026-12-14T07:19:16Z",
     "discovered_at": "2026-12-01T01:09:39.878Z",
     "official": false
@@ -47026,7 +47007,7 @@
     "license": "MIT",
     "created_at": "2026-12-19T18:03:47Z",
     "updated_at": "2026-12-19T18:04:16Z",
-    "pushed_at": "2026-12-20T07:05:24Z",
+    "pushed_at": "2026-12-21T02:26:04Z",
     "discovered_at": "2026-12-19T18:43:49.873Z",
     "official": false
   },
@@ -47056,7 +47037,7 @@
     "license": "MIT",
     "created_at": "2026-12-20T03:02:34Z",
     "updated_at": "2026-12-20T06:38:22Z",
-    "pushed_at": "2026-12-20T23:51:11Z",
+    "pushed_at": "2026-12-21T05:28:53Z",
     "discovered_at": "2026-12-20T06:44:05.849Z",
     "official": false
   },
@@ -47100,7 +47081,7 @@
     "license": "MIT",
     "created_at": "2026-12-19T02:34:06Z",
     "updated_at": "2026-12-20T00:56:13Z",
-    "pushed_at": "2026-12-20T00:56:15Z",
+    "pushed_at": "2026-12-21T04:25:43Z",
     "discovered_at": "2026-12-20T06:44:05.850Z",
     "official": false
   },
