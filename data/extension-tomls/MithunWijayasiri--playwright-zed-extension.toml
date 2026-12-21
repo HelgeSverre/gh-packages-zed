@@ -1,0 +1,9 @@
+id = "playwright-snippets"
+name = "Playwright Snippets"
+version = "0.1.0"
+schema_version = 1
+authors = ["Mithun Wijayasiri <mithun.ws@outlook.com>"]
+description = "Playwright snippets and tasks for Zed"
+repository = "https://github.com/MithunWijayasiri/playwright-zed-extension"
+
+snippets = ["./snippets/typescript.json", "./snippets/javascript.json"]
