@@ -369,7 +369,7 @@
     "name": "BenjaminHalko/flow-icons-zed",
     "url": "https://github.com/BenjaminHalko/flow-icons-zed",
     "description": "🌼 Flow Icons ported to Zed",
-    "stars": 43,
+    "stars": 44,
     "forks": 7,
     "topics": [
       "flow",
@@ -382,7 +382,7 @@
     "language": "JavaScript",
     "license": null,
     "created_at": "2025-12-03T23:34:48Z",
-    "updated_at": "2026-12-17T10:32:46Z",
+    "updated_at": "2026-12-21T16:55:54Z",
     "pushed_at": "2026-10-16T02:41:09Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false
@@ -1829,7 +1829,7 @@
     "name": "tfuxu/zed-blueprint",
     "url": "https://github.com/tfuxu/zed-blueprint",
     "description": "Blueprint (.blp) language support for Zed editor",
-    "stars": 13,
+    "stars": 14,
     "forks": 5,
     "topics": [
       "blueprint",
@@ -1843,7 +1843,7 @@
     "language": "Tree-sitter Query",
     "license": "GPL-3.0",
     "created_at": "2024-07-26T23:55:00Z",
-    "updated_at": "2026-12-12T09:04:11Z",
+    "updated_at": "2026-12-21T15:30:09Z",
     "pushed_at": "2026-09-04T20:45:17Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
@@ -2343,7 +2343,7 @@
     "name": "chopratejas/headroom-zed",
     "url": "https://github.com/chopratejas/headroom-zed",
     "description": "Zed extension for Headroom — context compression for AI agents",
-    "stars": 67,
+    "stars": 68,
     "forks": 15,
     "topics": [
       "ai-agents",
@@ -2360,7 +2360,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-03-18T16:55:33Z",
-    "updated_at": "2026-12-16T15:12:39Z",
+    "updated_at": "2026-12-21T15:55:40Z",
     "pushed_at": "2026-03-18T16:55:38Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false
@@ -4886,7 +4886,7 @@
     "license": "MIT",
     "created_at": "2026-03-09T04:35:59Z",
     "updated_at": "2026-12-16T21:21:28Z",
-    "pushed_at": "2026-12-20T11:57:45Z",
+    "pushed_at": "2026-12-21T14:48:58Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false
   },
@@ -17498,7 +17498,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-21T06:53:16Z",
+    "pushed_at": "2026-12-21T12:44:30Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -36240,7 +36240,7 @@
     "license": "MIT",
     "created_at": "2026-09-07T16:00:35Z",
     "updated_at": "2026-12-18T14:51:42Z",
-    "pushed_at": "2026-12-20T23:44:38Z",
+    "pushed_at": "2026-12-21T18:19:02Z",
     "discovered_at": "2026-09-07T18:46:27.369Z",
     "official": false
   },
@@ -41765,13 +41765,13 @@
     "name": "reuixiy7/zed-lean4",
     "url": "https://github.com/reuixiy7/zed-lean4",
     "description": "Lean 4 support for Zed, with proof goals, Unicode input, diagnostics, and snippets.",
-    "stars": 73,
+    "stars": 74,
     "forks": 17,
     "topics": [],
     "language": "Rust",
     "license": "Apache-2.0",
     "created_at": "2025-04-18T13:34:52Z",
-    "updated_at": "2026-12-18T13:54:46Z",
+    "updated_at": "2026-12-21T16:42:11Z",
     "pushed_at": "2026-12-01T05:51:33Z",
     "discovered_at": "2026-10-31T00:48:59.196Z",
     "official": false
@@ -42107,7 +42107,7 @@
     "license": "MIT",
     "created_at": "2026-11-02T21:19:09Z",
     "updated_at": "2026-11-09T04:29:21Z",
-    "pushed_at": "2026-12-20T10:34:54Z",
+    "pushed_at": "2026-12-21T14:23:55Z",
     "discovered_at": "2026-11-03T00:49:46.905Z",
     "official": false
   },
@@ -42568,7 +42568,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-06T18:51:48Z",
     "updated_at": "2026-11-09T22:30:27Z",
-    "pushed_at": "2026-12-11T14:20:42Z",
+    "pushed_at": "2026-12-21T14:03:10Z",
     "discovered_at": "2026-11-07T00:48:16.621Z",
     "official": false
   },
@@ -47286,7 +47286,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-12-21T09:23:28Z",
     "updated_at": "2026-12-21T11:16:15Z",
-    "pushed_at": "2026-12-21T12:42:49Z",
+    "pushed_at": "2026-12-21T18:12:14Z",
     "discovered_at": "2026-12-21T12:44:00.548Z",
     "official": false
   },
@@ -47307,6 +47307,81 @@
     "updated_at": "2026-12-21T08:24:27Z",
     "pushed_at": "2026-12-21T09:03:07Z",
     "discovered_at": "2026-12-21T12:44:00.548Z",
+    "official": false
+  },
+  "tikhomirov/drawio-zed": {
+    "name": "tikhomirov/drawio-zed",
+    "url": "https://github.com/tikhomirov/drawio-zed",
+    "description": "Preview .drawio (diagrams.net) files in Zed — native window, official draw.io viewer, live reload",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "diagrams-net",
+      "drawio",
+      "rust",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-12-21T14:42:45Z",
+    "updated_at": "2026-12-21T14:42:56Z",
+    "pushed_at": "2026-12-21T15:37:24Z",
+    "discovered_at": "2026-12-21T18:43:52.790Z",
+    "official": false
+  },
+  "leosunmo/zed-hk-pkl": {
+    "name": "leosunmo/zed-hk-pkl",
+    "url": "https://github.com/leosunmo/zed-hk-pkl",
+    "description": "Zed extension for hk editor diagnostics and formatting via hk lsp, plus Pkl language support for hk.pkl with hk:/ imports and builtin docs",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "hk",
+      "pkl",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "JavaScript",
+    "license": "NOASSERTION",
+    "created_at": "2026-12-17T12:44:36Z",
+    "updated_at": "2026-12-21T15:10:54Z",
+    "pushed_at": "2026-12-17T12:48:03Z",
+    "discovered_at": "2026-12-21T18:43:52.790Z",
+    "official": false
+  },
+  "homielab/vui": {
+    "name": "homielab/vui",
+    "url": "https://github.com/homielab/vui",
+    "description": "Vietnam UI: a design system from Vietnamese materials — Lý celadon, lacquer, the lotus. Tokens, CSS, Tailwind v4, React (shadcn), native and editor themes. WCAG 2.2 AA, vi + en.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "accessibility",
+      "css",
+      "dark-mode",
+      "design-system",
+      "design-tokens",
+      "dtcg",
+      "lunar-calendar",
+      "react",
+      "shadcn",
+      "shadcn-registry",
+      "shadcn-ui",
+      "tailwindcss",
+      "terminal-theme",
+      "ui-components",
+      "vietnam",
+      "vietnamese",
+      "vscode-theme",
+      "zed-theme"
+    ],
+    "language": "MDX",
+    "license": "MIT",
+    "created_at": "2026-12-20T20:29:48Z",
+    "updated_at": "2026-12-21T12:55:06Z",
+    "pushed_at": "2026-12-21T15:59:34Z",
+    "discovered_at": "2026-12-21T18:43:52.792Z",
     "official": false
   }
 }

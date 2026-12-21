@@ -1,0 +1,162 @@
+<!DOCTYPE html><html lang="en" class="h-full antialiased"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>hk - Zed Extension Safari</title><meta name="description" content="Zed extension for hk editor diagnostics and formatting via hk lsp, plus Pkl language support for hk.pkl with hk:/ imports and builtin docs"><link rel="canonical" href="https://helgesverre.github.io/gh-packages-zed/package/leosunmo/zed-hk-pkl/"><!-- Open Graph --><meta property="og:type" content="website"><meta property="og:title" content="hk - Zed Extension Safari"><meta property="og:description" content="Zed extension for hk editor diagnostics and formatting via hk lsp, plus Pkl language support for hk.pkl with hk:/ imports and builtin docs"><meta property="og:url" content="https://helgesverre.github.io/gh-packages-zed/package/leosunmo/zed-hk-pkl/"><meta property="og:image" content="https://helgesverre.github.io/gh-packages-zed/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Zed Extension Safari"><!-- Twitter Card --><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="hk - Zed Extension Safari"><meta name="twitter:description" content="Zed extension for hk editor diagnostics and formatting via hk lsp, plus Pkl language support for hk.pkl with hk:/ imports and builtin docs"><meta name="twitter:image" content="https://helgesverre.github.io/gh-packages-zed/og-image.png"><link rel="icon" type="image/png" href="/gh-packages-zed/favicon.png"><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="animate"><script type="module" src="/gh-packages-zed/_astro/ClientRouter.astro_astro_type_script_index_0_lang.ClVLs1kt.js"></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"hk","description":"Zed extension for hk editor diagnostics and formatting via hk lsp, plus Pkl language support for hk.pkl with hk:/ imports and builtin docs","applicationCategory":"DeveloperApplication","operatingSystem":"macOS, Linux, Windows","url":"https://zed.dev/extensions/hk","codeRepository":"https://github.com/leosunmo/zed-hk-pkl","author":[{"@type":"Person","name":"Leo Sunmo"}],"softwareVersion":"0.1.0","license":"NOASSERTION","keywords":"grammar, language-server","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script><script>
+        (function () {
+            try {
+                var params = new URLSearchParams(window.location.search);
+                var override = params.get('zed-theme');
+                var stored = localStorage.getItem('zed-theme');
+                var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+                var theme = (override === 'light' || override === 'dark')
+                    ? override
+                    : (stored || (prefersDark ? 'dark' : 'light'));
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'light');
+            }
+        })();
+    </script><link rel="stylesheet" href="/gh-packages-zed/_astro/Layout.CGDlMdWE.css"><script type="module" src="/gh-packages-zed/_astro/page.B8i1Zz-u.js"></script></head> <body class="flex h-full flex-col scroll-smooth" style="background:var(--zed-bg);color:var(--zed-text);"> <a href="#main" class="skip-to-content">Skip to content</a> <button id="theme-toggle" type="button" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode" data-astro-transition-persist="astro-fhchcgd7-1"> <svg class="theme-toggle-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <circle cx="12" cy="12" r="4"></circle> <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path> </svg> <svg class="theme-toggle-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path> </svg> </button>  <script type="application/json" id="pkg-extras">{"url":"https://github.com/leosunmo/zed-hk-pkl","language":"JavaScript","license":"NOASSERTION","topics":["hk","pkl","zed","zed-extension"],"extension":{"authors":["Leo Sunmo"],"schema_version":1}}</script> <header class="zed-grid relative" style="border-bottom:1px solid var(--zed-border);"> <div class="max-w-6xl mx-auto px-4 py-8 sm:px-6 lg:px-8"> <nav class="text-sm font-mono mb-10"> <a href="/gh-packages-zed" class="transition hover:underline" style="color:var(--zed-blue-deep);">← All extensions</a> </nav> <div class="max-w-3xl mx-auto text-center"> <div class="font-mono text-xs mb-3" style="color:var(--zed-muted);"> leosunmo/zed-hk-pkl </div> <h1 class="text-4xl sm:text-5xl font-semibold break-words leading-tight tracking-tight" style="color:var(--zed-blue-deep);"> hk </h1> <p class="mt-4 text-base sm:text-lg text-pretty" style="color:var(--zed-text-muted);"> Language server support for hk (git hook and linter manager) via `hk lsp`. </p> <div class="mt-5 flex flex-wrap items-center justify-center gap-2"> <span class="cat-badge" data-cat="grammar">Grammar</span><span class="cat-badge" data-cat="language-server">Language Server</span> </div> </div> </div> </header> <main id="main" class="flex-1 max-w-6xl mx-auto w-full px-4 py-8 sm:px-6 lg:px-8"> <div class="grid gap-6 lg:grid-cols-[320px_minmax(0,1fr)] lg:items-start"> <aside class="rounded-lg p-5 lg:sticky lg:top-6" style="background:var(--zed-surface);border:1px solid var(--zed-border);"> <div class="flex flex-col gap-3"> <a href="https://zed.dev/extensions/hk" target="_blank" rel="noopener" class="zed-btn-primary inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md text-sm font-medium">
+Open on zed.dev
+<span aria-hidden="true">↗</span> </a> <a href="https://github.com/leosunmo/zed-hk-pkl" target="_blank" rel="noopener" class="zed-btn-ghost inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md text-sm font-medium"> <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"> <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path> </svg>
+View source
+</a> </div> <h2 class="mt-6 text-xs uppercase font-mono" style="color:var(--zed-muted);">Details</h2> <dl class="mt-3"> <div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Version</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">v0.1.0</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Extension ID</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">hk</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Language</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">JavaScript</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">License</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">NOASSERTION</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Stars</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">0</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Updated</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">4d ago</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Schema</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">v1</dd> </div> <div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Authors</dt> <dd class="mt-1 text-sm" style="color:var(--zed-text);">Leo Sunmo</dd> </div> </dl>  <h2 class="mt-5 text-xs uppercase font-mono" style="color:var(--zed-muted);">Topics</h2> <div class="mt-3 flex flex-wrap gap-1.5"> <span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> hk </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> pkl </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> zed </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> zed-extension </span> </div>  </aside> <section class="min-w-0 rounded-lg p-5 sm:p-7" style="background:var(--zed-surface);border:1px solid var(--zed-border);"> <article class="prose readme-prose max-w-none"><h1 id="user-content-zed-hk"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#zed-hk"><span class="heading-anchor-icon">#</span></a>zed-hk</h1>
+<p><a href="https://zed.dev">Zed</a> support for <a href="https://hk.jdx.dev">hk</a>, the git hook and
+linter manager:</p>
+<ul>
+<li><strong>Editor checks and formatting.</strong> Runs <code>hk lsp</code>, so diagnostics and
+formatting come from the same steps as your commit hook and CI.</li>
+<li><strong>Editing <code>hk.pkl</code>.</strong> A Pkl language (syntax highlighting) plus a Pkl language
+server that understands <code>amends "hk:/Config.pkl"</code> and
+<code>import "hk:/Builtins.pkl"</code>: type errors, hover docs, completion and
+go-to-definition for hk's config and builtins.</li>
+</ul>
+<p>Status: personal extension, installed as a dev extension. It is not published
+to the Zed registry. It bundles a Node proxy and its own Pkl language, which
+Zed's publishing prerequisites would likely not accept as is.</p>
+<h2 id="user-content-two-language-servers"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#two-language-servers"><span class="heading-anchor-icon">#</span></a>Two language servers</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Server</th><th>Attached to</th><th>Purpose</th></tr></thead><tbody><tr><td><code>hk</code></td><td>many languages, including Pkl</td><td>Runs your hook's checks on open/save files and formats with <code>check_diff</code> patches (<code>hk lsp</code>).</td></tr><tr><td><code>pkl-lsp</code></td><td>Pkl</td><td>Editing support for <code>hk.pkl</code> itself: type diagnostics, hover docs, completion.</td></tr></tbody></table>
+<p><code>hk lsp</code> does not help you write <code>hk.pkl</code>. For that the extension downloads
+Apple's <a href="https://github.com/apple/pkl-lsp">pkl-lsp</a> and registers an external
+module reader named <code>hk</code> (<code>hk read</code>), the same mechanism hk uses for
+<code>hk:/</code> URIs. This lets it resolve <code>amends "hk:/Config.pkl"</code> and
+<code>import "hk:/Builtins.pkl"</code> from the installed hk, so unknown properties, type
+mismatches and the docs of every step option are reported correctly.</p>
+<p>Pkl LSP alone has two gaps with hk, so the extension runs it behind a small
+Node script (<code>proxy/</code>, using the Node that Zed provides):</p>
+<ul>
+<li>Locations in <code>hk:/</code> modules come back as <code>pkl-lsp://</code> URIs, which Zed cannot
+open. The script writes hk's modules to a cache directory (once per hk
+version, read with <code>hk read</code>) and rewrites those URIs to the cached files, so
+go-to-definition works. Source links in hover text point at the matching tag
+of <a href="https://github.com/jdx/hk">https://github.com/jdx/hk</a> instead.</li>
+<li><code>Builtins.go_fmt</code> and friends are untyped to Pkl LSP. Hover, completion and
+go-to-definition for them are completed from the builtin's own module
+(description, category, selected files, commands, mise tools).</li>
+</ul>
+<p>If Node or <code>hk</code> cannot be found, Pkl LSP runs unwrapped and those two gaps
+return.</p>
+<h2 id="user-content-requirements"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#requirements"><span class="heading-anchor-icon">#</span></a>Requirements</h2>
+<ul>
+<li><code>hk</code> on the <code>PATH</code> Zed sees, or configured explicitly (see below).</li>
+<li>For <code>pkl-lsp</code>: Java 23 or newer on the <code>PATH</code>. Optionally the <code>pkl</code> CLI.</li>
+</ul>
+<h2 id="user-content-configuration"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#configuration"><span class="heading-anchor-icon">#</span></a>Configuration</h2>
+<p>The server is attached to a list of common languages (see <code>extension.toml</code>).
+To attach it to another language, add it to that language's <code>language_servers</code>:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">{</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">  "languages"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">    "Nix"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: { </span><span style="color:#005CC5;--shiki-dark:#79B8FF">"language_servers"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: [</span><span style="color:#032F62;--shiki-dark:#9ECBFF">"hk"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"..."</span><span style="color:#24292E;--shiki-dark:#E1E4E8">] }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+<p>Use a specific binary, or pass extra flags such as <code>--slow</code>:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">{</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">  "lsp"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">    "hk"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "binary"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">        "path"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"/path/to/hk"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">        "arguments"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: [</span><span style="color:#032F62;--shiki-dark:#9ECBFF">"lsp"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"--slow"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">],</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">        "env"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: { </span><span style="color:#005CC5;--shiki-dark:#79B8FF">"HK_PROFILE"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"slow"</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+<p>Pkl LSP settings go under <code>lsp.pkl-lsp.settings</code> as dotted keys, because Zed
+answers the server's configuration requests by exact key. The defaults are
+<code>pkl.externalModuleReaders</code> (the <code>hk</code> reader, running in the project root) and
+<code>pkl.cli.path</code> (the <code>pkl</code> found on <code>PATH</code>):</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">{</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">  "lsp"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">    "pkl-lsp"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "settings"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: { </span><span style="color:#005CC5;--shiki-dark:#79B8FF">"pkl.cli.path"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"/path/to/pkl"</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> },</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "binary"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: { </span><span style="color:#005CC5;--shiki-dark:#79B8FF">"path"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"/path/to/java"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#005CC5;--shiki-dark:#79B8FF">"arguments"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: [</span><span style="color:#032F62;--shiki-dark:#9ECBFF">"-jar"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"/path/to/pkl-lsp.jar"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">] }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+<p>Setting <code>binary.path</code> replaces the whole default <code>java -jar pkl-lsp.jar</code> command.</p>
+<p><code>hk lsp</code> refuses to format a buffer that differs from the file on disk, and
+Zed formats before it writes the file, so format on save is not expected to
+work. Save, then run <code>Format Document</code> (or the <code>source.fixAll.hk</code> code action),
+then save again. <code>hk lsp</code> is experimental; see
+<a href="https://hk.jdx.dev/editors.html">https://hk.jdx.dev/editors.html</a> for its limitations.</p>
+<h2 id="user-content-making-a-builtin-work-well-in-the-editor"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#making-a-builtin-work-well-in-the-editor"><span class="heading-anchor-icon">#</span></a>Making a builtin work well in the editor</h2>
+<p><code>hk lsp</code> only formats with a step's <code>check_diff</code> and only places diagnostics
+on the right line when the step sets <code>diagnostic_format</code>. Many builtins set
+neither. The <code>mise</code> builtin, for example, only runs <code>mise fmt --check</code>, which
+names the file but no line, so the finding lands on line 1 and nothing can be
+formatted.</p>
+<p>To fix that, keep the override in its own module and reference it from
+<code>hk.pkl</code> with one line. <a href="https://github.com/leosunmo/zed-hk-pkl/blob/HEAD/examples/mise.pkl" target="_blank" rel="noopener"><code>examples/mise.pkl</code></a> is a complete
+example. It starts from the builtin (<code>(Builtins.mise) { ... }</code>), so the builtin's
+<code>glob</code> still decides which files the step runs on; a bare <code>new Config.Step</code>
+would run on every file. Save it as <code>hk/steps/mise.pkl</code> and change the step:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">import</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> "hk/steps/mise.pkl"</span><span style="color:#D73A49;--shiki-dark:#F97583"> as</span><span style="color:#6F42C1;--shiki-dark:#B392F0"> mise</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">steps {</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    [</span><span style="color:#032F62;--shiki-dark:#9ECBFF">"mise"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">] </span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> mise.step</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+<p>The module cannot use <code>///</code> doc comments before its imports. Copy it from the
+file rather than from a rendered page: a line wrapped by a viewer breaks both
+the Pkl string indentation and the shell command, so every line in the example
+is kept short.</p>
+<p>For a private, uncommitted variant, put the same override in <code>hk.local.pkl</code>
+(<code>amends "./hk.pkl"</code>), which hk prefers over <code>hk.pkl</code>. A user config
+(<code>~/.config/hk/config.pkl</code>) cannot do this: it only adds steps the project does
+not define, and project definitions win on a name collision.</p>
+<h2 id="user-content-development"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#development"><span class="heading-anchor-icon">#</span></a>Development</h2>
+<p>Install via <code>zed: install dev extension</code> and select this directory.</p>
+<p>Tasks (via <a href="https://mise.jdx.dev">mise</a>; <code>mise install</code> sets up Rust with the
+<code>wasm32-wasip2</code> target, hk, pkl and Node):</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">mise</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> run</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> build</span><span style="color:#6A737D;--shiki-dark:#6A737D">   # compile the extension to WebAssembly</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">mise</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> run</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> lint</span><span style="color:#6A737D;--shiki-dark:#6A737D">    # rustfmt, clippy and a syntax check of proxy/*.js</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">mise</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> run</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> ci</span><span style="color:#6A737D;--shiki-dark:#6A737D">      # lint + build</span></span></code></pre></article> </section> </div> </main> <footer class="mt-auto zed-blue-band"> <div class="max-w-6xl mx-auto px-4 py-6 sm:px-6 lg:px-8 text-sm" style="color:var(--zed-on-accent-muted);"> <a href="/gh-packages-zed" class="hover:underline transition" style="color:white;">
+← Back to extension list
+</a> </div> </footer>  <script>
+    (function () {
+        var btn = document.getElementById('theme-toggle');
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+            var current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+            var next = current === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', next);
+            try { localStorage.setItem('zed-theme', next); } catch (e) {}
+        });
+    })();
+</script> </body> </html>
