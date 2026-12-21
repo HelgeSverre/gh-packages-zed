@@ -53789,7 +53789,7 @@
     "name": "petercr/varlock-zed-extension",
     "url": "https://github.com/petercr/varlock-zed-extension",
     "description": "Zed port of the Varlock VS Code @env-spec extension for .env.schema files.",
-    "stars": 5,
+    "stars": 6,
     "forks": 1,
     "topics": [
       "rust",
@@ -53799,7 +53799,7 @@
     "language": "C",
     "license": "MIT",
     "created_at": "2026-05-18T00:14:32Z",
-    "updated_at": "2026-12-19T15:34:55Z",
+    "updated_at": "2026-12-20T20:30:58Z",
     "pushed_at": "2026-07-29T16:19:53Z",
     "discovered_at": "2026-07-13T19:07:05.045Z",
     "official": false,
@@ -64688,7 +64688,7 @@
     "language": "Rust",
     "license": "MIT",
     "created_at": "2026-10-24T00:49:22Z",
-    "updated_at": "2026-12-10T02:51:21Z",
+    "updated_at": "2026-12-21T00:06:06Z",
     "pushed_at": "2026-12-10T01:51:17Z",
     "discovered_at": "2026-10-24T01:08:45.111Z",
     "official": false,
@@ -70035,7 +70035,7 @@
     "license": "MIT",
     "created_at": "2026-12-20T03:02:34Z",
     "updated_at": "2026-12-20T06:38:22Z",
-    "pushed_at": "2026-12-20T18:36:37Z",
+    "pushed_at": "2026-12-20T23:51:11Z",
     "discovered_at": "2026-12-20T06:44:05.849Z",
     "official": false,
     "extension": {
@@ -70247,6 +70247,86 @@
       "sections": [],
       "categories": [
         "theme"
+      ]
+    }
+  },
+  "mizzlehq/mizzle-zed": {
+    "name": "mizzlehq/mizzle-zed",
+    "url": "https://github.com/mizzlehq/mizzle-zed",
+    "description": "Zed extension for .mizzle schema files (mizzle ORM)",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "mizzle",
+      "orm",
+      "postgresql",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-12-18T20:29:24Z",
+    "updated_at": "2026-12-20T22:59:57Z",
+    "pushed_at": "2026-12-20T20:39:28Z",
+    "discovered_at": "2026-12-21T00:59:07.364Z",
+    "official": false,
+    "extension": {
+      "id": "mizzle",
+      "name": "mizzle",
+      "description": "Colors, errors and formatting for .mizzle schema files (mizzle ORM)",
+      "version": "0.1.0",
+      "schema_version": 1,
+      "authors": [
+        "mizzle contributors"
+      ],
+      "repository": "https://github.com/mizzlehq/mizzle-zed",
+      "snippets": null,
+      "sections": [
+        "grammars",
+        "language_servers"
+      ],
+      "categories": [
+        "grammar",
+        "language-server"
+      ]
+    }
+  },
+  "tsotchke/zed-eshkol": {
+    "name": "tsotchke/zed-eshkol",
+    "url": "https://github.com/tsotchke/zed-eshkol",
+    "description": "Eshkol language support for Zed (contributed by @LJGz)",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "eshkol",
+      "lisp",
+      "scheme",
+      "zed",
+      "zed-extension"
+    ],
+    "language": null,
+    "license": "NOASSERTION",
+    "created_at": "2026-12-20T19:41:38Z",
+    "updated_at": "2026-12-20T19:44:25Z",
+    "pushed_at": "2026-12-20T19:41:42Z",
+    "discovered_at": "2026-12-21T00:59:07.364Z",
+    "official": false,
+    "extension": {
+      "id": "eshkol",
+      "name": "Eshkol",
+      "description": "Eshkol programming language support (R7RS Scheme with native AD, tensors, HoTT gradual types, and lexical regions)",
+      "version": "0.1.0",
+      "schema_version": 1,
+      "authors": [
+        "Lynton Graetz <https://github.com/LJGz>",
+        "tsotchke <https://github.com/tsotchke>"
+      ],
+      "repository": "https://github.com/tsotchke/zed-eshkol",
+      "snippets": null,
+      "sections": [
+        "grammars"
+      ],
+      "categories": [
+        "grammar"
       ]
     }
   }

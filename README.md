@@ -3,7 +3,7 @@
 A searchable, browsable directory of every Zed editor extension and theme on GitHub — pulled from the [official zed-industries/extensions registry](https://github.com/zed-industries/extensions) plus topic-tagged repos, parsed from each project's `extension.toml`, and refreshed every 6 hours.
 
 [![discover](https://img.shields.io/github/actions/workflow/status/HelgeSverre/gh-packages-zed/discover.yml?style=flat-square&labelColor=24292f&label=discover)](https://github.com/HelgeSverre/gh-packages-zed/actions/workflows/discover.yml)
-[![extensions](https://img.shields.io/badge/extensions-2019-0969da?style=flat-square&labelColor=24292f)](https://helgesverre.github.io/gh-packages-zed/)
+[![extensions](https://img.shields.io/badge/extensions-2021-0969da?style=flat-square&labelColor=24292f)](https://helgesverre.github.io/gh-packages-zed/)
 ![astro](https://img.shields.io/badge/astro-6-8250df?style=flat-square&labelColor=24292f)
 ![updated](https://img.shields.io/badge/updated-every%206h-9a6700?style=flat-square&labelColor=24292f)
 [![license](https://img.shields.io/badge/license-MIT-1a7f37?style=flat-square&labelColor=24292f)](./LICENSE)
@@ -14,18 +14,18 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 
 | | Count |
 |---|---|
-| Total tracked | **2019** |
+| Total tracked | **2021** |
 | In official registry | 1380 |
-| Discovered via topics | 639 |
-| Last updated | 2026-12-20 18:44 UTC |
+| Discovered via topics | 641 |
+| Last updated | 2026-12-21 00:59 UTC |
 
 ### By capability
 
 | Type | Count |
 |------|-------|
 | Themes | 867 |
-| Grammars | 680 |
-| Language Servers | 662 |
+| Grammars | 682 |
+| Language Servers | 663 |
 | Context Servers | 156 |
 | Snippets | 102 |
 | Slash Commands | 63 |
@@ -70,6 +70,8 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Description |
 |---|---|---|
+| [mizzlehq/mizzle-zed](https://github.com/mizzlehq/mizzle-zed) | 0 | Zed extension for .mizzle schema files (mizzle ORM) |
+| [tsotchke/zed-eshkol](https://github.com/tsotchke/zed-eshkol) | 0 | Eshkol language support for Zed (contributed by @LJGz) |
 | [khubaibeh/monochrome-dark-theme](https://github.com/khubaibeh/monochrome-dark-theme) | 0 | A nearly monochrome dark theme for Zed: grayscale code with blue declarations an... |
 | [Jeck0v/dark-aesthetic-zed-themes](https://github.com/Jeck0v/dark-aesthetic-zed-themes) | 0 | Dark Aesthetic Zed IDE Theme |
 | [lin-community/zed-lin](https://github.com/lin-community/zed-lin) | 0 | Lin programming language support for Zed (Tree-sitter grammar and lin lsp). |
@@ -88,8 +90,6 @@ cd website && npm install && npm run dev
 | [PHUMWIWAT/zed-fivem-redm-snippets](https://github.com/PHUMWIWAT/zed-fivem-redm-snippets) | 0 | A Zed extension for FiveM and RedM Lua: snippets while you type, plus CitizenFX ... |
 | [PHUMWIWAT/zed-esx-legacy-snippets](https://github.com/PHUMWIWAT/zed-esx-legacy-snippets) | 0 | ESX Legacy Lua snippets for the Zed editor: autocomplete for common ESX function... |
 | [justbtwlarp/zed-pixel-icon](https://github.com/justbtwlarp/zed-pixel-icon) | 1 | Pixel-art file and folder icons for the Zed project panel. |
-| [harena-mihaja/zed-42-header](https://github.com/harena-mihaja/zed-42-header) | 0 | 42 school file header for the Zed editor, powered by a small Rust language serve... |
-| [publi0/zed-cnab](https://github.com/publi0/zed-cnab) | 0 | Extensão para o editor Zed para ler, inspecionar nome/posição das colunas (1-bas... |
 
 ## Top starred (under 500)
 
@@ -121,6 +121,8 @@ cd website && npm install && npm run dev
 | Package | Stars | Last push | Description |
 |---|---|---|---|
 | [knurl-theme/zed](https://github.com/knurl-theme/zed) | 0 | 2026-12-20 | Mid-century modernism for the working desk. A light and dark... |
+| [mizzlehq/mizzle-zed](https://github.com/mizzlehq/mizzle-zed) | 0 | 2026-12-20 | Zed extension for .mizzle schema files (mizzle ORM) |
+| [tsotchke/zed-eshkol](https://github.com/tsotchke/zed-eshkol) | 0 | 2026-12-20 | Eshkol language support for Zed (contributed by @LJGz) |
 | [spork-run/zed-spork](https://github.com/spork-run/zed-spork) | 0 | 2026-12-20 | More tools than you can shake a fork or spoon at. Official S... |
 | [lin-community/zed-lin](https://github.com/lin-community/zed-lin) | 0 | 2026-12-20 | Lin programming language support for Zed (Tree-sitter gramma... |
 | [khubaibeh/monochrome-dark-theme](https://github.com/khubaibeh/monochrome-dark-theme) | 0 | 2026-12-20 | A nearly monochrome dark theme for Zed: grayscale code with ... |
@@ -138,13 +140,12 @@ cd website && npm install && npm run dev
 | [pataruco/zed-mjml](https://github.com/pataruco/zed-mjml) | 4 | 2026-12-19 | MJML syntax support for Zed |
 | [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 2 | 2026-12-19 | Zed extension that formats and lints HTML templates with djL... |
 | [FollowTheProcess/zed-txtar](https://github.com/FollowTheProcess/zed-txtar) | 1 | 2026-12-18 | A Zed extension providing syntax highlighting for txtar file... |
-| [sasindumendis/zed-material-refreshed-theme](https://github.com/sasindumendis/zed-material-refreshed-theme) | 0 | 2026-12-18 | Material Refreshed – an accessible, up-to-date take on Mater... |
-| [stuartaccent/claude-markers](https://github.com/stuartaccent/claude-markers) | 0 | 2026-12-18 | Inline {{ claude: ... }} markers for Zed, powered by Claude ... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-21T00:59 | 3 | 837 | 2615 |
 | 2026-12-20T18:44 | 3 | 835 | 2613 |
 | 2026-12-20T12:43 | 2 | 833 | 2610 |
 | 2026-12-20T06:44 | 3 | 830 | 2608 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-19T06:43 | 0 | 831 | 2603 |
 | 2026-12-19T00:48 | 1 | 831 | 2604 |
 | 2026-12-18T18:44 | 2 | 830 | 2603 |
-| 2026-12-18T12:43 | 0 | 834 | 2603 |
 
 ---
 
