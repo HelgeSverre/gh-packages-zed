@@ -127,7 +127,7 @@
     "name": "GDQuest/zed-gdscript",
     "url": "https://github.com/GDQuest/zed-gdscript",
     "description": "Zed support for the Godot game engine and the GDScript language",
-    "stars": 218,
+    "stars": 219,
     "forks": 27,
     "topics": [
       "code-editor",
@@ -139,7 +139,7 @@
     "language": "Tree-sitter Query",
     "license": "MIT",
     "created_at": "2024-02-26T18:14:41Z",
-    "updated_at": "2026-12-17T22:27:46Z",
+    "updated_at": "2026-12-22T03:24:36Z",
     "pushed_at": "2026-09-10T12:07:53Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
@@ -8212,13 +8212,13 @@
     "name": "zed-extensions/typst",
     "url": "https://github.com/zed-extensions/typst",
     "description": "Typst extension for zed",
-    "stars": 215,
+    "stars": 216,
     "forks": 24,
     "topics": [],
     "language": "Rust",
     "license": "Apache-2.0",
     "created_at": "2024-04-27T19:27:52Z",
-    "updated_at": "2026-12-15T09:13:27Z",
+    "updated_at": "2026-12-22T06:01:48Z",
     "pushed_at": "2026-08-22T09:27:03Z",
     "discovered_at": "2026-05-19T20:07:54.613Z",
     "official": false
@@ -17498,7 +17498,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-21T18:44:29Z",
+    "pushed_at": "2026-12-22T00:50:10Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -30912,7 +30912,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-04-30T15:29:50Z",
     "updated_at": "2026-11-07T10:28:41Z",
-    "pushed_at": "2026-12-19T03:39:28Z",
+    "pushed_at": "2026-12-22T02:48:22Z",
     "discovered_at": "2026-06-26T18:36:57.330Z",
     "official": false
   },
@@ -38630,7 +38630,7 @@
     "license": "MIT",
     "created_at": "2026-09-26T15:42:52Z",
     "updated_at": "2026-10-30T01:10:16Z",
-    "pushed_at": "2026-12-20T04:06:49Z",
+    "pushed_at": "2026-12-22T05:29:34Z",
     "discovered_at": "2026-09-26T18:48:00.642Z",
     "official": false
   },
@@ -39228,7 +39228,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-21T19:31:08Z",
+    "pushed_at": "2026-12-22T01:51:13Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -40676,7 +40676,7 @@
     "name": "thesimonho/kanagawa-paper",
     "url": "https://github.com/thesimonho/kanagawa-paper",
     "description": "🌊 Remixed Kanagawa colourschemes with muted colors.",
-    "stars": 412,
+    "stars": 413,
     "forks": 20,
     "topics": [
       "color-scheme",
@@ -40693,7 +40693,7 @@
     "language": "TypeScript",
     "license": "MIT",
     "created_at": "2024-06-02T08:11:44Z",
-    "updated_at": "2026-12-12T07:20:02Z",
+    "updated_at": "2026-12-22T03:23:08Z",
     "pushed_at": "2026-12-11T12:28:48Z",
     "discovered_at": "2026-10-18T01:13:08.292Z",
     "official": false
@@ -42273,7 +42273,7 @@
     "license": "MIT",
     "created_at": "2026-11-02T16:43:40Z",
     "updated_at": "2026-11-10T10:55:36Z",
-    "pushed_at": "2026-12-17T05:27:21Z",
+    "pushed_at": "2026-12-22T05:29:08Z",
     "discovered_at": "2026-11-04T18:44:22.632Z",
     "official": false
   },
@@ -42600,7 +42600,7 @@
     "license": "MIT",
     "created_at": "2026-11-02T13:18:49Z",
     "updated_at": "2026-12-21T09:10:06Z",
-    "pushed_at": "2026-12-21T00:05:17Z",
+    "pushed_at": "2026-12-22T02:31:31Z",
     "discovered_at": "2026-11-07T06:44:02.081Z",
     "official": false
   },
@@ -45880,7 +45880,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-12-08T18:02:31Z",
     "updated_at": "2026-12-21T23:16:06Z",
-    "pushed_at": "2026-12-22T00:37:52Z",
+    "pushed_at": "2026-12-22T01:11:44Z",
     "discovered_at": "2026-12-11T12:50:16.651Z",
     "official": false
   },
@@ -47433,9 +47433,30 @@
     "language": "Rust",
     "license": "MIT",
     "created_at": "2026-12-21T19:11:54Z",
-    "updated_at": "2026-12-21T22:16:29Z",
-    "pushed_at": "2026-12-22T00:20:52Z",
+    "updated_at": "2026-12-22T01:13:44Z",
+    "pushed_at": "2026-12-22T03:11:41Z",
     "discovered_at": "2026-12-22T00:49:44.343Z",
+    "official": false
+  },
+  "aisuyue/vscode-zed-ghostty-themes": {
+    "name": "AIsuyue/vscode-zed-ghostty-themes",
+    "url": "https://github.com/AIsuyue/vscode-zed-ghostty-themes",
+    "description": "5 MIT-licensed, WCAG 2.1 AA-verified color themes for VS Code, Zed (v0.2.0), and Ghostty + VS Code to Zed/Ghostty key mapping cheat sheet.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "color-scheme",
+      "ghostty",
+      "vscode-theme",
+      "wcag",
+      "zed-editor"
+    ],
+    "language": null,
+    "license": "MIT",
+    "created_at": "2026-12-22T02:33:11Z",
+    "updated_at": "2026-12-22T02:33:19Z",
+    "pushed_at": "2026-12-22T06:07:47Z",
+    "discovered_at": "2026-12-22T06:46:26.641Z",
     "official": false
   }
 }

@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2022** |
 | In official registry | 1380 |
 | Discovered via topics | 642 |
-| Last updated | 2026-12-22 00:49 UTC |
+| Last updated | 2026-12-22 06:46 UTC |
 
 ### By capability
 
@@ -101,8 +101,8 @@ cd website && npm install && npm run dev
 | [oxc-project/oxc-zed](https://github.com/oxc-project/oxc-zed) | 256 | Oxc extension for Zed |
 | [catppuccin/zed-icons](https://github.com/catppuccin/zed-icons) | 240 | 🦊 Soothing pastel icons for Zed |
 | [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 227 | Zed plugin for automatic time tracking and metrics generated from your programmi... |
-| [GDQuest/zed-gdscript](https://github.com/GDQuest/zed-gdscript) | 218 | Zed support for the Godot game engine and the GDScript language |
-| [zed-extensions/typst](https://github.com/zed-extensions/typst) | 215 | Typst extension for zed |
+| [GDQuest/zed-gdscript](https://github.com/GDQuest/zed-gdscript) | 219 | Zed support for the Godot game engine and the GDScript language |
+| [zed-extensions/typst](https://github.com/zed-extensions/typst) | 216 | Typst extension for zed |
 | [zed-extensions/tsgo](https://github.com/zed-extensions/tsgo) | 207 | Extension for Zed to support TypeScript Native |
 | [cange/nightfox.zed](https://github.com/cange/nightfox.zed) | 199 | 🦊 Zed editor theme ported from Neovim |
 | [zed-extensions/postgres-context-server](https://github.com/zed-extensions/postgres-context-server) | 198 | An extension providing a Model Context Server extension for PostgreSQL |
@@ -145,6 +145,7 @@ cd website && npm install && npm run dev
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-22T06:46 | 1 | 845 | 2622 |
 | 2026-12-22T00:49 | 2 | 843 | 2621 |
 | 2026-12-21T18:43 | 3 | 841 | 2619 |
 | 2026-12-21T12:44 | 2 | 839 | 2616 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-20T12:43 | 2 | 833 | 2610 |
 | 2026-12-20T06:44 | 3 | 830 | 2608 |
 | 2026-12-20T00:48 | 0 | 832 | 2606 |
-| 2026-12-19T18:43 | 1 | 831 | 2606 |
 
 ---
 
