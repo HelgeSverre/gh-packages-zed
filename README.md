@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2022** |
 | In official registry | 1380 |
 | Discovered via topics | 642 |
-| Last updated | 2026-12-22 06:46 UTC |
+| Last updated | 2026-12-22 12:43 UTC |
 
 ### By capability
 
@@ -73,7 +73,7 @@ cd website && npm install && npm run dev
 | [leosunmo/zed-hk-pkl](https://github.com/leosunmo/zed-hk-pkl) | 0 | Zed extension for hk editor diagnostics and formatting via hk lsp, plus Pkl lang... |
 | [MithunWijayasiri/playwright-zed-extension](https://github.com/MithunWijayasiri/playwright-zed-extension) | 0 | Playwright snippets and tasks for Zed. |
 | [mizzlehq/mizzle-zed](https://github.com/mizzlehq/mizzle-zed) | 0 | Zed extension for .mizzle schema files (mizzle ORM) |
-| [tsotchke/zed-eshkol](https://github.com/tsotchke/zed-eshkol) | 0 | Eshkol language support for Zed (contributed by @LJGz) |
+| [tsotchke/zed-eshkol](https://github.com/tsotchke/zed-eshkol) | 1 | Eshkol language support for Zed (contributed by @LJGz) |
 | [khubaibeh/monochrome-dark-theme](https://github.com/khubaibeh/monochrome-dark-theme) | 0 | A nearly monochrome dark theme for Zed: grayscale code with blue declarations an... |
 | [Jeck0v/dark-aesthetic-zed-themes](https://github.com/Jeck0v/dark-aesthetic-zed-themes) | 0 | Dark Aesthetic Zed IDE Theme |
 | [lin-community/zed-lin](https://github.com/lin-community/zed-lin) | 0 | Lin programming language support for Zed (Tree-sitter grammar and lin lsp). |
@@ -120,6 +120,7 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2026-12-22 | True Dark Theme for Zed IDE |
 | [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 25 | 2026-12-21 | Spring Boot language intelligence for Zed, powered by the of... |
 | [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-21 | Phalcon Volt template support for Zed: syntax highlighting a... |
 | [DmitrySkibitsky/zed-blade-html](https://github.com/DmitrySkibitsky/zed-blade-html) | 0 | 2026-12-21 | Zed extension: HTML completion, hover and linked tag editing... |
@@ -127,11 +128,10 @@ cd website && npm install && npm run dev
 | [BrankoSlavkov/astryx](https://github.com/BrankoSlavkov/astryx) | 0 | 2026-12-21 | Theme for all the people who code in deep dark spaces |
 | [MithunWijayasiri/playwright-zed-extension](https://github.com/MithunWijayasiri/playwright-zed-extension) | 0 | 2026-12-21 | Playwright snippets and tasks for Zed. |
 | [knurl-theme/zed](https://github.com/knurl-theme/zed) | 0 | 2026-12-21 | Mid-century modernism for the working desk. A light and dark... |
-| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2026-12-21 | True Dark Theme for Zed IDE |
 | [nott-theme/zed](https://github.com/nott-theme/zed) | 0 | 2026-12-21 | NOTT theme for Zed |
 | [qoretechnologies/zed-qore](https://github.com/qoretechnologies/zed-qore) | 0 | 2026-12-21 | Qore language extension for Zed (tree-sitter-qore + QLS) |
 | [mizzlehq/mizzle-zed](https://github.com/mizzlehq/mizzle-zed) | 0 | 2026-12-20 | Zed extension for .mizzle schema files (mizzle ORM) |
-| [tsotchke/zed-eshkol](https://github.com/tsotchke/zed-eshkol) | 0 | 2026-12-20 | Eshkol language support for Zed (contributed by @LJGz) |
+| [tsotchke/zed-eshkol](https://github.com/tsotchke/zed-eshkol) | 1 | 2026-12-20 | Eshkol language support for Zed (contributed by @LJGz) |
 | [spork-run/zed-spork](https://github.com/spork-run/zed-spork) | 0 | 2026-12-20 | More tools than you can shake a fork or spoon at. Official S... |
 | [lin-community/zed-lin](https://github.com/lin-community/zed-lin) | 0 | 2026-12-20 | Lin programming language support for Zed (Tree-sitter gramma... |
 | [khubaibeh/monochrome-dark-theme](https://github.com/khubaibeh/monochrome-dark-theme) | 0 | 2026-12-20 | A nearly monochrome dark theme for Zed: grayscale code with ... |
@@ -145,6 +145,7 @@ cd website && npm install && npm run dev
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-22T12:43 | 1 | 846 | 2623 |
 | 2026-12-22T06:46 | 1 | 845 | 2622 |
 | 2026-12-22T00:49 | 2 | 843 | 2621 |
 | 2026-12-21T18:43 | 3 | 841 | 2619 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-20T18:44 | 3 | 835 | 2613 |
 | 2026-12-20T12:43 | 2 | 833 | 2610 |
 | 2026-12-20T06:44 | 3 | 830 | 2608 |
-| 2026-12-20T00:48 | 0 | 832 | 2606 |
 
 ---
 

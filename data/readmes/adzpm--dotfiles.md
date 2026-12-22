@@ -1,0 +1,95 @@
+# dotfiles
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.svg">
+    <img src=".github/assets/banner-light.svg" width="830" alt="dotfiles: The personal configs I use every day">
+  </picture>
+  <br>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/adzpm/dotfiles?color=EEEEFB&amp;label=license&amp;labelColor=1A1AC8&amp;style=flat-square" alt="License"></a>
+  <a href="zed"><img src="https://img.shields.io/badge/editor-Zed-EEEEFB?labelColor=1A1AC8&amp;style=flat-square" alt="editor: Zed"></a>
+  <a href="iterm2"><img src="https://img.shields.io/badge/terminal-iTerm2-EEEEFB?labelColor=1A1AC8&amp;style=flat-square" alt="terminal: iTerm2"></a>
+  <a href="zsh"><img src="https://img.shields.io/badge/shell-zsh-EEEEFB?labelColor=1A1AC8&amp;style=flat-square" alt="shell: zsh"></a>
+</p>
+
+These are my personal configs, the ones I use every day on my Mac. One
+folder per program, plain files, no secrets. Take the whole thing or
+just the lines you like.
+
+```sh
+git clone https://github.com/adzpm/dotfiles.git
+cd dotfiles
+```
+
+Then copy the files of a program to the place in the table. They replace
+yours, so keep a copy first.
+
+## What is inside
+
+| Folder | Program | Goes to |
+|---|---|---|
+| [`zed`](zed) | [Zed](https://zed.dev), dressed as a JetBrains IDE | `~/.config/zed/` |
+| [`iterm2`](iterm2) | [iTerm2](https://iterm2.com): profiles and window look | see [below](#iterm2) |
+| [`zsh`](zsh) | zsh with [Oh My Zsh](https://ohmyz.sh) and [Powerlevel10k](https://github.com/romkatv/powerlevel10k) | `~/` |
+
+## Zed
+
+- **Look**: JetBrains Islands themes and New UI icons, light and dark
+  with the system.
+- **Habits**: the JetBrains keymap, panels where IntelliJ keeps them,
+  autosave when the focus leaves the file.
+- **Go**: gopls and golangci-lint, with the linter's remarks in the code.
+- **Languages**: Go templates, Vue, Svelte, Kotlin, Java, Ruby, Docker,
+  SQL and a few more.
+
+Zed installs the extensions by itself on the next start, and the fonts
+(Menlo and the system one) come with macOS. The one thing to install by
+hand is [golangci-lint](https://golangci-lint.run), version 2, for Go.
+
+## iTerm2
+
+- **Window**: a regular title bar to drag it by, tabs on the left.
+- **Profile**: light and dark colours with the system, 50,000 lines of
+  scrollback, Option and Command with the arrows move by word and line.
+- **Font**: Menlo, which comes with macOS.
+- **Bell**: a flash, no sound.
+- **Hotkey window**: a second profile that drops down on a double tap of
+  a modifier key.
+
+```sh
+mkdir -p ~/Library/Application\ Support/iTerm2/DynamicProfiles
+cp iterm2/profiles.json ~/Library/Application\ Support/iTerm2/DynamicProfiles/
+./iterm2/defaults.sh   # with iTerm2 closed, from another terminal
+```
+
+The profile sets the locale to `ru_RU.UTF-8`; change `Custom Locale` to
+have yours.
+
+## zsh
+
+The prompt is Powerlevel10k, one lean line. Oh My Zsh brings the git
+aliases, suggestions from the history and syntax colours.
+
+```sh
+brew install powerlevel10k   # after Oh My Zsh itself
+git clone https://github.com/zsh-users/zsh-autosuggestions ~/.oh-my-zsh/custom/plugins/zsh-autosuggestions
+git clone https://github.com/zsh-users/zsh-syntax-highlighting ~/.oh-my-zsh/custom/plugins/zsh-syntax-highlighting
+cp zsh/.zshrc zsh/.zshenv zsh/.zprofile zsh/.p10k.zsh ~/
+```
+
+Some lines are about this Mac only: the Android SDK, Flutter, Go,
+`KUBECONFIG` and paths under `/Users/adzpm`. Drop the ones you do not
+need.
+
+## Feedback
+
+Questions and better ideas go to the
+[issues](https://github.com/adzpm/dotfiles/issues).
+
+## License
+
+[MIT](LICENSE)
+
+---
+
+<a href="https://adz.pm"><img src=".github/assets/footer.svg" alt="adzpm · adz.pm"></a>
