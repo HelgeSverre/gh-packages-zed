@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2022** |
 | In official registry | 1380 |
 | Discovered via topics | 642 |
-| Last updated | 2026-12-21 18:43 UTC |
+| Last updated | 2026-12-22 00:49 UTC |
 
 ### By capability
 
@@ -120,8 +120,10 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
-| [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-21 | Phalcon Volt template support for Zed: syntax highlighting a... |
 | [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 25 | 2026-12-21 | Spring Boot language intelligence for Zed, powered by the of... |
+| [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-21 | Phalcon Volt template support for Zed: syntax highlighting a... |
+| [DmitrySkibitsky/zed-blade-html](https://github.com/DmitrySkibitsky/zed-blade-html) | 0 | 2026-12-21 | Zed extension: HTML completion, hover and linked tag editing... |
+| [DmitrySkibitsky/zed-laravel-query](https://github.com/DmitrySkibitsky/zed-laravel-query) | 0 | 2026-12-21 | Zed extension for Laravel: database-aware completion, hover,... |
 | [BrankoSlavkov/astryx](https://github.com/BrankoSlavkov/astryx) | 0 | 2026-12-21 | Theme for all the people who code in deep dark spaces |
 | [MithunWijayasiri/playwright-zed-extension](https://github.com/MithunWijayasiri/playwright-zed-extension) | 0 | 2026-12-21 | Playwright snippets and tasks for Zed. |
 | [knurl-theme/zed](https://github.com/knurl-theme/zed) | 0 | 2026-12-21 | Mid-century modernism for the working desk. A light and dark... |
@@ -138,13 +140,12 @@ cd website && npm install && npm run dev
 | [casoon/zed-godot-enhanced](https://github.com/casoon/zed-godot-enhanced) | 3 | 2026-12-20 | Godot support for the Zed editor: GDScript and GDShader lang... |
 | [wiroai/Wiro-Zed](https://github.com/wiroai/Wiro-Zed) | 0 | 2026-12-19 | Wiro AI MCP server for the Zed editor: search, price and run... |
 | [0xdea/zed-highlight](https://github.com/0xdea/zed-highlight) | 6 | 2026-12-19 | A Zed extension that allows to highlight all occurrences of ... |
-| [thoriqakbar0/fsl-lsp](https://github.com/thoriqakbar0/fsl-lsp) | 0 | 2026-12-19 | Pre-alpha FSL grammar, Zed extension, and language-server in... |
-| [pataruco/zed-mjml](https://github.com/pataruco/zed-mjml) | 4 | 2026-12-19 | MJML syntax support for Zed |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-22T00:49 | 2 | 843 | 2621 |
 | 2026-12-21T18:43 | 3 | 841 | 2619 |
 | 2026-12-21T12:44 | 2 | 839 | 2616 |
 | 2026-12-21T06:52 | 0 | 840 | 2614 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-20T06:44 | 3 | 830 | 2608 |
 | 2026-12-20T00:48 | 0 | 832 | 2606 |
 | 2026-12-19T18:43 | 1 | 831 | 2606 |
-| 2026-12-19T12:43 | 2 | 830 | 2605 |
 
 ---
 
