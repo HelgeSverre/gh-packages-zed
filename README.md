@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2022** |
 | In official registry | 1380 |
 | Discovered via topics | 642 |
-| Last updated | 2026-12-22 12:43 UTC |
+| Last updated | 2026-12-22 18:44 UTC |
 
 ### By capability
 
@@ -120,14 +120,15 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [knurl-theme/zed](https://github.com/knurl-theme/zed) | 0 | 2026-12-22 | Mid-century modernism for the working desk. A light and dark... |
+| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 2 | 2026-12-22 | Zed extension that formats and lints HTML templates with djL... |
+| [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 25 | 2026-12-22 | Spring Boot language intelligence for Zed, powered by the of... |
 | [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2026-12-22 | True Dark Theme for Zed IDE |
-| [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 25 | 2026-12-21 | Spring Boot language intelligence for Zed, powered by the of... |
 | [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-21 | Phalcon Volt template support for Zed: syntax highlighting a... |
 | [DmitrySkibitsky/zed-blade-html](https://github.com/DmitrySkibitsky/zed-blade-html) | 0 | 2026-12-21 | Zed extension: HTML completion, hover and linked tag editing... |
 | [DmitrySkibitsky/zed-laravel-query](https://github.com/DmitrySkibitsky/zed-laravel-query) | 0 | 2026-12-21 | Zed extension for Laravel: database-aware completion, hover,... |
 | [BrankoSlavkov/astryx](https://github.com/BrankoSlavkov/astryx) | 0 | 2026-12-21 | Theme for all the people who code in deep dark spaces |
 | [MithunWijayasiri/playwright-zed-extension](https://github.com/MithunWijayasiri/playwright-zed-extension) | 0 | 2026-12-21 | Playwright snippets and tasks for Zed. |
-| [knurl-theme/zed](https://github.com/knurl-theme/zed) | 0 | 2026-12-21 | Mid-century modernism for the working desk. A light and dark... |
 | [nott-theme/zed](https://github.com/nott-theme/zed) | 0 | 2026-12-21 | NOTT theme for Zed |
 | [qoretechnologies/zed-qore](https://github.com/qoretechnologies/zed-qore) | 0 | 2026-12-21 | Qore language extension for Zed (tree-sitter-qore + QLS) |
 | [mizzlehq/mizzle-zed](https://github.com/mizzlehq/mizzle-zed) | 0 | 2026-12-20 | Zed extension for .mizzle schema files (mizzle ORM) |
@@ -139,12 +140,12 @@ cd website && npm install && npm run dev
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-20 | Zed editor support for Carve, a modern light markup language |
 | [casoon/zed-godot-enhanced](https://github.com/casoon/zed-godot-enhanced) | 3 | 2026-12-20 | Godot support for the Zed editor: GDScript and GDShader lang... |
 | [wiroai/Wiro-Zed](https://github.com/wiroai/Wiro-Zed) | 0 | 2026-12-19 | Wiro AI MCP server for the Zed editor: search, price and run... |
-| [0xdea/zed-highlight](https://github.com/0xdea/zed-highlight) | 6 | 2026-12-19 | A Zed extension that allows to highlight all occurrences of ... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-22T18:44 | 0 | 846 | 2623 |
 | 2026-12-22T12:43 | 1 | 846 | 2623 |
 | 2026-12-22T06:46 | 1 | 845 | 2622 |
 | 2026-12-22T00:49 | 2 | 843 | 2621 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-21T00:59 | 3 | 837 | 2615 |
 | 2026-12-20T18:44 | 3 | 835 | 2613 |
 | 2026-12-20T12:43 | 2 | 833 | 2610 |
-| 2026-12-20T06:44 | 3 | 830 | 2608 |
 
 ---
 
