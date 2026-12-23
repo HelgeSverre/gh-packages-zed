@@ -1,0 +1,171 @@
+<!DOCTYPE html><html lang="en" class="h-full antialiased"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Miasma - Zed Extension Safari</title><meta name="description" content="Miasma theme for the Zed editor: dark, earthy greens, browns and sand. Port of xero/miasma.nvim"><link rel="canonical" href="https://helgesverre.github.io/gh-packages-zed/package/NicholasKrupenin/miasma-zed/"><!-- Open Graph --><meta property="og:type" content="website"><meta property="og:title" content="Miasma - Zed Extension Safari"><meta property="og:description" content="Miasma theme for the Zed editor: dark, earthy greens, browns and sand. Port of xero/miasma.nvim"><meta property="og:url" content="https://helgesverre.github.io/gh-packages-zed/package/NicholasKrupenin/miasma-zed/"><meta property="og:image" content="https://helgesverre.github.io/gh-packages-zed/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Zed Extension Safari"><!-- Twitter Card --><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Miasma - Zed Extension Safari"><meta name="twitter:description" content="Miasma theme for the Zed editor: dark, earthy greens, browns and sand. Port of xero/miasma.nvim"><meta name="twitter:image" content="https://helgesverre.github.io/gh-packages-zed/og-image.png"><link rel="icon" type="image/png" href="/gh-packages-zed/favicon.png"><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="animate"><script type="module" src="/gh-packages-zed/_astro/ClientRouter.astro_astro_type_script_index_0_lang.ClVLs1kt.js"></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Miasma","description":"Miasma theme for the Zed editor: dark, earthy greens, browns and sand. Port of xero/miasma.nvim","applicationCategory":"DeveloperApplication","operatingSystem":"macOS, Linux, Windows","url":"https://zed.dev/extensions/miasma-theme","codeRepository":"https://github.com/NicholasKrupenin/miasma-zed","author":[{"@type":"Person","name":"Nicholas Krupenin"}],"softwareVersion":"0.1.0","license":"MIT","keywords":"theme","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script><script>
+        (function () {
+            try {
+                var params = new URLSearchParams(window.location.search);
+                var override = params.get('zed-theme');
+                var stored = localStorage.getItem('zed-theme');
+                var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+                var theme = (override === 'light' || override === 'dark')
+                    ? override
+                    : (stored || (prefersDark ? 'dark' : 'light'));
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'light');
+            }
+        })();
+    </script><link rel="stylesheet" href="/gh-packages-zed/_astro/Layout.CGDlMdWE.css"><script type="module" src="/gh-packages-zed/_astro/page.B8i1Zz-u.js"></script></head> <body class="flex h-full flex-col scroll-smooth" style="background:var(--zed-bg);color:var(--zed-text);"> <a href="#main" class="skip-to-content">Skip to content</a> <button id="theme-toggle" type="button" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode" data-astro-transition-persist="astro-fhchcgd7-1"> <svg class="theme-toggle-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <circle cx="12" cy="12" r="4"></circle> <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path> </svg> <svg class="theme-toggle-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path> </svg> </button>  <script type="application/json" id="pkg-extras">{"url":"https://github.com/NicholasKrupenin/miasma-zed","language":null,"license":"MIT","topics":["colorscheme","dark-theme","miasma","theme","zed","zed-extension","zed-theme"],"extension":{"authors":["Nicholas Krupenin"],"schema_version":1}}</script> <header class="zed-grid relative" style="border-bottom:1px solid var(--zed-border);"> <div class="max-w-6xl mx-auto px-4 py-8 sm:px-6 lg:px-8"> <nav class="text-sm font-mono mb-10"> <a href="/gh-packages-zed" class="transition hover:underline" style="color:var(--zed-blue-deep);">← All extensions</a> </nav> <div class="max-w-3xl mx-auto text-center"> <div class="font-mono text-xs mb-3" style="color:var(--zed-muted);"> NicholasKrupenin/miasma-zed </div> <h1 class="text-4xl sm:text-5xl font-semibold break-words leading-tight tracking-tight" style="color:var(--zed-blue-deep);"> Miasma </h1> <p class="mt-4 text-base sm:text-lg text-pretty" style="color:var(--zed-text-muted);"> Miasma: a dark, earthy theme with greens, browns and sand, ported from xero/miasma.nvim </p> <div class="mt-5 flex flex-wrap items-center justify-center gap-2"> <span class="cat-badge" data-cat="theme">Theme</span> </div> </div> </div> </header> <main id="main" class="flex-1 max-w-6xl mx-auto w-full px-4 py-8 sm:px-6 lg:px-8"> <div class="grid gap-6 lg:grid-cols-[320px_minmax(0,1fr)] lg:items-start"> <aside class="rounded-lg p-5 lg:sticky lg:top-6" style="background:var(--zed-surface);border:1px solid var(--zed-border);"> <div class="flex flex-col gap-3"> <a href="https://zed.dev/extensions/miasma-theme" target="_blank" rel="noopener" class="zed-btn-primary inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md text-sm font-medium">
+Open on zed.dev
+<span aria-hidden="true">↗</span> </a> <a href="https://github.com/NicholasKrupenin/miasma-zed" target="_blank" rel="noopener" class="zed-btn-ghost inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md text-sm font-medium"> <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"> <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path> </svg>
+View source
+</a> </div> <h2 class="mt-6 text-xs uppercase font-mono" style="color:var(--zed-muted);">Details</h2> <dl class="mt-3"> <div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Version</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">v0.1.0</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Extension ID</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">miasma-theme</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">License</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">MIT</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Stars</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">0</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Updated</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">2h ago</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Schema</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">v1</dd> </div> <div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Authors</dt> <dd class="mt-1 text-sm" style="color:var(--zed-text);">Nicholas Krupenin</dd> </div> </dl>  <h2 class="mt-5 text-xs uppercase font-mono" style="color:var(--zed-muted);">Topics</h2> <div class="mt-3 flex flex-wrap gap-1.5"> <span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> colorscheme </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> dark-theme </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> miasma </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> theme </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> zed </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> zed-extension </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> zed-theme </span> </div>  </aside> <section class="min-w-0 rounded-lg p-5 sm:p-7" style="background:var(--zed-surface);border:1px solid var(--zed-border);"> <article class="prose readme-prose max-w-none"><h1 id="user-content-miasma-for-zed"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#miasma-for-zed"><span class="heading-anchor-icon">#</span></a>Miasma for Zed</h1>
+<p>A port of <a href="https://github.com/xero/miasma.nvim">miasma.nvim</a> by <a href="https://github.com/xero">xero</a> to the
+<a href="https://zed.dev">Zed</a> editor: a dark theme in muted greens, browns and sand, inspired by the woods.</p>
+<p>The syntax colors follow the original Vim colorscheme group by group (keywords, strings, functions, types,
+constants…), so code looks the same as in Neovim. The editor UI (panels, tabs, status bar) is built from the
+same palette.</p>
+<p>The theme family contains:</p>
+<ul>
+<li><strong>Miasma</strong>: dark, the port itself.</li>
+<li><strong>Miasma Light</strong>: an extra light variant made from the same palette. Miasma has no light theme upstream.</li>
+</ul>
+<h2 id="user-content-palette"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#palette"><span class="heading-anchor-icon">#</span></a>Palette</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Role</th><th>Color</th></tr></thead><tbody><tr><td>Background</td><td><code>#222222</code></td></tr><tr><td>Panels</td><td><code>#1a1a1a</code> / <code>#1c1c1c</code></td></tr><tr><td>Foreground, variables</td><td><code>#d7c483</code></td></tr><tr><td>Keywords</td><td><code>#5f875f</code> (bold)</td></tr><tr><td>Functions, types</td><td><code>#78834b</code> (types bold)</td></tr><tr><td>Numbers</td><td><code>#78824b</code></td></tr><tr><td>Strings</td><td><code>#685742</code></td></tr><tr><td>Constants, specials</td><td><code>#bb7744</code></td></tr><tr><td>Titles, errors</td><td><code>#b36d43</code></td></tr><tr><td>Accent</td><td><code>#c9a554</code></td></tr><tr><td>Comments</td><td><code>#666666</code></td></tr></tbody></table>
+<h2 id="user-content-installation"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#installation"><span class="heading-anchor-icon">#</span></a>Installation</h2>
+<h3 id="user-content-from-the-zed-extension-gallery"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#from-the-zed-extension-gallery"><span class="heading-anchor-icon">#</span></a>From the Zed extension gallery</h3>
+<ol>
+<li>Open the command palette and run <code>zed: extensions</code>.</li>
+<li>Search for <strong>Miasma</strong> and click <strong>Install</strong>.</li>
+<li>Run <code>theme selector: toggle</code> and pick <strong>Miasma</strong>.</li>
+</ol>
+<h3 id="user-content-manually"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#manually"><span class="heading-anchor-icon">#</span></a>Manually</h3>
+<p>Copy <code>themes/miasma.json</code> to <code>~/.config/zed/themes/</code> (on macOS too), then pick <strong>Miasma</strong> with
+<code>theme selector: toggle</code>.</p>
+<h3 id="user-content-as-a-development-extension"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#as-a-development-extension"><span class="heading-anchor-icon">#</span></a>As a development extension</h3>
+<p>Clone this repository, run <code>zed: install dev extension</code> from the command palette and select the cloned
+folder.</p>
+<p>To make it your default theme, add this to <code>settings.json</code>:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">{</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">  "theme"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">    "mode"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"system"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">    "dark"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"Miasma"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">    "light"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"Miasma Light"</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+<h2 id="user-content-mapping-from-vim"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#mapping-from-vim"><span class="heading-anchor-icon">#</span></a>Mapping from Vim</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Vim group</th><th>Zed syntax</th></tr></thead><tbody><tr><td><code>Normal</code>, <code>Identifier</code></td><td><code>variable</code>, <code>property</code>, <code>variable.parameter</code></td></tr><tr><td><code>Keyword</code>, <code>Statement</code></td><td><code>keyword</code>, <code>label</code>, <code>preproc</code></td></tr><tr><td><code>Function</code>, <code>Type</code></td><td><code>function</code>, <code>function.method</code>, <code>type</code>, <code>attribute</code></td></tr><tr><td><code>String</code></td><td><code>string</code></td></tr><tr><td><code>Number</code> / <code>Boolean</code></td><td><code>number</code> / <code>boolean</code></td></tr><tr><td><code>Constant</code>, <code>Special</code></td><td><code>constant</code>, <code>constructor</code>, <code>tag</code>, <code>string.escape</code>, <code>function.builtin</code></td></tr><tr><td><code>Delimiter</code></td><td><code>operator</code>, <code>punctuation</code></td></tr><tr><td><code>Title</code></td><td><code>title</code></td></tr><tr><td><code>Comment</code></td><td><code>comment</code>, <code>text.literal</code></td></tr></tbody></table>
+<h2 id="user-content-credits"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#credits"><span class="heading-anchor-icon">#</span></a>Credits</h2>
+<p>The original colorscheme is © <a href="https://github.com/xero">xero</a>, released under CC0 1.0. Ports to other
+apps are listed in the <a href="https://github.com/xero/miasma.nvim/tree/main/extras">miasma.nvim extras</a>.</p>
+<h2 id="user-content-license"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#license"><span class="heading-anchor-icon">#</span></a>License</h2>
+<p><a href="https://github.com/NicholasKrupenin/miasma-zed/blob/HEAD/LICENSE" target="_blank" rel="noopener">MIT</a></p></article> </section> </div> </main> <footer class="mt-auto zed-blue-band"> <div class="max-w-6xl mx-auto px-4 py-6 sm:px-6 lg:px-8 text-sm" style="color:var(--zed-on-accent-muted);"> <a href="/gh-packages-zed" class="hover:underline transition" style="color:white;">
+← Back to extension list
+</a> </div> </footer>  <script>
+    (function () {
+        var btn = document.getElementById('theme-toggle');
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+            var current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+            var next = current === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', next);
+            try { localStorage.setItem('zed-theme', next); } catch (e) {}
+        });
+    })();
+</script> </body> </html>

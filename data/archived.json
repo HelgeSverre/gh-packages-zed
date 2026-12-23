@@ -2039,5 +2039,49 @@
     "official": false,
     "archived_at": "2026-12-23T00:50:39.426Z",
     "archive_reason": "Stale: not seen in search results and last pushed 706 days ago"
+  },
+  "marlenamakosza/stremdeck-zed": {
+    "name": "MarlenaMakosza/Stremdeck-zed",
+    "url": "https://github.com/MarlenaMakosza/Stremdeck-zed",
+    "description": "Control Zed editor from your Stream Deck. Enhanced workflow with file navigation, terminal toggle, and build commands.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "streamdeck",
+      "streamdeck-plugin",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "created_at": "2025-08-11T17:25:15Z",
+    "updated_at": "2026-11-22T19:55:12Z",
+    "pushed_at": "2025-11-09T16:05:16Z",
+    "discovered_at": "2026-05-19T19:19:12.409Z",
+    "official": false,
+    "archived_at": "2026-12-23T06:46:27.745Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 408 days ago"
+  },
+  "davis-3450/zed-theme": {
+    "name": "Davis-3450/zed-theme",
+    "url": "https://github.com/Davis-3450/zed-theme",
+    "description": "A theme template for the zed editor.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "template",
+      "zed",
+      "zed-extension",
+      "zed-the"
+    ],
+    "language": null,
+    "license": "MIT",
+    "created_at": "2025-11-04T02:27:05Z",
+    "updated_at": "2025-11-04T04:29:33Z",
+    "pushed_at": "2025-11-04T04:17:35Z",
+    "discovered_at": "2026-05-19T19:19:12.409Z",
+    "official": false,
+    "archived_at": "2026-12-23T06:46:27.745Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 414 days ago"
   }
 }

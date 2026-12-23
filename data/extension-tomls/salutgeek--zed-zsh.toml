@@ -1,0 +1,11 @@
+id = "zsh"
+name = "Zsh"
+description = "Zsh syntax highlighting and language support."
+version = "0.1.0"
+schema_version = 1
+authors = ["salutgeek"]
+repository = "https://github.com/salutgeek/zed-zsh"
+
+[grammars.zsh]
+repository = "https://github.com/georgeharker/tree-sitter-zsh"
+rev = "77eee01fa3226133e7ae49c2297de558ebb75df0"

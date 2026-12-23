@@ -4016,26 +4016,6 @@
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false
   },
-  "marlenamakosza/stremdeck-zed": {
-    "name": "MarlenaMakosza/Stremdeck-zed",
-    "url": "https://github.com/MarlenaMakosza/Stremdeck-zed",
-    "description": "Control Zed editor from your Stream Deck. Enhanced workflow with file navigation, terminal toggle, and build commands.",
-    "stars": 0,
-    "forks": 0,
-    "topics": [
-      "streamdeck",
-      "streamdeck-plugin",
-      "zed",
-      "zed-extension"
-    ],
-    "language": "JavaScript",
-    "license": "MIT",
-    "created_at": "2025-08-11T17:25:15Z",
-    "updated_at": "2026-11-22T19:55:12Z",
-    "pushed_at": "2025-11-09T16:05:16Z",
-    "discovered_at": "2026-05-19T19:19:12.409Z",
-    "official": false
-  },
   "blacktop/zed-objc": {
     "name": "blacktop/zed-objc",
     "url": "https://github.com/blacktop/zed-objc",
@@ -4051,26 +4031,6 @@
     "created_at": "2025-11-05T05:18:41Z",
     "updated_at": "2026-09-24T21:43:14Z",
     "pushed_at": "2026-09-24T21:43:10Z",
-    "discovered_at": "2026-05-19T19:19:12.409Z",
-    "official": false
-  },
-  "davis-3450/zed-theme": {
-    "name": "Davis-3450/zed-theme",
-    "url": "https://github.com/Davis-3450/zed-theme",
-    "description": "A theme template for the zed editor.",
-    "stars": 0,
-    "forks": 0,
-    "topics": [
-      "template",
-      "zed",
-      "zed-extension",
-      "zed-the"
-    ],
-    "language": null,
-    "license": "MIT",
-    "created_at": "2025-11-04T02:27:05Z",
-    "updated_at": "2025-11-04T04:29:33Z",
-    "pushed_at": "2025-11-04T04:17:35Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false
   },
@@ -6342,7 +6302,7 @@
     "name": "wnkz/monoglow.nvim",
     "url": "https://github.com/wnkz/monoglow.nvim",
     "description": "🎆 A dark, mostly monochrome colorscheme with a touch of glowing.",
-    "stars": 179,
+    "stars": 180,
     "forks": 13,
     "topics": [
       "ghostty-theme",
@@ -6356,7 +6316,7 @@
     "language": "Lua",
     "license": "Apache-2.0",
     "created_at": "2024-10-05T14:40:58Z",
-    "updated_at": "2026-12-22T17:25:02Z",
+    "updated_at": "2026-12-23T03:52:37Z",
     "pushed_at": "2026-04-18T14:33:26Z",
     "discovered_at": "2026-05-19T19:54:12.054Z",
     "official": false
@@ -17498,7 +17458,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-22T18:44:49Z",
+    "pushed_at": "2026-12-23T00:51:21Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -39213,7 +39173,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-22T21:32:22Z",
+    "pushed_at": "2026-12-23T01:43:30Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -39709,7 +39669,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-10-06T03:31:12Z",
     "updated_at": "2026-12-02T23:41:15Z",
-    "pushed_at": "2026-12-16T19:31:24Z",
+    "pushed_at": "2026-12-23T04:17:37Z",
     "discovered_at": "2026-10-06T12:56:24.959Z",
     "official": false
   },
@@ -41052,7 +41012,7 @@
     "license": "MIT",
     "created_at": "2026-10-22T04:47:26Z",
     "updated_at": "2026-11-11T01:25:40Z",
-    "pushed_at": "2026-12-22T07:52:59Z",
+    "pushed_at": "2026-12-23T04:00:43Z",
     "discovered_at": "2026-10-23T18:50:43.969Z",
     "official": false
   },
@@ -41589,7 +41549,7 @@
     "license": "MIT",
     "created_at": "2026-10-29T09:01:07Z",
     "updated_at": "2026-10-29T11:51:50Z",
-    "pushed_at": "2026-12-10T11:23:49Z",
+    "pushed_at": "2026-12-23T04:03:31Z",
     "discovered_at": "2026-10-29T12:46:50.748Z",
     "official": false
   },
@@ -42258,7 +42218,7 @@
     "license": "MIT",
     "created_at": "2026-11-02T16:43:40Z",
     "updated_at": "2026-11-10T10:55:36Z",
-    "pushed_at": "2026-12-22T05:29:08Z",
+    "pushed_at": "2026-12-23T05:27:53Z",
     "discovered_at": "2026-11-04T18:44:22.632Z",
     "official": false
   },
@@ -42585,7 +42545,7 @@
     "license": "MIT",
     "created_at": "2026-11-02T13:18:49Z",
     "updated_at": "2026-12-21T09:10:06Z",
-    "pushed_at": "2026-12-22T02:31:31Z",
+    "pushed_at": "2026-12-23T00:56:55Z",
     "discovered_at": "2026-11-07T06:44:02.081Z",
     "official": false
   },
@@ -43244,7 +43204,7 @@
     "license": null,
     "created_at": "2026-11-14T03:42:00Z",
     "updated_at": "2026-11-15T06:04:19Z",
-    "pushed_at": "2026-11-27T05:17:52Z",
+    "pushed_at": "2026-12-23T01:50:55Z",
     "discovered_at": "2026-11-15T06:43:55.460Z",
     "official": false
   },
@@ -46728,11 +46688,11 @@
       "wayland",
       "zed-editor"
     ],
-    "language": "JavaScript",
+    "language": "Shell",
     "license": "MIT",
     "created_at": "2026-12-16T19:59:17Z",
-    "updated_at": "2026-12-22T15:20:50Z",
-    "pushed_at": "2026-12-22T21:49:52Z",
+    "updated_at": "2026-12-23T03:11:29Z",
+    "pushed_at": "2026-12-23T02:47:30Z",
     "discovered_at": "2026-12-17T00:48:53.404Z",
     "official": false
   },
@@ -47440,7 +47400,7 @@
     "license": "MIT",
     "created_at": "2026-12-22T02:33:11Z",
     "updated_at": "2026-12-22T02:33:19Z",
-    "pushed_at": "2026-12-22T06:07:47Z",
+    "pushed_at": "2026-12-23T03:32:49Z",
     "discovered_at": "2026-12-22T06:46:26.641Z",
     "official": false
   },
@@ -47464,7 +47424,7 @@
     "license": "MIT",
     "created_at": "2026-12-22T11:10:14Z",
     "updated_at": "2026-12-22T12:00:18Z",
-    "pushed_at": "2026-12-22T20:49:50Z",
+    "pushed_at": "2026-12-23T03:49:37Z",
     "discovered_at": "2026-12-22T12:43:47.276Z",
     "official": false
   },
@@ -47472,7 +47432,7 @@
     "name": "WillCraig/blood-zed",
     "url": "https://github.com/WillCraig/blood-zed",
     "description": "Blood language support for the Zed editor: syntax highlighting, LSP, tasks, and runnable tests.",
-    "stars": 0,
+    "stars": 1,
     "forks": 0,
     "topics": [
       "blood",
@@ -47489,7 +47449,7 @@
     "language": "Shell",
     "license": "MIT",
     "created_at": "2026-12-22T22:25:41Z",
-    "updated_at": "2026-12-23T00:21:19Z",
+    "updated_at": "2026-12-23T02:54:18Z",
     "pushed_at": "2026-12-23T00:24:04Z",
     "discovered_at": "2026-12-23T00:50:39.423Z",
     "official": false
@@ -47528,6 +47488,70 @@
     "updated_at": "2026-12-22T23:45:35Z",
     "pushed_at": "2026-12-23T00:09:23Z",
     "discovered_at": "2026-12-23T00:50:39.425Z",
+    "official": false
+  },
+  "nnivxix/zed-markdown-table-align": {
+    "name": "nnivxix/zed-markdown-table-align",
+    "url": "https://github.com/nnivxix/zed-markdown-table-align",
+    "description": "markdownlint custom rule that aligns Markdown tables, with a fix Zed shows as a code action",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "markdown",
+      "markdown-formatter",
+      "zed",
+      "zed-code-action",
+      "zed-extension"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "created_at": "2026-12-23T05:22:01Z",
+    "updated_at": "2026-12-23T05:25:35Z",
+    "pushed_at": "2026-12-23T05:22:06Z",
+    "discovered_at": "2026-12-23T06:46:27.744Z",
+    "official": false
+  },
+  "nicholaskrupenin/miasma-zed": {
+    "name": "NicholasKrupenin/miasma-zed",
+    "url": "https://github.com/NicholasKrupenin/miasma-zed",
+    "description": "Miasma theme for the Zed editor: dark, earthy greens, browns and sand. Port of xero/miasma.nvim",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "colorscheme",
+      "dark-theme",
+      "miasma",
+      "theme",
+      "zed",
+      "zed-extension",
+      "zed-theme"
+    ],
+    "language": null,
+    "license": "MIT",
+    "created_at": "2026-12-23T04:24:35Z",
+    "updated_at": "2026-12-23T04:24:44Z",
+    "pushed_at": "2026-12-23T04:24:42Z",
+    "discovered_at": "2026-12-23T06:46:27.744Z",
+    "official": false
+  },
+  "salutgeek/zed-zsh": {
+    "name": "salutgeek/zed-zsh",
+    "url": "https://github.com/salutgeek/zed-zsh",
+    "description": "Zsh support for the Zed editor: syntax highlighting, brackets, indentation",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "tree-sitter",
+      "zed",
+      "zed-extension",
+      "zsh"
+    ],
+    "language": null,
+    "license": "GPL-3.0",
+    "created_at": "2026-12-23T02:21:12Z",
+    "updated_at": "2026-12-23T02:21:19Z",
+    "pushed_at": "2026-12-23T02:21:18Z",
+    "discovered_at": "2026-12-23T06:46:27.744Z",
     "official": false
   }
 }

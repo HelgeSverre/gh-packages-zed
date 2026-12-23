@@ -65229,7 +65229,7 @@
     "license": "MIT",
     "created_at": "2026-10-29T09:01:07Z",
     "updated_at": "2026-10-29T11:51:50Z",
-    "pushed_at": "2026-12-10T11:23:49Z",
+    "pushed_at": "2026-12-23T04:03:31Z",
     "discovered_at": "2026-10-29T12:46:50.748Z",
     "official": false,
     "extension": {
@@ -70340,7 +70340,7 @@
     "name": "WillCraig/blood-zed",
     "url": "https://github.com/WillCraig/blood-zed",
     "description": "Blood language support for the Zed editor: syntax highlighting, LSP, tasks, and runnable tests.",
-    "stars": 0,
+    "stars": 1,
     "forks": 0,
     "topics": [
       "blood",
@@ -70357,7 +70357,7 @@
     "language": "Shell",
     "license": "MIT",
     "created_at": "2026-12-22T22:25:41Z",
-    "updated_at": "2026-12-23T00:21:19Z",
+    "updated_at": "2026-12-23T02:54:18Z",
     "pushed_at": "2026-12-23T00:24:04Z",
     "discovered_at": "2026-12-23T00:50:39.423Z",
     "official": false,
@@ -70379,6 +70379,83 @@
       "categories": [
         "grammar",
         "language-server"
+      ]
+    }
+  },
+  "nicholaskrupenin/miasma-zed": {
+    "name": "NicholasKrupenin/miasma-zed",
+    "url": "https://github.com/NicholasKrupenin/miasma-zed",
+    "description": "Miasma theme for the Zed editor: dark, earthy greens, browns and sand. Port of xero/miasma.nvim",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "colorscheme",
+      "dark-theme",
+      "miasma",
+      "theme",
+      "zed",
+      "zed-extension",
+      "zed-theme"
+    ],
+    "language": null,
+    "license": "MIT",
+    "created_at": "2026-12-23T04:24:35Z",
+    "updated_at": "2026-12-23T04:24:44Z",
+    "pushed_at": "2026-12-23T04:24:42Z",
+    "discovered_at": "2026-12-23T06:46:27.744Z",
+    "official": false,
+    "extension": {
+      "id": "miasma-theme",
+      "name": "Miasma",
+      "description": "Miasma: a dark, earthy theme with greens, browns and sand, ported from xero/miasma.nvim",
+      "version": "0.1.0",
+      "schema_version": 1,
+      "authors": [
+        "Nicholas Krupenin"
+      ],
+      "repository": "https://github.com/NicholasKrupenin/miasma-zed",
+      "snippets": null,
+      "sections": [],
+      "categories": [
+        "theme"
+      ]
+    }
+  },
+  "salutgeek/zed-zsh": {
+    "name": "salutgeek/zed-zsh",
+    "url": "https://github.com/salutgeek/zed-zsh",
+    "description": "Zsh support for the Zed editor: syntax highlighting, brackets, indentation",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "tree-sitter",
+      "zed",
+      "zed-extension",
+      "zsh"
+    ],
+    "language": null,
+    "license": "GPL-3.0",
+    "created_at": "2026-12-23T02:21:12Z",
+    "updated_at": "2026-12-23T02:21:19Z",
+    "pushed_at": "2026-12-23T02:21:18Z",
+    "discovered_at": "2026-12-23T06:46:27.744Z",
+    "official": false,
+    "extension": {
+      "id": "zsh",
+      "name": "Zsh",
+      "description": "Zsh syntax highlighting and language support.",
+      "version": "0.1.0",
+      "schema_version": 1,
+      "authors": [
+        "salutgeek"
+      ],
+      "repository": "https://github.com/salutgeek/zed-zsh",
+      "snippets": null,
+      "sections": [
+        "grammars"
+      ],
+      "categories": [
+        "grammar"
       ]
     }
   }
