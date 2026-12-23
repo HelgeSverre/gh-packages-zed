@@ -3,7 +3,7 @@
 A searchable, browsable directory of every Zed editor extension and theme on GitHub — pulled from the [official zed-industries/extensions registry](https://github.com/zed-industries/extensions) plus topic-tagged repos, parsed from each project's `extension.toml`, and refreshed every 6 hours.
 
 [![discover](https://img.shields.io/github/actions/workflow/status/HelgeSverre/gh-packages-zed/discover.yml?style=flat-square&labelColor=24292f&label=discover)](https://github.com/HelgeSverre/gh-packages-zed/actions/workflows/discover.yml)
-[![extensions](https://img.shields.io/badge/extensions-2024-0969da?style=flat-square&labelColor=24292f)](https://helgesverre.github.io/gh-packages-zed/)
+[![extensions](https://img.shields.io/badge/extensions-2025-0969da?style=flat-square&labelColor=24292f)](https://helgesverre.github.io/gh-packages-zed/)
 ![astro](https://img.shields.io/badge/astro-6-8250df?style=flat-square&labelColor=24292f)
 ![updated](https://img.shields.io/badge/updated-every%206h-9a6700?style=flat-square&labelColor=24292f)
 [![license](https://img.shields.io/badge/license-MIT-1a7f37?style=flat-square&labelColor=24292f)](./LICENSE)
@@ -14,16 +14,16 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 
 | | Count |
 |---|---|
-| Total tracked | **2024** |
+| Total tracked | **2025** |
 | In official registry | 1380 |
-| Discovered via topics | 644 |
-| Last updated | 2026-12-23 12:44 UTC |
+| Discovered via topics | 645 |
+| Last updated | 2026-12-23 18:44 UTC |
 
 ### By capability
 
 | Type | Count |
 |------|-------|
-| Themes | 868 |
+| Themes | 869 |
 | Grammars | 683 |
 | Language Servers | 664 |
 | Context Servers | 156 |
@@ -70,6 +70,7 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Description |
 |---|---|---|
+| [luuuuuqui/umbra-zed-theme](https://github.com/luuuuuqui/umbra-zed-theme) | 0 | A recreation of greven’s Umbra theme for Zed, with personal adjustments. |
 | [NicholasKrupenin/miasma-zed](https://github.com/NicholasKrupenin/miasma-zed) | 0 | Miasma theme for the Zed editor: dark, earthy greens, browns and sand. Port of x... |
 | [salutgeek/zed-zsh](https://github.com/salutgeek/zed-zsh) | 0 | Zsh support for the Zed editor: syntax highlighting, brackets, indentation |
 | [WillCraig/blood-zed](https://github.com/WillCraig/blood-zed) | 1 | Blood language support for the Zed editor: syntax highlighting, LSP, tasks, and ... |
@@ -89,7 +90,6 @@ cd website && npm install && npm run dev
 | [sasindumendis/zed-material-refreshed-theme](https://github.com/sasindumendis/zed-material-refreshed-theme) | 0 | Material Refreshed – an accessible, up-to-date take on Material Theme for Zed |
 | [stuartaccent/claude-markers](https://github.com/stuartaccent/claude-markers) | 0 | Inline {{ claude: ... }} markers for Zed, powered by Claude Code. |
 | [dvigo/modern-dark-pro-zed](https://github.com/dvigo/modern-dark-pro-zed) | 0 | A modern, clean, and professional Zed theme family with Monokai, Night, and Drac... |
-| [wachi35676/transparency-themes](https://github.com/wachi35676/transparency-themes) | 0 | Windows backdrop materials for Zed: Mica, Mica Alt, Acrylic, Glass, Frosted and ... |
 
 ## Top starred (under 500)
 
@@ -120,13 +120,14 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [tsotchke/zed-eshkol](https://github.com/tsotchke/zed-eshkol) | 1 | 2026-12-23 | Eshkol language support for Zed (contributed by @LJGz) |
 | [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2026-12-23 | True Dark Theme for Zed IDE |
 | [NicholasKrupenin/miasma-zed](https://github.com/NicholasKrupenin/miasma-zed) | 0 | 2026-12-23 | Miasma theme for the Zed editor: dark, earthy greens, browns... |
 | [hisyam-zayd/mermaid-preview](https://github.com/hisyam-zayd/mermaid-preview) | 0 | 2026-12-23 | Interactive live preview for Mermaid diagrams in Zed — zero-... |
+| [luuuuuqui/umbra-zed-theme](https://github.com/luuuuuqui/umbra-zed-theme) | 0 | 2026-12-23 | A recreation of greven’s Umbra theme for Zed, with personal ... |
 | [salutgeek/zed-zsh](https://github.com/salutgeek/zed-zsh) | 0 | 2026-12-23 | Zsh support for the Zed editor: syntax highlighting, bracket... |
 | [WillCraig/blood-zed](https://github.com/WillCraig/blood-zed) | 1 | 2026-12-23 | Blood language support for the Zed editor: syntax highlighti... |
 | [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 25 | 2026-12-22 | Spring Boot language intelligence for Zed, powered by the of... |
-| [tsotchke/zed-eshkol](https://github.com/tsotchke/zed-eshkol) | 1 | 2026-12-22 | Eshkol language support for Zed (contributed by @LJGz) |
 | [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 2 | 2026-12-22 | Zed extension that formats and lints HTML templates with djL... |
 | [klarlanguage/klar-zed](https://github.com/klarlanguage/klar-zed) | 1 | 2026-12-22 | 🦓 Klar support for Zed |
 | [knurl-theme/zed](https://github.com/knurl-theme/zed) | 0 | 2026-12-22 | Mid-century modernism for the working desk. A light and dark... |
@@ -139,12 +140,12 @@ cd website && npm install && npm run dev
 | [qoretechnologies/zed-qore](https://github.com/qoretechnologies/zed-qore) | 0 | 2026-12-21 | Qore language extension for Zed (tree-sitter-qore + QLS) |
 | [mizzlehq/mizzle-zed](https://github.com/mizzlehq/mizzle-zed) | 0 | 2026-12-20 | Zed extension for .mizzle schema files (mizzle ORM) |
 | [spork-run/zed-spork](https://github.com/spork-run/zed-spork) | 0 | 2026-12-20 | More tools than you can shake a fork or spoon at. Official S... |
-| [lin-community/zed-lin](https://github.com/lin-community/zed-lin) | 0 | 2026-12-20 | Lin programming language support for Zed (Tree-sitter gramma... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-23T18:44 | 3 | 848 | 2628 |
 | 2026-12-23T12:44 | 0 | 848 | 2625 |
 | 2026-12-23T06:46 | 3 | 845 | 2625 |
 | 2026-12-23T00:50 | 2 | 845 | 2624 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-22T00:49 | 2 | 843 | 2621 |
 | 2026-12-21T18:43 | 3 | 841 | 2619 |
 | 2026-12-21T12:44 | 2 | 839 | 2616 |
-| 2026-12-21T06:52 | 0 | 840 | 2614 |
 
 ---
 
