@@ -1,0 +1,312 @@
+<!DOCTYPE html><html lang="en" class="h-full antialiased"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Blood - Zed Extension Safari</title><meta name="description" content="Blood language support for the Zed editor: syntax highlighting, LSP, tasks, and runnable tests."><link rel="canonical" href="https://helgesverre.github.io/gh-packages-zed/package/WillCraig/blood-zed/"><!-- Open Graph --><meta property="og:type" content="website"><meta property="og:title" content="Blood - Zed Extension Safari"><meta property="og:description" content="Blood language support for the Zed editor: syntax highlighting, LSP, tasks, and runnable tests."><meta property="og:url" content="https://helgesverre.github.io/gh-packages-zed/package/WillCraig/blood-zed/"><meta property="og:image" content="https://helgesverre.github.io/gh-packages-zed/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Zed Extension Safari"><!-- Twitter Card --><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Blood - Zed Extension Safari"><meta name="twitter:description" content="Blood language support for the Zed editor: syntax highlighting, LSP, tasks, and runnable tests."><meta name="twitter:image" content="https://helgesverre.github.io/gh-packages-zed/og-image.png"><link rel="icon" type="image/png" href="/gh-packages-zed/favicon.png"><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="animate"><script type="module" src="/gh-packages-zed/_astro/ClientRouter.astro_astro_type_script_index_0_lang.ClVLs1kt.js"></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Blood","description":"Blood language support for the Zed editor: syntax highlighting, LSP, tasks, and runnable tests.","applicationCategory":"DeveloperApplication","operatingSystem":"macOS, Linux, Windows","url":"https://zed.dev/extensions/blood","codeRepository":"https://github.com/WillCraig/blood-zed","author":[{"@type":"Person","name":"Will Craig"}],"softwareVersion":"0.1.0","license":"MIT","keywords":"grammar, language-server","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script><script>
+        (function () {
+            try {
+                var params = new URLSearchParams(window.location.search);
+                var override = params.get('zed-theme');
+                var stored = localStorage.getItem('zed-theme');
+                var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+                var theme = (override === 'light' || override === 'dark')
+                    ? override
+                    : (stored || (prefersDark ? 'dark' : 'light'));
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'light');
+            }
+        })();
+    </script><link rel="stylesheet" href="/gh-packages-zed/_astro/Layout.CGDlMdWE.css"><script type="module" src="/gh-packages-zed/_astro/page.B8i1Zz-u.js"></script></head> <body class="flex h-full flex-col scroll-smooth" style="background:var(--zed-bg);color:var(--zed-text);"> <a href="#main" class="skip-to-content">Skip to content</a> <button id="theme-toggle" type="button" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode" data-astro-transition-persist="astro-fhchcgd7-1"> <svg class="theme-toggle-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <circle cx="12" cy="12" r="4"></circle> <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path> </svg> <svg class="theme-toggle-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path> </svg> </button>  <script type="application/json" id="pkg-extras">{"url":"https://github.com/WillCraig/blood-zed","language":"Shell","license":"MIT","topics":["blood","blood-lang","language-server","lsp","syntax-highlighting","systems-programming","tree-sitter","zed","zed-editor","zed-extension"],"extension":{"authors":["Will Craig"],"schema_version":1}}</script> <header class="zed-grid relative" style="border-bottom:1px solid var(--zed-border);"> <div class="max-w-6xl mx-auto px-4 py-8 sm:px-6 lg:px-8"> <nav class="text-sm font-mono mb-10"> <a href="/gh-packages-zed" class="transition hover:underline" style="color:var(--zed-blue-deep);">← All extensions</a> </nav> <div class="max-w-3xl mx-auto text-center"> <div class="font-mono text-xs mb-3" style="color:var(--zed-muted);"> WillCraig/blood-zed </div> <h1 class="text-4xl sm:text-5xl font-semibold break-words leading-tight tracking-tight" style="color:var(--zed-blue-deep);"> Blood </h1> <p class="mt-4 text-base sm:text-lg text-pretty" style="color:var(--zed-text-muted);"> Blood language support: syntax highlighting, outline, indentation, tasks, and the `blood lsp` language server. </p> <div class="mt-5 flex flex-wrap items-center justify-center gap-2"> <span class="cat-badge" data-cat="grammar">Grammar</span><span class="cat-badge" data-cat="language-server">Language Server</span> </div> </div> </div> </header> <main id="main" class="flex-1 max-w-6xl mx-auto w-full px-4 py-8 sm:px-6 lg:px-8"> <div class="grid gap-6 lg:grid-cols-[320px_minmax(0,1fr)] lg:items-start"> <aside class="rounded-lg p-5 lg:sticky lg:top-6" style="background:var(--zed-surface);border:1px solid var(--zed-border);"> <div class="flex flex-col gap-3"> <a href="https://zed.dev/extensions/blood" target="_blank" rel="noopener" class="zed-btn-primary inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md text-sm font-medium">
+Open on zed.dev
+<span aria-hidden="true">↗</span> </a> <a href="https://github.com/WillCraig/blood-zed" target="_blank" rel="noopener" class="zed-btn-ghost inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md text-sm font-medium"> <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"> <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path> </svg>
+View source
+</a> </div> <h2 class="mt-6 text-xs uppercase font-mono" style="color:var(--zed-muted);">Details</h2> <dl class="mt-3"> <div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Version</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">v0.1.0</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Extension ID</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">blood</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Language</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">Shell</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">License</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">MIT</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Stars</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">0</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Updated</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">27m ago</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Schema</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">v1</dd> </div> <div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Authors</dt> <dd class="mt-1 text-sm" style="color:var(--zed-text);">Will Craig</dd> </div> </dl>  <h2 class="mt-5 text-xs uppercase font-mono" style="color:var(--zed-muted);">Topics</h2> <div class="mt-3 flex flex-wrap gap-1.5"> <span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> blood </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> blood-lang </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> language-server </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> lsp </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> syntax-highlighting </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> systems-programming </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> tree-sitter </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> zed </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> zed-editor </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> zed-extension </span> </div>  </aside> <section class="min-w-0 rounded-lg p-5 sm:p-7" style="background:var(--zed-surface);border:1px solid var(--zed-border);"> <article class="prose readme-prose max-w-none"><p align="center">
+  <img src="https://raw.githubusercontent.com/WillCraig/blood-zed/HEAD/assets/banner.svg" alt="Blood for Zed — A stupidly fast language. A first-class editor experience." width="100%">
+</p>
+<p align="center">
+  <a href="https://github.com/WillCraig/blood-zed/releases"><img alt="GitHub release" src="https://img.shields.io/github/v/release/WillCraig/blood-zed?style=for-the-badge&#x26;logo=github&#x26;label=release&#x26;color=7c3aed"></a>
+  <a href="https://github.com/WillCraig/blood-zed/blob/HEAD/LICENSE" target="_blank" rel="noopener"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-22c55e?style=for-the-badge"></a>
+  <a href="https://zed.dev"><img alt="Zed 1.33+" src="https://img.shields.io/badge/Zed-1.33%2B-8b5cf6?style=for-the-badge"></a>
+  <a href="https://blood-lang.org"><img alt="Blood 0.0.19" src="https://img.shields.io/badge/Blood-v0.0.19-e11d48?style=for-the-badge"></a>
+  <a href="https://github.com/anomalyco/tree-sitter-blood"><img alt="Tree-sitter grammar" src="https://img.shields.io/badge/tree--sitter-grammar-0ea5e9?style=for-the-badge"></a>
+  <br>
+  <a href="https://github.com/WillCraig/blood-zed/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/WillCraig/blood-zed?style=for-the-badge&#x26;logo=github&#x26;color=f59e0b"></a>
+  <a href="https://github.com/WillCraig/blood-zed/issues/5"><img alt="Zed registry status" src="https://img.shields.io/badge/Zed%20registry-in%20progress-f472b6?style=for-the-badge"></a>
+  <a href="https://github.com/WillCraig/blood-zed/issues"><img alt="Issues" src="https://img.shields.io/github/issues/WillCraig/blood-zed?style=for-the-badge&#x26;logo=github&#x26;color=38bdf8"></a>
+</p>
+<p align="center">
+  <strong>Blood</strong> is a stupidly fast systems language with typed effects, compile-time ownership checking, and built-in verification.<br>
+  <strong>blood-zed</strong> brings it into <a href="https://zed.dev">Zed</a> with native Tree-sitter highlighting, <code>blood lsp</code>, runnable tests, and zero-friction toolchain setup.
+</p>
+<p align="center">
+  <a href="https://blood-lang.org"><b>Website</b></a> ·
+  <a href="#-quick-start"><b>Quick start</b></a> ·
+  <a href="#-what-you-get"><b>Features</b></a> ·
+  <a href="#-language-server"><b>Language server</b></a> ·
+  <a href="#-grammar--queries"><b>Grammar</b></a> ·
+  <a href="https://github.com/WillCraig/blood-zed/issues/5"><b>Registry approval</b></a>
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/WillCraig/blood-zed/HEAD/assets/preview.svg" alt="blood-zed in Zed: syntax highlighting, hover popup, runnable test, and passing test terminal" width="100%">
+</p>
+<div class="markdown-alert markdown-alert-warning" dir="auto">
+<p class="markdown-alert-title" dir="auto"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16"><path d="M6.457 1.047c.659-1.234 2.427-1.234 3.086 0l6.082 11.378A1.75 1.75 0 0 1 14.082 15H1.918a1.75 1.75 0 0 1-1.543-2.575Zm1.763.707a.25.25 0 0 0-.44 0L1.698 13.132a.25.25 0 0 0 .22.368h12.164a.25.25 0 0 0 .22-.368Zm.53 3.996v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 11a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"></path></svg>WARNING</p>
+<p>Blood is early pre-alpha and changes without backward compatibility. The
+extension tracks the <code>anomalyco/tree-sitter-blood</code> grammar mirror and the
+current <code>blood lsp</code> protocol.</p>
+</div>
+<h2 id="user-content--what-you-get"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#-what-you-get"><span class="heading-anchor-icon">#</span></a>✨ What you get</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th align="left"></th><th align="left">Feature</th><th align="left">Details</th></tr></thead><tbody><tr><td align="left">🎨</td><td align="left"><strong>Tree-sitter highlighting</strong></td><td align="left">Rich syntax colors for namespaces, types, functions, fields, variants, strings, interpolations, attributes, operators, and doc comments.</td></tr><tr><td align="left">🧭</td><td align="left"><strong>Outline &#x26; navigation</strong></td><td align="left">Symbols for functions, structs, enums, traits, impls, services, layers, bundles, types, constants, namespaces, and tests.</td></tr><tr><td align="left">🧠</td><td align="left"><strong>Language server</strong></td><td align="left"><code>blood lsp</code> provides diagnostics, hover, go-to-definition, document symbols, workspace symbols, and folding ranges.</td></tr><tr><td align="left">▶️</td><td align="left"><strong>Runnable tests</strong></td><td align="left">Inline run indicators on <code>test "..."</code> blocks, bound to <code>blood test -k &#x3C;name></code>.</td></tr><tr><td align="left">📋</td><td align="left"><strong>Task recipes</strong></td><td align="left"><code>blood check</code>, <code>blood test</code>, <code>blood test current file</code>, and <code>blood build</code> — with automatic binary fallback.</td></tr><tr><td align="left">📦</td><td align="left"><strong>Auto toolchain</strong></td><td align="left">Finds <code>blood</code> on <code>PATH</code> or <code>~/.blood/bin/blood</code>; otherwise downloads the latest official release for Linux x86-64/arm64 or macOS arm64.</td></tr><tr><td align="left">🎯</td><td align="left"><strong>Bracket magic</strong></td><td align="left">Smart brackets for <code>()</code>, <code>[]</code>, <code>{}</code>, <code>"..."</code>, <code>"""..."""</code>, and <code>'...'</code> with string/comment exclusions.</td></tr><tr><td align="left">🔤</td><td align="left"><strong>Blood-aware editing</strong></td><td align="left">Comment toggling (<code>//</code> and <code>///</code>), 4-space indentation, <code>r#</code> raw-identifier word characters, and Blood shebang detection.</td></tr><tr><td align="left">⌨️</td><td align="left"><strong>Vim text objects</strong></td><td align="left"><code>af</code>/<code>if</code> for functions, <code>ac</code>/<code>ic</code> for types/traits/impls/services, and <code>gc</code> for comments.</td></tr><tr><td align="left">🩸</td><td align="left"><strong>Made for Blood</strong></td><td align="left">Handles <code>needs { ... }</code>, <code>fails { ... }</code>, <code>view</code>, <code>linear</code>, <code>@derive</code>, contextual keywords, and raw identifiers.</td></tr></tbody></table>
+<h2 id="user-content--quick-start"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#-quick-start"><span class="heading-anchor-icon">#</span></a>🚀 Quick start</h2>
+<h3 id="user-content-1-get-blood"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#1-get-blood"><span class="heading-anchor-icon">#</span></a>1. Get Blood</h3>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">curl</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> -fsSLO</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> https://github.com/anomalyco/blood/raw/HEAD/tools/install/install.sh</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">sh</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> install.sh</span></span>
+<span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">export</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> PATH</span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#032F62;--shiki-dark:#9ECBFF">"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">$HOME</span><span style="color:#032F62;--shiki-dark:#9ECBFF">/.blood/bin:</span><span style="color:#24292E;--shiki-dark:#E1E4E8">$PATH</span><span style="color:#032F62;--shiki-dark:#9ECBFF">"</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">blood</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> --version</span></span></code></pre>
+<p>Don't have Blood yet? The extension can also auto-download the latest official
+release when <code>blood</code> isn't found locally.</p>
+<h3 id="user-content-2-install-the-extension"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#2-install-the-extension"><span class="heading-anchor-icon">#</span></a>2. Install the extension</h3>
+<p><strong>While the Zed registry submission is in progress</strong> (<a href="https://github.com/WillCraig/blood-zed/issues/5">tracking issue #5</a>):</p>
+<ol>
+<li>Clone this repository.</li>
+<li>In Zed, run <strong><code>zed: extensions</code></strong> → <strong>Install Dev Extension</strong> and choose the
+repository directory.</li>
+<li>Open a <code>.blood</code> file, or a project containing <code>package.blood</code> /
+<code>workspace.blood</code>.</li>
+</ol>
+<blockquote>
+<p>Once the registry PR lands, installing will be as simple as searching for
+<strong>Blood</strong> in <code>zed: extensions</code>. Star/watch this repo or follow
+<a href="https://github.com/WillCraig/blood-zed/issues/5">#5</a> for approval updates.</p>
+</blockquote>
+<p>The extension compiles to a small WebAssembly library from <code>src/blood.rs</code>
+using Zed's <code>wasm32-wasip2</code> builder.</p>
+<h2 id="user-content--language-server"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#-language-server"><span class="heading-anchor-icon">#</span></a>🧠 Language server</h2>
+<p>The extension launches <strong><code>blood lsp</code></strong> in the project worktree. In live Zed
+testing it provides:</p>
+<ul>
+<li>✅ Type/ownership diagnostics with inline squiggles and error counts</li>
+<li>✅ Hover with signatures and docs</li>
+<li>✅ Go-to-definition</li>
+<li>✅ Document and workspace symbols</li>
+<li>✅ Folding ranges</li>
+</ul>
+<p>Point Zed at a specific Binary or tweak its environment:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">{</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">  "lsp"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">    "blood"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "binary"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">        "path"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"/path/to/blood"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">        "arguments"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: [</span><span style="color:#032F62;--shiki-dark:#9ECBFF">"lsp"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">],</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">        "env"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">          "BLOOD_STD_STORE"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"/path/to/std-store"</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">        }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+<p><code>~</code> is expanded in <code>binary.path</code>; <code>binary.arguments</code> defaults to <code>["lsp"]</code>.</p>
+<h3 id="user-content-toolchain-resolution-order"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#toolchain-resolution-order"><span class="heading-anchor-icon">#</span></a>Toolchain resolution order</h3>
+<ol>
+<li><code>lsp.blood.binary.path</code></li>
+<li><code>blood</code> on <code>PATH</code></li>
+<li><code>~/.blood/bin/blood</code>, <code>~/.blood/default/blood</code>, <code>~/.local/blood/blood</code>,
+<code>~/.local/bin/blood</code>, or <code>$BLOOD_HOME/bin/blood</code></li>
+<li>Latest downloaded official release in the extension work directory</li>
+<li>Download the latest <code>anomalyco/blood</code> release (Linux x86-64/arm64, macOS arm64)</li>
+</ol>
+<p>If you're on another platform, install Blood manually and make sure it's on
+<code>PATH</code> or set <code>lsp.blood.binary.path</code>.</p>
+<h2 id="user-content-️-run--test-from-zed"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#️-run--test-from-zed"><span class="heading-anchor-icon">#</span></a>▶️ Run &#x26; test from Zed</h2>
+<p>Tests get an inline <strong>▶</strong> run indicator. Clicking it runs the matching task;
+<code>blood test -k "greets"</code> for example:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span>$ blood test -k "greets"</span></span>
+<span class="line"><span>query-v2  test  scope=workspace</span></span>
+<span class="line"><span>ok  listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0</span></span>
+<span class="line"><span>✔ Task 'blood test greets' finished successfully</span></span></code></pre>
+<p>Available tasks from the task picker:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th align="left">Task</th><th align="left">Command</th></tr></thead><tbody><tr><td align="left"><code>blood check</code></td><td align="left">Type/ownership/lint check</td></tr><tr><td align="left"><code>blood test</code></td><td align="left">Run the project tests</td></tr><tr><td align="left"><code>blood test current file</code></td><td align="left"><code>blood test $ZED_RELATIVE_FILE</code></td></tr><tr><td align="left"><code>blood test $ZED_CUSTOM_test_name</code></td><td align="left">Runnable-bound test filter</td></tr><tr><td align="left"><code>blood build</code></td><td align="left">Build the project</td></tr></tbody></table>
+<p>Tasks resolve <code>blood</code> from <code>PATH</code>, then <code>~/.blood/bin/blood</code>, then
+<code>~/.local/blood/blood</code>.</p>
+<h2 id="user-content--syntax-taste"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#-syntax-taste"><span class="heading-anchor-icon">#</span></a>🎨 Syntax taste</h2>
+<pre><code class="language-blood">namespace shop.cart
+
+/// A line item.
+@derive(Copy, Eq)
+pub struct Line {
+    qty: u64 = 1
+}
+
+pub fn Line.total(l: Line) -> u64 {
+    l.qty * 3
+}
+
+test "line total" {
+    let line = Line { qty: 2 }
+    assert line.total() == 6
+}
+</code></pre>
+<p>Highlights include <code>namespace</code>, <code>@derive</code> attributes, <code>pub</code>/<code>priv</code> visibility,
+contextual keywords, variants, fields, interpolation names, and doc comments.</p>
+<h2 id="user-content--grammar--queries"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#-grammar--queries"><span class="heading-anchor-icon">#</span></a>📦 Grammar &#x26; queries</h2>
+<ul>
+<li><strong>Grammar</strong>: <a href="https://github.com/anomalyco/tree-sitter-blood"><code>anomalyco/tree-sitter-blood</code></a>,
+pinned in <code>extension.toml</code> to rev
+<code>53868306130cb4039580b2d12bf9d57684f93ab8</code> (generated <code>src/parser.c</code> and
+<code>src/scanner.c</code> live at the mirror's root).</li>
+<li><strong>Queries</strong>: synced from upstream <code>editors/tree-sitter/queries/</code> plus Zed
+extras:
+<ul>
+<li><code>languages/blood/highlights.scm</code></li>
+<li><code>languages/blood/brackets.scm</code></li>
+<li><code>languages/blood/indents.scm</code></li>
+<li><code>languages/blood/outline.scm</code></li>
+<li><code>languages/blood/textobjects.scm</code> (Vim text objects)</li>
+<li><code>languages/blood/runnables.scm</code> (test run indicators)</li>
+</ul>
+</li>
+<li><strong>Reference</strong>: <code>reference/skills/blood/</code> is a snapshot of the upstream Blood
+skill (language, errors, traps, and checked examples).</li>
+</ul>
+<p>Known upstream grammar deviations today: paren-less trailing-block calls without
+<code>()</code> (for example <code>std.os.filter { s, mut o => ... }</code>) and a few other edge
+forms can show parser errors, and block string interpolation is scanned as a
+flat token. These are tracked upstream in <code>tree-sitter-blood</code>.</p>
+<h2 id="user-content--verified-in-zed"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#-verified-in-zed"><span class="heading-anchor-icon">#</span></a>✅ Verified in Zed</h2>
+<p>Tested with <strong>Zed 1.33.0</strong> on Linux x86-64:</p>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" checked disabled> Real <strong>Install Dev Extension</strong> flow compiles and loads the extension</li>
+<li class="task-list-item"><input type="checkbox" checked disabled> <code>Blood</code> language detection and Tree-sitter highlighting</li>
+<li class="task-list-item"><input type="checkbox" checked disabled> Outline, indent, bracket, text-object, and runnable queries load cleanly</li>
+<li class="task-list-item"><input type="checkbox" checked disabled> Inline test run button executes a task and reports a passing test</li>
+<li class="task-list-item"><input type="checkbox" checked disabled> <code>blood lsp</code> launches from <code>~/.blood/bin/blood</code></li>
+<li class="task-list-item"><input type="checkbox" checked disabled> Hover popup shows <code>greet()</code> signature</li>
+<li class="task-list-item"><input type="checkbox" checked disabled> Diagnostics show type mismatch squiggle and error count</li>
+<li class="task-list-item"><input type="checkbox" checked disabled> Clean work dir auto-downloads official Blood <code>0.0.19</code> release and launches it</li>
+<li class="task-list-item"><input type="checkbox" checked disabled> <code>cargo test</code> (4 unit tests), clippy, and <code>wasm32-wasip2</code> build pass</li>
+</ul>
+<h2 id="user-content--development"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#-development"><span class="heading-anchor-icon">#</span></a>🛠 Development</h2>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">cargo</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> test</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">cargo</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> build</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> --release</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> --target</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> wasm32-wasip2</span></span></code></pre>
+<p>Zed's extension builder uses <code>wasm32-wasip2</code> and compiles the grammar into
+<code>grammars/blood.wasm</code> with its WASI SDK. Generated artifacts (<code>extension.wasm</code>,
+<code>grammars/</code>, <code>target/</code>) are gitignored.</p>
+<p>See <a href="https://github.com/WillCraig/blood-zed/blob/HEAD/CONTRIBUTING.md" target="_blank" rel="noopener">CONTRIBUTING.md</a> for the full workflow and
+<a href="https://github.com/WillCraig/blood-zed/blob/HEAD/CHANGELOG.md" target="_blank" rel="noopener">CHANGELOG.md</a> for release history.</p>
+<h2 id="user-content--status--roadmap"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#-status--roadmap"><span class="heading-anchor-icon">#</span></a>🗺 Status &#x26; roadmap</h2>
+<ul>
+<li><strong>Registry approval</strong>: in progress — <a href="https://github.com/WillCraig/blood-zed/issues/5">track issue #5</a></li>
+<li>Next polish: richer runnable/task coverage, grammar sync automation, and
+formatter/LSP feature support as Blood grows</li>
+<li>Contributions, bug reports, and grammar fixes welcome!</li>
+</ul>
+<h2 id="user-content-credits"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#credits"><span class="heading-anchor-icon">#</span></a>Credits</h2>
+<ul>
+<li><strong>Blood language, compiler, grammar, and editor queries</strong> by
+<a href="https://github.com/anomalyco/blood">Anomaly</a> (MIT).</li>
+<li><strong>Zed extension, tests, docs, and flair</strong> by
+<a href="https://github.com/WillCraig">WillCraig</a>.</li>
+<li>See <a href="https://github.com/WillCraig/blood-zed/blob/HEAD/LICENSE" target="_blank" rel="noopener">LICENSE</a> for the MIT license.</li>
+</ul>
+<p align="center">
+  <i>Built for the Blood community. Bleed edge, stay fast.</i> 🩸
+</p></article> </section> </div> </main> <footer class="mt-auto zed-blue-band"> <div class="max-w-6xl mx-auto px-4 py-6 sm:px-6 lg:px-8 text-sm" style="color:var(--zed-on-accent-muted);"> <a href="/gh-packages-zed" class="hover:underline transition" style="color:white;">
+← Back to extension list
+</a> </div> </footer>  <script>
+    (function () {
+        var btn = document.getElementById('theme-toggle');
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+            var current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+            var next = current === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', next);
+            try { localStorage.setItem('zed-theme', next); } catch (e) {}
+        });
+    })();
+</script> </body> </html>
