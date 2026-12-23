@@ -1,34 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-11-28T12:43:50.420Z",
-      "fetched": 1113,
-      "unique": 864,
-      "new": 1,
-      "updated": 787,
-      "archived": 0,
-      "total": 2529,
-      "queries": {
-        "@official-registry": 105,
-        "topic:zed-extension": 500,
-        "topic:zed-extensions": 8,
-        "topic:zed-editor": 219,
-        "topic:zed-plugin": 0,
-        "topic:zed-theme": 264,
-        "topic:zed-themes": 7,
-        "topic:zed-icon-theme": 7,
-        "topic:zed-language": 3,
-        "topic:zed-grammar": 0,
-        "topic:zed-lsp": 0,
-        "topic:zed-snippets": 0,
-        "topic:zed-slash-command": 0,
-        "topic:zed-context-server": 0,
-        "topic:zed+language:Rust": 0,
-        "zed-+in:name+language:Rust": 0,
-        "zed+extension+in:name": 0
-      }
-    },
-    {
       "timestamp": "2026-11-28T18:43:54.098Z",
       "fetched": 1113,
       "unique": 865,
@@ -2799,8 +2771,36 @@
         "zed-+in:name+language:Rust": 0,
         "zed+extension+in:name": 0
       }
+    },
+    {
+      "timestamp": "2026-12-23T12:44:18.686Z",
+      "fetched": 1168,
+      "unique": 927,
+      "new": 0,
+      "updated": 848,
+      "archived": 0,
+      "total": 2625,
+      "queries": {
+        "@official-registry": 105,
+        "topic:zed-extension": 500,
+        "topic:zed-extensions": 9,
+        "topic:zed-editor": 247,
+        "topic:zed-plugin": 0,
+        "topic:zed-theme": 289,
+        "topic:zed-themes": 8,
+        "topic:zed-icon-theme": 7,
+        "topic:zed-language": 3,
+        "topic:zed-grammar": 0,
+        "topic:zed-lsp": 0,
+        "topic:zed-snippets": 0,
+        "topic:zed-slash-command": 0,
+        "topic:zed-context-server": 0,
+        "topic:zed+language:Rust": 0,
+        "zed-+in:name+language:Rust": 0,
+        "zed+extension+in:name": 0
+      }
     }
   ],
   "total_discovered": 2625,
-  "last_run": "2026-12-23T06:46:28.888Z"
+  "last_run": "2026-12-23T12:44:18.687Z"
 }

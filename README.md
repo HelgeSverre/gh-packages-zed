@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2024** |
 | In official registry | 1380 |
 | Discovered via topics | 644 |
-| Last updated | 2026-12-23 06:46 UTC |
+| Last updated | 2026-12-23 12:44 UTC |
 
 ### By capability
 
@@ -120,6 +120,7 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2026-12-23 | True Dark Theme for Zed IDE |
 | [NicholasKrupenin/miasma-zed](https://github.com/NicholasKrupenin/miasma-zed) | 0 | 2026-12-23 | Miasma theme for the Zed editor: dark, earthy greens, browns... |
 | [hisyam-zayd/mermaid-preview](https://github.com/hisyam-zayd/mermaid-preview) | 0 | 2026-12-23 | Interactive live preview for Mermaid diagrams in Zed — zero-... |
 | [salutgeek/zed-zsh](https://github.com/salutgeek/zed-zsh) | 0 | 2026-12-23 | Zsh support for the Zed editor: syntax highlighting, bracket... |
@@ -129,7 +130,6 @@ cd website && npm install && npm run dev
 | [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 2 | 2026-12-22 | Zed extension that formats and lints HTML templates with djL... |
 | [klarlanguage/klar-zed](https://github.com/klarlanguage/klar-zed) | 1 | 2026-12-22 | 🦓 Klar support for Zed |
 | [knurl-theme/zed](https://github.com/knurl-theme/zed) | 0 | 2026-12-22 | Mid-century modernism for the working desk. A light and dark... |
-| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2026-12-22 | True Dark Theme for Zed IDE |
 | [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-21 | Phalcon Volt template support for Zed: syntax highlighting a... |
 | [DmitrySkibitsky/zed-blade-html](https://github.com/DmitrySkibitsky/zed-blade-html) | 0 | 2026-12-21 | Zed extension: HTML completion, hover and linked tag editing... |
 | [DmitrySkibitsky/zed-laravel-query](https://github.com/DmitrySkibitsky/zed-laravel-query) | 0 | 2026-12-21 | Zed extension for Laravel: database-aware completion, hover,... |
@@ -145,6 +145,7 @@ cd website && npm install && npm run dev
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-23T12:44 | 0 | 848 | 2625 |
 | 2026-12-23T06:46 | 3 | 845 | 2625 |
 | 2026-12-23T00:50 | 2 | 845 | 2624 |
 | 2026-12-22T18:44 | 0 | 846 | 2623 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-21T18:43 | 3 | 841 | 2619 |
 | 2026-12-21T12:44 | 2 | 839 | 2616 |
 | 2026-12-21T06:52 | 0 | 840 | 2614 |
-| 2026-12-21T00:59 | 3 | 837 | 2615 |
 
 ---
 
