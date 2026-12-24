@@ -1,0 +1,15 @@
+id = "hark"
+name = "HARK"
+version = "0.1.0"
+schema_version = 1
+authors = ["Hypertext Instruments"]
+description = "Support for HARK, a rule language for matching HAR files."
+repository = "https://github.com/hypertext-instruments/zed-hark"
+
+[grammars.hark]
+repository = "https://github.com/hypertext-instruments/tree-sitter-hark"
+rev = "48b814a8618aa938704bb79dc212348b283dde6f"
+
+[language_servers.hark]
+name = "HARK"
+languages = ["HARK"]

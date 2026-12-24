@@ -14,89 +14,123 @@
 </p>
 
 <p align="center">
+  <a href="https://www.notepadex.com/downloads/latest/"><img alt="Download" src="docs/images/buttons/download.svg" height="44"></a>
+  <a href="https://www.notepadex.com/app/"><img alt="Open the web app" src="docs/images/buttons/web-app.svg" height="44"></a>
+  <a href="https://www.notepadex.com/docs/"><img alt="Documentation" src="docs/images/buttons/documentation.svg" height="44"></a>
+  <a href="https://www.notepadex.com/"><img alt="Website" src="docs/images/buttons/website.svg" height="44"></a>
+</p>
+
+<p align="center">
+  <a href="docs/images/workspace.png"><img alt="NotepadEX in dark mode with the Explorer on the left, a draw.io diagram, an Excalidraw drawing, a Markdown note and a log file in split views, and the Graph View on the right" src="docs/images/workspace.png" width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="#features"><img alt="Features" src="docs/images/buttons/nav-features.svg" height="28"></a>
+  <a href="#download"><img alt="Download" src="docs/images/buttons/nav-download.svg" height="28"></a>
+  <a href="#documentation"><img alt="Docs contents" src="docs/images/buttons/nav-docs.svg" height="28"></a>
+  <a href="#how-it-compares"><img alt="Compare" src="docs/images/buttons/nav-compare.svg" height="28"></a>
+  <a href="#help"><img alt="Help" src="docs/images/buttons/nav-help.svg" height="28"></a>
+  <a href="#contributing"><img alt="Contribute" src="docs/images/buttons/nav-contribute.svg" height="28"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/iairu/notepadex/actions/workflows/ci.yml"><img alt="Build" src="https://github.com/iairu/notepadex/actions/workflows/ci.yml/badge.svg?branch=main"></a>
   <a href="https://github.com/iairu/notepadex/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/iairu/notepadex?include_prereleases&label=release&color=1a1a1a"></a>
-  <img alt="Windows, macOS, Linux, web" src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20web-1a1a1a">
-  <img alt="Built with Rust" src="https://img.shields.io/badge/built%20with-Rust-1a1a1a">
   <a href="https://github.com/iairu/notepadex/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/iairu/notepadex?style=flat&logo=github&color=1a1a1a"></a>
   <a href="LICENSE"><img alt="GPL-3.0 license" src="https://img.shields.io/badge/license-GPL--3.0-1a1a1a"></a>
+  <a href="https://m8ven.ai/mcp/iairu-notepadex-vvpwy3?s=readme"><img alt="M8ven Verified" src="https://m8ven.ai/badge/mcp/iairu-notepadex-vvpwy3?variant=verified&amp;v=3a9b347ffaae4b43873b533d6448d9a1"></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/iairu/notepadex/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/iairu/notepadex?label=latest%20release"></a>
+> [!NOTE]
+> NotepadEX is in early development. Most of the menus, dialogs and shortcuts are in place, and work continues: see the [roadmap](docs/ROADMAP.md) and [what's new](https://www.notepadex.com/docs/help/whats-new/).
+
+## Features
+
+The screenshot above shows six of them in one window, without a plugin:
+
+| Where | What | Good for |
+| :-- | :-- | :-- |
+| Left | [**Explorer**](https://www.notepadex.com/docs/files/workspace-and-projects/) | Open files, the folder tree, and the outline and timeline of the current file |
+| Top | [**draw.io diagrams**](https://www.notepadex.com/docs/files/excalidraw-and-drawio/) | `.drawio` files with a shape library, pages and layers |
+| Bottom left | [**Excalidraw drawings**](https://www.notepadex.com/docs/files/excalidraw-and-drawio/) | Hand-drawn sketches with a pen, shapes, arrows and text |
+| Bottom right | [**Live Markdown editing**](https://www.notepadex.com/docs/notes/live-markdown/) | Notes that are rendered while you type, with a formatting bar |
+| Below the note | [**Log viewer**](https://www.notepadex.com/docs/files/log-viewer/) | Large logs: levels, filters, jumping to a time, following and merging |
+| Right | [**Graph View**](https://www.notepadex.com/docs/notes/linked-notes-and-graph/) | Your notes and the links between them |
+
+And around them:
+
+- **Familiar:** the classic menus, dialogs and shortcuts, [macros](https://www.notepadex.com/docs/editing/macros/), [column editing](https://www.notepadex.com/docs/editing/multiple-cursors/) and [Notepad++ plugins](https://www.notepadex.com/docs/extensions/notepad-plus-plus-plugins/) on Windows.
+- **Code tools:** [language servers](https://www.notepadex.com/docs/code/language-servers/), [git](https://www.notepadex.com/docs/code/git/), a [terminal](https://www.notepadex.com/docs/code/terminal/), a [debugger](https://www.notepadex.com/docs/code/debugger/), [compare and merge](https://www.notepadex.com/docs/code/compare/), [databases](https://www.notepadex.com/docs/code/databases/) and a [command palette](https://www.notepadex.com/docs/customize/title-bar-and-palette/).
+- **AI on your terms:** an [agent panel](https://www.notepadex.com/docs/ai/agent-panel/) and [completions](https://www.notepadex.com/docs/ai/inline-assist-and-completions/) on your own Ollama models, and an [MCP server](https://www.notepadex.com/docs/integrations/claude-mcp/) for Claude and other assistants, off until you turn it on.
+- **Together:** [edit a document with others](https://www.notepadex.com/docs/sync/collaboration/), encrypted and without an account.
+- **Extensible:** [Zed extensions](https://www.notepadex.com/docs/extensions/zed-extensions/), [sandboxed plugins](https://www.notepadex.com/docs/extensions/notepadex-plugins/) and [Lua scripts](https://www.notepadex.com/docs/extensions/lua-scripts/).
+
+The complete list is in [docs/FEATURES.md](docs/FEATURES.md).
+
+<p align="right">
+  <a href="https://github.com/iairu/notepadex#----------------"><img alt="Back to top" src="docs/images/buttons/nav-top.svg" height="28"></a>
 </p>
-
-<p align="center">
-  <a href="#project-status">Status</a> ·
-  <a href="#download">Download</a> ·
-  <a href="#build-from-source">Build from source</a> ·
-  <a href="#how-it-compares">Compare</a> ·
-  <a href="#roadmap">Roadmap</a> ·
-  <a href="#contributing">Contributing</a> ·
-  <a href="https://github.com/iairu/notepadex/issues">Report a problem</a>
-</p>
-
-<p align="center">
-  <a href="https://www.notepadex.com/downloads/latest/"><strong>Download the latest version</strong></a> ·
-  <a href="https://www.notepadex.com/app/">Open the web app</a> ·
-  <a href="https://www.notepadex.com/">Website</a>
-</p>
-
-<p align="center">
-  <a href="https://www.notepadex.com/"><img alt="NotepadEX with the Catppuccin Mocha theme: a CSS file with syntax highlighting and word wrap, the menu bar, toolbar and tabs, and the command palette open in the title bar" src="website/static/shots/hero-1100.png" width="880"></a>
-</p>
-
-NotepadEX is a source code editor written from the ground up in Rust. The EX stands for *extensible* and *extended*: the first goal is a complete, familiar classic editor, and the second is to build new features and new platforms on top of that.
-
-## Project status
-
-**NotepadEX is in early development.** The [latest build](https://github.com/iairu/notepadex/releases/latest) is out for Windows, macOS, Linux and the web. Most of the menus, dialogs and shortcuts are in place, and work continues.
-
-Claude and other AI assistants can work with the open documents through NotepadEX's built-in MCP server, which is off until you turn it on in Preferences > MCP Server. See [docs/MCP.md](docs/MCP.md).
-
-## How it compares
-
-NotepadEX compared with nine other editors and note apps, as the share of 66 features in 7 areas that each one has built in (partial counts half; plugins and extensions count nothing). The full matrix, with notes on every cell and the list of NotepadEX's open gaps, is on [notepadex.com/compare](https://www.notepadex.com/compare/).
-
-| Product | All | Platform | Editing | Code tools | AI | Notes | Files and sync | Customizing |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|
-| **NotepadEX** | **67%** | 94% | 81% | 86% | 17% | 15% | 64% | 93% |
-| VS Code | 67% | 72% | 75% | 100% | 100% | 15% | 57% | 86% |
-| Zed | 66% | 67% | 78% | 100% | 100% | 15% | 64% | 64% |
-| Obsidian | 58% | 56% | 56% | 9% | 0% | 92% | 79% | 79% |
-| Logseq | 48% | 72% | 31% | 9% | 0% | 77% | 64% | 64% |
-| Sublime Text | 47% | 61% | 91% | 32% | 0% | 4% | 43% | 57% |
-| OneNote | 46% | 67% | 19% | 0% | 67% | 73% | 100% | 43% |
-| Notepad++ | 44% | 56% | 72% | 23% | 0% | 8% | 29% | 100% |
-| Typora | 33% | 33% | 28% | 9% | 0% | 46% | 43% | 57% |
-| Notepad | 20% | 33% | 16% | 0% | 33% | 27% | 14% | 36% |
-
-NotepadEX covers nearly everything Notepad++ and Sublime Text do, and adds a web app, a command palette, language servers, a terminal, git, a compare view, breadcrumbs, a debugger, WSL support, an image viewer, a PDF viewer, a Markdown preview, Zed's tasks and runnables, Prettier and formatter commands, a local history of every save, Zed extensions and a built-in MCP server. It now ties VS Code for first place (both 44.5 of 66) and is ahead of Zed. Zed and VS Code are still ahead on AI, SSH and containers, and the note apps on rich text, links between notes and tables. Checked on 11 December 2026.
-
-## Goals
-
-1. **A complete classic editor.** Every feature, every dialog and every menu entry, down to where each control sits in the Preferences window.
-2. **Extended.** Once that is complete, new features on top.
-3. **Everywhere.** Windows is the first platform. Ports to other platforms follow.
 
 ## Download
 
-Every push to `main` that passes CI is published as a new release, and the links below always lead to the newest one. All releases are on the [releases page](https://github.com/iairu/notepadex/releases) and the [website](https://www.notepadex.com/downloads/). Each file has a `.sha256` beside it to check the download.
+| Windows | macOS | Linux | Browser |
+| :-- | :-- | :-- | :-- |
+| [Installer (`.msi`)](https://www.notepadex.com/downloads/latest/windows-msi/)<br>[Portable (`.zip`)](https://www.notepadex.com/downloads/latest/windows-zip/) | [Disk image (`.dmg`)](https://www.notepadex.com/downloads/latest/macos-dmg/)<br>[App (`.zip`)](https://www.notepadex.com/downloads/latest/macos-zip/) | [Debian, Ubuntu (`.deb`)](https://www.notepadex.com/downloads/latest/linux-deb/)<br>[AppImage](https://www.notepadex.com/downloads/latest/linux-appimage/)<br>[Portable (`.tar.gz`)](https://www.notepadex.com/downloads/latest/linux-tar/) | [Open the web app](https://www.notepadex.com/app/)<br>[Host it yourself (`.zip`)](https://www.notepadex.com/downloads/latest/web-zip/) |
 
-| Platform | File | How |
-| --- | --- | --- |
-| Windows | [Installer (`.msi`)](https://www.notepadex.com/downloads/latest/windows-msi/) | Not code-signed yet, so SmartScreen asks once: More info, Run anyway. |
-| Windows, portable | [Portable (`.zip`)](https://www.notepadex.com/downloads/latest/windows-zip/) | Unzip anywhere and run `notepadex.exe`. |
-| macOS (Apple silicon and Intel) | [Disk image (`.dmg`)](https://www.notepadex.com/downloads/latest/macos-dmg/) or [app (`.zip`)](https://www.notepadex.com/downloads/latest/macos-zip/) | Drag NotepadEX to Applications. It is not notarized, so open it the first time with right-click, Open. |
-| Linux (Debian, Ubuntu) | [Package (`.deb`)](https://www.notepadex.com/downloads/latest/linux-deb/) | `sudo apt install ./notepadex_*_amd64.deb` |
-| Linux, portable | [Portable (`.tar.gz`)](https://www.notepadex.com/downloads/latest/linux-tar/) | Unpack and run `./notepadex`, or `packaging/linux/install.sh` to add it to the menu. |
-| Web | [Web app (`.zip`)](https://www.notepadex.com/downloads/latest/web-zip/) | The web app as static files, to host yourself. Or [open it](https://www.notepadex.com/app/) on the website. |
+These links always lead to the newest release. The builds are not signed yet, so Windows and macOS ask before the first start: [Install NotepadEX](https://www.notepadex.com/docs/getting-started/install/) shows what to click, and has the steps for Linux. Older versions are on the [releases page](https://github.com/iairu/notepadex/releases).
 
-On Windows, `notepadex` also works from WSL shells, and files inside WSL distros get the distro's git, language servers and shell: see [docs/WSL.md](docs/WSL.md).
+<p align="right">
+  <a href="https://github.com/iairu/notepadex#----------------"><img alt="Back to top" src="docs/images/buttons/nav-top.svg" height="28"></a>
+</p>
 
-## Build from source
+## Documentation
 
-You need [Rust](https://rustup.rs/) (the stable toolchain) on Windows 10 or later, with the MSVC build tools that `rustup` offers to install.
+Every page of [notepadex.com/docs](https://www.notepadex.com/docs/), which is in English and 22 other languages:
+
+| Section | Pages |
+| :-- | :-- |
+| **[Getting started](https://www.notepadex.com/docs/getting-started/)** | [Install](https://www.notepadex.com/docs/getting-started/install/) · [First steps](https://www.notepadex.com/docs/getting-started/first-steps/) · [Everything in one window](https://www.notepadex.com/docs/getting-started/one-window/) · [The web app](https://www.notepadex.com/docs/getting-started/web-app/) · [Coming from Notepad++](https://www.notepadex.com/docs/getting-started/coming-from-notepad-plus-plus/) · [Command line](https://www.notepadex.com/docs/getting-started/command-line/) · [Updating](https://www.notepadex.com/docs/getting-started/updating/) |
+| **[Editing](https://www.notepadex.com/docs/editing/)** | [Tabs and views](https://www.notepadex.com/docs/editing/tabs-and-views/) · [Multiple cursors](https://www.notepadex.com/docs/editing/multiple-cursors/) · [Line operations](https://www.notepadex.com/docs/editing/line-operations/) · [Vim and Helix modes](https://www.notepadex.com/docs/editing/vim-and-helix/) · [Auto-completion](https://www.notepadex.com/docs/editing/auto-completion/) · [Spell checking](https://www.notepadex.com/docs/editing/spell-check/) · [Dictation and audio transcription](https://www.notepadex.com/docs/editing/dictation/) · [Macros](https://www.notepadex.com/docs/editing/macros/) · [Bookmarks and highlighting](https://www.notepadex.com/docs/editing/bookmarks-and-highlighting/) · [Encodings and line endings](https://www.notepadex.com/docs/editing/encodings-and-line-endings/) · [Wrap, folding and symbols](https://www.notepadex.com/docs/editing/wrap-folding-and-symbols/) |
+| **[Search](https://www.notepadex.com/docs/search/)** | [Find and replace](https://www.notepadex.com/docs/search/find-and-replace/) · [Regular expressions](https://www.notepadex.com/docs/search/regular-expressions/) · [Find in Files](https://www.notepadex.com/docs/search/find-in-files/) · [Go to File](https://www.notepadex.com/docs/search/go-to-file/) · [Structural search and replace](https://www.notepadex.com/docs/search/structural-search/) · [Search by meaning](https://www.notepadex.com/docs/search/search-by-meaning/) · [Search results](https://www.notepadex.com/docs/search/search-results/) |
+| **[Code](https://www.notepadex.com/docs/code/)** | [Syntax highlighting](https://www.notepadex.com/docs/code/syntax-highlighting/) · [User Defined Languages](https://www.notepadex.com/docs/code/user-defined-languages/) · [Language servers](https://www.notepadex.com/docs/code/language-servers/) · [Outline and breadcrumbs](https://www.notepadex.com/docs/code/outline-and-breadcrumbs/) · [Formatting](https://www.notepadex.com/docs/code/formatting/) · [Tasks](https://www.notepadex.com/docs/code/tasks/) · [Terminal](https://www.notepadex.com/docs/code/terminal/) · [HTTP client](https://www.notepadex.com/docs/code/http-client/) · [Git](https://www.notepadex.com/docs/code/git/) · [GitHub pull requests](https://www.notepadex.com/docs/code/github/) · [Debugger](https://www.notepadex.com/docs/code/debugger/) · [Test Explorer](https://www.notepadex.com/docs/code/test-explorer/) · [Notebooks and the REPL](https://www.notepadex.com/docs/code/notebooks-and-repl/) · [Databases](https://www.notepadex.com/docs/code/databases/) · [Compare](https://www.notepadex.com/docs/code/compare/) · [WSL](https://www.notepadex.com/docs/code/wsl/) · [Dev containers](https://www.notepadex.com/docs/code/dev-containers/) |
+| **[Files](https://www.notepadex.com/docs/files/)** | [Workspace and projects](https://www.notepadex.com/docs/files/workspace-and-projects/) · [Sessions and backup](https://www.notepadex.com/docs/files/sessions-and-backup/) · [File history with git](https://www.notepadex.com/docs/files/local-history/) · [Changed files and monitoring](https://www.notepadex.com/docs/files/monitoring/) · [Log viewer](https://www.notepadex.com/docs/files/log-viewer/) · [Data Tree](https://www.notepadex.com/docs/files/data-tree/) · [CSV and Markdown tables](https://www.notepadex.com/docs/files/csv-tables/) · [Hex editor](https://www.notepadex.com/docs/files/hex-editor/) · [Huge files](https://www.notepadex.com/docs/files/huge-files/) · [Password-protected files](https://www.notepadex.com/docs/files/password-protected-files/) · [SFTP / SSH](https://www.notepadex.com/docs/files/sftp/) · [Image and PDF viewers](https://www.notepadex.com/docs/files/image-and-pdf-viewers/) · [Markdown preview](https://www.notepadex.com/docs/files/markdown-preview/) · [Note properties and queries](https://www.notepadex.com/docs/files/note-properties-and-queries/) · [Tasks and Kanban boards](https://www.notepadex.com/docs/files/tasks-and-kanban/) · [Excalidraw and draw.io](https://www.notepadex.com/docs/files/excalidraw-and-drawio/) · [UMLet diagrams](https://www.notepadex.com/docs/files/umlet-diagrams/) · [Printing](https://www.notepadex.com/docs/files/printing/) · [Word, EPUB and HTML](https://www.notepadex.com/docs/files/word-epub-and-html/) · [Windows and panels](https://www.notepadex.com/docs/files/windows-and-tabs/) |
+| **[Notes](https://www.notepadex.com/docs/notes/)** | [Links, tags and the graph](https://www.notepadex.com/docs/notes/linked-notes-and-graph/) · [Daily notes and templates](https://www.notepadex.com/docs/notes/daily-notes-and-templates/) · [Live Markdown editing](https://www.notepadex.com/docs/notes/live-markdown/) · [Handwriting and recordings](https://www.notepadex.com/docs/notes/handwriting-and-recordings/) · [Canvas](https://www.notepadex.com/docs/notes/canvas/) |
+| **[AI](https://www.notepadex.com/docs/ai/)** | [Agent Panel](https://www.notepadex.com/docs/ai/agent-panel/) · [Inline Assist and completions](https://www.notepadex.com/docs/ai/inline-assist-and-completions/) |
+| **[Sync](https://www.notepadex.com/docs/sync/)** | [Edit together](https://www.notepadex.com/docs/sync/collaboration/) · [Dropbox sync](https://www.notepadex.com/docs/sync/dropbox-sync/) · [Google Drive and OneDrive](https://www.notepadex.com/docs/sync/google-drive-onedrive/) · [Synced sessions](https://www.notepadex.com/docs/sync/synced-sessions/) · [Synced folders](https://www.notepadex.com/docs/sync/synced-folders/) · [Settings Sync](https://www.notepadex.com/docs/sync/settings-sync/) · [Your own Dropbox app](https://www.notepadex.com/docs/sync/own-dropbox-app/) |
+| **[Integrations](https://www.notepadex.com/docs/integrations/)** | [Claude (MCP server)](https://www.notepadex.com/docs/integrations/claude-mcp/) · [Other AI assistants](https://www.notepadex.com/docs/integrations/mcp-clients/) · [GitHub Gist and webhooks](https://www.notepadex.com/docs/integrations/gist-and-webhooks/) · [Web Clipper](https://www.notepadex.com/docs/integrations/web-clipper/) · [Context servers](https://www.notepadex.com/docs/integrations/context-servers/) |
+| **[Extensions](https://www.notepadex.com/docs/extensions/)** | [Notepad++ plugins](https://www.notepadex.com/docs/extensions/notepad-plus-plus-plugins/) · [NotepadEX plugins](https://www.notepadex.com/docs/extensions/notepadex-plugins/) · [Zed extensions](https://www.notepadex.com/docs/extensions/zed-extensions/) · [Themes and icon themes](https://www.notepadex.com/docs/extensions/themes-and-icon-themes/) · [Slash commands](https://www.notepadex.com/docs/extensions/slash-commands/) · [Lua scripts](https://www.notepadex.com/docs/extensions/lua-scripts/) |
+| **[Customize](https://www.notepadex.com/docs/customize/)** | [Preferences](https://www.notepadex.com/docs/customize/preferences/) · [Dark mode and styles](https://www.notepadex.com/docs/customize/dark-mode-and-styles/) · [Title bar and command palette](https://www.notepadex.com/docs/customize/title-bar-and-palette/) · [Toolbar and tab bar](https://www.notepadex.com/docs/customize/toolbar-and-tab-bar/) · [Keyboard shortcuts](https://www.notepadex.com/docs/customize/keyboard-shortcuts/) · [settings.json](https://www.notepadex.com/docs/customize/settings-json/) · [Settings profiles](https://www.notepadex.com/docs/customize/settings-profiles/) · [Fonts](https://www.notepadex.com/docs/customize/fonts/) · [Interface language](https://www.notepadex.com/docs/customize/interface-language/) · [Accessibility](https://www.notepadex.com/docs/customize/accessibility/) |
+| **[Help](https://www.notepadex.com/docs/help/)** | [The Help Book](https://www.notepadex.com/docs/help/help-book/) · [Get help](https://www.notepadex.com/docs/help/get-help/) · [Troubleshooting](https://www.notepadex.com/docs/help/troubleshooting/) · [FAQ](https://www.notepadex.com/docs/help/faq/) · [What's new](https://www.notepadex.com/docs/help/whats-new/) |
+| **[Reference](https://www.notepadex.com/docs/reference/)** | [Keyboard shortcuts](https://www.notepadex.com/docs/reference/shortcuts/) · [Menus and commands](https://www.notepadex.com/docs/reference/commands/) · [Settings](https://www.notepadex.com/docs/reference/settings/) |
+
+For developers, in this repository: [plugin SDK](docs/PLUGIN_SDK.md) · [MCP server](docs/MCP.md) · [architecture and roadmap](docs/ROADMAP.md) · [build from source](docs/BUILDING.md) · [brand book](docs/brand/README.md)
+
+<p align="right">
+  <a href="https://github.com/iairu/notepadex#----------------"><img alt="Back to top" src="docs/images/buttons/nav-top.svg" height="28"></a>
+</p>
+
+## How it compares
+
+The share of 72 features that each editor has built in, checked on 23 December 2026:
+
+| NotepadEX | VS Code | Zed | Obsidian | Sublime Text | Notepad++ |
+| :-: | :-: | :-: | :-: | :-: | :-: |
+| **98%** | 69% | 67% | 56% | 44% | 42% |
+
+See [all ten products by area](docs/FEATURES.md#how-it-compares), or [every feature and its notes](https://www.notepadex.com/compare/) on the website.
+
+<p align="right">
+  <a href="https://github.com/iairu/notepadex#----------------"><img alt="Back to top" src="docs/images/buttons/nav-top.svg" height="28"></a>
+</p>
+
+## Help
+
+- **Something is wrong, missing or unclear:** [open an issue](https://github.com/iairu/notepadex/issues/new/choose), or use **? > Submit Feedback...** in the app.
+- **Looking for an answer:** [FAQ](https://www.notepadex.com/docs/help/faq/) · [Troubleshooting](https://www.notepadex.com/docs/help/troubleshooting/) · [existing issues](https://github.com/iairu/notepadex/issues?q=is%3Aissue) · [SUPPORT.md](.github/SUPPORT.md)
+
+## Contributing
+
+Pull requests go to the `develop` branch. [CONTRIBUTING.md](CONTRIBUTING.md) explains the branches and the checks, [docs/BUILDING.md](docs/BUILDING.md) how to build:
 
 ```sh
 git clone https://github.com/iairu/notepadex
@@ -104,48 +138,7 @@ cd notepadex
 cargo build --release
 ```
 
-The program is written to `target/release/`. On Windows the NotepadEX icon is built into `notepadex.exe`. On Linux, `packaging/linux/install.sh` adds the launcher entry and icon; on macOS, `packaging/macos/make-app.sh` makes `NotepadEX.app` (see [packaging/README.md](packaging/README.md)).
-
-To run the same checks as the build server before sending a change:
-
-```sh
-cargo fmt --all -- --check
-cargo clippy --workspace --all-targets -- -D warnings
-cargo test --workspace --all-targets
-```
-
-## Roadmap
-
-- [ ] Complete the editor: menus, dialogs, Preferences, syntax highlighting, search, macros, plugins, localisation
-- [x] First public release (v0.2.1: Windows, macOS, Linux, web)
-- [ ] New features beyond the classic editor
-- [ ] Ports to other platforms
-
-## Contributing
-
-Problems and ideas are welcome in the [issue tracker](https://github.com/iairu/notepadex/issues). For a bug, please say what you expected and what NotepadEX did instead.
-
-Open pull requests against the `develop` branch; they are squash-merged there. `develop` is merged into `main` once it has gathered 10 or more commits and its CI passes.
-
-Pull requests are checked automatically with the basic checks: formatting, Clippy with warnings as errors, and the tests. Pushes to `develop` and `main` also build the web app and the Windows release with its installer tests, and only those two branches produce app artifacts.
-
-### Releasing
-
-Every push to `main` is released automatically by the [release workflow](.github/workflows/release.yml), once CI has passed on that commit. It builds the Windows .zip and .msi, the macOS .dmg and .zip, the Linux .tar.gz and .deb and the web app, tags the commit and publishes a GitHub release with notes generated from the merged pull requests. Nothing is released when CI fails.
-
-The version is the newest release's with the patch number raised by one (0.2.6, then 0.2.7, and so on). For a new minor or major version, set it in `Cargo.toml` (for example `0.3.0`) and merge that through `develop` to `main`; the next release uses it.
-
-The website follows on its own: [`website/build.mjs`](website/build.mjs) reads the published releases from GitHub, makes a download page for any release that has no hand-written one in `website/content/downloads/`, and points every download button and the `notepadex.com/downloads/latest/...` links at the newest release. After publishing, the release workflow rebuilds the site through a Vercel deploy hook (the `VERCEL_DEPLOY_HOOK` secret).
-
-A release can also be made by hand by pushing a tag that matches `Cargo.toml`: `git tag v0.3.0 && git push origin v0.3.0`. A tag with a hyphen, such as `v0.3.0-beta.1`, is published as a pre-release.
-
-## Credits
-
-The editing model follows [Scintilla](https://www.scintilla.org/) and Lexilla by Neil Hodgson.
-
-Syntax highlighting uses [tree-sitter](https://tree-sitter.github.io/) and its grammars, with the highlight queries of [zedex](https://github.com/iairu/zedex) (from [Zed](https://zed.dev)) and, for a few languages, of [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) (Apache-2.0); the colours come from the Style Configurator themes.
-
-## Star history
+If NotepadEX is useful to you, a ⭐ helps other people find it.
 
 <a href="https://star-history.com/#iairu/notepadex&Date">
   <picture>
@@ -154,8 +147,10 @@ Syntax highlighting uses [tree-sitter](https://tree-sitter.github.io/) and its g
   </picture>
 </a>
 
-If NotepadEX is useful to you, a ⭐ helps other people find it.
+<p align="right">
+  <a href="https://github.com/iairu/notepadex#----------------"><img alt="Back to top" src="docs/images/buttons/nav-top.svg" height="28"></a>
+</p>
 
 ## License
 
-NotepadEX is free software under the [GNU General Public License, version 3](LICENSE), the same license as Notepad++, which it derives from.
+NotepadEX is free software under the [GNU General Public License, version 3 or later](LICENSE). It derives from Notepad++ and Zed. Their notices, and those of the other projects it uses, are in [docs/CREDITS.md](docs/CREDITS.md). The plugin SDK is under the [MIT license](crates/nex-plugin/LICENSE), so plugins can have any license.
