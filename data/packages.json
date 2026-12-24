@@ -159,7 +159,7 @@
     "license": "MIT",
     "created_at": "2024-02-22T02:32:46Z",
     "updated_at": "2026-12-14T22:08:14Z",
-    "pushed_at": "2026-12-23T07:56:27Z",
+    "pushed_at": "2026-12-24T07:56:36Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -3869,27 +3869,6 @@
     "pushed_at": "2025-11-29T19:01:19Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
-  },
-  "mcbalaam/zed-dreammaker-langserver": {
-    "name": "mcbalaam/zed-dreammaker-langserver",
-    "url": "https://github.com/mcbalaam/zed-dreammaker-langserver",
-    "description": "DreamMaker Language Server extension for the Zed editor",
-    "stars": 0,
-    "forks": 0,
-    "topics": [
-      "byond",
-      "dreammaker",
-      "spacestation13",
-      "zed",
-      "zed-extension"
-    ],
-    "language": "Tree-sitter Query",
-    "license": null,
-    "created_at": "2025-11-28T17:19:16Z",
-    "updated_at": "2025-11-29T08:43:18Z",
-    "pushed_at": "2025-11-29T08:43:15Z",
-    "discovered_at": "2026-05-19T19:19:12.409Z",
-    "official": false
   },
   "yuna0x0/zed-ink": {
     "name": "yuna0x0/zed-ink",
@@ -17458,7 +17437,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-24T00:50:55Z",
+    "pushed_at": "2026-12-24T06:46:56Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -39174,7 +39153,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-24T01:16:45Z",
+    "pushed_at": "2026-12-24T07:31:50Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -43205,7 +43184,7 @@
     "license": "GPL-3.0",
     "created_at": "2026-11-14T03:42:00Z",
     "updated_at": "2026-11-15T06:04:19Z",
-    "pushed_at": "2026-12-23T13:20:12Z",
+    "pushed_at": "2026-12-24T09:06:44Z",
     "discovered_at": "2026-11-15T06:43:55.460Z",
     "official": false
   },
@@ -43761,7 +43740,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-21T22:47:11Z",
     "updated_at": "2026-11-22T18:12:18Z",
-    "pushed_at": "2026-12-23T14:25:31Z",
+    "pushed_at": "2026-12-24T09:25:29Z",
     "discovered_at": "2026-11-22T00:52:50.657Z",
     "official": false
   },
@@ -45676,7 +45655,7 @@
     "license": "MIT",
     "created_at": "2026-12-09T17:27:33Z",
     "updated_at": "2026-12-09T17:28:24Z",
-    "pushed_at": "2026-12-09T17:28:16Z",
+    "pushed_at": "2026-12-24T11:33:26Z",
     "discovered_at": "2026-12-09T18:44:06.807Z",
     "official": false
   },
@@ -45797,36 +45776,36 @@
   "iairu/notepadex": {
     "name": "iairu/notepadex",
     "url": "https://github.com/iairu/notepadex",
-    "description": "A Notepad++ alternative rebuilt in Rust: a fast, native, open-source code editor for Windows, macOS, Linux and the web. Familiar menus, dialogs and shortcuts, plus tree-sitter syntax highlighting, language servers (LSP), Zed extensions, a command palette, terminal, git, Markdown preview and a built-in MCP server.",
-    "stars": 12,
+    "description": "A fast, native code editor in Rust and an open-source Notepad++ alternative for Windows, macOS, Linux and the web. Edit code, live Markdown notes with a graph, Excalidraw and draw.io diagrams and huge logs in one window, with language servers, git, a debugger, local AI (Ollama), an MCP server and Zed extensions.",
+    "stars": 13,
     "forks": 2,
     "topics": [
       "code-editor",
       "cross-platform",
-      "desktop-app",
-      "ide",
-      "language-server-protocol",
+      "drawio",
+      "excalidraw",
       "linux",
+      "log-viewer",
       "lsp",
       "macos",
+      "markdown-editor",
       "mcp-server",
       "notepad",
       "notepad-alternative",
       "notepad-plus-plus",
-      "notepadplusplus",
+      "ollama",
       "rust",
       "syntax-highlighting",
       "text-editor",
       "tree-sitter",
-      "wasm",
       "windows",
       "zed-extensions"
     ],
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-12-08T18:02:31Z",
-    "updated_at": "2026-12-22T15:11:48Z",
-    "pushed_at": "2026-12-24T00:19:10Z",
+    "updated_at": "2026-12-24T10:45:50Z",
+    "pushed_at": "2026-12-24T12:38:42Z",
     "discovered_at": "2026-12-11T12:50:16.651Z",
     "official": false
   },
@@ -46176,7 +46155,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-12-12T13:10:34Z",
     "updated_at": "2026-12-22T09:46:15Z",
-    "pushed_at": "2026-12-20T06:39:34Z",
+    "pushed_at": "2026-12-24T08:44:48Z",
     "discovered_at": "2026-12-12T18:45:11.074Z",
     "official": false
   },
@@ -46220,7 +46199,7 @@
     "name": "cloudhub66/zed",
     "url": "https://github.com/cloudhub66/zed",
     "description": "Collaborates on code with syntax-aware editing, AI assistance and multiplayer buffers in the Zed code editor.",
-    "stars": 275,
+    "stars": 303,
     "forks": 0,
     "topics": [
       "cli",
@@ -46247,7 +46226,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-12-13T03:10:10Z",
-    "updated_at": "2026-12-24T05:58:43Z",
+    "updated_at": "2026-12-24T12:38:52Z",
     "pushed_at": "2026-12-17T17:06:04Z",
     "discovered_at": "2026-12-13T06:52:20.102Z",
     "official": false
@@ -47209,7 +47188,7 @@
     "license": null,
     "created_at": "2026-12-17T19:56:41Z",
     "updated_at": "2026-12-20T20:27:35Z",
-    "pushed_at": "2026-12-20T22:29:33Z",
+    "pushed_at": "2026-12-24T08:35:15Z",
     "discovered_at": "2026-12-21T00:59:07.365Z",
     "official": false
   },
@@ -47433,7 +47412,7 @@
     "name": "WillCraig/blood-zed",
     "url": "https://github.com/WillCraig/blood-zed",
     "description": "Blood language support for the Zed editor: syntax highlighting, LSP, tasks, and runnable tests.",
-    "stars": 1,
+    "stars": 2,
     "forks": 0,
     "topics": [
       "blood",
@@ -47450,7 +47429,7 @@
     "language": "Shell",
     "license": "MIT",
     "created_at": "2026-12-22T22:25:41Z",
-    "updated_at": "2026-12-23T02:54:18Z",
+    "updated_at": "2026-12-24T07:23:11Z",
     "pushed_at": "2026-12-23T00:24:04Z",
     "discovered_at": "2026-12-23T00:50:39.423Z",
     "official": false
@@ -47459,7 +47438,7 @@
     "name": "linhhidayat/zed-rules",
     "url": "https://github.com/linhhidayat/zed-rules",
     "description": "Validates and applies business rule policies to datasets and workflows using Zed Rules.",
-    "stars": 107,
+    "stars": 139,
     "forks": 0,
     "topics": [
       "beginner-zed-rules",
@@ -47486,7 +47465,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-12-22T23:44:11Z",
-    "updated_at": "2026-12-24T06:37:39Z",
+    "updated_at": "2026-12-24T12:30:13Z",
     "pushed_at": "2026-12-23T00:09:23Z",
     "discovered_at": "2026-12-23T00:50:39.425Z",
     "official": false
@@ -47571,7 +47550,7 @@
     "license": "MIT",
     "created_at": "2026-12-23T13:25:03Z",
     "updated_at": "2026-12-23T16:38:25Z",
-    "pushed_at": "2026-12-24T02:35:14Z",
+    "pushed_at": "2026-12-24T06:48:32Z",
     "discovered_at": "2026-12-23T18:44:15.418Z",
     "official": false
   },
@@ -47638,8 +47617,27 @@
     "license": "MIT",
     "created_at": "2026-12-23T20:53:47Z",
     "updated_at": "2026-12-23T20:54:08Z",
-    "pushed_at": "2026-12-24T05:42:48Z",
+    "pushed_at": "2026-12-24T08:51:29Z",
     "discovered_at": "2026-12-24T00:50:26.585Z",
+    "official": false
+  },
+  "radiosilence/monokoan-themes": {
+    "name": "radiosilence/monokoan-themes",
+    "url": "https://github.com/radiosilence/monokoan-themes",
+    "description": "Monokoan: Monokai Pro's hues on kōan's greys, for Zed and Herdr",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "color-scheme",
+      "zed-extension",
+      "zed-theme"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "created_at": "2026-12-24T10:46:02Z",
+    "updated_at": "2026-12-24T10:46:11Z",
+    "pushed_at": "2026-12-24T10:49:10Z",
+    "discovered_at": "2026-12-24T12:43:48.998Z",
     "official": false
   }
 }

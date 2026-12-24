@@ -144,7 +144,7 @@
     "license": "MIT",
     "created_at": "2024-02-22T02:32:46Z",
     "updated_at": "2026-12-14T22:08:14Z",
-    "pushed_at": "2026-12-23T07:56:27Z",
+    "pushed_at": "2026-12-24T07:56:36Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true,
     "extension": {
@@ -6069,47 +6069,6 @@
       "categories": [
         "grammar",
         "snippets"
-      ]
-    }
-  },
-  "mcbalaam/zed-dreammaker-langserver": {
-    "name": "mcbalaam/zed-dreammaker-langserver",
-    "url": "https://github.com/mcbalaam/zed-dreammaker-langserver",
-    "description": "DreamMaker Language Server extension for the Zed editor",
-    "stars": 0,
-    "forks": 0,
-    "topics": [
-      "byond",
-      "dreammaker",
-      "spacestation13",
-      "zed",
-      "zed-extension"
-    ],
-    "language": "Tree-sitter Query",
-    "license": null,
-    "created_at": "2025-11-28T17:19:16Z",
-    "updated_at": "2025-11-29T08:43:18Z",
-    "pushed_at": "2025-11-29T08:43:15Z",
-    "discovered_at": "2026-05-19T19:19:12.409Z",
-    "official": false,
-    "extension": {
-      "id": "zed-dreammaker-langserver",
-      "name": "DreamMaker Language Server",
-      "description": "DreamMaker language support for BYOND now in Zed!",
-      "version": "0.1.3",
-      "schema_version": 1,
-      "authors": [
-        "mcbalaam"
-      ],
-      "repository": null,
-      "snippets": null,
-      "sections": [
-        "grammars",
-        "language_servers"
-      ],
-      "categories": [
-        "grammar",
-        "language-server"
       ]
     }
   },
@@ -70340,7 +70299,7 @@
     "name": "WillCraig/blood-zed",
     "url": "https://github.com/WillCraig/blood-zed",
     "description": "Blood language support for the Zed editor: syntax highlighting, LSP, tasks, and runnable tests.",
-    "stars": 1,
+    "stars": 2,
     "forks": 0,
     "topics": [
       "blood",
@@ -70357,7 +70316,7 @@
     "language": "Shell",
     "license": "MIT",
     "created_at": "2026-12-22T22:25:41Z",
-    "updated_at": "2026-12-23T02:54:18Z",
+    "updated_at": "2026-12-24T07:23:11Z",
     "pushed_at": "2026-12-23T00:24:04Z",
     "discovered_at": "2026-12-23T00:50:39.423Z",
     "official": false,
@@ -70516,7 +70475,7 @@
     "license": "MIT",
     "created_at": "2026-12-23T20:53:47Z",
     "updated_at": "2026-12-23T20:54:08Z",
-    "pushed_at": "2026-12-24T05:42:48Z",
+    "pushed_at": "2026-12-24T08:51:29Z",
     "discovered_at": "2026-12-24T00:50:26.585Z",
     "official": false,
     "extension": {
@@ -70535,6 +70494,41 @@
       ],
       "categories": [
         "language-server"
+      ]
+    }
+  },
+  "radiosilence/monokoan-themes": {
+    "name": "radiosilence/monokoan-themes",
+    "url": "https://github.com/radiosilence/monokoan-themes",
+    "description": "Monokoan: Monokai Pro's hues on kōan's greys, for Zed and Herdr",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "color-scheme",
+      "zed-extension",
+      "zed-theme"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "created_at": "2026-12-24T10:46:02Z",
+    "updated_at": "2026-12-24T10:46:11Z",
+    "pushed_at": "2026-12-24T10:49:10Z",
+    "discovered_at": "2026-12-24T12:43:48.998Z",
+    "official": false,
+    "extension": {
+      "id": "monokoan",
+      "name": "Monokoan",
+      "description": "Monokai Pro's hues on the plain greys of kōan, with kōan's mint for its green. Dark and light.",
+      "version": "0.1.0",
+      "schema_version": 1,
+      "authors": [
+        "radiosilence heavy industries ltd"
+      ],
+      "repository": "https://github.com/radiosilence/monokoan-themes",
+      "snippets": null,
+      "sections": [],
+      "categories": [
+        "theme"
       ]
     }
   }

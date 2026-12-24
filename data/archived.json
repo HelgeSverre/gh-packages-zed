@@ -2083,5 +2083,28 @@
     "official": false,
     "archived_at": "2026-12-23T06:46:27.745Z",
     "archive_reason": "Stale: not seen in search results and last pushed 414 days ago"
+  },
+  "mcbalaam/zed-dreammaker-langserver": {
+    "name": "mcbalaam/zed-dreammaker-langserver",
+    "url": "https://github.com/mcbalaam/zed-dreammaker-langserver",
+    "description": "DreamMaker Language Server extension for the Zed editor",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "byond",
+      "dreammaker",
+      "spacestation13",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Tree-sitter Query",
+    "license": null,
+    "created_at": "2025-11-28T17:19:16Z",
+    "updated_at": "2025-11-29T08:43:18Z",
+    "pushed_at": "2025-11-29T08:43:15Z",
+    "discovered_at": "2026-05-19T19:19:12.409Z",
+    "official": false,
+    "archived_at": "2026-12-24T12:43:49.000Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 390 days ago"
   }
 }
