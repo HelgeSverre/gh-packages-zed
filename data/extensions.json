@@ -66346,10 +66346,10 @@
       "zed-theme"
     ],
     "language": null,
-    "license": "MIT",
+    "license": "NOASSERTION",
     "created_at": "2026-11-09T07:33:35Z",
     "updated_at": "2026-11-09T07:34:09Z",
-    "pushed_at": "2026-11-09T07:34:05Z",
+    "pushed_at": "2026-12-23T23:28:41Z",
     "discovered_at": "2026-11-09T12:43:49.548Z",
     "official": false,
     "extension": {
@@ -70492,6 +70492,49 @@
       "sections": [],
       "categories": [
         "theme"
+      ]
+    }
+  },
+  "oxstyle/oxstyle-zed": {
+    "name": "oxstyle/oxstyle-zed",
+    "url": "https://github.com/oxstyle/oxstyle-zed",
+    "description": "Zed extension for the oxstyle CSS, SCSS, Sass and Less linter",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "css",
+      "language-server",
+      "less",
+      "linter",
+      "oxstyle",
+      "sass",
+      "scss",
+      "stylelint",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-12-23T20:53:47Z",
+    "updated_at": "2026-12-23T20:54:08Z",
+    "pushed_at": "2026-12-23T20:54:04Z",
+    "discovered_at": "2026-12-24T00:50:26.585Z",
+    "official": false,
+    "extension": {
+      "id": "oxstyle-lsp",
+      "name": "oxstyle",
+      "description": "CSS, SCSS, Sass and Less linting for Zed via the native oxstyle language server",
+      "version": "0.3.0",
+      "schema_version": 1,
+      "authors": [
+        "outslept"
+      ],
+      "repository": "https://github.com/oxstyle/oxstyle-zed",
+      "snippets": null,
+      "sections": [
+        "language_servers"
+      ],
+      "categories": [
+        "language-server"
       ]
     }
   }
