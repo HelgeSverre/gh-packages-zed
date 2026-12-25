@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2028** |
 | In official registry | 1380 |
 | Discovered via topics | 648 |
-| Last updated | 2026-12-25 06:46 UTC |
+| Last updated | 2026-12-25 12:44 UTC |
 
 ### By capability
 
@@ -120,6 +120,7 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2026-12-25 | True Dark Theme for Zed IDE |
 | [WillCraig/blood-zed](https://github.com/WillCraig/blood-zed) | 2 | 2026-12-25 | Blood language support for the Zed editor: syntax highlighti... |
 | [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 2 | 2026-12-25 | Zed extension that formats and lints HTML templates with djL... |
 | [hasirciogluhq/xl-zed](https://github.com/hasirciogluhq/xl-zed) | 0 | 2026-12-25 | Zed extension for xlang: syntax highlighting, language decla... |
@@ -132,7 +133,6 @@ cd website && npm install && npm run dev
 | [jmylchreest/kagimcp-zed](https://github.com/jmylchreest/kagimcp-zed) | 6 | 2026-12-24 | Kagi Search MCP (and Zed extension) |
 | [radiosilence/monokoan-themes](https://github.com/radiosilence/monokoan-themes) | 0 | 2026-12-24 | Monokoan: Monokai Pro's hues on kōan's greys, for Zed and He... |
 | [oxstyle/oxstyle-zed](https://github.com/oxstyle/oxstyle-zed) | 0 | 2026-12-24 | Zed extension for the oxstyle CSS, SCSS, Sass and Less linte... |
-| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2026-12-24 | True Dark Theme for Zed IDE |
 | [bhaskar0210s/revs](https://github.com/bhaskar0210s/revs) | 1 | 2026-12-24 | Git line history for Zed, like GitLens: open the previous or... |
 | [knurl-theme/zed](https://github.com/knurl-theme/zed) | 0 | 2026-12-24 | Mid-century modernism for the working desk. A light and dark... |
 | [steimerbyte/gruvbox-amoled](https://github.com/steimerbyte/gruvbox-amoled) | 0 | 2026-12-23 | Pure-black Gruvbox themes for Zed (AMOLED Hard/Medium/Soft) ... |
@@ -145,6 +145,7 @@ cd website && npm install && npm run dev
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-25T12:44 | 0 | 852 | 2632 |
 | 2026-12-25T06:46 | 0 | 852 | 2632 |
 | 2026-12-25T00:50 | 1 | 851 | 2632 |
 | 2026-12-24T18:44 | 2 | 850 | 2631 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-23T18:44 | 3 | 848 | 2628 |
 | 2026-12-23T12:44 | 0 | 848 | 2625 |
 | 2026-12-23T06:46 | 3 | 845 | 2625 |
-| 2026-12-23T00:50 | 2 | 845 | 2624 |
 
 ---
 
