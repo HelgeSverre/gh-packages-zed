@@ -4825,7 +4825,7 @@
     "license": "MIT",
     "created_at": "2026-03-09T04:35:59Z",
     "updated_at": "2026-12-16T21:21:28Z",
-    "pushed_at": "2026-12-24T13:39:02Z",
+    "pushed_at": "2026-12-25T13:30:11Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false
   },
@@ -4853,7 +4853,7 @@
     "url": "https://github.com/Dylanmurzello/zed-android-port",
     "description": "Native Android port of the Zed code editor,  gpui rendering through Vulkan, integrated Termux for LSPs and tooling, remote SSH support. Runs as an APK on tablets and Android desktop modes.",
     "stars": 308,
-    "forks": 32,
+    "forks": 33,
     "topics": [
       "android",
       "android-app",
@@ -17437,7 +17437,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-25T06:47:11Z",
+    "pushed_at": "2026-12-25T12:44:44Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -31419,7 +31419,7 @@
     "name": "ManSio/mscodebase-intelligence",
     "url": "https://github.com/ManSio/mscodebase-intelligence",
     "description": "Local-first code intelligence over MCP: BM25/FTS5 + AST graph, impact analysis, project memory and safe writes. Text-first by default; optional dense. Works with OpenCode and Zed.",
-    "stars": 4,
+    "stars": 3,
     "forks": 0,
     "topics": [
       "adr",
@@ -31446,7 +31446,7 @@
     "language": "Python",
     "license": "MIT",
     "created_at": "2026-06-22T16:59:52Z",
-    "updated_at": "2026-12-12T14:42:26Z",
+    "updated_at": "2026-12-25T14:14:21Z",
     "pushed_at": "2026-12-13T09:09:06Z",
     "discovered_at": "2026-07-07T19:19:42.542Z",
     "official": false
@@ -31540,7 +31540,7 @@
     "license": "MIT",
     "created_at": "2026-06-01T12:22:18Z",
     "updated_at": "2026-11-12T16:39:44Z",
-    "pushed_at": "2026-12-24T15:27:53Z",
+    "pushed_at": "2026-12-25T14:19:40Z",
     "discovered_at": "2026-07-09T13:39:01.645Z",
     "official": true
   },
@@ -32130,7 +32130,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-07-17T11:35:16Z",
     "updated_at": "2026-12-17T10:11:41Z",
-    "pushed_at": "2026-12-22T21:45:19Z",
+    "pushed_at": "2026-12-25T15:34:41Z",
     "discovered_at": "2026-07-17T13:05:18.546Z",
     "official": false
   },
@@ -37618,7 +37618,7 @@
     "url": "https://github.com/Sunrisepeak/mcpp-language-server",
     "description": "mcppls — a C++20/23 modules language server: one set of module semantics on GCC, Clang, MSVC and MinGW, for editors (VS Code, Zed, CLion, Neovim), AI Agents (MCP) and CI",
     "stars": 28,
-    "forks": 3,
+    "forks": 4,
     "topics": [
       "ai-agents",
       "clangd",
@@ -42930,7 +42930,7 @@
     "license": null,
     "created_at": "2026-04-14T16:50:18Z",
     "updated_at": "2026-11-15T10:54:34Z",
-    "pushed_at": "2026-12-20T19:33:36Z",
+    "pushed_at": "2026-12-25T17:56:45Z",
     "discovered_at": "2026-11-12T18:44:10.996Z",
     "official": false
   },
@@ -43742,7 +43742,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-21T22:47:11Z",
     "updated_at": "2026-11-22T18:12:18Z",
-    "pushed_at": "2026-12-25T09:23:48Z",
+    "pushed_at": "2026-12-25T16:14:05Z",
     "discovered_at": "2026-11-22T00:52:50.657Z",
     "official": false
   },
@@ -45806,8 +45806,8 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-12-08T18:02:31Z",
-    "updated_at": "2026-12-24T10:45:50Z",
-    "pushed_at": "2026-12-25T12:05:59Z",
+    "updated_at": "2026-12-25T17:24:33Z",
+    "pushed_at": "2026-12-25T18:17:25Z",
     "discovered_at": "2026-12-11T12:50:16.651Z",
     "official": false
   },
@@ -46157,7 +46157,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-12-12T13:10:34Z",
     "updated_at": "2026-12-22T09:46:15Z",
-    "pushed_at": "2026-12-24T08:44:48Z",
+    "pushed_at": "2026-12-25T14:07:59Z",
     "discovered_at": "2026-12-12T18:45:11.074Z",
     "official": false
   },
@@ -47552,7 +47552,7 @@
     "license": "MIT",
     "created_at": "2026-12-23T13:25:03Z",
     "updated_at": "2026-12-23T16:38:25Z",
-    "pushed_at": "2026-12-25T12:33:14Z",
+    "pushed_at": "2026-12-25T13:09:17Z",
     "discovered_at": "2026-12-23T18:44:15.418Z",
     "official": false
   },
@@ -47581,7 +47581,7 @@
   "luuuuuqui/umbra-zed-theme": {
     "name": "luuuuuqui/umbra-zed-theme",
     "url": "https://github.com/luuuuuqui/umbra-zed-theme",
-    "description": "A recreation of greven’s Umbra theme for Zed, with personal adjustments.",
+    "description": "a recreation of greven’s umbra theme for zed, with personal adjustments.",
     "stars": 0,
     "forks": 0,
     "topics": [
@@ -47593,7 +47593,7 @@
     "language": null,
     "license": "MIT",
     "created_at": "2026-12-23T02:50:10Z",
-    "updated_at": "2026-12-23T13:42:54Z",
+    "updated_at": "2026-12-25T16:07:20Z",
     "pushed_at": "2026-12-24T22:38:15Z",
     "discovered_at": "2026-12-23T18:44:15.419Z",
     "official": false
@@ -47678,7 +47678,7 @@
     "license": "MIT",
     "created_at": "2026-12-24T14:49:00Z",
     "updated_at": "2026-12-24T16:23:46Z",
-    "pushed_at": "2026-12-24T15:34:38Z",
+    "pushed_at": "2026-12-25T17:34:56Z",
     "discovered_at": "2026-12-24T18:44:00.082Z",
     "official": false
   },
