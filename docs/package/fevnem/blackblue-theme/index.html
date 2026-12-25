@@ -1,0 +1,231 @@
+<!DOCTYPE html><html lang="en" class="h-full antialiased"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>BlackBlue Theme - Zed Extension Safari</title><meta name="description" content="A deep blue-black dark theme for Zed, ported pixel-for-pixel from Trae IDE's Deep Blue palette."><link rel="canonical" href="https://helgesverre.github.io/gh-packages-zed/package/fevnem/blackblue-theme/"><!-- Open Graph --><meta property="og:type" content="website"><meta property="og:title" content="BlackBlue Theme - Zed Extension Safari"><meta property="og:description" content="A deep blue-black dark theme for Zed, ported pixel-for-pixel from Trae IDE's Deep Blue palette."><meta property="og:url" content="https://helgesverre.github.io/gh-packages-zed/package/fevnem/blackblue-theme/"><meta property="og:image" content="https://helgesverre.github.io/gh-packages-zed/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Zed Extension Safari"><!-- Twitter Card --><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="BlackBlue Theme - Zed Extension Safari"><meta name="twitter:description" content="A deep blue-black dark theme for Zed, ported pixel-for-pixel from Trae IDE's Deep Blue palette."><meta name="twitter:image" content="https://helgesverre.github.io/gh-packages-zed/og-image.png"><link rel="icon" type="image/png" href="/gh-packages-zed/favicon.png"><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="animate"><script type="module" src="/gh-packages-zed/_astro/ClientRouter.astro_astro_type_script_index_0_lang.ClVLs1kt.js"></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"BlackBlue Theme","description":"A deep blue-black dark theme for Zed, ported pixel-for-pixel from Trae IDE's Deep Blue palette.","applicationCategory":"DeveloperApplication","operatingSystem":"macOS, Linux, Windows","url":"https://zed.dev/extensions/blackblue-theme","codeRepository":"https://github.com/fevnem/blackblue-theme","author":[{"@type":"Person","name":"fevnem"}],"softwareVersion":"0.1.0","license":"MIT","keywords":"theme","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script><script>
+        (function () {
+            try {
+                var params = new URLSearchParams(window.location.search);
+                var override = params.get('zed-theme');
+                var stored = localStorage.getItem('zed-theme');
+                var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+                var theme = (override === 'light' || override === 'dark')
+                    ? override
+                    : (stored || (prefersDark ? 'dark' : 'light'));
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'light');
+            }
+        })();
+    </script><link rel="stylesheet" href="/gh-packages-zed/_astro/Layout.CGDlMdWE.css"><script type="module" src="/gh-packages-zed/_astro/page.B8i1Zz-u.js"></script></head> <body class="flex h-full flex-col scroll-smooth" style="background:var(--zed-bg);color:var(--zed-text);"> <a href="#main" class="skip-to-content">Skip to content</a> <button id="theme-toggle" type="button" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode" data-astro-transition-persist="astro-fhchcgd7-1"> <svg class="theme-toggle-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <circle cx="12" cy="12" r="4"></circle> <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path> </svg> <svg class="theme-toggle-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path> </svg> </button>  <script type="application/json" id="pkg-extras">{"url":"https://github.com/fevnem/blackblue-theme","language":null,"license":"MIT","topics":["dark-theme","theme","trae","zed","zed-extension","zed-theme"],"extension":{"authors":["fevnem"],"schema_version":1}}</script> <header class="zed-grid relative" style="border-bottom:1px solid var(--zed-border);"> <div class="max-w-6xl mx-auto px-4 py-8 sm:px-6 lg:px-8"> <nav class="text-sm font-mono mb-10"> <a href="/gh-packages-zed" class="transition hover:underline" style="color:var(--zed-blue-deep);">← All extensions</a> </nav> <div class="max-w-3xl mx-auto text-center"> <div class="font-mono text-xs mb-3" style="color:var(--zed-muted);"> fevnem/blackblue-theme </div> <h1 class="text-4xl sm:text-5xl font-semibold break-words leading-tight tracking-tight" style="color:var(--zed-blue-deep);"> BlackBlue Theme </h1> <p class="mt-4 text-base sm:text-lg text-pretty" style="color:var(--zed-text-muted);"> A deep blue-black dark theme for Zed, ported from Trae IDE&#39;s Deep Blue palette. </p> <div class="mt-5 flex flex-wrap items-center justify-center gap-2"> <span class="cat-badge" data-cat="theme">Theme</span> </div> </div> </div> </header> <main id="main" class="flex-1 max-w-6xl mx-auto w-full px-4 py-8 sm:px-6 lg:px-8"> <div class="grid gap-6 lg:grid-cols-[320px_minmax(0,1fr)] lg:items-start"> <aside class="rounded-lg p-5 lg:sticky lg:top-6" style="background:var(--zed-surface);border:1px solid var(--zed-border);"> <div class="flex flex-col gap-3"> <a href="https://zed.dev/extensions/blackblue-theme" target="_blank" rel="noopener" class="zed-btn-primary inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md text-sm font-medium">
+Open on zed.dev
+<span aria-hidden="true">↗</span> </a> <a href="https://github.com/fevnem/blackblue-theme" target="_blank" rel="noopener" class="zed-btn-ghost inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md text-sm font-medium"> <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"> <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path> </svg>
+View source
+</a> </div> <h2 class="mt-6 text-xs uppercase font-mono" style="color:var(--zed-muted);">Details</h2> <dl class="mt-3"> <div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Version</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">v0.1.0</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Extension ID</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">blackblue-theme</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">License</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">MIT</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Stars</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">0</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Updated</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">5h ago</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Schema</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">v1</dd> </div> <div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Authors</dt> <dd class="mt-1 text-sm" style="color:var(--zed-text);">fevnem</dd> </div> </dl>  <h2 class="mt-5 text-xs uppercase font-mono" style="color:var(--zed-muted);">Topics</h2> <div class="mt-3 flex flex-wrap gap-1.5"> <span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> dark-theme </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> theme </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> trae </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> zed </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> zed-extension </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> zed-theme </span> </div>  </aside> <section class="min-w-0 rounded-lg p-5 sm:p-7" style="background:var(--zed-surface);border:1px solid var(--zed-border);"> <article class="prose readme-prose max-w-none"><div align="center">
+<h1 id="user-content-blackblue-theme"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#blackblue-theme"><span class="heading-anchor-icon">#</span></a>BlackBlue Theme</h1>
+<p><strong>A deep blue-black dark theme for <a href="https://zed.dev">Zed</a>, ported pixel-for-pixel from Trae IDE's Deep Blue palette.</strong></p>
+<p><a href="https://github.com/fevnem/blackblue-theme/blob/HEAD/LICENSE" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/license-MIT-387bff?style=flat-square" alt="License: MIT"></a>
+<a href="https://zed.dev/schema/themes/v0.2.0.json"><img src="https://img.shields.io/badge/zed%20theme-v0.2.0-82d99f?style=flat-square" alt="Zed theme schema"></a>
+<a href="https://zed.dev"><img src="https://img.shields.io/badge/tested%20on-Zed%201.33-d1d3db?style=flat-square" alt="Tested on Zed 1.33"></a></p>
+<p><img src="https://raw.githubusercontent.com/fevnem/blackblue-theme/HEAD/previews/overview.png" alt="BlackBlue Theme running in Zed"></p>
+</div>
+<h2 id="user-content-why-blackblue"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#why-blackblue"><span class="heading-anchor-icon">#</span></a>Why BlackBlue</h2>
+<ul>
+<li><strong>Exact Trae Deep Blue palette</strong> — <code>#181d27</code> editor, <code>#232a35</code> chrome, <code>#17191a</code> tab strip, <code>#2b3340</code> status bar, <code>#282b3a</code> active line.</li>
+<li><strong>Complete</strong> — all 142 Zed theme style keys are defined, so no surface falls back to defaults.</li>
+<li><strong>Deep syntax highlighting</strong> — 72 syntax styles, including sub-captures such as <code>property.json_key</code>, <code>property.name</code> and <code>title.markup</code>.</li>
+<li><strong>Trae feel</strong> — white cursor, <code>#3579ff47</code> selection, <code>#387bff</code> accent; pink YAML keys, mint strings, lavender numbers, purple keywords, orange functions, cyan types.</li>
+<li>Dark-only and distraction-free, built for long sessions.</li>
+</ul>
+<h2 id="user-content-more-previews"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#more-previews"><span class="heading-anchor-icon">#</span></a>More previews</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th align="center">TypeScript</th><th align="center">Python</th></tr></thead><tbody><tr><td align="center"><a href="https://github.com/fevnem/blackblue-theme/blob/HEAD/previews/typescript.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/fevnem/blackblue-theme/HEAD/previews/typescript.png" alt="TypeScript syntax in Zed"></a></td><td align="center"><a href="https://github.com/fevnem/blackblue-theme/blob/HEAD/previews/python.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/fevnem/blackblue-theme/HEAD/previews/python.png" alt="Python syntax in Zed"></a></td></tr></tbody></table>
+<h2 id="user-content-install"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#install"><span class="heading-anchor-icon">#</span></a>Install</h2>
+<h3 id="user-content-1--dev-extension-works-today"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#1--dev-extension-works-today"><span class="heading-anchor-icon">#</span></a>1 · Dev extension (works today)</h3>
+<ol>
+<li>
+<p>Clone or download this repository:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">git</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> clone</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> https://github.com/fevnem/blackblue-theme.git</span></span></code></pre>
+</li>
+<li>
+<p>Open Zed → <code>zed: extensions</code> → <strong>Install Dev Extension</strong> → select the <code>blackblue-theme</code> folder.</p>
+</li>
+<li>
+<p>Run <code>theme selector: toggle</code> (<code>ctrl-k ctrl-t</code>) and choose <strong>BlackBlue Theme</strong>.</p>
+</li>
+</ol>
+<h3 id="user-content-2--local-theme-file-single-file"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#2--local-theme-file-single-file"><span class="heading-anchor-icon">#</span></a>2 · Local theme file (single file)</h3>
+<p>Copy <a href="https://github.com/fevnem/blackblue-theme/blob/HEAD/themes/blackblue-theme.json" target="_blank" rel="noopener"><code>themes/blackblue-theme.json</code></a> into:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>OS</th><th>Folder</th></tr></thead><tbody><tr><td>Linux / macOS</td><td><code>~/.config/zed/themes/</code></td></tr><tr><td>Windows</td><td><code>%APPDATA%\Zed\themes\</code></td></tr></tbody></table>
+<p>Restart Zed, then select <strong>BlackBlue Theme</strong> from the theme selector.</p>
+<h3 id="user-content-3--zed-extension-store"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#3--zed-extension-store"><span class="heading-anchor-icon">#</span></a>3 · Zed extension store</h3>
+<p>Listing in the Zed registry happens through <a href="https://github.com/zed-industries/extensions">zed-industries/extensions</a>. Once it is live: open <code>zed: extensions</code>, search for <strong>BlackBlue Theme</strong>, install, and select it.</p>
+<h3 id="user-content-pin-in-settingsjson"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#pin-in-settingsjson"><span class="heading-anchor-icon">#</span></a>Pin in settings.json</h3>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">{</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">  "theme"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">    "mode"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"dark"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">    "dark"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"BlackBlue Theme"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">    "light"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"BlackBlue Theme"</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+<h2 id="user-content-palette"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#palette"><span class="heading-anchor-icon">#</span></a>Palette</h2>
+<h3 id="user-content-surfaces"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#surfaces"><span class="heading-anchor-icon">#</span></a>Surfaces</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Role</th><th>Color</th></tr></thead><tbody><tr><td>Editor, panels, sidebar</td><td><code>#181d27</code></td></tr><tr><td>Title bar, toolbar</td><td><code>#232a35</code></td></tr><tr><td>Tab strip</td><td><code>#17191a</code></td></tr><tr><td>Status bar</td><td><code>#2b3340</code></td></tr><tr><td>Active line</td><td><code>#282b3a</code></td></tr><tr><td>Menus, popovers</td><td><code>#2e3743</code></td></tr><tr><td>Focus border, accent</td><td><code>#387bff</code></td></tr><tr><td>Selection</td><td><code>#3579ff47</code></td></tr><tr><td>Cursor</td><td><code>#ffffff</code></td></tr></tbody></table>
+<h3 id="user-content-syntax"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#syntax"><span class="heading-anchor-icon">#</span></a>Syntax</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Token</th><th>Color</th></tr></thead><tbody><tr><td>Keys (YAML), tags</td><td><code>#f2858c</code> coral</td></tr><tr><td>Strings, values</td><td><code>#82d99f</code> mint</td></tr><tr><td>Numbers</td><td><code>#f48cca</code> lavender-pink</td></tr><tr><td>Keywords, storage</td><td><code>#b38cff</code> purple</td></tr><tr><td>Functions</td><td><code>#f29d79</code> orange</td></tr><tr><td>Types, classes</td><td><code>#81cfe0</code> cyan</td></tr><tr><td>Variables</td><td><code>#ded47e</code> khaki</td></tr><tr><td>Constants, booleans</td><td><code>#80bbff</code> blue</td></tr><tr><td>Comments</td><td><code>#737780</code> slate</td></tr><tr><td>Operators, punctuation</td><td><code>#d5d8e0</code> / <code>#d1d3db</code></td></tr></tbody></table>
+<h2 id="user-content-repository-layout"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#repository-layout"><span class="heading-anchor-icon">#</span></a>Repository layout</h2>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span>blackblue-theme/</span></span>
+<span class="line"><span>├── .editorconfig</span></span>
+<span class="line"><span>├── .gitignore</span></span>
+<span class="line"><span>├── CHANGELOG.md</span></span>
+<span class="line"><span>├── LICENSE</span></span>
+<span class="line"><span>├── README.md</span></span>
+<span class="line"><span>├── extension.toml</span></span>
+<span class="line"><span>├── previews/</span></span>
+<span class="line"><span>│   ├── overview.png</span></span>
+<span class="line"><span>│   ├── typescript.png</span></span>
+<span class="line"><span>│   └── python.png</span></span>
+<span class="line"><span>└── themes/</span></span>
+<span class="line"><span>    └── blackblue-theme.json</span></span></code></pre>
+<h2 id="user-content-details"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#details"><span class="heading-anchor-icon">#</span></a>Details</h2>
+<ul>
+<li><strong>Extension ID</strong> <code>blackblue-theme</code> · <strong>Extension name</strong> BlackBlue Theme</li>
+<li><strong>Theme family</strong> <code>BlackBlue</code> · <strong>Theme</strong> BlackBlue Theme (dark)</li>
+<li>Built for the Zed theme schema <code>v0.2.0</code>; verified in Zed 1.33.0.</li>
+<li>The palette comes from Trae IDE's bundled <strong>Deep Blue</strong> theme. Syntax colors are mapped from its TextMate scopes to Zed's tree-sitter captures.</li>
+</ul>
+<h2 id="user-content-credits--license"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#credits--license"><span class="heading-anchor-icon">#</span></a>Credits &#x26; license</h2>
+<p>Palette ported from Trae IDE's Deep Blue theme. Not affiliated with or endorsed by Trae or Zed Industries.</p>
+<p><a href="https://github.com/fevnem/blackblue-theme/blob/HEAD/LICENSE" target="_blank" rel="noopener">MIT</a> © fevnem</p></article> </section> </div> </main> <footer class="mt-auto zed-blue-band"> <div class="max-w-6xl mx-auto px-4 py-6 sm:px-6 lg:px-8 text-sm" style="color:var(--zed-on-accent-muted);"> <a href="/gh-packages-zed" class="hover:underline transition" style="color:white;">
+← Back to extension list
+</a> </div> </footer>  <script>
+    (function () {
+        var btn = document.getElementById('theme-toggle');
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+            var current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+            var next = current === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', next);
+            try { localStorage.setItem('zed-theme', next); } catch (e) {}
+        });
+    })();
+</script> </body> </html>

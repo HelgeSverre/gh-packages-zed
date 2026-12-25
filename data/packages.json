@@ -17437,7 +17437,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-24T12:44:26Z",
+    "pushed_at": "2026-12-24T18:44:34Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -36603,7 +36603,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-08-28T14:03:54Z",
     "updated_at": "2026-09-18T02:36:17Z",
-    "pushed_at": "2026-12-18T13:33:30Z",
+    "pushed_at": "2026-12-24T19:53:28Z",
     "discovered_at": "2026-09-13T21:07:24.622Z",
     "official": false
   },
@@ -39153,7 +39153,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-24T15:05:51Z",
+    "pushed_at": "2026-12-24T20:38:10Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -41897,7 +41897,7 @@
     "license": "MIT",
     "created_at": "2026-11-01T01:34:22Z",
     "updated_at": "2026-12-18T00:57:31Z",
-    "pushed_at": "2026-12-22T19:43:32Z",
+    "pushed_at": "2026-12-24T22:35:56Z",
     "discovered_at": "2026-11-01T12:43:52.373Z",
     "official": false
   },
@@ -45603,11 +45603,11 @@
       "zed",
       "zed-extension"
     ],
-    "language": "Rust",
+    "language": "C",
     "license": "Apache-2.0",
     "created_at": "2026-11-14T11:13:51Z",
-    "updated_at": "2026-12-08T07:17:24Z",
-    "pushed_at": "2026-12-08T07:14:22Z",
+    "updated_at": "2026-12-25T00:11:12Z",
+    "pushed_at": "2026-12-25T00:21:37Z",
     "discovered_at": "2026-12-08T12:44:55.584Z",
     "official": false
   },
@@ -45805,7 +45805,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-12-08T18:02:31Z",
     "updated_at": "2026-12-24T10:45:50Z",
-    "pushed_at": "2026-12-24T18:43:37Z",
+    "pushed_at": "2026-12-24T22:09:03Z",
     "discovered_at": "2026-12-11T12:50:16.651Z",
     "official": false
   },
@@ -46199,7 +46199,7 @@
     "name": "cloudhub66/zed",
     "url": "https://github.com/cloudhub66/zed",
     "description": "Collaborates on code with syntax-aware editing, AI assistance and multiplayer buffers in the Zed code editor.",
-    "stars": 328,
+    "stars": 357,
     "forks": 0,
     "topics": [
       "cli",
@@ -46226,7 +46226,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-12-13T03:10:10Z",
-    "updated_at": "2026-12-24T18:33:47Z",
+    "updated_at": "2026-12-25T00:48:45Z",
     "pushed_at": "2026-12-24T15:33:33Z",
     "discovered_at": "2026-12-13T06:52:20.102Z",
     "official": false
@@ -47188,7 +47188,7 @@
     "license": null,
     "created_at": "2026-12-17T19:56:41Z",
     "updated_at": "2026-12-20T20:27:35Z",
-    "pushed_at": "2026-12-24T08:35:15Z",
+    "pushed_at": "2026-12-24T23:12:58Z",
     "discovered_at": "2026-12-21T00:59:07.365Z",
     "official": false
   },
@@ -47438,7 +47438,7 @@
     "name": "linhhidayat/zed-rules",
     "url": "https://github.com/linhhidayat/zed-rules",
     "description": "Validates and applies business rule policies to datasets and workflows using Zed Rules.",
-    "stars": 172,
+    "stars": 208,
     "forks": 0,
     "topics": [
       "beginner-zed-rules",
@@ -47465,7 +47465,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-12-22T23:44:11Z",
-    "updated_at": "2026-12-24T18:36:54Z",
+    "updated_at": "2026-12-25T00:45:46Z",
     "pushed_at": "2026-12-24T14:17:24Z",
     "discovered_at": "2026-12-23T00:50:39.425Z",
     "official": false
@@ -47592,7 +47592,7 @@
     "license": "MIT",
     "created_at": "2026-12-23T02:50:10Z",
     "updated_at": "2026-12-23T13:42:54Z",
-    "pushed_at": "2026-12-23T03:15:21Z",
+    "pushed_at": "2026-12-24T22:38:15Z",
     "discovered_at": "2026-12-23T18:44:15.419Z",
     "official": false
   },
@@ -47655,7 +47655,7 @@
     "license": "Zlib",
     "created_at": "2026-12-24T16:05:37Z",
     "updated_at": "2026-12-24T16:58:50Z",
-    "pushed_at": "2026-12-24T16:55:50Z",
+    "pushed_at": "2026-12-24T21:48:15Z",
     "discovered_at": "2026-12-24T18:44:00.082Z",
     "official": false
   },
@@ -47678,6 +47678,28 @@
     "updated_at": "2026-12-24T16:23:46Z",
     "pushed_at": "2026-12-24T15:34:38Z",
     "discovered_at": "2026-12-24T18:44:00.082Z",
+    "official": false
+  },
+  "fevnem/blackblue-theme": {
+    "name": "fevnem/blackblue-theme",
+    "url": "https://github.com/fevnem/blackblue-theme",
+    "description": "A deep blue-black dark theme for Zed, ported pixel-for-pixel from Trae IDE's Deep Blue palette.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "dark-theme",
+      "theme",
+      "trae",
+      "zed",
+      "zed-extension",
+      "zed-theme"
+    ],
+    "language": null,
+    "license": "MIT",
+    "created_at": "2026-12-24T19:26:26Z",
+    "updated_at": "2026-12-24T19:26:36Z",
+    "pushed_at": "2026-12-24T19:26:37Z",
+    "discovered_at": "2026-12-25T00:50:58.181Z",
     "official": false
   }
 }

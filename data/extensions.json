@@ -65541,7 +65541,7 @@
     "license": "MIT",
     "created_at": "2026-11-01T01:34:22Z",
     "updated_at": "2026-12-18T00:57:31Z",
-    "pushed_at": "2026-12-22T19:43:32Z",
+    "pushed_at": "2026-12-24T22:35:56Z",
     "discovered_at": "2026-11-01T12:43:52.373Z",
     "official": false,
     "extension": {
@@ -69086,11 +69086,11 @@
       "zed",
       "zed-extension"
     ],
-    "language": "Rust",
+    "language": "C",
     "license": "Apache-2.0",
     "created_at": "2026-11-14T11:13:51Z",
-    "updated_at": "2026-12-08T07:17:24Z",
-    "pushed_at": "2026-12-08T07:14:22Z",
+    "updated_at": "2026-12-25T00:11:12Z",
+    "pushed_at": "2026-12-25T00:21:37Z",
     "discovered_at": "2026-12-08T12:44:55.584Z",
     "official": false,
     "extension": {
@@ -70434,7 +70434,7 @@
     "license": "MIT",
     "created_at": "2026-12-23T02:50:10Z",
     "updated_at": "2026-12-23T13:42:54Z",
-    "pushed_at": "2026-12-23T03:15:21Z",
+    "pushed_at": "2026-12-24T22:38:15Z",
     "discovered_at": "2026-12-23T18:44:15.419Z",
     "official": false,
     "extension": {
@@ -70570,6 +70570,44 @@
       "categories": [
         "grammar",
         "language-server"
+      ]
+    }
+  },
+  "fevnem/blackblue-theme": {
+    "name": "fevnem/blackblue-theme",
+    "url": "https://github.com/fevnem/blackblue-theme",
+    "description": "A deep blue-black dark theme for Zed, ported pixel-for-pixel from Trae IDE's Deep Blue palette.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "dark-theme",
+      "theme",
+      "trae",
+      "zed",
+      "zed-extension",
+      "zed-theme"
+    ],
+    "language": null,
+    "license": "MIT",
+    "created_at": "2026-12-24T19:26:26Z",
+    "updated_at": "2026-12-24T19:26:36Z",
+    "pushed_at": "2026-12-24T19:26:37Z",
+    "discovered_at": "2026-12-25T00:50:58.181Z",
+    "official": false,
+    "extension": {
+      "id": "blackblue-theme",
+      "name": "BlackBlue Theme",
+      "description": "A deep blue-black dark theme for Zed, ported from Trae IDE's Deep Blue palette.",
+      "version": "0.1.0",
+      "schema_version": 1,
+      "authors": [
+        "fevnem"
+      ],
+      "repository": "https://github.com/fevnem/blackblue-theme",
+      "snippets": null,
+      "sections": [],
+      "categories": [
+        "theme"
       ]
     }
   }
