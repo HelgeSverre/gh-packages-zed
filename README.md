@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2028** |
 | In official registry | 1380 |
 | Discovered via topics | 648 |
-| Last updated | 2026-12-25 00:50 UTC |
+| Last updated | 2026-12-25 06:46 UTC |
 
 ### By capability
 
@@ -120,9 +120,10 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [WillCraig/blood-zed](https://github.com/WillCraig/blood-zed) | 2 | 2026-12-25 | Blood language support for the Zed editor: syntax highlighti... |
+| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 2 | 2026-12-25 | Zed extension that formats and lints HTML templates with djL... |
 | [hasirciogluhq/xl-zed](https://github.com/hasirciogluhq/xl-zed) | 0 | 2026-12-25 | Zed extension for xlang: syntax highlighting, language decla... |
 | [luuuuuqui/umbra-zed-theme](https://github.com/luuuuuqui/umbra-zed-theme) | 0 | 2026-12-24 | A recreation of greven’s Umbra theme for Zed, with personal ... |
-| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 2 | 2026-12-24 | Zed extension that formats and lints HTML templates with djL... |
 | [fevnem/blackblue-theme](https://github.com/fevnem/blackblue-theme) | 0 | 2026-12-24 | A deep blue-black dark theme for Zed, ported pixel-for-pixel... |
 | [uncenter/zed-tera](https://github.com/uncenter/zed-tera) | 19 | 2026-12-24 | ⛩️ Zed extension for the Tera templating language. |
 | [hypertext-instruments/zed-hark](https://github.com/hypertext-instruments/zed-hark) | 0 | 2026-12-24 | HARK, a rule language for matching HAR files, in the Zed edi... |
@@ -139,12 +140,12 @@ cd website && npm install && npm run dev
 | [NicholasKrupenin/miasma-zed](https://github.com/NicholasKrupenin/miasma-zed) | 0 | 2026-12-23 | Miasma theme for the Zed editor: dark, earthy greens, browns... |
 | [hisyam-zayd/mermaid-preview](https://github.com/hisyam-zayd/mermaid-preview) | 0 | 2026-12-23 | Interactive live preview for Mermaid diagrams in Zed — zero-... |
 | [salutgeek/zed-zsh](https://github.com/salutgeek/zed-zsh) | 0 | 2026-12-23 | Zsh support for the Zed editor: syntax highlighting, bracket... |
-| [WillCraig/blood-zed](https://github.com/WillCraig/blood-zed) | 2 | 2026-12-23 | Blood language support for the Zed editor: syntax highlighti... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-25T06:46 | 0 | 852 | 2632 |
 | 2026-12-25T00:50 | 1 | 851 | 2632 |
 | 2026-12-24T18:44 | 2 | 850 | 2631 |
 | 2026-12-24T12:43 | 1 | 850 | 2629 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-23T12:44 | 0 | 848 | 2625 |
 | 2026-12-23T06:46 | 3 | 845 | 2625 |
 | 2026-12-23T00:50 | 2 | 845 | 2624 |
-| 2026-12-22T18:44 | 0 | 846 | 2623 |
 
 ---
 
