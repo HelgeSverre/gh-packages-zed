@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2028** |
 | In official registry | 1380 |
 | Discovered via topics | 648 |
-| Last updated | 2026-12-25 18:43 UTC |
+| Last updated | 2026-12-26 00:50 UTC |
 
 ### By capability
 
@@ -120,14 +120,17 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [alibi85/blade-runner-zed](https://github.com/alibi85/blade-runner-zed) | 11 | 2026-12-26 | Neon-noir Blade Runner theme for Zed with multi-tier sbix gl... |
+| [mizzlehq/mizzle-zed](https://github.com/mizzlehq/mizzle-zed) | 0 | 2026-12-25 | Zed extension for .mizzle schema files (mizzle ORM) |
+| [luuuuuqui/umbra-zed-theme](https://github.com/luuuuuqui/umbra-zed-theme) | 0 | 2026-12-25 | a recreation of greven’s umbra theme for zed, with personal ... |
+| [0xdea/zed-highlight](https://github.com/0xdea/zed-highlight) | 7 | 2026-12-25 | A Zed extension that allows to highlight all occurrences of ... |
+| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 2 | 2026-12-25 | Zed extension that formats and lints HTML templates with djL... |
 | [hypertext-instruments/zed-hark](https://github.com/hypertext-instruments/zed-hark) | 0 | 2026-12-25 | HARK, a rule language for matching HAR files, in the Zed edi... |
 | [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 25 | 2026-12-25 | Spring Boot language intelligence for Zed, powered by the of... |
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-25 | Zed editor support for Carve, a modern light markup language |
 | [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2026-12-25 | True Dark Theme for Zed IDE |
 | [WillCraig/blood-zed](https://github.com/WillCraig/blood-zed) | 2 | 2026-12-25 | Blood language support for the Zed editor: syntax highlighti... |
-| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 2 | 2026-12-25 | Zed extension that formats and lints HTML templates with djL... |
 | [hasirciogluhq/xl-zed](https://github.com/hasirciogluhq/xl-zed) | 0 | 2026-12-25 | Zed extension for xlang: syntax highlighting, language decla... |
-| [luuuuuqui/umbra-zed-theme](https://github.com/luuuuuqui/umbra-zed-theme) | 0 | 2026-12-24 | a recreation of greven’s umbra theme for zed, with personal ... |
 | [fevnem/blackblue-theme](https://github.com/fevnem/blackblue-theme) | 0 | 2026-12-24 | A deep blue-black dark theme for Zed, ported pixel-for-pixel... |
 | [uncenter/zed-tera](https://github.com/uncenter/zed-tera) | 19 | 2026-12-24 | ⛩️ Zed extension for the Tera templating language. |
 | [SinaMombeiny/S-DarkTheme.zed](https://github.com/SinaMombeiny/S-DarkTheme.zed) | 5 | 2026-12-24 | Dark theme extension for the Zed code editor |
@@ -137,14 +140,12 @@ cd website && npm install && npm run dev
 | [bhaskar0210s/revs](https://github.com/bhaskar0210s/revs) | 1 | 2026-12-24 | Git line history for Zed, like GitLens: open the previous or... |
 | [knurl-theme/zed](https://github.com/knurl-theme/zed) | 0 | 2026-12-24 | Mid-century modernism for the working desk. A light and dark... |
 | [steimerbyte/gruvbox-amoled](https://github.com/steimerbyte/gruvbox-amoled) | 0 | 2026-12-23 | Pure-black Gruvbox themes for Zed (AMOLED Hard/Medium/Soft) ... |
-| [tsotchke/zed-eshkol](https://github.com/tsotchke/zed-eshkol) | 1 | 2026-12-23 | Eshkol language support for Zed (contributed by @LJGz) |
-| [NicholasKrupenin/miasma-zed](https://github.com/NicholasKrupenin/miasma-zed) | 0 | 2026-12-23 | Miasma theme for the Zed editor: dark, earthy greens, browns... |
-| [hisyam-zayd/mermaid-preview](https://github.com/hisyam-zayd/mermaid-preview) | 0 | 2026-12-23 | Interactive live preview for Mermaid diagrams in Zed — zero-... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-26T00:50 | 0 | 852 | 2632 |
 | 2026-12-25T18:43 | 0 | 852 | 2632 |
 | 2026-12-25T12:44 | 0 | 852 | 2632 |
 | 2026-12-25T06:46 | 0 | 852 | 2632 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-24T06:46 | 0 | 851 | 2629 |
 | 2026-12-24T00:50 | 1 | 850 | 2629 |
 | 2026-12-23T18:44 | 3 | 848 | 2628 |
-| 2026-12-23T12:44 | 0 | 848 | 2625 |
 
 ---
 
