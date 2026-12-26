@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2028** |
 | In official registry | 1380 |
 | Discovered via topics | 648 |
-| Last updated | 2026-12-26 00:50 UTC |
+| Last updated | 2026-12-26 06:44 UTC |
 
 ### By capability
 
@@ -120,6 +120,7 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [pataruco/zed-mjml](https://github.com/pataruco/zed-mjml) | 4 | 2026-12-26 | MJML syntax support for Zed |
 | [alibi85/blade-runner-zed](https://github.com/alibi85/blade-runner-zed) | 11 | 2026-12-26 | Neon-noir Blade Runner theme for Zed with multi-tier sbix gl... |
 | [mizzlehq/mizzle-zed](https://github.com/mizzlehq/mizzle-zed) | 0 | 2026-12-25 | Zed extension for .mizzle schema files (mizzle ORM) |
 | [luuuuuqui/umbra-zed-theme](https://github.com/luuuuuqui/umbra-zed-theme) | 0 | 2026-12-25 | a recreation of greven’s umbra theme for zed, with personal ... |
@@ -139,12 +140,12 @@ cd website && npm install && npm run dev
 | [oxstyle/oxstyle-zed](https://github.com/oxstyle/oxstyle-zed) | 0 | 2026-12-24 | Zed extension for the oxstyle CSS, SCSS, Sass and Less linte... |
 | [bhaskar0210s/revs](https://github.com/bhaskar0210s/revs) | 1 | 2026-12-24 | Git line history for Zed, like GitLens: open the previous or... |
 | [knurl-theme/zed](https://github.com/knurl-theme/zed) | 0 | 2026-12-24 | Mid-century modernism for the working desk. A light and dark... |
-| [steimerbyte/gruvbox-amoled](https://github.com/steimerbyte/gruvbox-amoled) | 0 | 2026-12-23 | Pure-black Gruvbox themes for Zed (AMOLED Hard/Medium/Soft) ... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-26T06:44 | 2 | 850 | 2634 |
 | 2026-12-26T00:50 | 0 | 852 | 2632 |
 | 2026-12-25T18:43 | 0 | 852 | 2632 |
 | 2026-12-25T12:44 | 0 | 852 | 2632 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-24T12:43 | 1 | 850 | 2629 |
 | 2026-12-24T06:46 | 0 | 851 | 2629 |
 | 2026-12-24T00:50 | 1 | 850 | 2629 |
-| 2026-12-23T18:44 | 3 | 848 | 2628 |
 
 ---
 
