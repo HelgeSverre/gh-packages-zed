@@ -245,7 +245,7 @@
     "name": "zed-extensions/ruby",
     "url": "https://github.com/zed-extensions/ruby",
     "description": "The Ruby language support for Zed editor",
-    "stars": 143,
+    "stars": 144,
     "forks": 36,
     "topics": [
       "ruby",
@@ -255,7 +255,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2024-10-11T18:22:02Z",
-    "updated_at": "2026-12-16T23:18:04Z",
+    "updated_at": "2026-12-26T17:26:50Z",
     "pushed_at": "2026-12-18T15:02:13Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true,
@@ -40295,7 +40295,7 @@
     "url": "https://github.com/gabeins/zed-plantuml",
     "description": "PlantUML support for Zed",
     "stars": 19,
-    "forks": 5,
+    "forks": 6,
     "topics": [],
     "language": "Tree-sitter Query",
     "license": "MIT",
@@ -54120,7 +54120,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-07-17T11:35:16Z",
     "updated_at": "2026-12-17T10:11:41Z",
-    "pushed_at": "2026-12-25T15:34:41Z",
+    "pushed_at": "2026-12-26T14:47:27Z",
     "discovered_at": "2026-07-17T13:05:18.546Z",
     "official": false,
     "extension": {
@@ -65662,7 +65662,7 @@
     "license": "MIT",
     "created_at": "2026-11-02T21:19:09Z",
     "updated_at": "2026-11-09T04:29:21Z",
-    "pushed_at": "2026-12-21T21:11:28Z",
+    "pushed_at": "2026-12-26T13:46:56Z",
     "discovered_at": "2026-11-03T00:49:46.905Z",
     "official": false,
     "extension": {
@@ -70039,7 +70039,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-12-20T06:50:33Z",
     "updated_at": "2026-12-20T06:54:19Z",
-    "pushed_at": "2026-12-20T17:51:16Z",
+    "pushed_at": "2026-12-26T18:38:11Z",
     "discovered_at": "2026-12-20T12:43:49.912Z",
     "official": false,
     "extension": {
@@ -70299,7 +70299,7 @@
     "name": "WillCraig/blood-zed",
     "url": "https://github.com/WillCraig/blood-zed",
     "description": "Blood language support for the Zed editor: syntax highlighting, LSP, tasks, and runnable tests.",
-    "stars": 2,
+    "stars": 3,
     "forks": 1,
     "topics": [
       "blood",
@@ -70316,7 +70316,7 @@
     "language": "Shell",
     "license": "MIT",
     "created_at": "2026-12-22T22:25:41Z",
-    "updated_at": "2026-12-24T07:23:11Z",
+    "updated_at": "2026-12-26T16:02:15Z",
     "pushed_at": "2026-12-25T06:00:14Z",
     "discovered_at": "2026-12-23T00:50:39.423Z",
     "official": false,
@@ -70647,6 +70647,44 @@
       ],
       "categories": [
         "grammar"
+      ]
+    }
+  },
+  "fzizzle/phiolet": {
+    "name": "fzizzle/phiolet",
+    "url": "https://github.com/fzizzle/phiolet",
+    "description": "A high-contrast dark theme in blues and purples for Zed, VS Code and T3 Code, with five background darkness levels.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "dark-theme",
+      "high-contrast",
+      "neovim-colorscheme",
+      "obsidian-theme",
+      "vscode-theme",
+      "zed-theme"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "created_at": "2026-12-02T19:42:45Z",
+    "updated_at": "2026-12-26T14:39:45Z",
+    "pushed_at": "2026-12-26T15:26:21Z",
+    "discovered_at": "2026-12-26T18:44:00.720Z",
+    "official": false,
+    "extension": {
+      "id": "phiolet-theme",
+      "name": "Phiolet",
+      "description": "A high-contrast theme in blues and purples: five dark background levels and two light themes.",
+      "version": "1.0.0",
+      "schema_version": 1,
+      "authors": [
+        "fzizzle"
+      ],
+      "repository": "https://github.com/fzizzle/phiolet",
+      "snippets": null,
+      "sections": [],
+      "categories": [
+        "theme"
       ]
     }
   }

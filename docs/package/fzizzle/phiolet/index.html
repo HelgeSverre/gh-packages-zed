@@ -1,0 +1,443 @@
+<!DOCTYPE html><html lang="en" class="h-full antialiased"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Phiolet - Zed Extension Safari</title><meta name="description" content="A high-contrast dark theme in blues and purples for Zed, VS Code and T3 Code, with five background darkness levels."><link rel="canonical" href="https://helgesverre.github.io/gh-packages-zed/package/fzizzle/phiolet/"><!-- Open Graph --><meta property="og:type" content="website"><meta property="og:title" content="Phiolet - Zed Extension Safari"><meta property="og:description" content="A high-contrast dark theme in blues and purples for Zed, VS Code and T3 Code, with five background darkness levels."><meta property="og:url" content="https://helgesverre.github.io/gh-packages-zed/package/fzizzle/phiolet/"><meta property="og:image" content="https://helgesverre.github.io/gh-packages-zed/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Zed Extension Safari"><!-- Twitter Card --><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Phiolet - Zed Extension Safari"><meta name="twitter:description" content="A high-contrast dark theme in blues and purples for Zed, VS Code and T3 Code, with five background darkness levels."><meta name="twitter:image" content="https://helgesverre.github.io/gh-packages-zed/og-image.png"><link rel="icon" type="image/png" href="/gh-packages-zed/favicon.png"><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="animate"><script type="module" src="/gh-packages-zed/_astro/ClientRouter.astro_astro_type_script_index_0_lang.ClVLs1kt.js"></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Phiolet","description":"A high-contrast dark theme in blues and purples for Zed, VS Code and T3 Code, with five background darkness levels.","applicationCategory":"DeveloperApplication","operatingSystem":"macOS, Linux, Windows","url":"https://zed.dev/extensions/phiolet-theme","codeRepository":"https://github.com/fzizzle/phiolet","author":[{"@type":"Person","name":"fzizzle"}],"softwareVersion":"1.0.0","license":"MIT","keywords":"theme","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script><script>
+        (function () {
+            try {
+                var params = new URLSearchParams(window.location.search);
+                var override = params.get('zed-theme');
+                var stored = localStorage.getItem('zed-theme');
+                var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+                var theme = (override === 'light' || override === 'dark')
+                    ? override
+                    : (stored || (prefersDark ? 'dark' : 'light'));
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'light');
+            }
+        })();
+    </script><link rel="stylesheet" href="/gh-packages-zed/_astro/Layout.CGDlMdWE.css"><script type="module" src="/gh-packages-zed/_astro/page.B8i1Zz-u.js"></script></head> <body class="flex h-full flex-col scroll-smooth" style="background:var(--zed-bg);color:var(--zed-text);"> <a href="#main" class="skip-to-content">Skip to content</a> <button id="theme-toggle" type="button" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode" data-astro-transition-persist="astro-fhchcgd7-1"> <svg class="theme-toggle-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <circle cx="12" cy="12" r="4"></circle> <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path> </svg> <svg class="theme-toggle-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path> </svg> </button>  <script type="application/json" id="pkg-extras">{"url":"https://github.com/fzizzle/phiolet","language":"HTML","license":"MIT","topics":["dark-theme","high-contrast","neovim-colorscheme","obsidian-theme","vscode-theme","zed-theme"],"extension":{"authors":["fzizzle"],"schema_version":1}}</script> <header class="zed-grid relative" style="border-bottom:1px solid var(--zed-border);"> <div class="max-w-6xl mx-auto px-4 py-8 sm:px-6 lg:px-8"> <nav class="text-sm font-mono mb-10"> <a href="/gh-packages-zed" class="transition hover:underline" style="color:var(--zed-blue-deep);">← All extensions</a> </nav> <div class="max-w-3xl mx-auto text-center"> <div class="font-mono text-xs mb-3" style="color:var(--zed-muted);"> fzizzle/phiolet </div> <h1 class="text-4xl sm:text-5xl font-semibold break-words leading-tight tracking-tight" style="color:var(--zed-blue-deep);"> Phiolet </h1> <p class="mt-4 text-base sm:text-lg text-pretty" style="color:var(--zed-text-muted);"> A high-contrast theme in blues and purples: five dark background levels and two light themes. </p> <div class="mt-5 flex flex-wrap items-center justify-center gap-2"> <span class="cat-badge" data-cat="theme">Theme</span> </div> </div> </div> </header> <main id="main" class="flex-1 max-w-6xl mx-auto w-full px-4 py-8 sm:px-6 lg:px-8"> <div class="grid gap-6 lg:grid-cols-[320px_minmax(0,1fr)] lg:items-start"> <aside class="rounded-lg p-5 lg:sticky lg:top-6" style="background:var(--zed-surface);border:1px solid var(--zed-border);"> <div class="flex flex-col gap-3"> <a href="https://zed.dev/extensions/phiolet-theme" target="_blank" rel="noopener" class="zed-btn-primary inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md text-sm font-medium">
+Open on zed.dev
+<span aria-hidden="true">↗</span> </a> <a href="https://github.com/fzizzle/phiolet" target="_blank" rel="noopener" class="zed-btn-ghost inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md text-sm font-medium"> <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"> <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path> </svg>
+View source
+</a> </div> <h2 class="mt-6 text-xs uppercase font-mono" style="color:var(--zed-muted);">Details</h2> <dl class="mt-3"> <div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Version</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">v1.0.0</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Extension ID</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">phiolet-theme</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Language</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">HTML</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">License</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">MIT</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Stars</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">0</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Updated</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">3h ago</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Schema</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">v1</dd> </div> <div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Authors</dt> <dd class="mt-1 text-sm" style="color:var(--zed-text);">fzizzle</dd> </div> </dl>  <h2 class="mt-5 text-xs uppercase font-mono" style="color:var(--zed-muted);">Topics</h2> <div class="mt-3 flex flex-wrap gap-1.5"> <span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> dark-theme </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> high-contrast </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> neovim-colorscheme </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> obsidian-theme </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> vscode-theme </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> zed-theme </span> </div>  </aside> <section class="min-w-0 rounded-lg p-5 sm:p-7" style="background:var(--zed-surface);border:1px solid var(--zed-border);"> <article class="prose readme-prose max-w-none"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo/wordmark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/logo/wordmark-day.svg">
+  <img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/logo/wordmark-day.svg" alt="The Phiolet logo: the name with a rainbow P in green, cyan, blue, indigo and violet." width="320">
+</picture>
+<h1 id="user-content-phiolet"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#phiolet"><span class="heading-anchor-icon">#</span></a>Phiolet</h1>
+<p>Phiolet is a high-contrast colour theme for editors, terminals and other apps. Code is coloured in blues and purples on white plain text, with one pale tea green for numbers and constants. The background is a gray with a little ultraviolet in it, and it comes in five darkness levels. There are two light themes as well, called <a href="#phiolet-day">Phiolet Day</a>.</p>
+<p>It covers Zed, VS Code, Obsidian, T3 Code, Neovim, Claude Code, Codex, Chromium browsers, Firefox, kitty, fish, bat, btop, eza, fzf, lazygit, micro and Noctalia. <a href="#install">Install</a> says how to add it to each of them.</p>
+<p><img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/darkness.webp" alt="A scan line sweeps across an editor and steps the background through five darkness levels, from Deep to Lighter."></p>
+<h2 id="user-content-five-darkness-levels"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#five-darkness-levels"><span class="heading-anchor-icon">#</span></a>Five darkness levels</h2>
+<p>In most apps each level is a separate theme in the theme picker, so one install gives you all five. Only the backgrounds change between levels. The text and code colours stay the same.</p>
+<p><img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/darkness.png" alt="One editor window cut into five slanted bands, one for each darkness level."></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Theme</th><th>Editor</th><th>Sidebar and panels</th><th>Current line</th><th>Selection</th></tr></thead><tbody><tr><td>Phiolet Deep</td><td><code>#16161e</code></td><td><code>#111218</code></td><td><code>#1e1f28</code></td><td><code>#373847</code></td></tr><tr><td>Phiolet Between</td><td><code>#191a23</code></td><td><code>#14151c</code></td><td><code>#21222d</code></td><td><code>#3a3b4d</code></td></tr><tr><td>Phiolet</td><td><code>#1c1d28</code></td><td><code>#171821</code></td><td><code>#242532</code></td><td><code>#3e3f54</code></td></tr><tr><td>Phiolet Light</td><td><code>#242533</code></td><td><code>#1f202b</code></td><td><code>#2d2e3e</code></td><td><code>#41425d</code></td></tr><tr><td>Phiolet Lighter</td><td><code>#2b2c3d</code></td><td><code>#262734</code></td><td><code>#343548</code></td><td><code>#404260</code></td></tr></tbody></table>
+<h2 id="user-content-colours"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#colours"><span class="heading-anchor-icon">#</span></a>Colours</h2>
+<p><img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/palette.png" alt="Twelve colour cards: plain text, keywords, functions, strings, types, numbers, comments, punctuation, line numbers, errors, warnings and added lines."></p>
+<p>Comments, docstrings, keywords and parameters are italic. Red, amber and a stronger green appear only as status colours: errors, warnings and git changes.</p>
+<p>The contrast column gives the WCAG contrast ratio against the editor background, on the darkest level and on the lightest.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Role</th><th>Colour</th><th>Contrast, Deep to Lighter</th></tr></thead><tbody><tr><td>Plain text</td><td><code>#ffffff</code></td><td>18.0 to 13.7</td></tr><tr><td>Punctuation</td><td><code>#dee0e2</code></td><td>13.6 to 10.4</td></tr><tr><td>Comments</td><td><code>#c4c6c8</code></td><td>10.5 to 8.0</td></tr><tr><td>Keywords</td><td><code>#87c8ff</code></td><td>10.1 to 7.7</td></tr><tr><td>Functions, titles and headings</td><td><code>#dac8ff</code></td><td>11.7 to 8.9</td></tr><tr><td>Strings</td><td><code>#98a8ff</code></td><td>8.0 to 6.1</td></tr><tr><td>Types</td><td><code>#abf0ff</code></td><td>14.3 to 10.9</td></tr><tr><td>Numbers, constants, decorators</td><td><code>#ceecbe</code></td><td>14.0 to 10.7</td></tr></tbody></table>
+<h2 id="user-content-phiolet-day"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#phiolet-day"><span class="heading-anchor-icon">#</span></a>Phiolet Day</h2>
+<p>Phiolet Day is the light version. It comes in two backgrounds: Phiolet Day is a pale lilac-gray, and Phiolet Day Haze has a stronger lilac tint and less glare.</p>
+<p><img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/phiolet-day.png" alt="Python in Phiolet Day."></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Theme</th><th>Editor</th><th>Sidebar and panels</th><th>Current line</th></tr></thead><tbody><tr><td>Phiolet Day</td><td><code>#eeeff8</code></td><td><code>#e6e6f6</code></td><td><code>#fafafe</code></td></tr><tr><td>Phiolet Day Haze</td><td><code>#e4e5f4</code></td><td><code>#dcdcee</code></td><td><code>#f1f1fe</code></td></tr></tbody></table>
+<p>The current line, the open file, its tab and the bar with its path are lighter than what is around them. The code colours, the grays and most status colours are a little darker in Haze, so that they read about as well there as in Day.</p>
+<p>The roles of blue and purple are swapped against the dark themes: keywords are a pastel blue-violet and functions are blue. Near-black text covers most of a light page, so the purple sits on the most frequent coloured word.</p>
+<p><img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/palette-day.png" alt="Twelve colour cards for Phiolet Day."></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Role</th><th>Colour</th><th>Contrast, Day and Haze</th></tr></thead><tbody><tr><td>Plain text</td><td><code>#141423</code></td><td>15.9 and 14.6</td></tr><tr><td>Punctuation</td><td><code>#3d3a51</code></td><td>9.5 and 8.7</td></tr><tr><td>Comments</td><td><code>#66637c</code>, <code>#605d77</code> in Haze</td><td>5.0 and 5.0</td></tr><tr><td>Keywords, titles and headings</td><td><code>#7058d2</code>, <code>#684fc8</code> in Haze</td><td>4.6 and 4.7</td></tr><tr><td>Functions</td><td><code>#0466b3</code>, <code>#0264ac</code> in Haze</td><td>5.2 and 4.9</td></tr><tr><td>Strings</td><td><code>#3b30b6</code>, <code>#362bb1</code> in Haze</td><td>8.0 and 7.9</td></tr><tr><td>Types, and code inside Markdown text</td><td><code>#057073</code>, <code>#056a6e</code> in Haze</td><td>5.1 and 5.1</td></tr><tr><td>Numbers, constants, decorators</td><td><code>#4a7137</code>, <code>#456b31</code> in Haze</td><td>4.9 and 4.9</td></tr></tbody></table>
+<p>Search matches are teal. A highlight can only be dark with light text where the editor recolours the text on it, and the two editors differ:</p>
+<ul>
+<li><strong>VS Code</strong> does not recolour a selection, so the selection there is a light lilac with the code colours kept. It turns grayer while you type in another panel. Search matches are teal with dark text, because the results list of the Search view uses the same background and keeps its own text colour. The match you are on has to follow them, because versions before 1.145 swap the two text colours. Other occurrences of the same word have a pale fill and a faint violet outline, and matching brackets a solid outline. Pairs of brackets have deeper versions of the code colours.</li>
+<li><strong>Zed</strong> has no text colour for highlights in a theme. It lightens text that sits on a dark highlight by itself, so search matches are a teal dark enough for white text, and the match you are on is a vivid violet. The selection is a pale see-through purple, and with Zed's default settings the code on it keeps its colours. The setting <code>minimum_contrast_for_highlights</code> changes both. At its default, <code>45</code>, text on a search match has a contrast of about 3 to 1. At <code>75</code> it has about 5 to 1, but Zed then also turns selected text almost black. In its terminal panel Zed does not lighten the text on a highlight. Plain text there has a contrast of 3.3 to 1 on a search match and 3 to 1 on the match you are on, and coloured words are hard to read until you clear the search. A theme cannot change that.</li>
+</ul>
+<details>
+<summary>More Phiolet Day screenshots</summary>
+<p><img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/phiolet-day-typescript.png" alt="TypeScript in Phiolet Day.">
+<img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/phiolet-day-haze.png" alt="Python in Phiolet Day Haze."></p>
+</details>
+<h2 id="user-content-screenshots"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#screenshots"><span class="heading-anchor-icon">#</span></a>Screenshots</h2>
+<p>The first images are renders, not captures of an editor. The code is highlighted by <a href="https://shiki.style">Shiki</a> with the VS Code theme file from this repository, inside a drawn editor window. The font is Dank Mono.</p>
+<p><img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/phiolet-between.png" alt="Python in Phiolet Between."></p>
+<p><img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/phiolet-between-typescript.png" alt="TypeScript in Phiolet Between."></p>
+<details>
+<summary>All five levels</summary>
+<p><img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/phiolet-deep.png" alt="Phiolet Deep.">
+<img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/phiolet-between.png" alt="Phiolet Between.">
+<img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/phiolet.png" alt="Phiolet.">
+<img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/phiolet-light.png" alt="Phiolet Light.">
+<img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/phiolet-lighter.png" alt="Phiolet Lighter."></p>
+</details>
+<h3 id="user-content-in-the-apps"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#in-the-apps"><span class="heading-anchor-icon">#</span></a>In the apps</h3>
+<p>These are captures of the apps themselves, each in the theme called Phiolet and in Phiolet Day.</p>
+<p><img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/zed-dark.png" alt="Zed with Phiolet: Python code beside the file tree."></p>
+<p><img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/zed-day.png" alt="The same window in Phiolet Day."></p>
+<details>
+<summary>VS Code</summary>
+<p>The captures show VSCodium, the free build of VS Code.</p>
+<p><img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/vscode-dark.png" alt="VSCodium with Phiolet: Python code, the file tree with git colours and a terminal.">
+<img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/vscode-day.png" alt="The same window in Phiolet Day."></p>
+</details>
+<details>
+<summary>Obsidian</summary>
+<p><a href="https://github.com/fzizzle/phiolet/blob/HEAD/scripts/obsidian-preview.mjs" target="_blank" rel="noopener"><code>scripts/obsidian-preview.mjs</code></a> takes these pictures. It opens the sample notes in <code>scripts/obsidian-vault/</code> in Obsidian.</p>
+<p><img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/obsidian-phiolet.png" alt="A note in Obsidian with Phiolet: lilac headings, indigo tags, blue links, a callout and a Python code block.">
+<img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/obsidian-phiolet-day.png" alt="The same note in Phiolet Day.">
+<img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/obsidian-phiolet-day-haze.png" alt="The same note in Phiolet Day Haze.">
+<img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/obsidian-phiolet-between-lower.png" alt="The lower half of the note in Phiolet Between: the code block, a table, a blockquote and a task list."></p>
+<p>The other dark levels:</p>
+<p><img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/obsidian-phiolet-deep.png" alt="Phiolet Deep.">
+<img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/obsidian-phiolet-between.png" alt="Phiolet Between.">
+<img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/obsidian-phiolet-light.png" alt="Phiolet Light.">
+<img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/obsidian-phiolet-lighter.png" alt="Phiolet Lighter."></p>
+</details>
+<details>
+<summary>Neovim</summary>
+<p><img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/nvim-dark.png" alt="LazyVim with Phiolet: the file explorer, TypeScript code and the completion menu with its documentation.">
+<img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/nvim-day.png" alt="The same window in Phiolet Day."></p>
+</details>
+<details>
+<summary>Terminal</summary>
+<p><img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/terminal-dark.png" alt="A kitty window split in four, with Phiolet: fish with a file listing from eza, micro, lazygit, and fzf with a preview from bat.">
+<img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/terminal-day.png" alt="The same window in Phiolet Day."></p>
+</details>
+<details>
+<summary>Claude Code</summary>
+<p><img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/claude-code-dark.png" alt="Claude Code with Phiolet: a change to a Python file and the question whether to make it.">
+<img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/claude-code-day.png" alt="The same screen in Phiolet Day."></p>
+</details>
+<details>
+<summary>Browser</summary>
+<p><img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/browser-dark.png" alt="Chromium with Phiolet: four tabs, the address bar and the bookmarks bar around a page.">
+<img src="https://raw.githubusercontent.com/fzizzle/phiolet/HEAD/assets/browser-day.png" alt="The same window in Phiolet Day."></p>
+</details>
+<h2 id="user-content-install"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#install"><span class="heading-anchor-icon">#</span></a>Install</h2>
+<p>Phiolet is not in any theme store yet, so it installs from this repository. The steps for Zed, VS Code, Obsidian and T3 Code are below. The other apps have a README of their own:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>App</th><th>Themes</th><th>Instructions</th></tr></thead><tbody><tr><td>Neovim</td><td>all seven</td><td><a href="https://github.com/fzizzle/phiolet/blob/HEAD/nvim/README.md" target="_blank" rel="noopener">nvim</a></td></tr><tr><td>Claude Code</td><td>Phiolet and both light themes</td><td><a href="https://github.com/fzizzle/phiolet/blob/HEAD/claude-code/README.md" target="_blank" rel="noopener">claude-code</a></td></tr><tr><td>Codex</td><td>Phiolet and both light themes</td><td><a href="https://github.com/fzizzle/phiolet/blob/HEAD/extras/codex/README.md" target="_blank" rel="noopener">extras/codex</a></td></tr><tr><td>Chrome, Chromium, Helium</td><td>all seven</td><td><a href="https://github.com/fzizzle/phiolet/blob/HEAD/extras/chromium/README.md" target="_blank" rel="noopener">extras/chromium</a></td></tr><tr><td>Firefox</td><td>Phiolet and both light themes</td><td><a href="https://github.com/fzizzle/phiolet/blob/HEAD/extras/firefox/README.md" target="_blank" rel="noopener">extras/firefox</a></td></tr><tr><td>kitty</td><td>all seven</td><td><a href="https://github.com/fzizzle/phiolet/blob/HEAD/extras/kitty/README.md" target="_blank" rel="noopener">extras/kitty</a></td></tr><tr><td>bat</td><td>all seven</td><td><a href="https://github.com/fzizzle/phiolet/blob/HEAD/extras/bat/README.md" target="_blank" rel="noopener">extras/bat</a></td></tr><tr><td>btop</td><td>all seven</td><td><a href="https://github.com/fzizzle/phiolet/blob/HEAD/extras/btop/README.md" target="_blank" rel="noopener">extras/btop</a></td></tr><tr><td>micro</td><td>all seven</td><td><a href="https://github.com/fzizzle/phiolet/blob/HEAD/extras/micro/README.md" target="_blank" rel="noopener">extras/micro</a></td></tr><tr><td>fish</td><td>one dark, two light</td><td><a href="https://github.com/fzizzle/phiolet/blob/HEAD/extras/fish/README.md" target="_blank" rel="noopener">extras/fish</a></td></tr><tr><td>eza</td><td>one dark, two light</td><td><a href="https://github.com/fzizzle/phiolet/blob/HEAD/extras/eza/README.md" target="_blank" rel="noopener">extras/eza</a></td></tr><tr><td>fzf</td><td>one dark, two light</td><td><a href="https://github.com/fzizzle/phiolet/blob/HEAD/extras/fzf/README.md" target="_blank" rel="noopener">extras/fzf</a></td></tr><tr><td>lazygit</td><td>one dark, two light</td><td><a href="https://github.com/fzizzle/phiolet/blob/HEAD/extras/lazygit/README.md" target="_blank" rel="noopener">extras/lazygit</a></td></tr><tr><td>Noctalia</td><td>Phiolet and both light themes</td><td><a href="https://github.com/fzizzle/phiolet/blob/HEAD/extras/noctalia/README.md" target="_blank" rel="noopener">extras/noctalia</a></td></tr></tbody></table>
+<p>fish, eza, fzf and lazygit leave the background to the terminal, so one dark theme fits all five levels.</p>
+<h3 id="user-content-zed"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#zed"><span class="heading-anchor-icon">#</span></a>Zed</h3>
+<ol>
+<li>
+<p>Download the theme file into Zed's theme folder:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">mkdir</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> -p</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> ~/.config/zed/themes</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">curl</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> -fsSL</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> https://raw.githubusercontent.com/fzizzle/phiolet/main/themes/phiolet.json</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> -o</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> ~/.config/zed/themes/phiolet.json</span></span></code></pre>
+</li>
+<li>
+<p>Open the theme selector (<code>cmd-k cmd-t</code> on macOS, <code>ctrl-k ctrl-t</code> on Linux) and choose a Phiolet theme.</p>
+</li>
+</ol>
+<h3 id="user-content-vs-code-and-vscodium"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#vs-code-and-vscodium"><span class="heading-anchor-icon">#</span></a>VS Code and VSCodium</h3>
+<p>Phiolet needs VS Code 1.111 or newer.</p>
+<ol>
+<li>
+<p>Clone the repository and build the extension package:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">git</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> clone</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> https://github.com/fzizzle/phiolet</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">cd</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> phiolet/vscode</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">npx</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> @vscode/vsce@4.1.1</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> package</span></span></code></pre>
+</li>
+<li>
+<p>Install the package. Use <code>codium</code> in place of <code>code</code> for VSCodium.</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">code</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> --install-extension</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> phiolet-1.0.0.vsix</span></span></code></pre>
+</li>
+<li>
+<p>Run <strong>Preferences: Color Theme</strong> from the command palette and choose a Phiolet theme.</p>
+</li>
+</ol>
+<h3 id="user-content-obsidian"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#obsidian"><span class="heading-anchor-icon">#</span></a>Obsidian</h3>
+<p>There is one theme, called Phiolet, and it follows Obsidian's light or dark mode. Phiolet needs Obsidian 1.13 or later.</p>
+<ol>
+<li>
+<p>Clone the repository and copy the theme folder into your vault. Set <code>VAULT</code> to the path of your vault first.</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">git</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> clone</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> https://github.com/fzizzle/phiolet</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">VAULT</span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#032F62;--shiki-dark:#9ECBFF">"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">$HOME</span><span style="color:#032F62;--shiki-dark:#9ECBFF">/path/to/your/vault"</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">mkdir</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> -p</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> "</span><span style="color:#24292E;--shiki-dark:#E1E4E8">$VAULT</span><span style="color:#032F62;--shiki-dark:#9ECBFF">/.obsidian/themes"</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">cp</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> -r</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> phiolet/obsidian/Phiolet</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> "</span><span style="color:#24292E;--shiki-dark:#E1E4E8">$VAULT</span><span style="color:#032F62;--shiki-dark:#9ECBFF">/.obsidian/themes/"</span></span></code></pre>
+</li>
+<li>
+<p>Restart Obsidian, open <strong>Settings → Appearance → Themes</strong> and choose Phiolet.</p>
+</li>
+</ol>
+<p>The other levels and Phiolet Day Haze need either the Style Settings plugin or a small CSS snippet. <a href="https://github.com/fzizzle/phiolet/blob/HEAD/obsidian/README.md#choose-a-level" target="_blank" rel="noopener">obsidian/README.md</a> explains both.</p>
+<p>A CSS snippet that sets colours takes priority over the theme. Turn such snippets off under <strong>Settings → Appearance → CSS snippets</strong> if the colours look wrong.</p>
+<h3 id="user-content-t3-code"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#t3-code"><span class="heading-anchor-icon">#</span></a>T3 Code</h3>
+<ol>
+<li>Download the seven <code>.json</code> files from the folder <a href="https://github.com/fzizzle/phiolet/blob/HEAD/t3code" target="_blank" rel="noopener"><code>t3code</code></a>.</li>
+<li>In T3 Code, open <strong>Settings → Appearance</strong>, press <strong>Add theme</strong>, then <strong>Choose files</strong>, and select them.</li>
+<li>Choose one theme for light mode and one for dark mode.</li>
+</ol>
+<p>Links, headings and a few other details have no setting in T3 Code's theme format, so the files change them with CSS that relies on names inside the app. An update to T3 Code can break that part. <a href="https://github.com/fzizzle/phiolet/blob/HEAD/t3code/README.md" target="_blank" rel="noopener">t3code/README.md</a> also explains how to add the themes on the server, for every browser that opens it.</p>
+<h2 id="user-content-build"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#build"><span class="heading-anchor-icon">#</span></a>Build</h2>
+<p>All theme files are generated from <a href="https://github.com/fzizzle/phiolet/blob/HEAD/scripts/palette.mjs" target="_blank" rel="noopener"><code>scripts/palette.mjs</code></a>, which holds one palette for the dark themes and one for the light themes. Each app has a script that says which colour goes where. Edit the palette or one of these scripts, then regenerate the files:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">node</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> scripts/build.mjs</span><span style="color:#6A737D;--shiki-dark:#6A737D">          # all apps</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">node</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> scripts/build.mjs</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> zed</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> nvim</span><span style="color:#6A737D;--shiki-dark:#6A737D"> # only some of them</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">npm</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> install</span><span style="color:#6A737D;--shiki-dark:#6A737D">                     # once: preview.mjs needs Shiki</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">node</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> scripts/preview.mjs</span><span style="color:#6A737D;--shiki-dark:#6A737D">        # editor screenshots; needs Chromium</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">python3</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> scripts/showcase.py</span><span style="color:#6A737D;--shiki-dark:#6A737D">     # the banded image and the animation; needs Pillow</span></span></code></pre>
+<p>For Neovim, the file that maps the colours is <code>nvim/lua/phiolet/groups.lua</code>, and it is written by hand.</p>
+<p>The Obsidian screenshots need Obsidian installed. The script runs it without a window, in a temporary vault of its own:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">node</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> scripts/obsidian-preview.mjs</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> --level</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> between</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> obsidian/Phiolet</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> assets/obsidian-phiolet-between.png</span></span></code></pre>
+<h2 id="user-content-website"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#website"><span class="heading-anchor-icon">#</span></a>Website</h2>
+<p><a href="https://phiolet.vercel.app">phiolet.vercel.app</a> is <a href="https://github.com/fzizzle/phiolet/blob/HEAD/website/index.html" target="_blank" rel="noopener"><code>website/index.html</code></a>. It is a single file with no build step, and it loads nothing from other sites. The colours are written in the file itself, so a change to the palette has to be made there too.</p>
+<p>The fonts in it are cut-down copies of Young Serif, Instrument Sans and IBM Plex Mono, which is called Phiolet Mono there. They are under the SIL Open Font License, and the licence texts are in <a href="https://github.com/fzizzle/phiolet/blob/HEAD/website/fonts" target="_blank" rel="noopener"><code>website/fonts/</code></a>.</p>
+<h2 id="user-content-licence"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#licence"><span class="heading-anchor-icon">#</span></a>Licence</h2>
+<p><a href="https://github.com/fzizzle/phiolet/blob/HEAD/LICENSE" target="_blank" rel="noopener">MIT</a></p></article> </section> </div> </main> <footer class="mt-auto zed-blue-band"> <div class="max-w-6xl mx-auto px-4 py-6 sm:px-6 lg:px-8 text-sm" style="color:var(--zed-on-accent-muted);"> <a href="/gh-packages-zed" class="hover:underline transition" style="color:white;">
+← Back to extension list
+</a> </div> </footer>  <script>
+    (function () {
+        var btn = document.getElementById('theme-toggle');
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+            var current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+            var next = current === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', next);
+            try { localStorage.setItem('zed-theme', next); } catch (e) {}
+        });
+    })();
+</script> </body> </html>

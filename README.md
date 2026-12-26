@@ -3,7 +3,7 @@
 A searchable, browsable directory of every Zed editor extension and theme on GitHub — pulled from the [official zed-industries/extensions registry](https://github.com/zed-industries/extensions) plus topic-tagged repos, parsed from each project's `extension.toml`, and refreshed every 6 hours.
 
 [![discover](https://img.shields.io/github/actions/workflow/status/HelgeSverre/gh-packages-zed/discover.yml?style=flat-square&labelColor=24292f&label=discover)](https://github.com/HelgeSverre/gh-packages-zed/actions/workflows/discover.yml)
-[![extensions](https://img.shields.io/badge/extensions-2029-0969da?style=flat-square&labelColor=24292f)](https://helgesverre.github.io/gh-packages-zed/)
+[![extensions](https://img.shields.io/badge/extensions-2030-0969da?style=flat-square&labelColor=24292f)](https://helgesverre.github.io/gh-packages-zed/)
 ![astro](https://img.shields.io/badge/astro-6-8250df?style=flat-square&labelColor=24292f)
 ![updated](https://img.shields.io/badge/updated-every%206h-9a6700?style=flat-square&labelColor=24292f)
 [![license](https://img.shields.io/badge/license-MIT-1a7f37?style=flat-square&labelColor=24292f)](./LICENSE)
@@ -14,16 +14,16 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 
 | | Count |
 |---|---|
-| Total tracked | **2029** |
+| Total tracked | **2030** |
 | In official registry | 1380 |
-| Discovered via topics | 649 |
-| Last updated | 2026-12-26 12:44 UTC |
+| Discovered via topics | 650 |
+| Last updated | 2026-12-26 18:44 UTC |
 
 ### By capability
 
 | Type | Count |
 |------|-------|
-| Themes | 871 |
+| Themes | 872 |
 | Grammars | 684 |
 | Language Servers | 665 |
 | Context Servers | 156 |
@@ -70,6 +70,7 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Description |
 |---|---|---|
+| [fzizzle/phiolet](https://github.com/fzizzle/phiolet) | 0 | A high-contrast dark theme in blues and purples for Zed, VS Code and T3 Code, wi... |
 | [nsviel/quarto-zed](https://github.com/nsviel/quarto-zed) | 0 | Zed extension for Quarto documents, with syntax highlighting and an outline for ... |
 | [fevnem/blackblue-theme](https://github.com/fevnem/blackblue-theme) | 0 | A deep blue-black dark theme for Zed, ported pixel-for-pixel from Trae IDE's Dee... |
 | [hypertext-instruments/zed-hark](https://github.com/hypertext-instruments/zed-hark) | 0 | HARK, a rule language for matching HAR files, in the Zed editor |
@@ -78,7 +79,7 @@ cd website && npm install && npm run dev
 | [luuuuuqui/umbra-zed-theme](https://github.com/luuuuuqui/umbra-zed-theme) | 0 | a recreation of greven’s umbra theme for zed, with personal adjustments. |
 | [NicholasKrupenin/miasma-zed](https://github.com/NicholasKrupenin/miasma-zed) | 0 | Miasma theme for the Zed editor: dark, earthy greens, browns and sand. Port of x... |
 | [salutgeek/zed-zsh](https://github.com/salutgeek/zed-zsh) | 0 | Zsh support for the Zed editor: syntax highlighting, brackets, indentation |
-| [WillCraig/blood-zed](https://github.com/WillCraig/blood-zed) | 2 | Blood language support for the Zed editor: syntax highlighting, LSP, tasks, and ... |
+| [WillCraig/blood-zed](https://github.com/WillCraig/blood-zed) | 3 | Blood language support for the Zed editor: syntax highlighting, LSP, tasks, and ... |
 | [leosunmo/zed-hk-pkl](https://github.com/leosunmo/zed-hk-pkl) | 0 | Zed extension for hk editor diagnostics and formatting via hk lsp, plus Pkl lang... |
 | [MithunWijayasiri/playwright-zed-extension](https://github.com/MithunWijayasiri/playwright-zed-extension) | 0 | Playwright snippets and tasks for Zed. |
 | [mizzlehq/mizzle-zed](https://github.com/mizzlehq/mizzle-zed) | 0 | Zed extension for .mizzle schema files (mizzle ORM) |
@@ -89,7 +90,6 @@ cd website && npm install && npm run dev
 | [nott-theme/zed](https://github.com/nott-theme/zed) | 0 | NOTT theme for Zed |
 | [knurl-theme/zed](https://github.com/knurl-theme/zed) | 0 | Mid-century modernism for the working desk. A light and dark theme for Zed. |
 | [spork-run/zed-spork](https://github.com/spork-run/zed-spork) | 0 | More tools than you can shake a fork or spoon at. Official Spork MCP Server exte... |
-| [qoretechnologies/zed-qore](https://github.com/qoretechnologies/zed-qore) | 0 | Qore language extension for Zed (tree-sitter-qore + QLS) |
 
 ## Top starred (under 500)
 
@@ -113,13 +113,17 @@ cd website && npm install && npm run dev
 | [zed-extensions/swift](https://github.com/zed-extensions/swift) | 150 | Extension for Zed to support Swift |
 | [thedadams/zed-comment](https://github.com/thedadams/zed-comment) | 148 | A comment extension for the Zed editor |
 | [slymax/zedokai](https://github.com/slymax/zedokai) | 145 | a theme for Zed based on the Monokai Pro color scheme |
+| [zed-extensions/ruby](https://github.com/zed-extensions/ruby) | 144 | The Ruby language support for Zed editor |
 | [nathansbradshaw/zed-angular](https://github.com/nathansbradshaw/zed-angular) | 144 |  |
-| [zed-extensions/ruby](https://github.com/zed-extensions/ruby) | 143 | The Ruby language support for Zed editor |
 
 ## Recently active
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [lin-community/zed-lin](https://github.com/lin-community/zed-lin) | 0 | 2026-12-26 | Lin programming language support for Zed (Tree-sitter gramma... |
+| [fzizzle/phiolet](https://github.com/fzizzle/phiolet) | 0 | 2026-12-26 | A high-contrast dark theme in blues and purples for Zed, VS ... |
+| [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 25 | 2026-12-26 | Spring Boot language intelligence for Zed, powered by the of... |
+| [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-26 | Phalcon Volt template support for Zed: syntax highlighting a... |
 | [nsviel/quarto-zed](https://github.com/nsviel/quarto-zed) | 0 | 2026-12-26 | Zed extension for Quarto documents, with syntax highlighting... |
 | [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2026-12-26 | True Dark Theme for Zed IDE |
 | [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 2 | 2026-12-26 | Zed extension that formats and lints HTML templates with djL... |
@@ -129,22 +133,19 @@ cd website && npm install && npm run dev
 | [luuuuuqui/umbra-zed-theme](https://github.com/luuuuuqui/umbra-zed-theme) | 0 | 2026-12-25 | a recreation of greven’s umbra theme for zed, with personal ... |
 | [0xdea/zed-highlight](https://github.com/0xdea/zed-highlight) | 7 | 2026-12-25 | A Zed extension that allows to highlight all occurrences of ... |
 | [hypertext-instruments/zed-hark](https://github.com/hypertext-instruments/zed-hark) | 0 | 2026-12-25 | HARK, a rule language for matching HAR files, in the Zed edi... |
-| [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 25 | 2026-12-25 | Spring Boot language intelligence for Zed, powered by the of... |
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-25 | Zed editor support for Carve, a modern light markup language |
-| [WillCraig/blood-zed](https://github.com/WillCraig/blood-zed) | 2 | 2026-12-25 | Blood language support for the Zed editor: syntax highlighti... |
+| [WillCraig/blood-zed](https://github.com/WillCraig/blood-zed) | 3 | 2026-12-25 | Blood language support for the Zed editor: syntax highlighti... |
 | [hasirciogluhq/xl-zed](https://github.com/hasirciogluhq/xl-zed) | 0 | 2026-12-25 | Zed extension for xlang: syntax highlighting, language decla... |
 | [fevnem/blackblue-theme](https://github.com/fevnem/blackblue-theme) | 0 | 2026-12-24 | A deep blue-black dark theme for Zed, ported pixel-for-pixel... |
 | [uncenter/zed-tera](https://github.com/uncenter/zed-tera) | 19 | 2026-12-24 | ⛩️ Zed extension for the Tera templating language. |
 | [SinaMombeiny/S-DarkTheme.zed](https://github.com/SinaMombeiny/S-DarkTheme.zed) | 5 | 2026-12-24 | Dark theme extension for the Zed code editor |
 | [jmylchreest/kagimcp-zed](https://github.com/jmylchreest/kagimcp-zed) | 6 | 2026-12-24 | Kagi Search MCP (and Zed extension) |
-| [radiosilence/monokoan-themes](https://github.com/radiosilence/monokoan-themes) | 0 | 2026-12-24 | Monokoan: Monokai Pro's hues on kōan's greys, for Zed and He... |
-| [oxstyle/oxstyle-zed](https://github.com/oxstyle/oxstyle-zed) | 0 | 2026-12-24 | Zed extension for the oxstyle CSS, SCSS, Sass and Less linte... |
-| [bhaskar0210s/revs](https://github.com/bhaskar0210s/revs) | 1 | 2026-12-24 | Git line history for Zed, like GitLens: open the previous or... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-26T18:44 | 1 | 851 | 2637 |
 | 2026-12-26T12:44 | 2 | 850 | 2636 |
 | 2026-12-26T06:44 | 2 | 850 | 2634 |
 | 2026-12-26T00:50 | 0 | 852 | 2632 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-25T00:50 | 1 | 851 | 2632 |
 | 2026-12-24T18:44 | 2 | 850 | 2631 |
 | 2026-12-24T12:43 | 1 | 850 | 2629 |
-| 2026-12-24T06:46 | 0 | 851 | 2629 |
 
 ---
 
