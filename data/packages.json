@@ -159,7 +159,7 @@
     "license": "MIT",
     "created_at": "2024-02-22T02:32:46Z",
     "updated_at": "2026-12-14T22:08:14Z",
-    "pushed_at": "2026-12-25T08:12:36Z",
+    "pushed_at": "2026-12-26T07:52:06Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -4852,7 +4852,7 @@
     "name": "Dylanmurzello/zed-android-port",
     "url": "https://github.com/Dylanmurzello/zed-android-port",
     "description": "Native Android port of the Zed code editor,  gpui rendering through Vulkan, integrated Termux for LSPs and tooling, remote SSH support. Runs as an APK on tablets and Android desktop modes.",
-    "stars": 308,
+    "stars": 309,
     "forks": 33,
     "topics": [
       "android",
@@ -4879,7 +4879,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-05-07T00:12:10Z",
-    "updated_at": "2026-12-23T06:50:25Z",
+    "updated_at": "2026-12-26T07:19:07Z",
     "pushed_at": "2026-12-03T00:38:59Z",
     "discovered_at": "2026-05-19T19:54:12.053Z",
     "official": false
@@ -12219,13 +12219,13 @@
     "name": "obledev/zed-mcp-memory",
     "url": "https://github.com/obledev/zed-mcp-memory",
     "description": "Memory MCP server for the Zed editor 🧠",
-    "stars": 6,
+    "stars": 5,
     "forks": 0,
     "topics": [],
     "language": "Rust",
     "license": "MIT",
     "created_at": "2026-03-08T12:59:01Z",
-    "updated_at": "2026-12-13T20:33:32Z",
+    "updated_at": "2026-12-26T11:21:51Z",
     "pushed_at": "2026-03-08T13:13:11Z",
     "discovered_at": "2026-05-19T20:07:54.613Z",
     "official": false
@@ -17437,7 +17437,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-26T00:50:54Z",
+    "pushed_at": "2026-12-26T06:45:29Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -28840,7 +28840,7 @@
     "license": "MIT",
     "created_at": "2026-05-31T18:45:13Z",
     "updated_at": "2026-11-08T05:03:40Z",
-    "pushed_at": "2026-12-26T02:04:33Z",
+    "pushed_at": "2026-12-26T10:41:11Z",
     "discovered_at": "2026-06-01T00:42:32.383Z",
     "official": false
   },
@@ -36603,7 +36603,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-08-28T14:03:54Z",
     "updated_at": "2026-09-18T02:36:17Z",
-    "pushed_at": "2026-12-24T19:53:28Z",
+    "pushed_at": "2026-12-26T07:55:44Z",
     "discovered_at": "2026-09-13T21:07:24.622Z",
     "official": false
   },
@@ -39630,7 +39630,7 @@
     "url": "https://github.com/codizelabs/agent-rewake",
     "description": "Auto Resume Claude, Codex or any Zed agent automatically when its usage limit resets. Also schedules messages into your agent threads. An add-on for Zed.",
     "stars": 6,
-    "forks": 0,
+    "forks": 1,
     "topics": [
       "acp",
       "agent-client-protocol",
@@ -41690,13 +41690,13 @@
     "name": "reuixiy7/zed-lean4",
     "url": "https://github.com/reuixiy7/zed-lean4",
     "description": "Lean 4 support for Zed, with proof goals, Unicode input, diagnostics, and snippets.",
-    "stars": 74,
+    "stars": 75,
     "forks": 18,
     "topics": [],
     "language": "Rust",
     "license": "Apache-2.0",
     "created_at": "2025-04-18T13:34:52Z",
-    "updated_at": "2026-12-21T16:42:11Z",
+    "updated_at": "2026-12-26T10:36:46Z",
     "pushed_at": "2026-12-01T05:51:33Z",
     "discovered_at": "2026-10-31T00:48:59.196Z",
     "official": false
@@ -41732,8 +41732,8 @@
     "name": "pridees/zed-vim-keymapping",
     "url": "https://github.com/pridees/zed-vim-keymapping",
     "description": "Zed LazyVim curated configured keymap ",
-    "stars": 5,
-    "forks": 1,
+    "stars": 6,
+    "forks": 2,
     "topics": [
       "lazyvim",
       "vim",
@@ -41743,7 +41743,7 @@
     "language": "JavaScript",
     "license": "MIT",
     "created_at": "2026-10-30T14:39:26Z",
-    "updated_at": "2026-12-10T09:57:40Z",
+    "updated_at": "2026-12-26T07:33:10Z",
     "pushed_at": "2026-12-01T15:59:33Z",
     "discovered_at": "2026-10-31T18:43:55.773Z",
     "official": false
@@ -41897,7 +41897,7 @@
     "license": "MIT",
     "created_at": "2026-11-01T01:34:22Z",
     "updated_at": "2026-12-18T00:57:31Z",
-    "pushed_at": "2026-12-25T19:26:40Z",
+    "pushed_at": "2026-12-26T06:45:48Z",
     "discovered_at": "2026-11-01T12:43:52.373Z",
     "official": false
   },
@@ -43742,7 +43742,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-21T22:47:11Z",
     "updated_at": "2026-11-22T18:12:18Z",
-    "pushed_at": "2026-12-25T16:14:05Z",
+    "pushed_at": "2026-12-26T09:36:28Z",
     "discovered_at": "2026-11-22T00:52:50.657Z",
     "official": false
   },
@@ -45807,7 +45807,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-12-08T18:02:31Z",
     "updated_at": "2026-12-25T17:24:33Z",
-    "pushed_at": "2026-12-26T04:05:52Z",
+    "pushed_at": "2026-12-26T12:31:06Z",
     "discovered_at": "2026-12-11T12:50:16.651Z",
     "official": false
   },
@@ -46201,7 +46201,7 @@
     "name": "cloudhub66/zed",
     "url": "https://github.com/cloudhub66/zed",
     "description": "Collaborates on code with syntax-aware editing, AI assistance and multiplayer buffers in the Zed code editor.",
-    "stars": 435,
+    "stars": 469,
     "forks": 0,
     "topics": [
       "cli",
@@ -46228,7 +46228,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-12-13T03:10:10Z",
-    "updated_at": "2026-12-26T06:25:11Z",
+    "updated_at": "2026-12-26T12:33:18Z",
     "pushed_at": "2026-12-24T15:33:33Z",
     "discovered_at": "2026-12-13T06:52:20.102Z",
     "official": false
@@ -47190,7 +47190,7 @@
     "license": null,
     "created_at": "2026-12-17T19:56:41Z",
     "updated_at": "2026-12-20T20:27:35Z",
-    "pushed_at": "2026-12-26T05:25:52Z",
+    "pushed_at": "2026-12-26T10:43:15Z",
     "discovered_at": "2026-12-21T00:59:07.365Z",
     "official": false
   },
@@ -47440,7 +47440,7 @@
     "name": "linhhidayat/zed-rules",
     "url": "https://github.com/linhhidayat/zed-rules",
     "description": "Validates and applies business rule policies to datasets and workflows using Zed Rules.",
-    "stars": 295,
+    "stars": 333,
     "forks": 0,
     "topics": [
       "beginner-zed-rules",
@@ -47467,7 +47467,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-12-22T23:44:11Z",
-    "updated_at": "2026-12-26T06:38:16Z",
+    "updated_at": "2026-12-26T12:30:58Z",
     "pushed_at": "2026-12-24T14:17:24Z",
     "discovered_at": "2026-12-23T00:50:39.425Z",
     "official": false
@@ -47657,7 +47657,7 @@
     "license": "Zlib",
     "created_at": "2026-12-24T16:05:37Z",
     "updated_at": "2026-12-24T16:58:50Z",
-    "pushed_at": "2026-12-25T23:16:08Z",
+    "pushed_at": "2026-12-26T07:09:31Z",
     "discovered_at": "2026-12-24T18:44:00.082Z",
     "official": false
   },
@@ -47751,6 +47751,51 @@
     "updated_at": "2026-12-26T01:27:34Z",
     "pushed_at": "2026-12-26T01:19:12Z",
     "discovered_at": "2026-12-26T06:44:53.217Z",
+    "official": false
+  },
+  "thecapt1917/zsafe": {
+    "name": "thecapt1917/zsafe",
+    "url": "https://github.com/thecapt1917/zsafe",
+    "description": "Memory-safety helpers, AST static analyzer (ZSAFE001–ZSAFE006), and minimal LSP for Zig 0.17.1 — explicit ownership, runtime-validated borrowing, scopes, safe containers, and sync primitives with zero dependencies.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "borrowing",
+      "lsp",
+      "memory-safety",
+      "ownership",
+      "static-analysis",
+      "zed-extension",
+      "zig",
+      "zig-library",
+      "zig-package"
+    ],
+    "language": "Zig",
+    "license": "MIT",
+    "created_at": "2026-12-26T11:19:39Z",
+    "updated_at": "2026-12-26T11:57:45Z",
+    "pushed_at": "2026-12-26T11:56:03Z",
+    "discovered_at": "2026-12-26T12:44:02.490Z",
+    "official": false
+  },
+  "nsviel/quarto-zed": {
+    "name": "nsviel/quarto-zed",
+    "url": "https://github.com/nsviel/quarto-zed",
+    "description": "Zed extension for Quarto documents, with syntax highlighting and an outline for slide blocks.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "quarto",
+      "tree-sitter",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "created_at": "2026-07-10T18:11:02Z",
+    "updated_at": "2026-12-26T10:28:00Z",
+    "pushed_at": "2026-12-26T10:27:57Z",
+    "discovered_at": "2026-12-26T12:44:02.490Z",
     "official": false
   }
 }
