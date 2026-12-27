@@ -1,0 +1,10 @@
+id = "sparkray"
+name = "SparkRay MCP Server"
+version = "0.1.0"
+schema_version = 1
+authors = ["SparkRay <engineering@sparkray.ai>"]
+description = "Model Context Protocol server for SparkRay — discover models, check USD cost quotes, and generate images, video, audio, and text directly in Zed."
+repository = "https://github.com/sparkray-ai/zed-sparkray"
+
+[context_servers.sparkray]
+name = "SparkRay MCP Server"

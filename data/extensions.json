@@ -5654,41 +5654,6 @@
       ]
     }
   },
-  "mosescommitsfraud/zudd": {
-    "name": "MosesCommitsFraud/zudd",
-    "url": "https://github.com/MosesCommitsFraud/zudd",
-    "description": "i switched to zed so i had to create a theme for that too",
-    "stars": 1,
-    "forks": 0,
-    "topics": [
-      "theme",
-      "zed",
-      "zed-extension"
-    ],
-    "language": null,
-    "license": "MIT",
-    "created_at": "2025-12-18T17:10:50Z",
-    "updated_at": "2025-12-18T17:29:05Z",
-    "pushed_at": "2025-12-18T17:11:51Z",
-    "discovered_at": "2026-05-19T19:19:12.409Z",
-    "official": false,
-    "extension": {
-      "id": "zudd",
-      "name": "Zudd",
-      "description": "A dark theme with very dark backgrounds and Hiraeth-inspired syntax colors",
-      "version": "0.0.1",
-      "schema_version": 1,
-      "authors": [
-        "Moritz Schäfer"
-      ],
-      "repository": "https://github.com/mosescommitsfraud/zudd",
-      "snippets": null,
-      "sections": [],
-      "categories": [
-        "theme"
-      ]
-    }
-  },
   "gabeins/zed-graphviz": {
     "name": "gabeins/zed-graphviz",
     "url": "https://github.com/gabeins/zed-graphviz",
@@ -53315,7 +53280,7 @@
     "license": "MIT",
     "created_at": "2026-06-01T12:22:18Z",
     "updated_at": "2026-11-12T16:39:44Z",
-    "pushed_at": "2026-12-27T00:32:30Z",
+    "pushed_at": "2026-12-27T01:01:41Z",
     "discovered_at": "2026-07-09T13:39:01.645Z",
     "official": true,
     "extension": {
@@ -54120,7 +54085,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-07-17T11:35:16Z",
     "updated_at": "2026-12-17T10:11:41Z",
-    "pushed_at": "2026-12-26T14:47:27Z",
+    "pushed_at": "2026-12-27T06:18:51Z",
     "discovered_at": "2026-07-17T13:05:18.546Z",
     "official": false,
     "extension": {
@@ -65541,7 +65506,7 @@
     "license": "MIT",
     "created_at": "2026-11-01T01:34:22Z",
     "updated_at": "2026-12-18T00:57:31Z",
-    "pushed_at": "2026-12-26T06:45:48Z",
+    "pushed_at": "2026-12-27T06:34:19Z",
     "discovered_at": "2026-11-01T12:43:52.373Z",
     "official": false,
     "extension": {
@@ -65816,11 +65781,11 @@
       "zed",
       "zed-extension"
     ],
-    "language": "Tree-sitter Query",
+    "language": "Rust",
     "license": "MIT",
     "created_at": "2026-11-05T09:54:40Z",
-    "updated_at": "2026-11-07T18:56:33Z",
-    "pushed_at": "2026-11-07T18:56:33Z",
+    "updated_at": "2026-12-27T02:39:22Z",
+    "pushed_at": "2026-12-27T01:39:42Z",
     "discovered_at": "2026-11-05T12:44:19.174Z",
     "official": false,
     "extension": {
@@ -68137,7 +68102,7 @@
     "license": "MIT",
     "created_at": "2026-11-30T06:00:19Z",
     "updated_at": "2026-11-30T06:00:31Z",
-    "pushed_at": "2026-11-30T06:01:16Z",
+    "pushed_at": "2026-12-27T02:12:21Z",
     "discovered_at": "2026-11-30T06:58:36.296Z",
     "official": false,
     "extension": {
@@ -70313,11 +70278,11 @@
       "zed-editor",
       "zed-extension"
     ],
-    "language": "Shell",
+    "language": "Rust",
     "license": "MIT",
     "created_at": "2026-12-22T22:25:41Z",
-    "updated_at": "2026-12-26T16:02:15Z",
-    "pushed_at": "2026-12-25T06:00:14Z",
+    "updated_at": "2026-12-27T02:23:46Z",
+    "pushed_at": "2026-12-27T01:23:49Z",
     "discovered_at": "2026-12-23T00:50:39.423Z",
     "official": false,
     "extension": {
@@ -70685,6 +70650,123 @@
       "sections": [],
       "categories": [
         "theme"
+      ]
+    }
+  },
+  "hitechcloudvn/hitechcloud-zed": {
+    "name": "hitechcloudvn/hitechcloud-zed",
+    "url": "https://github.com/hitechcloudvn/hitechcloud-zed",
+    "description": "HiTechCloud for Zed: MCP context servers for your HiTechCloud account and AI Gateway / Extension Zed kết nối tài khoản HiTechCloud qua MCP",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "hitechcloud",
+      "mcp",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-12-27T05:38:18Z",
+    "updated_at": "2026-12-27T05:47:09Z",
+    "pushed_at": "2026-12-27T06:42:56Z",
+    "discovered_at": "2026-12-27T06:44:54.642Z",
+    "official": false,
+    "extension": {
+      "id": "hitechcloud",
+      "name": "HiTechCloud",
+      "description": "Connect the Zed agent to your HiTechCloud account (services, domains, DNS, invoices, tickets) through the HiTechCloud MCP server, plus the HiTechCloud AI Gateway model MCP.",
+      "version": "0.1.1",
+      "schema_version": 1,
+      "authors": [
+        "HiTechCloud Developers <developers@hitechcloud.vn>"
+      ],
+      "repository": "https://github.com/hitechcloudvn/hitechcloud-zed",
+      "snippets": null,
+      "sections": [
+        "context_servers"
+      ],
+      "categories": [
+        "context-server"
+      ]
+    }
+  },
+  "popnow-ai/zed-popnow": {
+    "name": "popnow-ai/zed-popnow",
+    "url": "https://github.com/popnow-ai/zed-popnow",
+    "description": "Official Zed MCP context server extension for PopNow",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "mcp",
+      "model-context-protocol",
+      "popnow",
+      "rust",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-12-27T03:34:51Z",
+    "updated_at": "2026-12-27T03:37:46Z",
+    "pushed_at": "2026-12-27T03:41:20Z",
+    "discovered_at": "2026-12-27T06:44:54.642Z",
+    "official": false,
+    "extension": {
+      "id": "popnow",
+      "name": "PopNow MCP",
+      "description": "Generate AI images, videos, music, and speech from Zed using the PopNow MCP server (pay-as-you-go USD API balance).",
+      "version": "0.1.0",
+      "schema_version": 1,
+      "authors": [
+        "PopNow <support@popnow.ai>"
+      ],
+      "repository": "https://github.com/popnow-ai/zed-popnow",
+      "snippets": null,
+      "sections": [
+        "context_servers"
+      ],
+      "categories": [
+        "context-server"
+      ]
+    }
+  },
+  "sparkray-ai/zed-sparkray": {
+    "name": "sparkray-ai/zed-sparkray",
+    "url": "https://github.com/sparkray-ai/zed-sparkray",
+    "description": "Official Zed MCP context server extension for SparkRay (sparkray.ai)",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "mcp",
+      "model-context-protocol",
+      "sparkray",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-12-27T01:46:20Z",
+    "updated_at": "2026-12-27T01:46:31Z",
+    "pushed_at": "2026-12-27T01:46:27Z",
+    "discovered_at": "2026-12-27T06:44:54.642Z",
+    "official": false,
+    "extension": {
+      "id": "sparkray",
+      "name": "SparkRay MCP Server",
+      "description": "Model Context Protocol server for SparkRay — discover models, check USD cost quotes, and generate images, video, audio, and text directly in Zed.",
+      "version": "0.1.0",
+      "schema_version": 1,
+      "authors": [
+        "SparkRay <engineering@sparkray.ai>"
+      ],
+      "repository": "https://github.com/sparkray-ai/zed-sparkray",
+      "snippets": null,
+      "sections": [
+        "context_servers"
+      ],
+      "categories": [
+        "context-server"
       ]
     }
   }

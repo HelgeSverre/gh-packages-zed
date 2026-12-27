@@ -1,0 +1,13 @@
+id = "hitechcloud"
+name = "HiTechCloud"
+description = "Connect the Zed agent to your HiTechCloud account (services, domains, DNS, invoices, tickets) through the HiTechCloud MCP server, plus the HiTechCloud AI Gateway model MCP."
+version = "0.1.1"
+schema_version = 1
+authors = ["HiTechCloud Developers <developers@hitechcloud.vn>"]
+repository = "https://github.com/hitechcloudvn/hitechcloud-zed"
+
+[context_servers.hitechcloud]
+name = "HiTechCloud"
+
+[context_servers.hitechcloud-ai-gateway]
+name = "HiTechCloud AI Gateway"

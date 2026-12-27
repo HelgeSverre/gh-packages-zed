@@ -1,0 +1,10 @@
+id = "popnow"
+name = "PopNow MCP"
+version = "0.1.0"
+schema_version = 1
+description = "Generate AI images, videos, music, and speech from Zed using the PopNow MCP server (pay-as-you-go USD API balance)."
+repository = "https://github.com/popnow-ai/zed-popnow"
+authors = ["PopNow <support@popnow.ai>"]
+
+[context_servers.popnow]
+name = "PopNow MCP"

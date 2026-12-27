@@ -3650,25 +3650,6 @@
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
-  "mosescommitsfraud/zudd": {
-    "name": "MosesCommitsFraud/zudd",
-    "url": "https://github.com/MosesCommitsFraud/zudd",
-    "description": "i switched to zed so i had to create a theme for that too",
-    "stars": 1,
-    "forks": 0,
-    "topics": [
-      "theme",
-      "zed",
-      "zed-extension"
-    ],
-    "language": null,
-    "license": "MIT",
-    "created_at": "2025-12-18T17:10:50Z",
-    "updated_at": "2025-12-18T17:29:05Z",
-    "pushed_at": "2025-12-18T17:11:51Z",
-    "discovered_at": "2026-05-19T19:19:12.409Z",
-    "official": false
-  },
   "gabeins/zed-graphviz": {
     "name": "gabeins/zed-graphviz",
     "url": "https://github.com/gabeins/zed-graphviz",
@@ -4852,8 +4833,8 @@
     "name": "Dylanmurzello/zed-android-port",
     "url": "https://github.com/Dylanmurzello/zed-android-port",
     "description": "Native Android port of the Zed code editor,  gpui rendering through Vulkan, integrated Termux for LSPs and tooling, remote SSH support. Runs as an APK on tablets and Android desktop modes.",
-    "stars": 309,
-    "forks": 33,
+    "stars": 310,
+    "forks": 34,
     "topics": [
       "android",
       "android-app",
@@ -4879,7 +4860,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-05-07T00:12:10Z",
-    "updated_at": "2026-12-26T07:19:07Z",
+    "updated_at": "2026-12-27T01:20:19Z",
     "pushed_at": "2026-12-03T00:38:59Z",
     "discovered_at": "2026-05-19T19:54:12.053Z",
     "official": false
@@ -17437,7 +17418,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-26T18:44:33Z",
+    "pushed_at": "2026-12-27T00:52:51Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -31540,7 +31521,7 @@
     "license": "MIT",
     "created_at": "2026-06-01T12:22:18Z",
     "updated_at": "2026-11-12T16:39:44Z",
-    "pushed_at": "2026-12-27T00:32:30Z",
+    "pushed_at": "2026-12-27T01:01:41Z",
     "discovered_at": "2026-07-09T13:39:01.645Z",
     "official": true
   },
@@ -32130,7 +32111,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-07-17T11:35:16Z",
     "updated_at": "2026-12-17T10:11:41Z",
-    "pushed_at": "2026-12-26T14:47:27Z",
+    "pushed_at": "2026-12-27T06:18:51Z",
     "discovered_at": "2026-07-17T13:05:18.546Z",
     "official": false
   },
@@ -36165,7 +36146,7 @@
     "license": "MIT",
     "created_at": "2026-09-07T16:00:35Z",
     "updated_at": "2026-12-18T14:51:42Z",
-    "pushed_at": "2026-12-26T03:59:34Z",
+    "pushed_at": "2026-12-27T06:05:06Z",
     "discovered_at": "2026-09-07T18:46:27.369Z",
     "official": false
   },
@@ -40601,7 +40582,7 @@
     "name": "thesimonho/kanagawa-paper",
     "url": "https://github.com/thesimonho/kanagawa-paper",
     "description": "🌊 Remixed Kanagawa colourschemes with muted colors.",
-    "stars": 414,
+    "stars": 415,
     "forks": 20,
     "topics": [
       "color-scheme",
@@ -40618,7 +40599,7 @@
     "language": "TypeScript",
     "license": "MIT",
     "created_at": "2024-06-02T08:11:44Z",
-    "updated_at": "2026-12-25T11:53:05Z",
+    "updated_at": "2026-12-27T02:12:32Z",
     "pushed_at": "2026-12-11T12:28:48Z",
     "discovered_at": "2026-10-18T01:13:08.292Z",
     "official": false
@@ -41897,7 +41878,7 @@
     "license": "MIT",
     "created_at": "2026-11-01T01:34:22Z",
     "updated_at": "2026-12-18T00:57:31Z",
-    "pushed_at": "2026-12-26T06:45:48Z",
+    "pushed_at": "2026-12-27T06:34:19Z",
     "discovered_at": "2026-11-01T12:43:52.373Z",
     "official": false
   },
@@ -42198,7 +42179,7 @@
     "license": "MIT",
     "created_at": "2026-11-02T16:43:40Z",
     "updated_at": "2026-11-10T10:55:36Z",
-    "pushed_at": "2026-12-23T05:27:53Z",
+    "pushed_at": "2026-12-27T05:27:34Z",
     "discovered_at": "2026-11-04T18:44:22.632Z",
     "official": false
   },
@@ -42218,11 +42199,11 @@
       "zed",
       "zed-extension"
     ],
-    "language": "Tree-sitter Query",
+    "language": "Rust",
     "license": "MIT",
     "created_at": "2026-11-05T09:54:40Z",
-    "updated_at": "2026-11-07T18:56:33Z",
-    "pushed_at": "2026-11-07T18:56:33Z",
+    "updated_at": "2026-12-27T02:39:22Z",
+    "pushed_at": "2026-12-27T01:39:42Z",
     "discovered_at": "2026-11-05T12:44:19.174Z",
     "official": false
   },
@@ -42756,7 +42737,7 @@
     "license": "MIT",
     "created_at": "2026-04-07T03:28:22Z",
     "updated_at": "2026-12-10T13:13:52Z",
-    "pushed_at": "2026-12-21T08:06:09Z",
+    "pushed_at": "2026-12-27T03:08:23Z",
     "discovered_at": "2026-11-10T12:43:52.570Z",
     "official": false
   },
@@ -43742,7 +43723,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-21T22:47:11Z",
     "updated_at": "2026-11-22T18:12:18Z",
-    "pushed_at": "2026-12-27T00:04:53Z",
+    "pushed_at": "2026-12-27T00:56:33Z",
     "discovered_at": "2026-11-22T00:52:50.657Z",
     "official": false
   },
@@ -44878,7 +44859,7 @@
     "license": "MIT",
     "created_at": "2026-11-30T06:00:19Z",
     "updated_at": "2026-11-30T06:00:31Z",
-    "pushed_at": "2026-11-30T06:01:16Z",
+    "pushed_at": "2026-12-27T02:12:21Z",
     "discovered_at": "2026-11-30T06:58:36.296Z",
     "official": false
   },
@@ -45807,7 +45788,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-12-08T18:02:31Z",
     "updated_at": "2026-12-25T17:24:33Z",
-    "pushed_at": "2026-12-27T00:37:00Z",
+    "pushed_at": "2026-12-27T06:19:00Z",
     "discovered_at": "2026-12-11T12:50:16.651Z",
     "official": false
   },
@@ -47440,11 +47421,11 @@
       "zed-editor",
       "zed-extension"
     ],
-    "language": "Shell",
+    "language": "Rust",
     "license": "MIT",
     "created_at": "2026-12-22T22:25:41Z",
-    "updated_at": "2026-12-26T16:02:15Z",
-    "pushed_at": "2026-12-25T06:00:14Z",
+    "updated_at": "2026-12-27T02:23:46Z",
+    "pushed_at": "2026-12-27T01:23:49Z",
     "discovered_at": "2026-12-23T00:50:39.423Z",
     "official": false
   },
@@ -47452,7 +47433,7 @@
     "name": "linhhidayat/zed-rules",
     "url": "https://github.com/linhhidayat/zed-rules",
     "description": "Validates and applies business rule policies to datasets and workflows using Zed Rules.",
-    "stars": 408,
+    "stars": 427,
     "forks": 0,
     "topics": [
       "beginner-zed-rules",
@@ -47479,7 +47460,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-12-22T23:44:11Z",
-    "updated_at": "2026-12-27T00:24:11Z",
+    "updated_at": "2026-12-27T06:13:58Z",
     "pushed_at": "2026-12-24T14:17:24Z",
     "discovered_at": "2026-12-23T00:50:39.425Z",
     "official": false
@@ -47552,7 +47533,7 @@
     "name": "sharifhsn/blood-analyzer",
     "url": "https://github.com/sharifhsn/blood-analyzer",
     "description": "Native language server for Blood with compiler-backed completion, references, live diagnostics and ownership information. VS Code and Zed.",
-    "stars": 0,
+    "stars": 1,
     "forks": 0,
     "topics": [
       "blood",
@@ -47563,7 +47544,7 @@
     "language": "Python",
     "license": "MIT",
     "created_at": "2026-12-23T13:25:03Z",
-    "updated_at": "2026-12-23T16:38:25Z",
+    "updated_at": "2026-12-27T06:18:45Z",
     "pushed_at": "2026-12-25T13:09:17Z",
     "discovered_at": "2026-12-23T18:44:15.418Z",
     "official": false
@@ -47736,8 +47717,8 @@
     "language": "C",
     "license": null,
     "created_at": "2026-12-25T12:01:06Z",
-    "updated_at": "2026-12-26T01:44:59Z",
-    "pushed_at": "2026-12-26T13:15:34Z",
+    "updated_at": "2026-12-27T01:17:44Z",
+    "pushed_at": "2026-12-27T01:13:03Z",
     "discovered_at": "2026-12-26T06:44:53.217Z",
     "official": false
   },
@@ -47830,6 +47811,69 @@
     "updated_at": "2026-12-26T14:39:45Z",
     "pushed_at": "2026-12-26T15:26:21Z",
     "discovered_at": "2026-12-26T18:44:00.720Z",
+    "official": false
+  },
+  "hitechcloudvn/hitechcloud-zed": {
+    "name": "hitechcloudvn/hitechcloud-zed",
+    "url": "https://github.com/hitechcloudvn/hitechcloud-zed",
+    "description": "HiTechCloud for Zed: MCP context servers for your HiTechCloud account and AI Gateway / Extension Zed kết nối tài khoản HiTechCloud qua MCP",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "hitechcloud",
+      "mcp",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-12-27T05:38:18Z",
+    "updated_at": "2026-12-27T05:47:09Z",
+    "pushed_at": "2026-12-27T06:42:56Z",
+    "discovered_at": "2026-12-27T06:44:54.642Z",
+    "official": false
+  },
+  "popnow-ai/zed-popnow": {
+    "name": "popnow-ai/zed-popnow",
+    "url": "https://github.com/popnow-ai/zed-popnow",
+    "description": "Official Zed MCP context server extension for PopNow",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "mcp",
+      "model-context-protocol",
+      "popnow",
+      "rust",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-12-27T03:34:51Z",
+    "updated_at": "2026-12-27T03:37:46Z",
+    "pushed_at": "2026-12-27T03:41:20Z",
+    "discovered_at": "2026-12-27T06:44:54.642Z",
+    "official": false
+  },
+  "sparkray-ai/zed-sparkray": {
+    "name": "sparkray-ai/zed-sparkray",
+    "url": "https://github.com/sparkray-ai/zed-sparkray",
+    "description": "Official Zed MCP context server extension for SparkRay (sparkray.ai)",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "mcp",
+      "model-context-protocol",
+      "sparkray",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-12-27T01:46:20Z",
+    "updated_at": "2026-12-27T01:46:31Z",
+    "pushed_at": "2026-12-27T01:46:27Z",
+    "discovered_at": "2026-12-27T06:44:54.642Z",
     "official": false
   }
 }
