@@ -4577,7 +4577,7 @@
     "name": "ankddev/zed-jetbrains-newui-icons",
     "url": "https://github.com/ankddev/zed-jetbrains-newui-icons",
     "description": "JetBrains New UI Icons Theme for Zed editor.",
-    "stars": 30,
+    "stars": 31,
     "forks": 10,
     "topics": [
       "icons",
@@ -4589,7 +4589,7 @@
     "language": null,
     "license": "MIT",
     "created_at": "2025-02-08T13:19:33Z",
-    "updated_at": "2026-11-22T13:46:13Z",
+    "updated_at": "2026-12-27T15:09:37Z",
     "pushed_at": "2026-08-24T13:42:07Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true,
@@ -30182,13 +30182,13 @@
     "name": "zed-extensions/git_firefly",
     "url": "https://github.com/zed-extensions/git_firefly",
     "description": "",
-    "stars": 163,
+    "stars": 164,
     "forks": 6,
     "topics": [],
     "language": "Tree-sitter Query",
     "license": "Apache-2.0",
     "created_at": "2024-02-19T14:56:35Z",
-    "updated_at": "2026-12-19T13:37:07Z",
+    "updated_at": "2026-12-27T16:45:34Z",
     "pushed_at": "2026-07-28T23:40:00Z",
     "discovered_at": "2026-05-19T21:42:53.670Z",
     "official": false,
@@ -32612,13 +32612,13 @@
     "name": "ABckh/zed-java-eclipse-jdtls",
     "url": "https://github.com/ABckh/zed-java-eclipse-jdtls",
     "description": "",
-    "stars": 39,
+    "stars": 40,
     "forks": 2,
     "topics": [],
     "language": "Rust",
     "license": "EPL-2.0",
     "created_at": "2024-04-25T18:23:57Z",
-    "updated_at": "2026-11-21T22:58:25Z",
+    "updated_at": "2026-12-27T18:36:45Z",
     "pushed_at": "2025-07-17T17:55:18Z",
     "discovered_at": "2026-05-19T21:42:53.670Z",
     "official": false,
@@ -53280,7 +53280,7 @@
     "license": "MIT",
     "created_at": "2026-06-01T12:22:18Z",
     "updated_at": "2026-12-27T11:37:28Z",
-    "pushed_at": "2026-12-27T01:01:41Z",
+    "pushed_at": "2026-12-27T13:59:50Z",
     "discovered_at": "2026-07-09T13:39:01.645Z",
     "official": true,
     "extension": {
@@ -54085,7 +54085,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-07-17T11:35:16Z",
     "updated_at": "2026-12-17T10:11:41Z",
-    "pushed_at": "2026-12-27T11:50:28Z",
+    "pushed_at": "2026-12-27T14:08:56Z",
     "discovered_at": "2026-07-17T13:05:18.546Z",
     "official": false,
     "extension": {
@@ -65306,13 +65306,13 @@
     "name": "reuixiy7/zed-lean4",
     "url": "https://github.com/reuixiy7/zed-lean4",
     "description": "Lean 4 support for Zed, with proof goals, Unicode input, diagnostics, and snippets.",
-    "stars": 75,
+    "stars": 76,
     "forks": 18,
     "topics": [],
     "language": "Rust",
     "license": "Apache-2.0",
     "created_at": "2025-04-18T13:34:52Z",
-    "updated_at": "2026-12-26T10:36:46Z",
+    "updated_at": "2026-12-27T14:20:17Z",
     "pushed_at": "2026-12-01T05:51:33Z",
     "discovered_at": "2026-10-31T00:48:59.196Z",
     "official": false,
@@ -65506,7 +65506,7 @@
     "license": "MIT",
     "created_at": "2026-11-01T01:34:22Z",
     "updated_at": "2026-12-18T00:57:31Z",
-    "pushed_at": "2026-12-27T06:34:19Z",
+    "pushed_at": "2026-12-27T18:23:45Z",
     "discovered_at": "2026-11-01T12:43:52.373Z",
     "official": false,
     "extension": {
@@ -70265,7 +70265,7 @@
     "url": "https://github.com/WillCraig/blood-zed",
     "description": "Blood language support for the Zed editor: syntax highlighting, LSP, tasks, and runnable tests.",
     "stars": 4,
-    "forks": 1,
+    "forks": 2,
     "topics": [
       "blood",
       "blood-lang",
@@ -70767,6 +70767,57 @@
       ],
       "categories": [
         "context-server"
+      ]
+    }
+  },
+  "rockettap/renpy-devtools": {
+    "name": "rockettap/renpy-devtools",
+    "url": "https://github.com/rockettap/renpy-devtools",
+    "description": "Ren'Py language support for Zed: syntax highlighting, Python injection, outline, formatting and a launch-only debugger",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "language-server",
+      "lsp",
+      "renpy",
+      "syntax-highlighting",
+      "tree-sitter",
+      "visual-novel",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "created_at": "2026-11-05T09:54:40Z",
+    "updated_at": "2026-12-27T13:54:13Z",
+    "pushed_at": "2026-12-27T14:12:00Z",
+    "discovered_at": "2026-12-27T18:43:53.989Z",
+    "official": false,
+    "extension": {
+      "id": "renpy-devtools",
+      "name": "Ren'Py DevTools",
+      "description": "Ren'Py language support for Zed: syntax highlighting, embedded Python, outline and formatting with renpy-language-server.",
+      "version": "0.3.0",
+      "schema_version": 1,
+      "authors": [
+        "Oleksandr <67645530+rockettap@users.noreply.github.com>"
+      ],
+      "repository": "https://github.com/rockettap/renpy-devtools",
+      "snippets": [
+        "./snippets/ren'py devtools.json"
+      ],
+      "sections": [
+        "lib",
+        "grammars",
+        "language_servers",
+        "debug_adapters",
+        "debug_locators"
+      ],
+      "categories": [
+        "grammar",
+        "language-server",
+        "debug-adapter",
+        "snippets"
       ]
     }
   }
