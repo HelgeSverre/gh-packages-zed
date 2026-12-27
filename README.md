@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2030** |
 | In official registry | 1380 |
 | Discovered via topics | 650 |
-| Last updated | 2026-12-26 18:44 UTC |
+| Last updated | 2026-12-27 00:52 UTC |
 
 ### By capability
 
@@ -120,6 +120,9 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-27 | Zed editor support for Carve, a modern light markup language |
+| [DmitrySkibitsky/zed-laravel-query](https://github.com/DmitrySkibitsky/zed-laravel-query) | 0 | 2026-12-26 | Zed extension for Laravel: database-aware completion, hover,... |
+| [DmitrySkibitsky/zed-blade-html](https://github.com/DmitrySkibitsky/zed-blade-html) | 0 | 2026-12-26 | Zed extension: HTML completion, hover and linked tag editing... |
 | [lin-community/zed-lin](https://github.com/lin-community/zed-lin) | 0 | 2026-12-26 | Lin programming language support for Zed (Tree-sitter gramma... |
 | [fzizzle/phiolet](https://github.com/fzizzle/phiolet) | 0 | 2026-12-26 | A high-contrast dark theme in blues and purples for Zed, VS ... |
 | [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 25 | 2026-12-26 | Spring Boot language intelligence for Zed, powered by the of... |
@@ -133,18 +136,16 @@ cd website && npm install && npm run dev
 | [luuuuuqui/umbra-zed-theme](https://github.com/luuuuuqui/umbra-zed-theme) | 0 | 2026-12-25 | a recreation of greven’s umbra theme for zed, with personal ... |
 | [0xdea/zed-highlight](https://github.com/0xdea/zed-highlight) | 7 | 2026-12-25 | A Zed extension that allows to highlight all occurrences of ... |
 | [hypertext-instruments/zed-hark](https://github.com/hypertext-instruments/zed-hark) | 0 | 2026-12-25 | HARK, a rule language for matching HAR files, in the Zed edi... |
-| [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-25 | Zed editor support for Carve, a modern light markup language |
 | [WillCraig/blood-zed](https://github.com/WillCraig/blood-zed) | 3 | 2026-12-25 | Blood language support for the Zed editor: syntax highlighti... |
 | [hasirciogluhq/xl-zed](https://github.com/hasirciogluhq/xl-zed) | 0 | 2026-12-25 | Zed extension for xlang: syntax highlighting, language decla... |
 | [fevnem/blackblue-theme](https://github.com/fevnem/blackblue-theme) | 0 | 2026-12-24 | A deep blue-black dark theme for Zed, ported pixel-for-pixel... |
 | [uncenter/zed-tera](https://github.com/uncenter/zed-tera) | 19 | 2026-12-24 | ⛩️ Zed extension for the Tera templating language. |
-| [SinaMombeiny/S-DarkTheme.zed](https://github.com/SinaMombeiny/S-DarkTheme.zed) | 5 | 2026-12-24 | Dark theme extension for the Zed code editor |
-| [jmylchreest/kagimcp-zed](https://github.com/jmylchreest/kagimcp-zed) | 6 | 2026-12-24 | Kagi Search MCP (and Zed extension) |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-27T00:52 | 0 | 852 | 2637 |
 | 2026-12-26T18:44 | 1 | 851 | 2637 |
 | 2026-12-26T12:44 | 2 | 850 | 2636 |
 | 2026-12-26T06:44 | 2 | 850 | 2634 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-25T06:46 | 0 | 852 | 2632 |
 | 2026-12-25T00:50 | 1 | 851 | 2632 |
 | 2026-12-24T18:44 | 2 | 850 | 2631 |
-| 2026-12-24T12:43 | 1 | 850 | 2629 |
 
 ---
 
