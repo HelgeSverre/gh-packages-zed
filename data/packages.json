@@ -5935,7 +5935,7 @@
     "name": "cange/nightfox.zed",
     "url": "https://github.com/cange/nightfox.zed",
     "description": "🦊 Zed editor theme ported from Neovim",
-    "stars": 199,
+    "stars": 200,
     "forks": 6,
     "topics": [
       "zed",
@@ -5944,7 +5944,7 @@
     "language": "Lua",
     "license": "MIT",
     "created_at": "2024-05-02T20:49:30Z",
-    "updated_at": "2026-12-05T12:35:43Z",
+    "updated_at": "2026-12-28T06:07:53Z",
     "pushed_at": "2026-11-08T13:15:34Z",
     "discovered_at": "2026-05-19T19:54:12.054Z",
     "official": true
@@ -17418,7 +17418,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-27T18:44:24Z",
+    "pushed_at": "2026-12-28T00:54:42Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -30818,7 +30818,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-04-30T15:29:50Z",
     "updated_at": "2026-11-07T10:28:41Z",
-    "pushed_at": "2026-12-27T21:14:56Z",
+    "pushed_at": "2026-12-28T05:37:45Z",
     "discovered_at": "2026-06-26T18:36:57.330Z",
     "official": false
   },
@@ -38536,7 +38536,7 @@
     "license": "MIT",
     "created_at": "2026-09-26T15:42:52Z",
     "updated_at": "2026-10-30T01:10:16Z",
-    "pushed_at": "2026-12-27T22:14:15Z",
+    "pushed_at": "2026-12-28T06:46:25Z",
     "discovered_at": "2026-09-26T18:48:00.642Z",
     "official": false
   },
@@ -39134,7 +39134,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-27T23:41:11Z",
+    "pushed_at": "2026-12-28T03:25:11Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -41878,7 +41878,7 @@
     "license": "MIT",
     "created_at": "2026-11-01T01:34:22Z",
     "updated_at": "2026-12-18T00:57:31Z",
-    "pushed_at": "2026-12-27T18:23:45Z",
+    "pushed_at": "2026-12-28T04:01:58Z",
     "discovered_at": "2026-11-01T12:43:52.373Z",
     "official": false
   },
@@ -44264,7 +44264,7 @@
     "license": "GPL-3.0",
     "created_at": "2026-11-13T13:50:55Z",
     "updated_at": "2026-11-24T13:58:35Z",
-    "pushed_at": "2026-11-24T14:26:19Z",
+    "pushed_at": "2026-12-28T03:50:51Z",
     "discovered_at": "2026-11-24T18:44:11.402Z",
     "official": false
   },
@@ -45788,7 +45788,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-12-08T18:02:31Z",
     "updated_at": "2026-12-25T17:24:33Z",
-    "pushed_at": "2026-12-28T00:24:07Z",
+    "pushed_at": "2026-12-28T05:49:38Z",
     "discovered_at": "2026-12-11T12:50:16.651Z",
     "official": false
   },
@@ -47012,7 +47012,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-12-20T06:50:33Z",
     "updated_at": "2026-12-20T06:54:19Z",
-    "pushed_at": "2026-12-26T18:59:21Z",
+    "pushed_at": "2026-12-28T02:35:47Z",
     "discovered_at": "2026-12-20T12:43:49.912Z",
     "official": false
   },
@@ -47433,7 +47433,7 @@
     "name": "linhhidayat/zed-rules",
     "url": "https://github.com/linhhidayat/zed-rules",
     "description": "Validates and applies business rule policies to datasets and workflows using Zed Rules.",
-    "stars": 435,
+    "stars": 446,
     "forks": 0,
     "topics": [
       "beginner-zed-rules",
@@ -47460,7 +47460,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-12-22T23:44:11Z",
-    "updated_at": "2026-12-27T10:19:11Z",
+    "updated_at": "2026-12-28T06:50:53Z",
     "pushed_at": "2026-12-24T14:17:24Z",
     "discovered_at": "2026-12-23T00:50:39.425Z",
     "official": false
@@ -47968,7 +47968,7 @@
     "name": "orls0xF/blood-theme",
     "url": "https://github.com/orls0xF/blood-theme",
     "description": "Unofficial color themes based on blood-lang.org for editors, terminals and coding agents",
-    "stars": 2,
+    "stars": 6,
     "forks": 0,
     "topics": [
       "blood",
@@ -47983,9 +47983,37 @@
     "language": "Vim Script",
     "license": "NOASSERTION",
     "created_at": "2026-12-27T16:52:42Z",
-    "updated_at": "2026-12-27T20:04:28Z",
-    "pushed_at": "2026-12-28T00:53:27Z",
+    "updated_at": "2026-12-28T06:42:02Z",
+    "pushed_at": "2026-12-28T00:55:39Z",
     "discovered_at": "2026-12-28T00:54:12.632Z",
+    "official": false
+  },
+  "willcraig/pequod-theme": {
+    "name": "WillCraig/pequod-theme",
+    "url": "https://github.com/WillCraig/pequod-theme",
+    "description": "Moby-Dick nautical themes for JetBrains IDEs, Zed and T3 Code: Pequod Night, Nantucket Parchment, Ahab's Storm",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "color-theme",
+      "ide-theme",
+      "intellij",
+      "intellij-idea",
+      "intellij-plugin",
+      "jetbrains",
+      "moby-dick",
+      "t3-code",
+      "t3code",
+      "theme",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "created_at": "2026-12-10T01:45:42Z",
+    "updated_at": "2026-12-28T02:16:27Z",
+    "pushed_at": "2026-12-28T02:42:26Z",
+    "discovered_at": "2026-12-28T06:56:26.967Z",
     "official": false
   }
 }

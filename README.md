@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2033** |
 | In official registry | 1380 |
 | Discovered via topics | 653 |
-| Last updated | 2026-12-28 00:54 UTC |
+| Last updated | 2026-12-28 06:56 UTC |
 
 ### By capability
 
@@ -104,7 +104,7 @@ cd website && npm install && npm run dev
 | [GDQuest/zed-gdscript](https://github.com/GDQuest/zed-gdscript) | 220 | Zed support for the Godot game engine and the GDScript language |
 | [zed-extensions/typst](https://github.com/zed-extensions/typst) | 216 | Typst extension for zed |
 | [zed-extensions/tsgo](https://github.com/zed-extensions/tsgo) | 207 | Extension for Zed to support TypeScript Native |
-| [cange/nightfox.zed](https://github.com/cange/nightfox.zed) | 199 | 🦊 Zed editor theme ported from Neovim |
+| [cange/nightfox.zed](https://github.com/cange/nightfox.zed) | 200 | 🦊 Zed editor theme ported from Neovim |
 | [zed-extensions/postgres-context-server](https://github.com/zed-extensions/postgres-context-server) | 198 | An extension providing a Model Context Server extension for PostgreSQL |
 | [zed-extensions/java](https://github.com/zed-extensions/java) | 188 | Extension for Zed to support Java |
 | [zed-extensions/vue](https://github.com/zed-extensions/vue) | 187 | Vue support |
@@ -120,7 +120,9 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
-| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 2 | 2026-12-27 | Zed extension that formats and lints HTML templates with djL... |
+| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 2 | 2026-12-28 | Zed extension that formats and lints HTML templates with djL... |
+| [jonaprieto/zed-wkey](https://github.com/jonaprieto/zed-wkey) | 0 | 2026-12-28 | Which-key for Zed's vim mode, in a terminal beside the edito... |
+| [lin-community/zed-lin](https://github.com/lin-community/zed-lin) | 0 | 2026-12-28 | Lin programming language support for Zed (Tree-sitter gramma... |
 | [rockettap/renpy-devtools](https://github.com/rockettap/renpy-devtools) | 0 | 2026-12-27 | Ren'Py language support for Zed: syntax highlighting, Python... |
 | [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 25 | 2026-12-27 | Spring Boot language intelligence for Zed, powered by the of... |
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-27 | Zed editor support for Carve, a modern light markup language |
@@ -133,18 +135,17 @@ cd website && npm install && npm run dev
 | [WillCraig/blood-zed](https://github.com/WillCraig/blood-zed) | 4 | 2026-12-27 | Blood language support for the Zed editor: syntax highlighti... |
 | [DmitrySkibitsky/zed-laravel-query](https://github.com/DmitrySkibitsky/zed-laravel-query) | 0 | 2026-12-26 | Zed extension for Laravel: database-aware completion, hover,... |
 | [DmitrySkibitsky/zed-blade-html](https://github.com/DmitrySkibitsky/zed-blade-html) | 0 | 2026-12-26 | Zed extension: HTML completion, hover and linked tag editing... |
-| [lin-community/zed-lin](https://github.com/lin-community/zed-lin) | 0 | 2026-12-26 | Lin programming language support for Zed (Tree-sitter gramma... |
 | [fzizzle/phiolet](https://github.com/fzizzle/phiolet) | 0 | 2026-12-26 | A high-contrast dark theme in blues and purples for Zed, VS ... |
 | [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-26 | Phalcon Volt template support for Zed: syntax highlighting a... |
 | [nsviel/quarto-zed](https://github.com/nsviel/quarto-zed) | 0 | 2026-12-26 | Zed extension for Quarto documents, with syntax highlighting... |
 | [pataruco/zed-mjml](https://github.com/pataruco/zed-mjml) | 4 | 2026-12-26 | MJML syntax support for Zed |
 | [alibi85/blade-runner-zed](https://github.com/alibi85/blade-runner-zed) | 11 | 2026-12-26 | Neon-noir Blade Runner theme for Zed with multi-tier sbix gl... |
-| [mizzlehq/mizzle-zed](https://github.com/mizzlehq/mizzle-zed) | 0 | 2026-12-25 | Zed extension for .mizzle schema files (mizzle ORM) |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-28T06:56 | 1 | 857 | 2644 |
 | 2026-12-28T00:54 | 1 | 856 | 2643 |
 | 2026-12-27T18:43 | 3 | 853 | 2642 |
 | 2026-12-27T12:44 | 0 | 854 | 2639 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-26T12:44 | 2 | 850 | 2636 |
 | 2026-12-26T06:44 | 2 | 850 | 2634 |
 | 2026-12-26T00:50 | 0 | 852 | 2632 |
-| 2026-12-25T18:43 | 0 | 852 | 2632 |
 
 ---
 
