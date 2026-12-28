@@ -205,7 +205,7 @@
     "name": "wakatime/zed-wakatime",
     "url": "https://github.com/wakatime/zed-wakatime",
     "description": "Zed plugin for automatic time tracking and metrics generated from your programming activity.",
-    "stars": 227,
+    "stars": 228,
     "forks": 31,
     "topics": [
       "extension",
@@ -217,7 +217,7 @@
     "language": "Rust",
     "license": "MIT",
     "created_at": "2024-08-27T10:31:46Z",
-    "updated_at": "2026-12-19T01:55:06Z",
+    "updated_at": "2026-12-28T12:47:07Z",
     "pushed_at": "2026-12-11T02:33:15Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true,
@@ -5290,7 +5290,7 @@
     "name": "uncenter/zed-tera",
     "url": "https://github.com/uncenter/zed-tera",
     "description": "⛩️ Zed extension for the Tera templating language.",
-    "stars": 19,
+    "stars": 20,
     "forks": 0,
     "topics": [
       "tera",
@@ -5300,7 +5300,7 @@
     "language": "Just",
     "license": "MIT",
     "created_at": "2024-11-12T02:09:59Z",
-    "updated_at": "2026-12-15T04:22:59Z",
+    "updated_at": "2026-12-28T18:21:06Z",
     "pushed_at": "2026-12-24T18:09:45Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true,
@@ -5579,43 +5579,6 @@
       "sections": [],
       "categories": [
         "theme"
-      ]
-    }
-  },
-  "namey5/zed-unity-extension": {
-    "name": "Namey5/zed-unity-extension",
-    "url": "https://github.com/Namey5/zed-unity-extension",
-    "description": "Zed extension to add debugging support for the Unity game engine.",
-    "stars": 0,
-    "forks": 0,
-    "topics": [
-      "unity",
-      "zed",
-      "zed-extension"
-    ],
-    "language": "Rust",
-    "license": "MIT",
-    "created_at": "2025-12-19T03:38:05Z",
-    "updated_at": "2025-12-23T00:31:17Z",
-    "pushed_at": "2025-12-23T00:31:13Z",
-    "discovered_at": "2026-05-19T19:19:12.409Z",
-    "official": false,
-    "extension": {
-      "id": "unity-engine",
-      "name": "Unity Engine",
-      "description": "Debugging support for the Unity game engine via UnityDAP.",
-      "version": "0.1.0",
-      "schema_version": 1,
-      "authors": [
-        "namey5@hotmail.com"
-      ],
-      "repository": "https://github.com/Namey5/zed-unity-extension",
-      "snippets": null,
-      "sections": [
-        "debug_adapters"
-      ],
-      "categories": [
-        "debug-adapter"
       ]
     }
   },
@@ -19612,7 +19575,7 @@
     "license": "GPL-3.0",
     "created_at": "2025-11-15T12:51:35Z",
     "updated_at": "2026-12-01T16:30:23Z",
-    "pushed_at": "2026-11-27T09:55:05Z",
+    "pushed_at": "2026-12-28T18:04:39Z",
     "discovered_at": "2026-05-19T20:07:54.613Z",
     "official": true,
     "extension": {
@@ -38935,7 +38898,7 @@
     "license": "MIT",
     "created_at": "2025-02-18T08:55:26Z",
     "updated_at": "2026-11-13T15:24:11Z",
-    "pushed_at": "2026-01-02T04:49:37Z",
+    "pushed_at": "2026-12-28T13:34:06Z",
     "discovered_at": "2026-05-20T00:39:45.722Z",
     "official": false,
     "extension": {
@@ -53280,7 +53243,7 @@
     "license": "MIT",
     "created_at": "2026-06-01T12:22:18Z",
     "updated_at": "2026-12-27T11:37:28Z",
-    "pushed_at": "2026-12-27T13:59:50Z",
+    "pushed_at": "2026-12-28T17:15:49Z",
     "discovered_at": "2026-07-09T13:39:01.645Z",
     "official": true,
     "extension": {
@@ -65280,7 +65243,7 @@
     "license": "MIT",
     "created_at": "2026-10-12T13:12:36Z",
     "updated_at": "2026-10-30T09:47:49Z",
-    "pushed_at": "2026-11-14T03:04:13Z",
+    "pushed_at": "2026-12-28T14:17:36Z",
     "discovered_at": "2026-10-30T12:46:33.240Z",
     "official": false,
     "extension": {
@@ -65627,7 +65590,7 @@
     "license": "MIT",
     "created_at": "2026-11-02T21:19:09Z",
     "updated_at": "2026-11-09T04:29:21Z",
-    "pushed_at": "2026-12-28T08:03:49Z",
+    "pushed_at": "2026-12-28T17:05:44Z",
     "discovered_at": "2026-11-03T00:49:46.905Z",
     "official": false,
     "extension": {
@@ -70855,6 +70818,91 @@
       ],
       "categories": [
         "grammar"
+      ]
+    }
+  },
+  "ergo35/zed-dotnet": {
+    "name": "eRgo35/zed-dotnet",
+    "url": "https://github.com/eRgo35/zed-dotnet",
+    "description": "WPF XAML support for the Zed editor on Linux: completion, hover, diagnostics, go to definition, rename, formatting and outline.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "csharp",
+      "dotnet",
+      "language-server",
+      "linux",
+      "lsp",
+      "rust",
+      "tree-sitter",
+      "wpf",
+      "xaml",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "NOASSERTION",
+    "created_at": "2026-11-08T15:32:26Z",
+    "updated_at": "2026-12-28T14:29:46Z",
+    "pushed_at": "2026-12-28T14:30:59Z",
+    "discovered_at": "2026-12-28T18:44:01.789Z",
+    "official": false,
+    "extension": {
+      "id": "wpf-xaml",
+      "name": "WPF XAML",
+      "description": "WPF XAML support: completion, hover, diagnostics, go to definition, references, rename, formatting and outline via wpf-xaml-ls.",
+      "version": "0.1.0",
+      "schema_version": 1,
+      "authors": [
+        "Michał Czyż <michal.czyz35@gmail.com>"
+      ],
+      "repository": "https://github.com/eRgo35/zed-dotnet",
+      "snippets": null,
+      "sections": [
+        "grammars",
+        "language_servers"
+      ],
+      "categories": [
+        "grammar",
+        "language-server"
+      ]
+    }
+  },
+  "lnpdev/licensr": {
+    "name": "lnpdev/licensr",
+    "url": "https://github.com/lnpdev/licensr",
+    "description": "Licensr is a Zed IDE extension to write licenses for your projects smoothly",
+    "stars": 2,
+    "forks": 0,
+    "topics": [
+      "extensions",
+      "license",
+      "licensing",
+      "zed-extensions"
+    ],
+    "language": null,
+    "license": "MIT",
+    "created_at": "2026-08-27T19:15:38Z",
+    "updated_at": "2026-10-24T09:22:53Z",
+    "pushed_at": "2026-12-28T13:54:49Z",
+    "discovered_at": "2026-12-28T18:44:01.790Z",
+    "official": false,
+    "extension": {
+      "id": "licensr-snippets",
+      "name": "Licensr",
+      "description": "Insert common software licenses using snippets",
+      "version": "1.0.0",
+      "schema_version": 1,
+      "authors": [
+        "Lucas Poupeau"
+      ],
+      "repository": "https://github.com/lnpdev/licensr",
+      "snippets": [
+        "./snippets/snippets.json"
+      ],
+      "sections": [],
+      "categories": [
+        "snippets"
       ]
     }
   }
