@@ -159,7 +159,7 @@
     "license": "MIT",
     "created_at": "2024-02-22T02:32:46Z",
     "updated_at": "2026-12-14T22:08:14Z",
-    "pushed_at": "2026-12-27T07:52:16Z",
+    "pushed_at": "2026-12-28T08:53:40Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -3612,25 +3612,6 @@
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false
   },
-  "keys-i/colab-zed": {
-    "name": "keys-i/colab-zed",
-    "url": "https://github.com/keys-i/colab-zed",
-    "description": "A Zed extension for Colab.",
-    "stars": 2,
-    "forks": 0,
-    "topics": [
-      "colab",
-      "zed",
-      "zed-extension"
-    ],
-    "language": null,
-    "license": "MIT",
-    "created_at": "2025-11-19T17:31:53Z",
-    "updated_at": "2026-07-19T17:10:16Z",
-    "pushed_at": "2025-12-21T12:53:40Z",
-    "discovered_at": "2026-05-19T19:19:12.409Z",
-    "official": false
-  },
   "hupeh/the-pure-tone": {
     "name": "hupeh/the-pure-tone",
     "url": "https://github.com/hupeh/the-pure-tone",
@@ -4833,7 +4814,7 @@
     "name": "Dylanmurzello/zed-android-port",
     "url": "https://github.com/Dylanmurzello/zed-android-port",
     "description": "Native Android port of the Zed code editor,  gpui rendering through Vulkan, integrated Termux for LSPs and tooling, remote SSH support. Runs as an APK on tablets and Android desktop modes.",
-    "stars": 310,
+    "stars": 311,
     "forks": 34,
     "topics": [
       "android",
@@ -4860,7 +4841,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-05-07T00:12:10Z",
-    "updated_at": "2026-12-27T01:20:19Z",
+    "updated_at": "2026-12-28T09:26:37Z",
     "pushed_at": "2026-12-03T00:38:59Z",
     "discovered_at": "2026-05-19T19:54:12.053Z",
     "official": false
@@ -5111,7 +5092,7 @@
     "license": "MPL-2.0",
     "created_at": "2025-01-04T04:36:16Z",
     "updated_at": "2026-11-21T02:56:04Z",
-    "pushed_at": "2026-12-17T20:51:08Z",
+    "pushed_at": "2026-12-28T09:16:44Z",
     "discovered_at": "2026-05-19T19:54:12.054Z",
     "official": false
   },
@@ -17418,7 +17399,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-28T00:54:42Z",
+    "pushed_at": "2026-12-28T06:56:52Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -32111,7 +32092,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-07-17T11:35:16Z",
     "updated_at": "2026-12-17T10:11:41Z",
-    "pushed_at": "2026-12-27T14:08:56Z",
+    "pushed_at": "2026-12-28T12:23:11Z",
     "discovered_at": "2026-07-17T13:05:18.546Z",
     "official": false
   },
@@ -35118,8 +35099,8 @@
     "name": "ryonakae/zerdr",
     "url": "https://github.com/ryonakae/zerdr",
     "description": "Keep Herdr and Zed workspaces in sync.",
-    "stars": 13,
-    "forks": 0,
+    "stars": 14,
+    "forks": 1,
     "topics": [
       "ai-agents",
       "cli",
@@ -35135,7 +35116,7 @@
     "language": "Rust",
     "license": "MIT",
     "created_at": "2026-08-17T17:19:02Z",
-    "updated_at": "2026-12-04T11:45:23Z",
+    "updated_at": "2026-12-28T08:19:41Z",
     "pushed_at": "2026-09-12T14:10:46Z",
     "discovered_at": "2026-08-25T07:01:02.282Z",
     "official": false
@@ -35377,7 +35358,7 @@
     "license": "MIT",
     "created_at": "2025-12-13T09:32:42Z",
     "updated_at": "2026-12-27T19:32:17Z",
-    "pushed_at": "2026-12-26T20:02:14Z",
+    "pushed_at": "2026-12-28T10:28:23Z",
     "discovered_at": "2026-08-28T16:48:20.309Z",
     "official": true
   },
@@ -38536,7 +38517,7 @@
     "license": "MIT",
     "created_at": "2026-09-26T15:42:52Z",
     "updated_at": "2026-10-30T01:10:16Z",
-    "pushed_at": "2026-12-28T06:46:25Z",
+    "pushed_at": "2026-12-28T07:08:01Z",
     "discovered_at": "2026-09-26T18:48:00.642Z",
     "official": false
   },
@@ -39134,7 +39115,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-28T03:25:11Z",
+    "pushed_at": "2026-12-28T12:12:36Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -42013,7 +41994,7 @@
     "license": "MIT",
     "created_at": "2026-11-02T21:19:09Z",
     "updated_at": "2026-11-09T04:29:21Z",
-    "pushed_at": "2026-12-26T13:46:56Z",
+    "pushed_at": "2026-12-28T08:03:49Z",
     "discovered_at": "2026-11-03T00:49:46.905Z",
     "official": false
   },
@@ -43723,7 +43704,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-21T22:47:11Z",
     "updated_at": "2026-11-22T18:12:18Z",
-    "pushed_at": "2026-12-27T09:23:05Z",
+    "pushed_at": "2026-12-28T10:50:09Z",
     "discovered_at": "2026-11-22T00:52:50.657Z",
     "official": false
   },
@@ -45788,7 +45769,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-12-08T18:02:31Z",
     "updated_at": "2026-12-25T17:24:33Z",
-    "pushed_at": "2026-12-28T05:49:38Z",
+    "pushed_at": "2026-12-28T12:43:11Z",
     "discovered_at": "2026-12-11T12:50:16.651Z",
     "official": false
   },
@@ -47288,7 +47269,7 @@
     "license": "MIT",
     "created_at": "2026-12-20T20:29:48Z",
     "updated_at": "2026-12-22T17:15:13Z",
-    "pushed_at": "2026-12-27T12:13:12Z",
+    "pushed_at": "2026-12-28T11:02:34Z",
     "discovered_at": "2026-12-21T18:43:52.792Z",
     "official": false
   },
@@ -47433,7 +47414,7 @@
     "name": "linhhidayat/zed-rules",
     "url": "https://github.com/linhhidayat/zed-rules",
     "description": "Validates and applies business rule policies to datasets and workflows using Zed Rules.",
-    "stars": 446,
+    "stars": 453,
     "forks": 0,
     "topics": [
       "beginner-zed-rules",
@@ -47460,8 +47441,8 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-12-22T23:44:11Z",
-    "updated_at": "2026-12-28T06:50:53Z",
-    "pushed_at": "2026-12-24T14:17:24Z",
+    "updated_at": "2026-12-28T12:11:55Z",
+    "pushed_at": "2026-12-28T12:10:37Z",
     "discovered_at": "2026-12-23T00:50:39.425Z",
     "official": false
   },
@@ -48014,6 +47995,49 @@
     "updated_at": "2026-12-28T02:16:27Z",
     "pushed_at": "2026-12-28T02:42:26Z",
     "discovered_at": "2026-12-28T06:56:26.967Z",
+    "official": false
+  },
+  "sgruszka/zed-bpftrace": {
+    "name": "sgruszka/zed-bpftrace",
+    "url": "https://github.com/sgruszka/zed-bpftrace",
+    "description": "zed language extension for bpftrace",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "bpftrace",
+      "zed",
+      "zed-extension"
+    ],
+    "language": null,
+    "license": "MIT",
+    "created_at": "2026-12-28T09:31:33Z",
+    "updated_at": "2026-12-28T09:33:19Z",
+    "pushed_at": "2026-12-28T09:48:53Z",
+    "discovered_at": "2026-12-28T12:44:41.417Z",
+    "official": false
+  },
+  "skiptest66/lighteye": {
+    "name": "skiptest66/LightEye",
+    "url": "https://github.com/skiptest66/LightEye",
+    "description": "Light and dark themes that are easy on the eyes, with quotes and comments that stand out. For Windows Terminal, Claude Code, PowerShell, VS Code and Zed, plus a light/dark switch for Windows.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "claude-code",
+      "dark-theme",
+      "light-theme",
+      "powershell",
+      "theme",
+      "vscode-theme",
+      "windows-terminal",
+      "zed-theme"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "created_at": "2026-12-22T10:52:03Z",
+    "updated_at": "2026-12-28T11:17:00Z",
+    "pushed_at": "2026-12-28T10:17:04Z",
+    "discovered_at": "2026-12-28T12:44:41.419Z",
     "official": false
   }
 }

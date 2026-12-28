@@ -144,7 +144,7 @@
     "license": "MIT",
     "created_at": "2024-02-22T02:32:46Z",
     "updated_at": "2026-12-14T22:08:14Z",
-    "pushed_at": "2026-12-27T07:52:16Z",
+    "pushed_at": "2026-12-28T08:53:40Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true,
     "extension": {
@@ -54085,7 +54085,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-07-17T11:35:16Z",
     "updated_at": "2026-12-17T10:11:41Z",
-    "pushed_at": "2026-12-27T14:08:56Z",
+    "pushed_at": "2026-12-28T12:23:11Z",
     "discovered_at": "2026-07-17T13:05:18.546Z",
     "official": false,
     "extension": {
@@ -65627,7 +65627,7 @@
     "license": "MIT",
     "created_at": "2026-11-02T21:19:09Z",
     "updated_at": "2026-11-09T04:29:21Z",
-    "pushed_at": "2026-12-26T13:46:56Z",
+    "pushed_at": "2026-12-28T08:03:49Z",
     "discovered_at": "2026-11-03T00:49:46.905Z",
     "official": false,
     "extension": {
@@ -70818,6 +70818,43 @@
         "language-server",
         "debug-adapter",
         "snippets"
+      ]
+    }
+  },
+  "sgruszka/zed-bpftrace": {
+    "name": "sgruszka/zed-bpftrace",
+    "url": "https://github.com/sgruszka/zed-bpftrace",
+    "description": "zed language extension for bpftrace",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "bpftrace",
+      "zed",
+      "zed-extension"
+    ],
+    "language": null,
+    "license": "MIT",
+    "created_at": "2026-12-28T09:31:33Z",
+    "updated_at": "2026-12-28T09:33:19Z",
+    "pushed_at": "2026-12-28T09:48:53Z",
+    "discovered_at": "2026-12-28T12:44:41.417Z",
+    "official": false,
+    "extension": {
+      "id": "bpftrace",
+      "name": "bpftrace",
+      "description": "bpftrace language extension",
+      "version": "0.0.1",
+      "schema_version": 1,
+      "authors": [
+        "Stanislaw Gruszka <stf_xl@wp.pl>"
+      ],
+      "repository": "https://github.com/sgruszka/zed-bpftrace",
+      "snippets": null,
+      "sections": [
+        "grammars"
+      ],
+      "categories": [
+        "grammar"
       ]
     }
   }
