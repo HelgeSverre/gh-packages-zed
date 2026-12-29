@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2035** |
 | In official registry | 1380 |
 | Discovered via topics | 655 |
-| Last updated | 2026-12-28 18:44 UTC |
+| Last updated | 2026-12-29 01:01 UTC |
 
 ### By capability
 
@@ -101,7 +101,7 @@ cd website && npm install && npm run dev
 | [oxc-project/oxc-zed](https://github.com/oxc-project/oxc-zed) | 256 | Oxc extension for Zed |
 | [catppuccin/zed-icons](https://github.com/catppuccin/zed-icons) | 240 | 🦊 Soothing pastel icons for Zed |
 | [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 228 | Zed plugin for automatic time tracking and metrics generated from your programmi... |
-| [GDQuest/zed-gdscript](https://github.com/GDQuest/zed-gdscript) | 220 | Zed support for the Godot game engine and the GDScript language |
+| [GDQuest/zed-gdscript](https://github.com/GDQuest/zed-gdscript) | 221 | Zed support for the Godot game engine and the GDScript language |
 | [zed-extensions/typst](https://github.com/zed-extensions/typst) | 216 | Typst extension for zed |
 | [zed-extensions/tsgo](https://github.com/zed-extensions/tsgo) | 207 | Extension for Zed to support TypeScript Native |
 | [cange/nightfox.zed](https://github.com/cange/nightfox.zed) | 200 | 🦊 Zed editor theme ported from Neovim |
@@ -120,6 +120,7 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [livetennisapi/zed-livetennis-mcp](https://github.com/livetennisapi/zed-livetennis-mcp) | 1 | 2026-12-28 | Zed extension that runs the Live Tennis MCP server. Real-tim... |
 | [lmn451/css-variables-zed](https://github.com/lmn451/css-variables-zed) | 9 | 2026-12-28 | Project-wide CSS custom property intelligence for Zed: compl... |
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-28 | Zed editor support for Carve, a modern light markup language |
 | [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-28 | Phalcon Volt template support for Zed: syntax highlighting a... |
@@ -139,12 +140,12 @@ cd website && npm install && npm run dev
 | [crossly-dev/crossly-zed](https://github.com/crossly-dev/crossly-zed) | 0 | 2026-12-27 | Crossly for Zed: the Crossly MCP server in Zed's Agent Panel... |
 | [sparkray-ai/zed-sparkray](https://github.com/sparkray-ai/zed-sparkray) | 0 | 2026-12-27 | Official Zed MCP context server extension for SparkRay (spar... |
 | [rockettap/renpy-zed](https://github.com/rockettap/renpy-zed) | 0 | 2026-12-27 | Ren'Py language support for Zed: syntax highlighting, Python... |
-| [WillCraig/blood-zed](https://github.com/WillCraig/blood-zed) | 4 | 2026-12-27 | Blood language support for the Zed editor: syntax highlighti... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-29T01:01 | 0 | 859 | 2646 |
 | 2026-12-28T18:44 | 2 | 857 | 2646 |
 | 2026-12-28T12:44 | 2 | 857 | 2645 |
 | 2026-12-28T06:56 | 1 | 857 | 2644 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-27T06:44 | 3 | 851 | 2639 |
 | 2026-12-27T00:52 | 0 | 852 | 2637 |
 | 2026-12-26T18:44 | 1 | 851 | 2637 |
-| 2026-12-26T12:44 | 2 | 850 | 2636 |
 
 ---
 

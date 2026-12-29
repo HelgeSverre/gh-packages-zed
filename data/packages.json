@@ -127,7 +127,7 @@
     "name": "GDQuest/zed-gdscript",
     "url": "https://github.com/GDQuest/zed-gdscript",
     "description": "Zed support for the Godot game engine and the GDScript language",
-    "stars": 220,
+    "stars": 221,
     "forks": 27,
     "topics": [
       "code-editor",
@@ -139,7 +139,7 @@
     "language": "Tree-sitter Query",
     "license": "MIT",
     "created_at": "2024-02-26T18:14:41Z",
-    "updated_at": "2026-12-27T20:57:16Z",
+    "updated_at": "2026-12-28T19:00:05Z",
     "pushed_at": "2026-09-10T12:07:53Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
@@ -1488,7 +1488,7 @@
     "url": "https://github.com/alfredomtx/tree-sitter-autohotkey",
     "description": "Tree-sitter grammar, LSP and debugger for the AutoHotkey V1 scripting language, packaged as a Zed extension",
     "stars": 9,
-    "forks": 2,
+    "forks": 3,
     "topics": [
       "autohotkey",
       "debugger",
@@ -1789,7 +1789,7 @@
     "name": "funsaized/kanagawa-zed-theme",
     "url": "https://github.com/funsaized/kanagawa-zed-theme",
     "description": "🌊 Kanagawa Wave dark theme with blur/transparency effects for Zed. Inspired by the colors of the famous painting by Katsushika Hokusai.",
-    "stars": 3,
+    "stars": 4,
     "forks": 1,
     "topics": [
       "dark-theme",
@@ -1802,7 +1802,7 @@
     "language": null,
     "license": "MIT",
     "created_at": "2026-04-04T13:33:59Z",
-    "updated_at": "2026-11-05T21:51:02Z",
+    "updated_at": "2026-12-28T20:27:22Z",
     "pushed_at": "2026-12-13T21:42:41Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
@@ -3208,7 +3208,7 @@
     "url": "https://github.com/ChemisTechlabs/zed-pascal",
     "description": "A Pascal language extension for Zed Editor",
     "stars": 19,
-    "forks": 5,
+    "forks": 4,
     "topics": [
       "pascal",
       "syntax-highlighting",
@@ -4795,7 +4795,7 @@
     "name": "Dylanmurzello/zed-android-port",
     "url": "https://github.com/Dylanmurzello/zed-android-port",
     "description": "Native Android port of the Zed code editor,  gpui rendering through Vulkan, integrated Termux for LSPs and tooling, remote SSH support. Runs as an APK on tablets and Android desktop modes.",
-    "stars": 312,
+    "stars": 313,
     "forks": 34,
     "topics": [
       "android",
@@ -4822,7 +4822,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-05-07T00:12:10Z",
-    "updated_at": "2026-12-28T13:06:47Z",
+    "updated_at": "2026-12-28T23:16:40Z",
     "pushed_at": "2026-12-03T00:38:59Z",
     "discovered_at": "2026-05-19T19:54:12.053Z",
     "official": false
@@ -5566,7 +5566,7 @@
     "name": "irmhonde/monospace-icon-theme",
     "url": "https://github.com/irmhonde/monospace-icon-theme",
     "description": "Monospace icon theme for Zed.",
-    "stars": 8,
+    "stars": 7,
     "forks": 3,
     "topics": [
       "zed",
@@ -5576,7 +5576,7 @@
     "language": null,
     "license": "Apache-2.0",
     "created_at": "2025-04-19T15:11:21Z",
-    "updated_at": "2026-10-28T23:05:07Z",
+    "updated_at": "2026-12-28T19:16:31Z",
     "pushed_at": "2026-06-23T18:53:20Z",
     "discovered_at": "2026-05-19T19:54:12.054Z",
     "official": true
@@ -17380,7 +17380,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-28T12:45:09Z",
+    "pushed_at": "2026-12-28T18:44:26Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -30811,10 +30811,11 @@
   "magimetal/matrix-themes": {
     "name": "magimetal/matrix-themes",
     "url": "https://github.com/magimetal/matrix-themes",
-    "description": "Matrix-inspired themes for various software; pi-coding-agent, ghostty, herdr, vscode, zed",
+    "description": "Matrix-inspired color themes for Ghostty, Herdr, Pi, VS Code and Zed, with editable theme files and a buildable VS Code extension.",
     "stars": 3,
     "forks": 0,
     "topics": [
+      "color-scheme",
       "ghostty",
       "ghostty-theme",
       "herdr",
@@ -30830,7 +30831,7 @@
     "language": null,
     "license": null,
     "created_at": "2026-05-13T05:42:58Z",
-    "updated_at": "2026-09-24T14:18:21Z",
+    "updated_at": "2026-12-28T22:54:34Z",
     "pushed_at": "2026-06-09T23:51:17Z",
     "discovered_at": "2026-06-30T07:17:53.935Z",
     "official": false
@@ -32639,11 +32640,11 @@
       "zed",
       "zed-extension"
     ],
-    "language": "Rust",
+    "language": "JavaScript",
     "license": "MIT",
     "created_at": "2026-07-24T03:26:21Z",
-    "updated_at": "2026-11-09T00:14:39Z",
-    "pushed_at": "2026-12-14T14:00:51Z",
+    "updated_at": "2026-12-28T22:19:26Z",
+    "pushed_at": "2026-12-28T21:19:58Z",
     "discovered_at": "2026-07-27T19:05:58.027Z",
     "official": true
   },
@@ -38498,7 +38499,7 @@
     "license": "MIT",
     "created_at": "2026-09-26T15:42:52Z",
     "updated_at": "2026-10-30T01:10:16Z",
-    "pushed_at": "2026-12-28T07:08:01Z",
+    "pushed_at": "2026-12-29T00:08:28Z",
     "discovered_at": "2026-09-26T18:48:00.642Z",
     "official": false
   },
@@ -39096,7 +39097,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-28T12:12:36Z",
+    "pushed_at": "2026-12-28T22:38:14Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -39238,7 +39239,7 @@
     "language": null,
     "license": "MIT",
     "created_at": "2026-09-29T04:27:09Z",
-    "updated_at": "2026-11-11T17:31:06Z",
+    "updated_at": "2026-12-28T20:18:02Z",
     "pushed_at": "2026-10-12T18:43:35Z",
     "discovered_at": "2026-10-01T12:58:05.303Z",
     "official": true
@@ -42873,7 +42874,7 @@
     "license": null,
     "created_at": "2026-04-14T16:50:18Z",
     "updated_at": "2026-11-15T10:54:34Z",
-    "pushed_at": "2026-12-28T15:09:47Z",
+    "pushed_at": "2026-12-28T20:38:08Z",
     "discovered_at": "2026-11-12T18:44:10.996Z",
     "official": false
   },
@@ -45750,7 +45751,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-12-08T18:02:31Z",
     "updated_at": "2026-12-25T17:24:33Z",
-    "pushed_at": "2026-12-28T18:43:27Z",
+    "pushed_at": "2026-12-28T22:03:56Z",
     "discovered_at": "2026-12-11T12:50:16.651Z",
     "official": false
   },
@@ -47224,7 +47225,7 @@
     "name": "homielab/vui",
     "url": "https://github.com/homielab/vui",
     "description": "Vietnam UI: a design system from Vietnamese materials — Lý celadon, lacquer, the lotus. Tokens, CSS, Tailwind v4, React (shadcn), native and editor themes. WCAG 2.2 AA, vi + en.",
-    "stars": 2,
+    "stars": 5,
     "forks": 0,
     "topics": [
       "accessibility",
@@ -47249,8 +47250,8 @@
     "language": "MDX",
     "license": "MIT",
     "created_at": "2026-12-20T20:29:48Z",
-    "updated_at": "2026-12-28T16:06:47Z",
-    "pushed_at": "2026-12-28T14:29:13Z",
+    "updated_at": "2026-12-29T00:46:30Z",
+    "pushed_at": "2026-12-28T19:39:39Z",
     "discovered_at": "2026-12-21T18:43:52.792Z",
     "official": false
   },
@@ -47395,7 +47396,7 @@
     "name": "linhhidayat/zed-rules",
     "url": "https://github.com/linhhidayat/zed-rules",
     "description": "Validates and applies business rule policies to datasets and workflows using Zed Rules.",
-    "stars": 456,
+    "stars": 473,
     "forks": 0,
     "topics": [
       "beginner-zed-rules",
@@ -47422,7 +47423,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-12-22T23:44:11Z",
-    "updated_at": "2026-12-28T17:11:40Z",
+    "updated_at": "2026-12-29T00:54:27Z",
     "pushed_at": "2026-12-28T12:10:37Z",
     "discovered_at": "2026-12-23T00:50:39.425Z",
     "official": false
@@ -47887,7 +47888,7 @@
     "license": "GPL-3.0",
     "created_at": "2026-12-27T00:24:47Z",
     "updated_at": "2026-12-27T18:28:11Z",
-    "pushed_at": "2026-12-28T18:13:04Z",
+    "pushed_at": "2026-12-28T22:34:02Z",
     "discovered_at": "2026-12-27T18:43:53.990Z",
     "official": false
   },
