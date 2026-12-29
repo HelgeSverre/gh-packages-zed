@@ -5060,7 +5060,7 @@
   "shnarazk/lucr": {
     "name": "shnarazk/lucr",
     "url": "https://github.com/shnarazk/lucr",
-    "description": "LaTeX math commands to Unicode symbols Converter in Rust",
+    "description": "Lean4/LaTeX math commands to Unicode symbols Converter in Rust",
     "stars": 1,
     "forks": 0,
     "topics": [
@@ -5072,7 +5072,7 @@
     "language": "Rust",
     "license": "MPL-2.0",
     "created_at": "2025-01-04T04:36:16Z",
-    "updated_at": "2026-11-21T02:56:04Z",
+    "updated_at": "2026-12-29T03:12:48Z",
     "pushed_at": "2026-12-28T09:16:44Z",
     "discovered_at": "2026-05-19T19:54:12.054Z",
     "official": false
@@ -5999,7 +5999,7 @@
     "license": "MIT",
     "created_at": "2026-03-13T20:17:28Z",
     "updated_at": "2026-12-27T08:51:27Z",
-    "pushed_at": "2026-09-25T03:03:08Z",
+    "pushed_at": "2026-12-29T05:17:10Z",
     "discovered_at": "2026-05-19T19:54:12.054Z",
     "official": true
   },
@@ -17380,7 +17380,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-28T18:44:26Z",
+    "pushed_at": "2026-12-29T01:02:11Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -29788,7 +29788,7 @@
     "license": "MIT",
     "created_at": "2026-06-12T17:24:45Z",
     "updated_at": "2026-12-23T09:28:53Z",
-    "pushed_at": "2026-12-23T10:15:18Z",
+    "pushed_at": "2026-12-29T05:54:07Z",
     "discovered_at": "2026-06-13T12:36:20.528Z",
     "official": false
   },
@@ -30517,7 +30517,7 @@
     "license": "MIT",
     "created_at": "2026-05-02T07:08:10Z",
     "updated_at": "2026-12-07T02:09:36Z",
-    "pushed_at": "2026-12-10T09:21:02Z",
+    "pushed_at": "2026-12-29T06:42:27Z",
     "discovered_at": "2026-06-22T00:44:44.144Z",
     "official": false
   },
@@ -32058,7 +32058,7 @@
     "name": "luceat-lux-vestra/zed-spring-tools",
     "url": "https://github.com/luceat-lux-vestra/zed-spring-tools",
     "description": "Spring Boot language intelligence for Zed, powered by the official standalone Spring Tools language server. Complements Zed's Java extension. Registry publication pending.",
-    "stars": 25,
+    "stars": 26,
     "forks": 3,
     "topics": [
       "java",
@@ -32073,8 +32073,8 @@
     "language": "JavaScript",
     "license": "Apache-2.0",
     "created_at": "2026-07-17T11:35:16Z",
-    "updated_at": "2026-12-17T10:11:41Z",
-    "pushed_at": "2026-12-28T12:23:11Z",
+    "updated_at": "2026-12-29T06:27:21Z",
+    "pushed_at": "2026-12-29T05:51:42Z",
     "discovered_at": "2026-07-17T13:05:18.546Z",
     "official": false
   },
@@ -39097,7 +39097,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-28T22:38:14Z",
+    "pushed_at": "2026-12-29T04:26:33Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -39593,7 +39593,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-10-06T03:31:12Z",
     "updated_at": "2026-12-02T23:41:15Z",
-    "pushed_at": "2026-12-23T13:40:28Z",
+    "pushed_at": "2026-12-29T05:47:58Z",
     "discovered_at": "2026-10-06T12:56:24.959Z",
     "official": false
   },
@@ -40036,7 +40036,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-10-11T07:29:35Z",
     "updated_at": "2026-10-16T10:33:32Z",
-    "pushed_at": "2026-11-01T12:29:49Z",
+    "pushed_at": "2026-12-29T06:16:53Z",
     "discovered_at": "2026-10-12T13:15:26.971Z",
     "official": false
   },
@@ -41841,7 +41841,7 @@
     "license": "MIT",
     "created_at": "2026-11-01T01:34:22Z",
     "updated_at": "2026-12-18T00:57:31Z",
-    "pushed_at": "2026-12-28T04:01:58Z",
+    "pushed_at": "2026-12-29T01:34:39Z",
     "discovered_at": "2026-11-01T12:43:52.373Z",
     "official": false
   },
@@ -41976,7 +41976,7 @@
     "license": "MIT",
     "created_at": "2026-11-02T21:19:09Z",
     "updated_at": "2026-11-09T04:29:21Z",
-    "pushed_at": "2026-12-28T17:05:44Z",
+    "pushed_at": "2026-12-29T01:36:52Z",
     "discovered_at": "2026-11-03T00:49:46.905Z",
     "official": false
   },
@@ -42469,7 +42469,7 @@
     "license": "MIT",
     "created_at": "2026-11-02T13:18:49Z",
     "updated_at": "2026-12-26T15:22:17Z",
-    "pushed_at": "2026-12-28T00:29:56Z",
+    "pushed_at": "2026-12-29T03:23:32Z",
     "discovered_at": "2026-11-07T06:44:02.081Z",
     "official": false
   },
@@ -47225,7 +47225,7 @@
     "name": "homielab/vui",
     "url": "https://github.com/homielab/vui",
     "description": "Vietnam UI: a design system from Vietnamese materials — Lý celadon, lacquer, the lotus. Tokens, CSS, Tailwind v4, React (shadcn), native and editor themes. WCAG 2.2 AA, vi + en.",
-    "stars": 5,
+    "stars": 10,
     "forks": 0,
     "topics": [
       "accessibility",
@@ -47250,8 +47250,8 @@
     "language": "MDX",
     "license": "MIT",
     "created_at": "2026-12-20T20:29:48Z",
-    "updated_at": "2026-12-29T00:46:30Z",
-    "pushed_at": "2026-12-28T19:39:39Z",
+    "updated_at": "2026-12-29T06:16:07Z",
+    "pushed_at": "2026-12-29T06:41:15Z",
     "discovered_at": "2026-12-21T18:43:52.792Z",
     "official": false
   },
@@ -47396,7 +47396,7 @@
     "name": "linhhidayat/zed-rules",
     "url": "https://github.com/linhhidayat/zed-rules",
     "description": "Validates and applies business rule policies to datasets and workflows using Zed Rules.",
-    "stars": 473,
+    "stars": 483,
     "forks": 0,
     "topics": [
       "beginner-zed-rules",
@@ -47423,7 +47423,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-12-22T23:44:11Z",
-    "updated_at": "2026-12-29T00:54:27Z",
+    "updated_at": "2026-12-29T06:16:45Z",
     "pushed_at": "2026-12-28T12:10:37Z",
     "discovered_at": "2026-12-23T00:50:39.425Z",
     "official": false
