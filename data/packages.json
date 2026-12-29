@@ -2216,7 +2216,7 @@
     "name": "zarifpour/zed-solidity",
     "url": "https://github.com/zarifpour/zed-solidity",
     "description": "💠 Solidity language support for Zed.",
-    "stars": 71,
+    "stars": 72,
     "forks": 12,
     "topics": [
       "blockchain",
@@ -2233,7 +2233,7 @@
     "language": "Solidity",
     "license": "MIT",
     "created_at": "2024-02-25T07:38:40Z",
-    "updated_at": "2026-12-13T06:25:10Z",
+    "updated_at": "2026-12-29T14:27:32Z",
     "pushed_at": "2026-03-22T18:01:22Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
@@ -4768,7 +4768,7 @@
     "license": "MIT",
     "created_at": "2026-03-09T04:35:59Z",
     "updated_at": "2026-12-16T21:21:28Z",
-    "pushed_at": "2026-12-28T16:05:40Z",
+    "pushed_at": "2026-12-29T14:53:12Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false
   },
@@ -5999,7 +5999,7 @@
     "license": "MIT",
     "created_at": "2026-03-13T20:17:28Z",
     "updated_at": "2026-12-27T08:51:27Z",
-    "pushed_at": "2026-12-29T05:17:10Z",
+    "pushed_at": "2026-12-29T15:50:42Z",
     "discovered_at": "2026-05-19T19:54:12.054Z",
     "official": true
   },
@@ -17380,7 +17380,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-29T06:47:27Z",
+    "pushed_at": "2026-12-29T12:44:55Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -20621,13 +20621,13 @@
     "name": "zed-extensions/log",
     "url": "https://github.com/zed-extensions/log",
     "description": "Syntax highlighting for log files in Zed.",
-    "stars": 56,
+    "stars": 57,
     "forks": 6,
     "topics": [],
     "language": "Tree-sitter Query",
     "license": "MIT",
     "created_at": "2024-02-18T13:35:25Z",
-    "updated_at": "2026-11-28T19:41:44Z",
+    "updated_at": "2026-12-29T17:49:10Z",
     "pushed_at": "2026-06-07T22:08:00Z",
     "discovered_at": "2026-05-19T21:55:15.596Z",
     "official": false
@@ -31484,7 +31484,7 @@
     "license": "MIT",
     "created_at": "2026-06-01T12:22:18Z",
     "updated_at": "2026-12-27T11:37:28Z",
-    "pushed_at": "2026-12-28T17:15:49Z",
+    "pushed_at": "2026-12-29T15:28:01Z",
     "discovered_at": "2026-07-09T13:39:01.645Z",
     "official": true
   },
@@ -37318,7 +37318,7 @@
     "license": "MIT",
     "created_at": "2026-09-21T07:36:15Z",
     "updated_at": "2026-10-23T10:59:12Z",
-    "pushed_at": "2026-11-30T14:04:33Z",
+    "pushed_at": "2026-12-29T16:02:07Z",
     "discovered_at": "2026-09-21T13:19:36.942Z",
     "official": false
   },
@@ -39097,7 +39097,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-29T04:26:33Z",
+    "pushed_at": "2026-12-29T12:58:41Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -39593,7 +39593,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-10-06T03:31:12Z",
     "updated_at": "2026-12-02T23:41:15Z",
-    "pushed_at": "2026-12-29T05:47:58Z",
+    "pushed_at": "2026-12-29T14:05:32Z",
     "discovered_at": "2026-10-06T12:56:24.959Z",
     "official": false
   },
@@ -42874,7 +42874,7 @@
     "license": null,
     "created_at": "2026-04-14T16:50:18Z",
     "updated_at": "2026-11-15T10:54:34Z",
-    "pushed_at": "2026-12-29T11:36:06Z",
+    "pushed_at": "2026-12-29T16:45:11Z",
     "discovered_at": "2026-11-12T18:44:10.996Z",
     "official": false
   },
@@ -43686,7 +43686,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-21T22:47:11Z",
     "updated_at": "2026-11-22T18:12:18Z",
-    "pushed_at": "2026-12-29T09:25:24Z",
+    "pushed_at": "2026-12-29T14:49:32Z",
     "discovered_at": "2026-11-22T00:52:50.657Z",
     "official": false
   },
@@ -44177,7 +44177,7 @@
     "name": "PonvasanthPon/TransCompilator",
     "url": "https://github.com/PonvasanthPon/TransCompilator",
     "description": "The TransCompilator Project began with a heresy: that a machine could be commanded in plain English, with no semicolons and no black-box guesswork. Written in std-only Rust, it turns deterministic prose into static, zero-libc x86_64 binaries. A tale of lost languages, hard lessons, and one stubborn sentence.",
-    "stars": 0,
+    "stars": 1,
     "forks": 0,
     "topics": [
       "compiler",
@@ -44200,7 +44200,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-11-24T09:54:29Z",
-    "updated_at": "2026-11-30T06:59:52Z",
+    "updated_at": "2026-12-29T14:33:06Z",
     "pushed_at": "2026-12-15T17:27:07Z",
     "discovered_at": "2026-11-24T12:43:54.031Z",
     "official": false
@@ -45750,8 +45750,8 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-12-08T18:02:31Z",
-    "updated_at": "2026-12-25T17:24:33Z",
-    "pushed_at": "2026-12-29T12:40:56Z",
+    "updated_at": "2026-12-29T13:22:41Z",
+    "pushed_at": "2026-12-29T17:52:11Z",
     "discovered_at": "2026-12-11T12:50:16.651Z",
     "official": false
   },
@@ -46448,7 +46448,7 @@
     "license": "MIT",
     "created_at": "2026-12-13T11:30:54Z",
     "updated_at": "2026-12-15T22:04:34Z",
-    "pushed_at": "2026-12-26T05:02:31Z",
+    "pushed_at": "2026-12-29T13:55:04Z",
     "discovered_at": "2026-12-16T00:51:45.246Z",
     "official": false
   },
@@ -46597,7 +46597,7 @@
     "name": "nuggocto/dots",
     "url": "https://github.com/nuggocto/dots",
     "description": "My Arch dotfiles for Hyprland and Waybar, with laptop and desktop profiles and a modular installer.",
-    "stars": 1,
+    "stars": 3,
     "forks": 0,
     "topics": [
       "arch-linux",
@@ -46617,8 +46617,8 @@
     "language": "Shell",
     "license": "MIT",
     "created_at": "2026-12-16T19:59:17Z",
-    "updated_at": "2026-12-23T03:11:29Z",
-    "pushed_at": "2026-12-27T19:26:33Z",
+    "updated_at": "2026-12-29T18:06:57Z",
+    "pushed_at": "2026-12-29T18:37:12Z",
     "discovered_at": "2026-12-17T00:48:53.404Z",
     "official": false
   },
@@ -47226,7 +47226,7 @@
     "url": "https://github.com/homielab/vui",
     "description": "Vietnam UI: a design system from Vietnamese materials — Lý celadon, lacquer, the lotus. Tokens, CSS, Tailwind v4, React (shadcn), native and editor themes. WCAG 2.2 AA, vi + en.",
     "stars": 15,
-    "forks": 0,
+    "forks": 1,
     "topics": [
       "accessibility",
       "css",
@@ -47594,7 +47594,7 @@
     "license": "MIT",
     "created_at": "2026-12-24T10:46:02Z",
     "updated_at": "2026-12-24T10:46:11Z",
-    "pushed_at": "2026-12-29T12:34:02Z",
+    "pushed_at": "2026-12-29T12:44:59Z",
     "discovered_at": "2026-12-24T12:43:48.998Z",
     "official": false
   },
@@ -48092,6 +48092,31 @@
     "updated_at": "2026-12-29T10:07:41Z",
     "pushed_at": "2026-12-27T20:31:23Z",
     "discovered_at": "2026-12-29T12:44:18.348Z",
+    "official": false
+  },
+  "sdh4114/shine": {
+    "name": "SDH4114/shine",
+    "url": "https://github.com/SDH4114/shine",
+    "description": "A readable programming language written in Rust for science, data, ML and command-line tools. Interpreter, numeric VM and Zed extension.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "compiler",
+      "data-science",
+      "interpreter",
+      "language-design",
+      "programming-language",
+      "rust",
+      "science",
+      "scripting-language",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "created_at": "2026-07-16T13:14:34Z",
+    "updated_at": "2026-12-29T16:16:48Z",
+    "pushed_at": "2026-09-11T15:50:05Z",
+    "discovered_at": "2026-12-29T18:43:52.180Z",
     "official": false
   }
 }
