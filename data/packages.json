@@ -159,7 +159,7 @@
     "license": "MIT",
     "created_at": "2024-02-22T02:32:46Z",
     "updated_at": "2026-12-14T22:08:14Z",
-    "pushed_at": "2026-12-28T08:53:40Z",
+    "pushed_at": "2026-12-29T08:52:24Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -3331,7 +3331,7 @@
     "name": "shnarazk/zed-lean4",
     "url": "https://github.com/shnarazk/zed-lean4",
     "description": "Zed extension to support Lean4 language",
-    "stars": 4,
+    "stars": 5,
     "forks": 0,
     "topics": [
       "lean4",
@@ -3340,7 +3340,7 @@
     "language": "Tree-sitter Query",
     "license": "GPL-3.0",
     "created_at": "2024-11-23T02:07:28Z",
-    "updated_at": "2026-12-16T03:30:24Z",
+    "updated_at": "2026-12-29T11:40:38Z",
     "pushed_at": "2026-11-11T11:57:35Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false
@@ -4556,7 +4556,7 @@
     "name": "LoamStudios/zed-bamboo-theme",
     "url": "https://github.com/LoamStudios/zed-bamboo-theme",
     "description": "A port of the Bamboo theme to Zed",
-    "stars": 4,
+    "stars": 5,
     "forks": 1,
     "topics": [
       "theme",
@@ -4567,7 +4567,7 @@
     "language": "HTML",
     "license": "NOASSERTION",
     "created_at": "2025-05-23T14:01:02Z",
-    "updated_at": "2026-09-02T14:07:03Z",
+    "updated_at": "2026-12-29T10:34:53Z",
     "pushed_at": "2025-05-23T15:03:22Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
@@ -17380,7 +17380,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-29T01:02:11Z",
+    "pushed_at": "2026-12-29T06:47:27Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -32074,7 +32074,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-07-17T11:35:16Z",
     "updated_at": "2026-12-29T06:27:21Z",
-    "pushed_at": "2026-12-29T05:51:42Z",
+    "pushed_at": "2026-12-29T12:12:41Z",
     "discovered_at": "2026-07-17T13:05:18.546Z",
     "official": false
   },
@@ -40748,7 +40748,7 @@
     "license": "MIT",
     "created_at": "2026-10-20T14:21:20Z",
     "updated_at": "2026-12-16T03:49:23Z",
-    "pushed_at": "2026-12-22T11:13:48Z",
+    "pushed_at": "2026-12-29T11:15:11Z",
     "discovered_at": "2026-10-20T18:50:37.100Z",
     "official": false
   },
@@ -41634,13 +41634,13 @@
     "name": "reuixiy7/zed-lean4",
     "url": "https://github.com/reuixiy7/zed-lean4",
     "description": "Lean 4 support for Zed, with proof goals, Unicode input, diagnostics, and snippets.",
-    "stars": 76,
+    "stars": 77,
     "forks": 18,
     "topics": [],
     "language": "Rust",
     "license": "Apache-2.0",
     "created_at": "2025-04-18T13:34:52Z",
-    "updated_at": "2026-12-27T14:20:17Z",
+    "updated_at": "2026-12-29T11:48:52Z",
     "pushed_at": "2026-12-01T05:51:33Z",
     "discovered_at": "2026-10-31T00:48:59.196Z",
     "official": false
@@ -41841,7 +41841,7 @@
     "license": "MIT",
     "created_at": "2026-11-01T01:34:22Z",
     "updated_at": "2026-12-18T00:57:31Z",
-    "pushed_at": "2026-12-29T01:34:39Z",
+    "pushed_at": "2026-12-29T09:09:48Z",
     "discovered_at": "2026-11-01T12:43:52.373Z",
     "official": false
   },
@@ -41976,7 +41976,7 @@
     "license": "MIT",
     "created_at": "2026-11-02T21:19:09Z",
     "updated_at": "2026-11-09T04:29:21Z",
-    "pushed_at": "2026-12-29T01:36:52Z",
+    "pushed_at": "2026-12-29T08:39:34Z",
     "discovered_at": "2026-11-03T00:49:46.905Z",
     "official": false
   },
@@ -42874,7 +42874,7 @@
     "license": null,
     "created_at": "2026-04-14T16:50:18Z",
     "updated_at": "2026-11-15T10:54:34Z",
-    "pushed_at": "2026-12-28T20:38:08Z",
+    "pushed_at": "2026-12-29T11:36:06Z",
     "discovered_at": "2026-11-12T18:44:10.996Z",
     "official": false
   },
@@ -43686,7 +43686,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-21T22:47:11Z",
     "updated_at": "2026-11-22T18:12:18Z",
-    "pushed_at": "2026-12-28T15:01:25Z",
+    "pushed_at": "2026-12-29T09:25:24Z",
     "discovered_at": "2026-11-22T00:52:50.657Z",
     "official": false
   },
@@ -44559,7 +44559,7 @@
     "license": "MIT",
     "created_at": "2026-11-22T22:06:59Z",
     "updated_at": "2026-12-18T11:11:50Z",
-    "pushed_at": "2026-12-28T13:40:23Z",
+    "pushed_at": "2026-12-29T08:48:20Z",
     "discovered_at": "2026-11-28T00:51:43.323Z",
     "official": false
   },
@@ -45751,7 +45751,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-12-08T18:02:31Z",
     "updated_at": "2026-12-25T17:24:33Z",
-    "pushed_at": "2026-12-28T22:03:56Z",
+    "pushed_at": "2026-12-29T12:40:56Z",
     "discovered_at": "2026-12-11T12:50:16.651Z",
     "official": false
   },
@@ -46540,7 +46540,7 @@
     "license": null,
     "created_at": "2026-06-10T12:35:29Z",
     "updated_at": "2026-12-16T11:37:38Z",
-    "pushed_at": "2026-12-16T11:38:58Z",
+    "pushed_at": "2026-12-29T08:00:24Z",
     "discovered_at": "2026-12-16T12:44:01.355Z",
     "official": false
   },
@@ -47225,7 +47225,7 @@
     "name": "homielab/vui",
     "url": "https://github.com/homielab/vui",
     "description": "Vietnam UI: a design system from Vietnamese materials — Lý celadon, lacquer, the lotus. Tokens, CSS, Tailwind v4, React (shadcn), native and editor themes. WCAG 2.2 AA, vi + en.",
-    "stars": 10,
+    "stars": 15,
     "forks": 0,
     "topics": [
       "accessibility",
@@ -47250,8 +47250,8 @@
     "language": "MDX",
     "license": "MIT",
     "created_at": "2026-12-20T20:29:48Z",
-    "updated_at": "2026-12-29T06:16:07Z",
-    "pushed_at": "2026-12-29T06:41:15Z",
+    "updated_at": "2026-12-29T09:51:57Z",
+    "pushed_at": "2026-12-29T12:15:01Z",
     "discovered_at": "2026-12-21T18:43:52.792Z",
     "official": false
   },
@@ -47396,7 +47396,7 @@
     "name": "linhhidayat/zed-rules",
     "url": "https://github.com/linhhidayat/zed-rules",
     "description": "Validates and applies business rule policies to datasets and workflows using Zed Rules.",
-    "stars": 483,
+    "stars": 491,
     "forks": 0,
     "topics": [
       "beginner-zed-rules",
@@ -47423,8 +47423,8 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-12-22T23:44:11Z",
-    "updated_at": "2026-12-29T06:16:45Z",
-    "pushed_at": "2026-12-28T12:10:37Z",
+    "updated_at": "2026-12-29T12:08:59Z",
+    "pushed_at": "2026-12-29T12:33:44Z",
     "discovered_at": "2026-12-23T00:50:39.425Z",
     "official": false
   },
@@ -47497,7 +47497,7 @@
     "url": "https://github.com/sharifhsn/blood-analyzer",
     "description": "Native language server for Blood with compiler-backed completion, references, live diagnostics and ownership information. VS Code and Zed.",
     "stars": 3,
-    "forks": 0,
+    "forks": 1,
     "topics": [
       "blood",
       "language-server",
@@ -47594,7 +47594,7 @@
     "license": "MIT",
     "created_at": "2026-12-24T10:46:02Z",
     "updated_at": "2026-12-24T10:46:11Z",
-    "pushed_at": "2026-12-24T10:49:10Z",
+    "pushed_at": "2026-12-29T12:34:02Z",
     "discovered_at": "2026-12-24T12:43:48.998Z",
     "official": false
   },
@@ -47931,7 +47931,7 @@
     "name": "orls0xF/blood-theme",
     "url": "https://github.com/orls0xF/blood-theme",
     "description": "Unofficial color themes based on blood-lang.org for editors, terminals and coding agents",
-    "stars": 7,
+    "stars": 6,
     "forks": 0,
     "topics": [
       "blood",
@@ -47946,7 +47946,7 @@
     "language": "Vim Script",
     "license": "NOASSERTION",
     "created_at": "2026-12-27T16:52:42Z",
-    "updated_at": "2026-12-28T16:17:36Z",
+    "updated_at": "2026-12-29T11:22:39Z",
     "pushed_at": "2026-12-28T00:55:39Z",
     "discovered_at": "2026-12-28T00:54:12.632Z",
     "official": false
@@ -47990,11 +47990,11 @@
       "zed",
       "zed-extension"
     ],
-    "language": null,
+    "language": "Rust",
     "license": "MIT",
     "created_at": "2026-12-28T09:31:33Z",
-    "updated_at": "2026-12-28T09:33:19Z",
-    "pushed_at": "2026-12-28T09:48:53Z",
+    "updated_at": "2026-12-29T11:22:11Z",
+    "pushed_at": "2026-12-29T11:22:07Z",
     "discovered_at": "2026-12-28T12:44:41.417Z",
     "official": false
   },
@@ -48067,6 +48067,31 @@
     "updated_at": "2026-10-24T09:22:53Z",
     "pushed_at": "2026-12-28T13:54:49Z",
     "discovered_at": "2026-12-28T18:44:01.790Z",
+    "official": false
+  },
+  "hexatech-id/zevqir": {
+    "name": "hexatech-id/Zevqir",
+    "url": "https://github.com/hexatech-id/Zevqir",
+    "description": "Lightweight C11 programming language (.zvk) with terminal/REPL execution, HTTP/1.1 runtime, and LSP.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "c11",
+      "compiler",
+      "http-server",
+      "interpreter",
+      "lsp",
+      "programming-language",
+      "repl",
+      "zed-extension",
+      "zevqir"
+    ],
+    "language": "C",
+    "license": null,
+    "created_at": "2026-12-25T12:01:06Z",
+    "updated_at": "2026-12-29T10:07:41Z",
+    "pushed_at": "2026-12-27T20:31:23Z",
+    "discovered_at": "2026-12-29T12:44:18.348Z",
     "official": false
   }
 }

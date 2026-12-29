@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2035** |
 | In official registry | 1380 |
 | Discovered via topics | 655 |
-| Last updated | 2026-12-29 06:46 UTC |
+| Last updated | 2026-12-29 12:44 UTC |
 
 ### By capability
 
@@ -120,9 +120,12 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [radiosilence/monokoan-themes](https://github.com/radiosilence/monokoan-themes) | 0 | 2026-12-29 | Monokoan: Monokai Pro's hues on kōan's greys, for Zed and He... |
 | [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 26 | 2026-12-29 | Spring Boot language intelligence for Zed, powered by the of... |
-| [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-29 | Phalcon Volt template support for Zed: syntax highlighting a... |
+| [sgruszka/zed-bpftrace](https://github.com/sgruszka/zed-bpftrace) | 0 | 2026-12-29 | zed language extension for bpftrace |
 | [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 2 | 2026-12-29 | Zed extension that formats and lints HTML templates with djL... |
+| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2026-12-29 | True Dark Theme for Zed IDE |
+| [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-29 | Phalcon Volt template support for Zed: syntax highlighting a... |
 | [livetennisapi/zed-livetennis-mcp](https://github.com/livetennisapi/zed-livetennis-mcp) | 1 | 2026-12-28 | Zed extension that runs the Live Tennis MCP server. Real-tim... |
 | [lmn451/css-variables-zed](https://github.com/lmn451/css-variables-zed) | 9 | 2026-12-28 | Project-wide CSS custom property intelligence for Zed: compl... |
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-28 | Zed editor support for Carve, a modern light markup language |
@@ -130,8 +133,6 @@ cd website && npm install && npm run dev
 | [radekBednarik/playwright-zed](https://github.com/radekBednarik/playwright-zed) | 0 | 2026-12-28 | Playwright end-to-end test management for the Zed editor |
 | [lnpdev/licensr](https://github.com/lnpdev/licensr) | 2 | 2026-12-28 | Licensr is a Zed IDE extension to write licenses for your pr... |
 | [bukitoka/one-dark-pro-max](https://github.com/bukitoka/one-dark-pro-max) | 15 | 2026-12-28 | Zed Theme: One Dark Pro Max :) |
-| [sgruszka/zed-bpftrace](https://github.com/sgruszka/zed-bpftrace) | 0 | 2026-12-28 | zed language extension for bpftrace |
-| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2026-12-28 | True Dark Theme for Zed IDE |
 | [jonaprieto/zed-wkey](https://github.com/jonaprieto/zed-wkey) | 0 | 2026-12-28 | Which-key for Zed's vim mode, in a terminal beside the edito... |
 | [lin-community/zed-lin](https://github.com/lin-community/zed-lin) | 0 | 2026-12-28 | Lin programming language support for Zed (Tree-sitter gramma... |
 | [rockettap/renpy-devtools](https://github.com/rockettap/renpy-devtools) | 0 | 2026-12-27 | Ren'Py language support for Zed: syntax highlighting, Python... |
@@ -139,12 +140,12 @@ cd website && npm install && npm run dev
 | [popnow-ai/zed-popnow](https://github.com/popnow-ai/zed-popnow) | 0 | 2026-12-27 | Official Zed MCP context server extension for PopNow |
 | [crossly-dev/crossly-zed](https://github.com/crossly-dev/crossly-zed) | 0 | 2026-12-27 | Crossly for Zed: the Crossly MCP server in Zed's Agent Panel... |
 | [sparkray-ai/zed-sparkray](https://github.com/sparkray-ai/zed-sparkray) | 0 | 2026-12-27 | Official Zed MCP context server extension for SparkRay (spar... |
-| [rockettap/renpy-zed](https://github.com/rockettap/renpy-zed) | 0 | 2026-12-27 | Ren'Py language support for Zed: syntax highlighting, Python... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-29T12:44 | 1 | 858 | 2647 |
 | 2026-12-29T06:46 | 0 | 859 | 2646 |
 | 2026-12-29T01:01 | 0 | 859 | 2646 |
 | 2026-12-28T18:44 | 2 | 857 | 2646 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-27T18:43 | 3 | 853 | 2642 |
 | 2026-12-27T12:44 | 0 | 854 | 2639 |
 | 2026-12-27T06:44 | 3 | 851 | 2639 |
-| 2026-12-27T00:52 | 0 | 852 | 2637 |
 
 ---
 
