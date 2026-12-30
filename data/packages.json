@@ -127,7 +127,7 @@
     "name": "GDQuest/zed-gdscript",
     "url": "https://github.com/GDQuest/zed-gdscript",
     "description": "Zed support for the Godot game engine and the GDScript language",
-    "stars": 221,
+    "stars": 222,
     "forks": 27,
     "topics": [
       "code-editor",
@@ -139,7 +139,7 @@
     "language": "Tree-sitter Query",
     "license": "MIT",
     "created_at": "2024-02-26T18:14:41Z",
-    "updated_at": "2026-12-28T19:00:05Z",
+    "updated_at": "2026-12-30T05:10:22Z",
     "pushed_at": "2026-09-10T12:07:53Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
@@ -5073,7 +5073,7 @@
     "license": "MPL-2.0",
     "created_at": "2025-01-04T04:36:16Z",
     "updated_at": "2026-12-29T03:12:48Z",
-    "pushed_at": "2026-12-28T09:16:44Z",
+    "pushed_at": "2026-12-30T01:58:41Z",
     "discovered_at": "2026-05-19T19:54:12.054Z",
     "official": false
   },
@@ -17380,7 +17380,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-29T18:44:29Z",
+    "pushed_at": "2026-12-30T00:51:39Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -31484,7 +31484,7 @@
     "license": "MIT",
     "created_at": "2026-06-01T12:22:18Z",
     "updated_at": "2026-12-27T11:37:28Z",
-    "pushed_at": "2026-12-29T15:28:01Z",
+    "pushed_at": "2026-12-30T04:11:44Z",
     "discovered_at": "2026-07-09T13:39:01.645Z",
     "official": true
   },
@@ -32644,7 +32644,7 @@
     "license": "MIT",
     "created_at": "2026-07-24T03:26:21Z",
     "updated_at": "2026-12-28T22:19:26Z",
-    "pushed_at": "2026-12-30T00:32:03Z",
+    "pushed_at": "2026-12-30T06:23:31Z",
     "discovered_at": "2026-07-27T19:05:58.027Z",
     "official": true
   },
@@ -34601,7 +34601,7 @@
     "license": "MIT",
     "created_at": "2026-08-14T00:48:20Z",
     "updated_at": "2026-12-09T18:09:18Z",
-    "pushed_at": "2026-11-24T23:56:16Z",
+    "pushed_at": "2026-12-30T02:50:18Z",
     "discovered_at": "2026-08-15T18:51:44.196Z",
     "official": false
   },
@@ -39097,7 +39097,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-29T12:58:41Z",
+    "pushed_at": "2026-12-30T01:42:18Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -43037,7 +43037,7 @@
     "name": "bash-spbu/kotlin-analyzer",
     "url": "https://github.com/bash-spbu/kotlin-analyzer",
     "description": "Fast, lightweight Kotlin language server in Rust, built like rust-analyzer. Kotlin/JVM, Multiplatform and Android via Gradle. Extensions for VS Code, Neovim, Helix and Zed. Designed to be adapted by your own AI agent.",
-    "stars": 6,
+    "stars": 8,
     "forks": 0,
     "topics": [
       "android",
@@ -43057,7 +43057,7 @@
     "language": "Rust",
     "license": "Apache-2.0",
     "created_at": "2026-11-13T13:07:55Z",
-    "updated_at": "2026-12-06T15:38:48Z",
+    "updated_at": "2026-12-30T04:58:50Z",
     "pushed_at": "2026-12-03T12:10:24Z",
     "discovered_at": "2026-11-14T18:44:11.951Z",
     "official": false
@@ -44545,7 +44545,7 @@
     "name": "miskiewiczm/foxberry",
     "url": "https://github.com/miskiewiczm/foxberry",
     "description": "A light Nord theme for the terminal, editors, prompt and slides",
-    "stars": 113,
+    "stars": 114,
     "forks": 3,
     "topics": [
       "colorscheme",
@@ -44558,7 +44558,7 @@
     "language": "HTML",
     "license": "MIT",
     "created_at": "2026-11-22T22:06:59Z",
-    "updated_at": "2026-12-18T11:11:50Z",
+    "updated_at": "2026-12-30T04:43:12Z",
     "pushed_at": "2026-12-29T20:48:59Z",
     "discovered_at": "2026-11-28T00:51:43.323Z",
     "official": false
@@ -46618,7 +46618,7 @@
     "license": "MIT",
     "created_at": "2026-12-16T19:59:17Z",
     "updated_at": "2026-12-29T18:06:57Z",
-    "pushed_at": "2026-12-29T18:37:12Z",
+    "pushed_at": "2026-12-30T01:01:48Z",
     "discovered_at": "2026-12-17T00:48:53.404Z",
     "official": false
   },
@@ -47251,7 +47251,7 @@
     "license": "MIT",
     "created_at": "2026-12-20T20:29:48Z",
     "updated_at": "2026-12-29T09:51:57Z",
-    "pushed_at": "2026-12-29T19:44:18Z",
+    "pushed_at": "2026-12-30T06:26:33Z",
     "discovered_at": "2026-12-21T18:43:52.792Z",
     "official": false
   },
@@ -47590,10 +47590,10 @@
       "zed-extension",
       "zed-theme"
     ],
-    "language": "Python",
+    "language": "Pkl",
     "license": "MIT",
     "created_at": "2026-12-24T10:46:02Z",
-    "updated_at": "2026-12-24T10:46:11Z",
+    "updated_at": "2026-12-30T01:22:27Z",
     "pushed_at": "2026-12-30T00:24:19Z",
     "discovered_at": "2026-12-24T12:43:48.998Z",
     "official": false
@@ -48169,6 +48169,28 @@
     "updated_at": "2026-12-29T21:31:43Z",
     "pushed_at": "2026-12-29T21:31:38Z",
     "discovered_at": "2026-12-30T00:51:10.549Z",
+    "official": false
+  },
+  "filipondios/sunset": {
+    "name": "filipondios/sunset",
+    "url": "https://github.com/filipondios/sunset",
+    "description": "A Zed theme ported from Helix's sunset.toml",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "dark-theme",
+      "helix",
+      "helix-theme",
+      "sunset",
+      "zed",
+      "zed-theme"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "created_at": "2026-12-29T23:30:12Z",
+    "updated_at": "2026-12-30T01:27:37Z",
+    "pushed_at": "2026-12-30T01:26:28Z",
+    "discovered_at": "2026-12-30T06:47:38.734Z",
     "official": false
   }
 }

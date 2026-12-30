@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2035** |
 | In official registry | 1380 |
 | Discovered via topics | 655 |
-| Last updated | 2026-12-30 00:51 UTC |
+| Last updated | 2026-12-30 06:47 UTC |
 
 ### By capability
 
@@ -101,7 +101,7 @@ cd website && npm install && npm run dev
 | [oxc-project/oxc-zed](https://github.com/oxc-project/oxc-zed) | 256 | Oxc extension for Zed |
 | [catppuccin/zed-icons](https://github.com/catppuccin/zed-icons) | 240 | 🦊 Soothing pastel icons for Zed |
 | [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 228 | Zed plugin for automatic time tracking and metrics generated from your programmi... |
-| [GDQuest/zed-gdscript](https://github.com/GDQuest/zed-gdscript) | 221 | Zed support for the Godot game engine and the GDScript language |
+| [GDQuest/zed-gdscript](https://github.com/GDQuest/zed-gdscript) | 222 | Zed support for the Godot game engine and the GDScript language |
 | [zed-extensions/typst](https://github.com/zed-extensions/typst) | 216 | Typst extension for zed |
 | [zed-extensions/tsgo](https://github.com/zed-extensions/tsgo) | 207 | Extension for Zed to support TypeScript Native |
 | [cange/nightfox.zed](https://github.com/cange/nightfox.zed) | 200 | 🦊 Zed editor theme ported from Neovim |
@@ -121,10 +121,10 @@ cd website && npm install && npm run dev
 | Package | Stars | Last push | Description |
 |---|---|---|---|
 | [livetennisapi/zed-livetennis-mcp](https://github.com/livetennisapi/zed-livetennis-mcp) | 1 | 2026-12-30 | Zed extension that runs the Live Tennis MCP server. Real-tim... |
+| [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-30 | Zed editor support for Carve, a modern light markup language |
 | [radiosilence/monokoan-themes](https://github.com/radiosilence/monokoan-themes) | 0 | 2026-12-30 | Monokoan: Monokai Pro's hues on kōan's greys, for Zed and He... |
 | [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 2 | 2026-12-29 | Zed extension that formats and lints HTML templates with djL... |
 | [dvigo/modern-dark-pro-zed](https://github.com/dvigo/modern-dark-pro-zed) | 0 | 2026-12-29 | A modern, clean, and professional Zed theme family with Mono... |
-| [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-29 | Zed editor support for Carve, a modern light markup language |
 | [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 26 | 2026-12-29 | Spring Boot language intelligence for Zed, powered by the of... |
 | [sgruszka/zed-bpftrace](https://github.com/sgruszka/zed-bpftrace) | 0 | 2026-12-29 | zed language extension for bpftrace |
 | [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2026-12-29 | True Dark Theme for Zed IDE |
@@ -145,6 +145,7 @@ cd website && npm install && npm run dev
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-30T06:47 | 1 | 860 | 2651 |
 | 2026-12-30T00:51 | 2 | 858 | 2650 |
 | 2026-12-29T18:43 | 1 | 858 | 2648 |
 | 2026-12-29T12:44 | 1 | 858 | 2647 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-28T12:44 | 2 | 857 | 2645 |
 | 2026-12-28T06:56 | 1 | 857 | 2644 |
 | 2026-12-28T00:54 | 1 | 856 | 2643 |
-| 2026-12-27T18:43 | 3 | 853 | 2642 |
 
 ---
 
