@@ -4795,7 +4795,7 @@
     "name": "Dylanmurzello/zed-android-port",
     "url": "https://github.com/Dylanmurzello/zed-android-port",
     "description": "Native Android port of the Zed code editor,  gpui rendering through Vulkan, integrated Termux for LSPs and tooling, remote SSH support. Runs as an APK on tablets and Android desktop modes.",
-    "stars": 313,
+    "stars": 314,
     "forks": 34,
     "topics": [
       "android",
@@ -4822,7 +4822,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-05-07T00:12:10Z",
-    "updated_at": "2026-12-28T23:16:40Z",
+    "updated_at": "2026-12-29T23:32:14Z",
     "pushed_at": "2026-12-03T00:38:59Z",
     "discovered_at": "2026-05-19T19:54:12.053Z",
     "official": false
@@ -8200,7 +8200,7 @@
     "url": "https://github.com/zed-extensions/kotlin",
     "description": "Kotlin support",
     "stars": 108,
-    "forks": 39,
+    "forks": 40,
     "topics": [],
     "language": "Tree-sitter Query",
     "license": "MIT",
@@ -12685,7 +12685,7 @@
     "url": "https://github.com/bajrangCoder/zed-unocss",
     "description": "UnoCSS extension for Zed",
     "stars": 31,
-    "forks": 3,
+    "forks": 2,
     "topics": [
       "unocss",
       "unocss-community",
@@ -17380,7 +17380,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-29T12:44:55Z",
+    "pushed_at": "2026-12-29T18:44:29Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -32464,7 +32464,7 @@
     "name": "dmitry-sorkin/zed-klipper",
     "url": "https://github.com/dmitry-sorkin/zed-klipper",
     "description": "Zed extension: Klipper printer.cfg syntax highlighting via tree-sitter-klipper.",
-    "stars": 3,
+    "stars": 4,
     "forks": 0,
     "topics": [
       "klipper",
@@ -32476,7 +32476,7 @@
     "language": "Tree-sitter Query",
     "license": "NOASSERTION",
     "created_at": "2026-07-23T21:54:47Z",
-    "updated_at": "2026-11-28T20:46:10Z",
+    "updated_at": "2026-12-29T19:46:20Z",
     "pushed_at": "2026-07-26T22:23:44Z",
     "discovered_at": "2026-07-24T01:10:45.997Z",
     "official": false
@@ -32644,7 +32644,7 @@
     "license": "MIT",
     "created_at": "2026-07-24T03:26:21Z",
     "updated_at": "2026-12-28T22:19:26Z",
-    "pushed_at": "2026-12-28T21:19:58Z",
+    "pushed_at": "2026-12-30T00:32:03Z",
     "discovered_at": "2026-07-27T19:05:58.027Z",
     "official": true
   },
@@ -39038,7 +39038,7 @@
     "name": "ldhnam/zed-dataform-sqlx",
     "url": "https://github.com/ldhnam/zed-dataform-sqlx",
     "description": "Zed extension for Dataform .sqlx files: SQL highlighting with JavaScript config blocks and ${} interpolation (tree-sitter grammar included).",
-    "stars": 0,
+    "stars": 1,
     "forks": 0,
     "topics": [
       "bigquery",
@@ -39057,7 +39057,7 @@
     "language": "C",
     "license": "MIT",
     "created_at": "2026-09-30T03:04:41Z",
-    "updated_at": "2026-09-30T03:35:16Z",
+    "updated_at": "2026-12-30T00:20:36Z",
     "pushed_at": "2026-09-30T03:35:15Z",
     "discovered_at": "2026-09-30T07:01:17.994Z",
     "official": false
@@ -41841,7 +41841,7 @@
     "license": "MIT",
     "created_at": "2026-11-01T01:34:22Z",
     "updated_at": "2026-12-18T00:57:31Z",
-    "pushed_at": "2026-12-29T09:09:48Z",
+    "pushed_at": "2026-12-29T19:53:09Z",
     "discovered_at": "2026-11-01T12:43:52.373Z",
     "official": false
   },
@@ -42874,7 +42874,7 @@
     "license": null,
     "created_at": "2026-04-14T16:50:18Z",
     "updated_at": "2026-11-15T10:54:34Z",
-    "pushed_at": "2026-12-29T16:45:11Z",
+    "pushed_at": "2026-12-29T23:17:02Z",
     "discovered_at": "2026-11-12T18:44:10.996Z",
     "official": false
   },
@@ -43686,7 +43686,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-21T22:47:11Z",
     "updated_at": "2026-11-22T18:12:18Z",
-    "pushed_at": "2026-12-29T14:49:32Z",
+    "pushed_at": "2026-12-29T23:31:19Z",
     "discovered_at": "2026-11-22T00:52:50.657Z",
     "official": false
   },
@@ -43735,7 +43735,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-09-30T03:02:42Z",
     "updated_at": "2026-11-22T15:28:29Z",
-    "pushed_at": "2026-11-30T05:24:15Z",
+    "pushed_at": "2026-12-29T20:55:14Z",
     "discovered_at": "2026-11-22T06:44:34.132Z",
     "official": false
   },
@@ -44559,7 +44559,7 @@
     "license": "MIT",
     "created_at": "2026-11-22T22:06:59Z",
     "updated_at": "2026-12-18T11:11:50Z",
-    "pushed_at": "2026-12-29T08:48:20Z",
+    "pushed_at": "2026-12-29T20:48:59Z",
     "discovered_at": "2026-11-28T00:51:43.323Z",
     "official": false
   },
@@ -45751,7 +45751,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-12-08T18:02:31Z",
     "updated_at": "2026-12-29T13:22:41Z",
-    "pushed_at": "2026-12-29T17:52:11Z",
+    "pushed_at": "2026-12-29T21:32:17Z",
     "discovered_at": "2026-12-11T12:50:16.651Z",
     "official": false
   },
@@ -46424,7 +46424,7 @@
     "license": "MIT",
     "created_at": "2026-12-15T19:43:10Z",
     "updated_at": "2026-12-15T22:06:35Z",
-    "pushed_at": "2026-12-15T22:06:00Z",
+    "pushed_at": "2026-12-29T19:20:17Z",
     "discovered_at": "2026-12-16T00:51:45.245Z",
     "official": false
   },
@@ -47251,7 +47251,7 @@
     "license": "MIT",
     "created_at": "2026-12-20T20:29:48Z",
     "updated_at": "2026-12-29T09:51:57Z",
-    "pushed_at": "2026-12-29T12:15:01Z",
+    "pushed_at": "2026-12-29T19:44:18Z",
     "discovered_at": "2026-12-21T18:43:52.792Z",
     "official": false
   },
@@ -47508,7 +47508,7 @@
     "license": "MIT",
     "created_at": "2026-12-23T13:25:03Z",
     "updated_at": "2026-12-27T20:36:53Z",
-    "pushed_at": "2026-12-27T12:46:26Z",
+    "pushed_at": "2026-12-30T00:15:20Z",
     "discovered_at": "2026-12-23T18:44:15.418Z",
     "official": false
   },
@@ -47594,7 +47594,7 @@
     "license": "MIT",
     "created_at": "2026-12-24T10:46:02Z",
     "updated_at": "2026-12-24T10:46:11Z",
-    "pushed_at": "2026-12-29T12:44:59Z",
+    "pushed_at": "2026-12-30T00:24:19Z",
     "discovered_at": "2026-12-24T12:43:48.998Z",
     "official": false
   },
@@ -47888,7 +47888,7 @@
     "license": "GPL-3.0",
     "created_at": "2026-12-27T00:24:47Z",
     "updated_at": "2026-12-27T18:28:11Z",
-    "pushed_at": "2026-12-28T22:34:02Z",
+    "pushed_at": "2026-12-29T23:03:23Z",
     "discovered_at": "2026-12-27T18:43:53.990Z",
     "official": false
   },
@@ -48117,6 +48117,58 @@
     "updated_at": "2026-12-29T16:16:48Z",
     "pushed_at": "2026-09-11T15:50:05Z",
     "discovered_at": "2026-12-29T18:43:52.180Z",
+    "official": false
+  },
+  "hexatech-id/tree-sitter-zevqir": {
+    "name": "hexatech-id/tree-sitter-zevqir",
+    "url": "https://github.com/hexatech-id/tree-sitter-zevqir",
+    "description": "Tree-sitter grammar for the Zevqir (.zvk) programming language",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "parser",
+      "programming-language",
+      "syntax-highlighting",
+      "tree-sitter",
+      "tree-sitter-grammar",
+      "zed-extension",
+      "zevqir",
+      "zvk"
+    ],
+    "language": "C",
+    "license": "MIT",
+    "created_at": "2026-12-26T01:08:44Z",
+    "updated_at": "2026-12-29T21:54:18Z",
+    "pushed_at": "2026-12-26T01:19:12Z",
+    "discovered_at": "2026-12-30T00:51:10.547Z",
+    "official": false
+  },
+  "irwinarruda/folha-theme": {
+    "name": "irwinarruda/folha-theme",
+    "url": "https://github.com/irwinarruda/folha-theme",
+    "description": "Leaf green on stone: a leaf-led theme in two variants, Shade and Dew, for Neovim, Vim, Zed, VS Code, Cursor, Ghostty, OpenCode, T3 Code and Herdr.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "colorscheme",
+      "cursor-theme",
+      "dark-theme",
+      "ghostty-theme",
+      "high-contrast",
+      "light-theme",
+      "neovim-colorscheme",
+      "opencode",
+      "theme",
+      "vim-colorscheme",
+      "vscode-theme",
+      "zed-theme"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "created_at": "2026-12-29T21:31:33Z",
+    "updated_at": "2026-12-29T21:31:43Z",
+    "pushed_at": "2026-12-29T21:31:38Z",
+    "discovered_at": "2026-12-30T00:51:10.549Z",
     "official": false
   }
 }
