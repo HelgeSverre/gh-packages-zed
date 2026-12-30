@@ -1,0 +1,10 @@
+id = "bun-debug"
+name = "Bun Debug"
+description = "Debug Adapter Protocol (DAP) extension for step-debugging Bun in Zed via bun-dap-shim"
+version = "0.1.0"
+schema_version = 1
+authors = ["sonyrsa"]
+repository = "https://github.com/sonyrsa/zed-bun-debug"
+
+[debug_adapters.Bun]
+schema_path = "debug_adapter_schemas/bun.json"
