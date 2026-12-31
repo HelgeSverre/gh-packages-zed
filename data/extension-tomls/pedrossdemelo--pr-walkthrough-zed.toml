@@ -1,0 +1,17 @@
+id = "pr-walkthrough"
+name = "PR Walkthrough"
+description = "Understand a pull request one piece at a time: plain pseudo-code, linked line by line to the real code."
+version = "0.1.1"
+schema_version = 1
+authors = ["Pedro Sousa"]
+repository = "https://github.com/pedrossdemelo/pr-walkthrough-zed"
+
+[grammars.python]
+repository = "https://github.com/tree-sitter/tree-sitter-python"
+commit = "293fdc02038ee2bf0e2e206711b69c90ac0d413f"
+
+[language_servers.pr-walkthrough-lsp]
+name = "PR Walkthrough"
+languages = ["PR Walkthrough", "Python", "Rust", "TypeScript", "TSX", "JavaScript", "Go"]
+# In real code it only adds the explanation to the hover, for people who ask for it.
+opt_in_languages = ["Python", "Rust", "TypeScript", "TSX", "JavaScript", "Go"]

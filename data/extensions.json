@@ -256,7 +256,7 @@
     "license": "NOASSERTION",
     "created_at": "2024-10-11T18:22:02Z",
     "updated_at": "2026-12-26T17:26:50Z",
-    "pushed_at": "2026-12-18T15:02:13Z",
+    "pushed_at": "2026-12-30T21:00:30Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true,
     "extension": {
@@ -53202,7 +53202,7 @@
     "license": "MIT",
     "created_at": "2026-06-01T12:22:18Z",
     "updated_at": "2026-12-27T11:37:28Z",
-    "pushed_at": "2026-12-30T14:42:50Z",
+    "pushed_at": "2026-12-31T00:40:32Z",
     "discovered_at": "2026-07-09T13:39:01.645Z",
     "official": true,
     "extension": {
@@ -65228,13 +65228,13 @@
     "name": "reuixiy7/zed-lean4",
     "url": "https://github.com/reuixiy7/zed-lean4",
     "description": "Lean 4 support for Zed, with proof goals, Unicode input, diagnostics, and snippets.",
-    "stars": 77,
+    "stars": 78,
     "forks": 18,
     "topics": [],
     "language": "Rust",
     "license": "Apache-2.0",
     "created_at": "2025-04-18T13:34:52Z",
-    "updated_at": "2026-12-29T11:48:52Z",
+    "updated_at": "2026-12-30T22:49:56Z",
     "pushed_at": "2026-12-01T05:51:33Z",
     "discovered_at": "2026-10-31T00:48:59.196Z",
     "official": false,
@@ -65428,7 +65428,7 @@
     "license": "MIT",
     "created_at": "2026-11-01T01:34:22Z",
     "updated_at": "2026-12-18T00:57:31Z",
-    "pushed_at": "2026-12-30T18:35:26Z",
+    "pushed_at": "2026-12-30T22:53:13Z",
     "discovered_at": "2026-11-01T12:43:52.373Z",
     "official": false,
     "extension": {
@@ -70308,10 +70308,11 @@
   "luuuuuqui/umbra-zed-theme": {
     "name": "luuuuuqui/umbra-zed-theme",
     "url": "https://github.com/luuuuuqui/umbra-zed-theme",
-    "description": "a recreation of greven’s umbra theme for zed, with personal adjustments.",
+    "description": "a port of greven's umbra theme for zed, with a few personal tweaks.",
     "stars": 0,
     "forks": 0,
     "topics": [
+      "color-scheme",
       "dark-theme",
       "umbra",
       "zed",
@@ -70320,7 +70321,7 @@
     "language": null,
     "license": "MIT",
     "created_at": "2026-12-23T02:50:10Z",
-    "updated_at": "2026-12-25T16:07:20Z",
+    "updated_at": "2026-12-30T20:28:19Z",
     "pushed_at": "2026-12-25T20:54:58Z",
     "discovered_at": "2026-12-23T18:44:15.419Z",
     "official": false,
@@ -70904,6 +70905,89 @@
       ],
       "categories": [
         "debug-adapter"
+      ]
+    }
+  },
+  "birchseek/zed-seo-check": {
+    "name": "birchseek/zed-seo-check",
+    "url": "https://github.com/birchseek/zed-seo-check",
+    "description": "Zed extension that checks Markdown and MDX posts for SEO problems while you write",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "language-server",
+      "markdown",
+      "seo",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-12-30T20:35:27Z",
+    "updated_at": "2026-12-30T20:35:38Z",
+    "pushed_at": "2026-12-30T21:10:47Z",
+    "discovered_at": "2026-12-31T00:48:50.573Z",
+    "official": false,
+    "extension": {
+      "id": "birchseek-seo-lsp",
+      "name": "BirchSeek SEO Check",
+      "description": "Checks Markdown and MDX posts for SEO problems while you write: title and description width, headings, alt texts, broken links and figures with no source.",
+      "version": "0.1.0",
+      "schema_version": 1,
+      "authors": [
+        "BirchSeek <contact@birchseek.com>"
+      ],
+      "repository": "https://github.com/birchseek/zed-seo-check",
+      "snippets": null,
+      "sections": [
+        "language_servers"
+      ],
+      "categories": [
+        "language-server"
+      ]
+    }
+  },
+  "pedrossdemelo/pr-walkthrough-zed": {
+    "name": "pedrossdemelo/pr-walkthrough-zed",
+    "url": "https://github.com/pedrossdemelo/pr-walkthrough-zed",
+    "description": "Understand a pull request one piece at a time in Zed: plain pseudo-code, linked line by line to the real code.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "claude-code",
+      "code-review",
+      "language-server",
+      "learning",
+      "pull-request",
+      "rust",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-12-30T19:55:00Z",
+    "updated_at": "2026-12-30T19:55:13Z",
+    "pushed_at": "2026-12-30T20:20:10Z",
+    "discovered_at": "2026-12-31T00:48:50.573Z",
+    "official": false,
+    "extension": {
+      "id": "pr-walkthrough",
+      "name": "PR Walkthrough",
+      "description": "Understand a pull request one piece at a time: plain pseudo-code, linked line by line to the real code.",
+      "version": "0.1.1",
+      "schema_version": 1,
+      "authors": [
+        "Pedro Sousa"
+      ],
+      "repository": "https://github.com/pedrossdemelo/pr-walkthrough-zed",
+      "snippets": null,
+      "sections": [
+        "grammars",
+        "language_servers"
+      ],
+      "categories": [
+        "grammar",
+        "language-server"
       ]
     }
   }

@@ -218,7 +218,7 @@
     "license": "NOASSERTION",
     "created_at": "2024-10-11T18:22:02Z",
     "updated_at": "2026-12-26T17:26:50Z",
-    "pushed_at": "2026-12-18T15:02:13Z",
+    "pushed_at": "2026-12-30T21:00:30Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -17357,7 +17357,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-30T12:44:36Z",
+    "pushed_at": "2026-12-30T18:44:29Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -31461,7 +31461,7 @@
     "license": "MIT",
     "created_at": "2026-06-01T12:22:18Z",
     "updated_at": "2026-12-27T11:37:28Z",
-    "pushed_at": "2026-12-30T14:42:50Z",
+    "pushed_at": "2026-12-31T00:40:32Z",
     "discovered_at": "2026-07-09T13:39:01.645Z",
     "official": true
   },
@@ -39074,7 +39074,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-30T16:38:00Z",
+    "pushed_at": "2026-12-30T22:32:41Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -41611,13 +41611,13 @@
     "name": "reuixiy7/zed-lean4",
     "url": "https://github.com/reuixiy7/zed-lean4",
     "description": "Lean 4 support for Zed, with proof goals, Unicode input, diagnostics, and snippets.",
-    "stars": 77,
+    "stars": 78,
     "forks": 18,
     "topics": [],
     "language": "Rust",
     "license": "Apache-2.0",
     "created_at": "2025-04-18T13:34:52Z",
-    "updated_at": "2026-12-29T11:48:52Z",
+    "updated_at": "2026-12-30T22:49:56Z",
     "pushed_at": "2026-12-01T05:51:33Z",
     "discovered_at": "2026-10-31T00:48:59.196Z",
     "official": false
@@ -41818,7 +41818,7 @@
     "license": "MIT",
     "created_at": "2026-11-01T01:34:22Z",
     "updated_at": "2026-12-18T00:57:31Z",
-    "pushed_at": "2026-12-30T18:35:26Z",
+    "pushed_at": "2026-12-30T22:53:13Z",
     "discovered_at": "2026-11-01T12:43:52.373Z",
     "official": false
   },
@@ -45728,7 +45728,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-12-08T18:02:31Z",
     "updated_at": "2026-12-30T17:04:36Z",
-    "pushed_at": "2026-12-30T14:53:10Z",
+    "pushed_at": "2026-12-31T00:24:36Z",
     "discovered_at": "2026-12-11T12:50:16.651Z",
     "official": false
   },
@@ -46599,7 +46599,7 @@
     "license": "MIT",
     "created_at": "2026-12-16T19:59:17Z",
     "updated_at": "2026-12-29T18:06:57Z",
-    "pushed_at": "2026-12-30T09:41:38Z",
+    "pushed_at": "2026-12-30T21:02:16Z",
     "discovered_at": "2026-12-17T00:48:53.404Z",
     "official": false
   },
@@ -47489,7 +47489,7 @@
     "license": "MIT",
     "created_at": "2026-12-23T13:25:03Z",
     "updated_at": "2026-12-27T20:36:53Z",
-    "pushed_at": "2026-12-30T17:11:53Z",
+    "pushed_at": "2026-12-30T23:24:44Z",
     "discovered_at": "2026-12-23T18:44:15.418Z",
     "official": false
   },
@@ -47518,10 +47518,11 @@
   "luuuuuqui/umbra-zed-theme": {
     "name": "luuuuuqui/umbra-zed-theme",
     "url": "https://github.com/luuuuuqui/umbra-zed-theme",
-    "description": "a recreation of greven’s umbra theme for zed, with personal adjustments.",
+    "description": "a port of greven's umbra theme for zed, with a few personal tweaks.",
     "stars": 0,
     "forks": 0,
     "topics": [
+      "color-scheme",
       "dark-theme",
       "umbra",
       "zed",
@@ -47530,7 +47531,7 @@
     "language": null,
     "license": "MIT",
     "created_at": "2026-12-23T02:50:10Z",
-    "updated_at": "2026-12-25T16:07:20Z",
+    "updated_at": "2026-12-30T20:28:19Z",
     "pushed_at": "2026-12-25T20:54:58Z",
     "discovered_at": "2026-12-23T18:44:15.419Z",
     "official": false
@@ -48268,6 +48269,51 @@
     "updated_at": "2026-12-30T15:31:37Z",
     "pushed_at": "2026-12-30T16:01:49Z",
     "discovered_at": "2026-12-30T18:43:58.561Z",
+    "official": false
+  },
+  "birchseek/zed-seo-check": {
+    "name": "birchseek/zed-seo-check",
+    "url": "https://github.com/birchseek/zed-seo-check",
+    "description": "Zed extension that checks Markdown and MDX posts for SEO problems while you write",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "language-server",
+      "markdown",
+      "seo",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-12-30T20:35:27Z",
+    "updated_at": "2026-12-30T20:35:38Z",
+    "pushed_at": "2026-12-30T21:10:47Z",
+    "discovered_at": "2026-12-31T00:48:50.573Z",
+    "official": false
+  },
+  "pedrossdemelo/pr-walkthrough-zed": {
+    "name": "pedrossdemelo/pr-walkthrough-zed",
+    "url": "https://github.com/pedrossdemelo/pr-walkthrough-zed",
+    "description": "Understand a pull request one piece at a time in Zed: plain pseudo-code, linked line by line to the real code.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "claude-code",
+      "code-review",
+      "language-server",
+      "learning",
+      "pull-request",
+      "rust",
+      "zed",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2026-12-30T19:55:00Z",
+    "updated_at": "2026-12-30T19:55:13Z",
+    "pushed_at": "2026-12-30T20:20:10Z",
+    "discovered_at": "2026-12-31T00:48:50.573Z",
     "official": false
   }
 }

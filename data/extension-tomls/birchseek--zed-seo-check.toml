@@ -1,0 +1,15 @@
+id = "birchseek-seo-lsp"
+name = "BirchSeek SEO Check"
+version = "0.1.0"
+schema_version = 1
+authors = ["BirchSeek <contact@birchseek.com>"]
+description = "Checks Markdown and MDX posts for SEO problems while you write: title and description width, headings, alt texts, broken links and figures with no source."
+repository = "https://github.com/birchseek/zed-seo-check"
+
+[language_servers.birchseek-seo]
+name = "BirchSeek SEO Check"
+languages = ["Markdown", "MDX"]
+
+[language_servers.birchseek-seo.language_ids]
+"Markdown" = "markdown"
+"MDX" = "mdx"
