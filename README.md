@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2037** |
 | In official registry | 1380 |
 | Discovered via topics | 657 |
-| Last updated | 2026-12-31 00:48 UTC |
+| Last updated | 2026-12-31 06:48 UTC |
 
 ### By capability
 
@@ -102,7 +102,7 @@ cd website && npm install && npm run dev
 | [catppuccin/zed-icons](https://github.com/catppuccin/zed-icons) | 240 | 🦊 Soothing pastel icons for Zed |
 | [wakatime/zed-wakatime](https://github.com/wakatime/zed-wakatime) | 228 | Zed plugin for automatic time tracking and metrics generated from your programmi... |
 | [GDQuest/zed-gdscript](https://github.com/GDQuest/zed-gdscript) | 222 | Zed support for the Godot game engine and the GDScript language |
-| [zed-extensions/typst](https://github.com/zed-extensions/typst) | 217 | Typst extension for zed |
+| [zed-extensions/typst](https://github.com/zed-extensions/typst) | 218 | Typst extension for zed |
 | [zed-extensions/tsgo](https://github.com/zed-extensions/tsgo) | 207 | Extension for Zed to support TypeScript Native |
 | [cange/nightfox.zed](https://github.com/cange/nightfox.zed) | 200 | 🦊 Zed editor theme ported from Neovim |
 | [zed-extensions/postgres-context-server](https://github.com/zed-extensions/postgres-context-server) | 198 | An extension providing a Model Context Server extension for PostgreSQL |
@@ -120,8 +120,10 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [TheGiraffe3/zed-bzw-highlighter](https://github.com/TheGiraffe3/zed-bzw-highlighter) | 0 | 2026-12-31 | A Zed extension that provides a language highlighter for BZF... |
+| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 2 | 2026-12-31 | Zed extension that formats and lints HTML templates with djL... |
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-31 | Zed editor support for Carve, a modern light markup language |
-| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 2 | 2026-12-30 | Zed extension that formats and lints HTML templates with djL... |
+| [chiploom/zed-wit](https://github.com/chiploom/zed-wit) | 0 | 2026-12-31 | Modern WIT language support for Zed, with Tree-sitter syntax... |
 | [birchseek/zed-seo-check](https://github.com/birchseek/zed-seo-check) | 0 | 2026-12-30 | Zed extension that checks Markdown and MDX posts for SEO pro... |
 | [zed-extensions/ruby](https://github.com/zed-extensions/ruby) | 144 | 2026-12-30 | The Ruby language support for Zed editor |
 | [pedrossdemelo/pr-walkthrough-zed](https://github.com/pedrossdemelo/pr-walkthrough-zed) | 0 | 2026-12-30 | Understand a pull request one piece at a time in Zed: plain ... |
@@ -138,13 +140,12 @@ cd website && npm install && npm run dev
 | [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 26 | 2026-12-29 | Spring Boot language intelligence for Zed, powered by the of... |
 | [sgruszka/zed-bpftrace](https://github.com/sgruszka/zed-bpftrace) | 0 | 2026-12-29 | zed language extension for bpftrace |
 | [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-29 | Phalcon Volt template support for Zed: syntax highlighting a... |
-| [lmn451/css-variables-zed](https://github.com/lmn451/css-variables-zed) | 9 | 2026-12-28 | Project-wide CSS custom property intelligence for Zed: compl... |
-| [radekBednarik/playwright-zed](https://github.com/radekBednarik/playwright-zed) | 0 | 2026-12-28 | Playwright end-to-end test management for the Zed editor |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-31T06:48 | 0 | 867 | 2656 |
 | 2026-12-31T00:48 | 2 | 865 | 2656 |
 | 2026-12-30T18:43 | 1 | 864 | 2654 |
 | 2026-12-30T12:44 | 3 | 861 | 2654 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-29T12:44 | 1 | 858 | 2647 |
 | 2026-12-29T06:46 | 0 | 859 | 2646 |
 | 2026-12-29T01:01 | 0 | 859 | 2646 |
-| 2026-12-28T18:44 | 2 | 857 | 2646 |
 
 ---
 
