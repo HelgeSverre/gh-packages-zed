@@ -1,0 +1,24 @@
+id = "banners-lsp"
+name = "Banners"
+version = "0.0.1"
+schema_version = 1
+authors = ["Ybbat"]
+description = "Pads banners to width"
+repository = "https://github.com/ybbat/zed-banners"
+
+[language_servers.banners-ls]
+name = "Banners Language Server"
+languages = [
+  "C",
+  "C++",
+  "CMake",
+  "Rust",
+  "Python",
+  "Shell Script",
+  "TOML",
+  "JavaScript",
+  "TypeScript",
+  "TSX",
+  "Go",
+]
+language_ids = { "C" = "c", "C++" = "cpp", "CMake" = "cmake", "Rust" = "rust", "Python" = "python", "Shell Script" = "shellscript", "TOML" = "toml", "JavaScript" = "javascript", "TypeScript" = "typescript", "TSX" = "typescriptreact", "Go" = "go" }

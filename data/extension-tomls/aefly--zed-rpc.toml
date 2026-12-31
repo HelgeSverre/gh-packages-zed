@@ -1,0 +1,12 @@
+id = "zed-rpc"
+name = "Zed RPC"
+version = "0.1.0"
+schema_version = 1
+authors = ["aefly"]
+description = "Discord Rich Presence that also works over WSL, SSH and dev containers."
+repository = "https://github.com/aefly/zed-rpc"
+
+# Zed starts context servers on the machine that shows the UI, even when the
+# project is remote. That is the machine Discord runs on.
+[context_servers.zed-rpc]
+name = "Discord Rich Presence"
