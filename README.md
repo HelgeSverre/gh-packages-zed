@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2037** |
 | In official registry | 1380 |
 | Discovered via topics | 657 |
-| Last updated | 2026-12-31 06:48 UTC |
+| Last updated | 2026-12-31 12:43 UTC |
 
 ### By capability
 
@@ -89,7 +89,7 @@ cd website && npm install && npm run dev
 | [luuuuuqui/umbra-zed-theme](https://github.com/luuuuuqui/umbra-zed-theme) | 0 | a port of greven's umbra theme for zed, with a few personal tweaks. |
 | [NicholasKrupenin/miasma-zed](https://github.com/NicholasKrupenin/miasma-zed) | 0 | Miasma theme for the Zed editor: dark, earthy greens, browns and sand. Port of x... |
 | [salutgeek/zed-zsh](https://github.com/salutgeek/zed-zsh) | 0 | Zsh support for the Zed editor: syntax highlighting, brackets, indentation |
-| [WillCraig/blood-zed](https://github.com/WillCraig/blood-zed) | 4 | Blood language support for the Zed editor: syntax highlighting, LSP, tasks, and ... |
+| [WillCraig/blood-zed](https://github.com/WillCraig/blood-zed) | 5 | Blood language support for the Zed editor: syntax highlighting, LSP, tasks, and ... |
 
 ## Top starred (under 500)
 
@@ -120,6 +120,8 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [bhaskar0210s/revs](https://github.com/bhaskar0210s/revs) | 1 | 2026-12-31 | Git line history for Zed, like GitLens: open the previous or... |
+| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2026-12-31 | True Dark Theme for Zed IDE |
 | [TheGiraffe3/zed-bzw-highlighter](https://github.com/TheGiraffe3/zed-bzw-highlighter) | 0 | 2026-12-31 | A Zed extension that provides a language highlighter for BZF... |
 | [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 2 | 2026-12-31 | Zed extension that formats and lints HTML templates with djL... |
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-31 | Zed editor support for Carve, a modern light markup language |
@@ -133,18 +135,17 @@ cd website && npm install && npm run dev
 | [sonyrsa/zed-bun-debug](https://github.com/sonyrsa/zed-bun-debug) | 0 | 2026-12-30 | Debug Adapter Protocol (DAP) extension for step-debugging Bu... |
 | [MathieuAlphamosa/zed-spip](https://github.com/MathieuAlphamosa/zed-spip) | 1 | 2026-12-30 | SPIP template language extension for the Zed editor |
 | [abhinaaaavvv/truly-zen-theme](https://github.com/abhinaaaavvv/truly-zen-theme) | 0 | 2026-12-30 | A zed editor theme for total concentration. |
-| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2026-12-30 | True Dark Theme for Zed IDE |
 | [livetennisapi/zed-livetennis-mcp](https://github.com/livetennisapi/zed-livetennis-mcp) | 1 | 2026-12-30 | Zed extension that runs the Live Tennis MCP server. Real-tim... |
 | [radiosilence/monokoan-themes](https://github.com/radiosilence/monokoan-themes) | 0 | 2026-12-30 | Monokoan: Monokai Pro's hues on kōan's greys, for Zed and He... |
 | [dvigo/modern-dark-pro-zed](https://github.com/dvigo/modern-dark-pro-zed) | 0 | 2026-12-29 | A modern, clean, and professional Zed theme family with Mono... |
-| [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 26 | 2026-12-29 | Spring Boot language intelligence for Zed, powered by the of... |
+| [luceat-lux-vestra/zed-spring-tools](https://github.com/luceat-lux-vestra/zed-spring-tools) | 27 | 2026-12-29 | Spring Boot language intelligence for Zed, powered by the of... |
 | [sgruszka/zed-bpftrace](https://github.com/sgruszka/zed-bpftrace) | 0 | 2026-12-29 | zed language extension for bpftrace |
-| [wielorzeczownik/zed-volt](https://github.com/wielorzeczownik/zed-volt) | 0 | 2026-12-29 | Phalcon Volt template support for Zed: syntax highlighting a... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2026-12-31T12:43 | 0 | 866 | 2656 |
 | 2026-12-31T06:48 | 0 | 867 | 2656 |
 | 2026-12-31T00:48 | 2 | 865 | 2656 |
 | 2026-12-30T18:43 | 1 | 864 | 2654 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-29T18:43 | 1 | 858 | 2648 |
 | 2026-12-29T12:44 | 1 | 858 | 2647 |
 | 2026-12-29T06:46 | 0 | 859 | 2646 |
-| 2026-12-29T01:01 | 0 | 859 | 2646 |
 
 ---
 

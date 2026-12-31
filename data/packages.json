@@ -159,7 +159,7 @@
     "license": "MIT",
     "created_at": "2024-02-22T02:32:46Z",
     "updated_at": "2026-12-14T22:08:14Z",
-    "pushed_at": "2026-12-30T08:43:45Z",
+    "pushed_at": "2026-12-31T08:40:03Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -249,7 +249,7 @@
     "name": "htahaozlu/context-bar",
     "url": "https://github.com/htahaozlu/context-bar",
     "description": "Usage and cost visibility for Claude Code and Codex — native macOS menubar app + cross-platform terminal CLI (npm, cargo, crates.io). ccusage-class reports, live 5h-block TUI, pure-Rust engine. Cost numbers are API-equivalent estimates.",
-    "stars": 13,
+    "stars": 14,
     "forks": 1,
     "topics": [
       "agent-workflows",
@@ -272,7 +272,7 @@
     "language": "Swift",
     "license": "NOASSERTION",
     "created_at": "2026-05-11T07:14:28Z",
-    "updated_at": "2026-06-13T23:58:54Z",
+    "updated_at": "2026-12-31T11:31:38Z",
     "pushed_at": "2026-06-13T23:58:50Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false
@@ -17357,7 +17357,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2026-12-31T00:49:23Z",
+    "pushed_at": "2026-12-31T06:48:30Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -32035,7 +32035,7 @@
     "name": "luceat-lux-vestra/zed-spring-tools",
     "url": "https://github.com/luceat-lux-vestra/zed-spring-tools",
     "description": "Spring Boot language intelligence for Zed, powered by the official standalone Spring Tools language server. Complements Zed's Java extension. Registry publication pending.",
-    "stars": 26,
+    "stars": 27,
     "forks": 3,
     "topics": [
       "java",
@@ -32050,7 +32050,7 @@
     "language": "JavaScript",
     "license": "Apache-2.0",
     "created_at": "2026-07-17T11:35:16Z",
-    "updated_at": "2026-12-29T06:27:21Z",
+    "updated_at": "2026-12-31T09:04:09Z",
     "pushed_at": "2026-12-29T12:12:41Z",
     "discovered_at": "2026-07-17T13:05:18.546Z",
     "official": false
@@ -39074,7 +39074,7 @@
     "license": null,
     "created_at": "2026-09-04T07:49:15Z",
     "updated_at": "2026-12-03T05:37:34Z",
-    "pushed_at": "2026-12-31T03:03:05Z",
+    "pushed_at": "2026-12-31T10:39:50Z",
     "discovered_at": "2026-09-30T12:59:15.249Z",
     "official": false
   },
@@ -40137,7 +40137,7 @@
     "license": "MIT",
     "created_at": "2026-10-13T03:57:32Z",
     "updated_at": "2026-10-20T02:26:34Z",
-    "pushed_at": "2026-12-24T05:46:27Z",
+    "pushed_at": "2026-12-31T11:18:56Z",
     "discovered_at": "2026-10-13T07:07:13.284Z",
     "official": false
   },
@@ -42422,7 +42422,7 @@
     "name": "WenYin-Community/ZedG",
     "url": "https://github.com/WenYin-Community/ZedG",
     "description": "Simplified Chinese build of the Zed editor, auto-translated and rebuilt via CI.",
-    "stars": 51,
+    "stars": 53,
     "forks": 6,
     "topics": [
       "ai-translation",
@@ -42445,7 +42445,7 @@
     "language": "Python",
     "license": "MIT",
     "created_at": "2026-11-02T13:18:49Z",
-    "updated_at": "2026-12-31T04:13:50Z",
+    "updated_at": "2026-12-31T10:44:01Z",
     "pushed_at": "2026-12-29T03:23:32Z",
     "discovered_at": "2026-11-07T06:44:02.081Z",
     "official": false
@@ -42851,7 +42851,7 @@
     "license": null,
     "created_at": "2026-04-14T16:50:18Z",
     "updated_at": "2026-11-15T10:54:34Z",
-    "pushed_at": "2026-12-30T16:20:50Z",
+    "pushed_at": "2026-12-31T12:37:45Z",
     "discovered_at": "2026-11-12T18:44:10.996Z",
     "official": false
   },
@@ -43663,7 +43663,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-21T22:47:11Z",
     "updated_at": "2026-11-22T18:12:18Z",
-    "pushed_at": "2026-12-30T09:39:55Z",
+    "pushed_at": "2026-12-31T09:44:18Z",
     "discovered_at": "2026-11-22T00:52:50.657Z",
     "official": false
   },
@@ -45027,10 +45027,10 @@
       "zed",
       "zed-extension"
     ],
-    "language": "Tree-sitter Query",
+    "language": null,
     "license": "MIT",
     "created_at": "2026-11-23T18:10:09Z",
-    "updated_at": "2026-12-01T15:52:20Z",
+    "updated_at": "2026-12-31T07:43:51Z",
     "pushed_at": "2026-12-31T06:43:46Z",
     "discovered_at": "2026-12-01T18:51:01.483Z",
     "official": false
@@ -45728,7 +45728,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-12-08T18:02:31Z",
     "updated_at": "2026-12-31T02:15:11Z",
-    "pushed_at": "2026-12-31T06:01:13Z",
+    "pushed_at": "2026-12-31T12:27:22Z",
     "discovered_at": "2026-12-11T12:50:16.651Z",
     "official": false
   },
@@ -46226,7 +46226,7 @@
   "ujjwalvivek/notepad-rs": {
     "name": "ujjwalvivek/notepad-rs",
     "url": "https://github.com/ujjwalvivek/notepad-rs",
-    "description": "A mini Notepad++ that feels like a very lite Zed.",
+    "description": "A native text editor for Windows.",
     "stars": 0,
     "forks": 0,
     "topics": [
@@ -46238,8 +46238,8 @@
     "language": "Rust",
     "license": "MIT",
     "created_at": "2026-12-11T22:59:05Z",
-    "updated_at": "2026-12-13T23:06:40Z",
-    "pushed_at": "2026-12-13T23:26:28Z",
+    "updated_at": "2026-12-31T11:31:01Z",
+    "pushed_at": "2026-12-31T11:38:34Z",
     "discovered_at": "2026-12-14T01:03:38.476Z",
     "official": false
   },
@@ -47178,7 +47178,7 @@
     "license": "MIT",
     "created_at": "2026-12-21T14:42:45Z",
     "updated_at": "2026-12-21T14:42:56Z",
-    "pushed_at": "2026-12-21T15:37:24Z",
+    "pushed_at": "2026-12-31T11:14:33Z",
     "discovered_at": "2026-12-21T18:43:52.790Z",
     "official": false
   },
@@ -47232,7 +47232,7 @@
     "license": "MIT",
     "created_at": "2026-12-20T20:29:48Z",
     "updated_at": "2026-12-30T12:40:25Z",
-    "pushed_at": "2026-12-30T14:38:00Z",
+    "pushed_at": "2026-12-31T12:33:16Z",
     "discovered_at": "2026-12-21T18:43:52.792Z",
     "official": false
   },
@@ -47351,7 +47351,7 @@
     "name": "WillCraig/blood-zed",
     "url": "https://github.com/WillCraig/blood-zed",
     "description": "Blood language support for the Zed editor: syntax highlighting, LSP, tasks, and runnable tests.",
-    "stars": 4,
+    "stars": 5,
     "forks": 2,
     "topics": [
       "blood",
@@ -47368,7 +47368,7 @@
     "language": "Rust",
     "license": "MIT",
     "created_at": "2026-12-22T22:25:41Z",
-    "updated_at": "2026-12-27T10:14:24Z",
+    "updated_at": "2026-12-31T11:17:15Z",
     "pushed_at": "2026-12-27T01:23:49Z",
     "discovered_at": "2026-12-23T00:50:39.423Z",
     "official": false
