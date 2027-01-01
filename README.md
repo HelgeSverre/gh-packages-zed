@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2039** |
 | In official registry | 1380 |
 | Discovered via topics | 659 |
-| Last updated | 2027-01-01 00:54 UTC |
+| Last updated | 2027-01-01 06:47 UTC |
 
 ### By capability
 
@@ -120,8 +120,8 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 2 | 2027-01-01 | Zed extension that formats and lints HTML templates with djL... |
 | [ybbat/zed-banners](https://github.com/ybbat/zed-banners) | 0 | 2026-12-31 | Zed extension + language server to pad banner comments to a ... |
-| [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 2 | 2026-12-31 | Zed extension that formats and lints HTML templates with djL... |
 | [aefly/zed-rpc](https://github.com/aefly/zed-rpc) | 0 | 2026-12-31 | 🖥️ Discord Rich Presence that also works over WSL, SSH and ... |
 | [radiosilence/monokoan-themes](https://github.com/radiosilence/monokoan-themes) | 0 | 2026-12-31 | monokōan: Monokai Pro's hues on kōan's greys, for editors, t... |
 | [bhaskar0210s/revs](https://github.com/bhaskar0210s/revs) | 1 | 2026-12-31 | Git line history for Zed, like GitLens: open the previous or... |
@@ -145,6 +145,7 @@ cd website && npm install && npm run dev
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2027-01-01T06:47 | 0 | 868 | 2660 |
 | 2027-01-01T00:54 | 0 | 868 | 2660 |
 | 2026-12-31T18:43 | 4 | 864 | 2660 |
 | 2026-12-31T12:43 | 0 | 866 | 2656 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-30T12:44 | 3 | 861 | 2654 |
 | 2026-12-30T06:47 | 1 | 860 | 2651 |
 | 2026-12-30T00:51 | 2 | 858 | 2650 |
-| 2026-12-29T18:43 | 1 | 858 | 2648 |
 
 ---
 
