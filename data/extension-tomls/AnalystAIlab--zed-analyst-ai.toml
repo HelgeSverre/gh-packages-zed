@@ -1,0 +1,10 @@
+id = "analyst-ai-mcp"
+name = "analyst.ai MCP Server"
+description = "Live user-perspective QA over MCP for web apps, localhost dev servers, and Android .apk builds."
+version = "0.1.0"
+schema_version = 1
+authors = ["analyst.ai <info@analyst.ai>"]
+repository = "https://github.com/AnalystAIlab/zed-analyst-ai"
+
+[context_servers.analyst-ai]
+name = "analyst.ai Live QA"

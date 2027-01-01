@@ -958,7 +958,7 @@
     "name": "vitallium/zed-modus-themes",
     "url": "https://github.com/vitallium/zed-modus-themes",
     "description": "Port of Modus Themes (https://protesilaos.com/emacs/modus-themes) for Zed",
-    "stars": 57,
+    "stars": 56,
     "forks": 3,
     "topics": [
       "zed",
@@ -968,7 +968,7 @@
     "language": "Jsonnet",
     "license": "GPL-3.0",
     "created_at": "2024-12-28T17:27:06Z",
-    "updated_at": "2026-12-16T13:47:42Z",
+    "updated_at": "2027-01-01T14:24:18Z",
     "pushed_at": "2026-09-24T05:17:39Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true,
@@ -8148,7 +8148,7 @@
     "name": "cange/nightfox.zed",
     "url": "https://github.com/cange/nightfox.zed",
     "description": "🦊 Zed editor theme ported from Neovim",
-    "stars": 200,
+    "stars": 201,
     "forks": 6,
     "topics": [
       "zed",
@@ -8157,7 +8157,7 @@
     "language": "Lua",
     "license": "MIT",
     "created_at": "2024-05-02T20:49:30Z",
-    "updated_at": "2026-12-28T06:07:53Z",
+    "updated_at": "2027-01-01T15:25:41Z",
     "pushed_at": "2026-11-08T13:15:34Z",
     "discovered_at": "2026-05-19T19:54:12.054Z",
     "official": true,
@@ -10846,7 +10846,7 @@
     "url": "https://github.com/zed-extensions/kotlin",
     "description": "Kotlin support",
     "stars": 109,
-    "forks": 40,
+    "forks": 41,
     "topics": [],
     "language": "Tree-sitter Query",
     "license": "MIT",
@@ -53202,7 +53202,7 @@
     "license": "MIT",
     "created_at": "2026-06-01T12:22:18Z",
     "updated_at": "2027-01-01T10:26:19Z",
-    "pushed_at": "2026-12-31T01:02:24Z",
+    "pushed_at": "2027-01-01T15:23:50Z",
     "discovered_at": "2026-07-09T13:39:01.645Z",
     "official": true,
     "extension": {
@@ -61556,7 +61556,7 @@
     "license": "MIT",
     "created_at": "2026-09-23T19:16:23Z",
     "updated_at": "2026-11-24T08:39:56Z",
-    "pushed_at": "2026-11-24T08:01:56Z",
+    "pushed_at": "2027-01-01T16:19:48Z",
     "discovered_at": "2026-09-24T05:21:56.495Z",
     "official": false,
     "extension": {
@@ -70556,7 +70556,7 @@
     "license": "MIT",
     "created_at": "2026-12-02T19:42:45Z",
     "updated_at": "2026-12-26T14:39:45Z",
-    "pushed_at": "2026-12-26T15:26:21Z",
+    "pushed_at": "2027-01-01T15:56:25Z",
     "discovered_at": "2026-12-26T18:44:00.720Z",
     "official": false,
     "extension": {
@@ -70915,16 +70915,19 @@
     "stars": 0,
     "forks": 0,
     "topics": [
+      "birchseek",
       "language-server",
       "markdown",
+      "mdx",
       "seo",
+      "seo-tools",
       "zed",
       "zed-extension"
     ],
     "language": "Rust",
     "license": "MIT",
     "created_at": "2026-12-30T20:35:27Z",
-    "updated_at": "2026-12-30T20:35:38Z",
+    "updated_at": "2027-01-01T13:40:48Z",
     "pushed_at": "2026-12-30T21:10:47Z",
     "discovered_at": "2026-12-31T00:48:50.573Z",
     "official": false,
@@ -71140,6 +71143,45 @@
       "sections": [],
       "categories": [
         "theme"
+      ]
+    }
+  },
+  "analystailab/zed-analyst-ai": {
+    "name": "AnalystAIlab/zed-analyst-ai",
+    "url": "https://github.com/AnalystAIlab/zed-analyst-ai",
+    "description": "Zed editor context-server extension for analyst.ai live web, localhost, and Android .apk QA over MCP.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "mcp",
+      "qa",
+      "rust",
+      "testing",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "created_at": "2027-01-01T17:49:10Z",
+    "updated_at": "2027-01-01T17:49:17Z",
+    "pushed_at": "2027-01-01T17:50:38Z",
+    "discovered_at": "2027-01-01T18:44:09.720Z",
+    "official": false,
+    "extension": {
+      "id": "analyst-ai-mcp",
+      "name": "analyst.ai MCP Server",
+      "description": "Live user-perspective QA over MCP for web apps, localhost dev servers, and Android .apk builds.",
+      "version": "0.1.0",
+      "schema_version": 1,
+      "authors": [
+        "analyst.ai <info@analyst.ai>"
+      ],
+      "repository": "https://github.com/AnalystAIlab/zed-analyst-ai",
+      "snippets": null,
+      "sections": [
+        "context_servers"
+      ],
+      "categories": [
+        "context-server"
       ]
     }
   }
