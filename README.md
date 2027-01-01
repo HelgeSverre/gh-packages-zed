@@ -3,7 +3,7 @@
 A searchable, browsable directory of every Zed editor extension and theme on GitHub — pulled from the [official zed-industries/extensions registry](https://github.com/zed-industries/extensions) plus topic-tagged repos, parsed from each project's `extension.toml`, and refreshed every 6 hours.
 
 [![discover](https://img.shields.io/github/actions/workflow/status/HelgeSverre/gh-packages-zed/discover.yml?style=flat-square&labelColor=24292f&label=discover)](https://github.com/HelgeSverre/gh-packages-zed/actions/workflows/discover.yml)
-[![extensions](https://img.shields.io/badge/extensions-2039-0969da?style=flat-square&labelColor=24292f)](https://helgesverre.github.io/gh-packages-zed/)
+[![extensions](https://img.shields.io/badge/extensions-2041-0969da?style=flat-square&labelColor=24292f)](https://helgesverre.github.io/gh-packages-zed/)
 ![astro](https://img.shields.io/badge/astro-6-8250df?style=flat-square&labelColor=24292f)
 ![updated](https://img.shields.io/badge/updated-every%206h-9a6700?style=flat-square&labelColor=24292f)
 [![license](https://img.shields.io/badge/license-MIT-1a7f37?style=flat-square&labelColor=24292f)](./LICENSE)
@@ -14,20 +14,20 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 
 | | Count |
 |---|---|
-| Total tracked | **2039** |
+| Total tracked | **2041** |
 | In official registry | 1380 |
-| Discovered via topics | 659 |
-| Last updated | 2027-01-01 06:47 UTC |
+| Discovered via topics | 661 |
+| Last updated | 2027-01-01 12:44 UTC |
 
 ### By capability
 
 | Type | Count |
 |------|-------|
-| Themes | 871 |
-| Grammars | 688 |
-| Language Servers | 669 |
+| Themes | 872 |
+| Grammars | 689 |
+| Language Servers | 670 |
 | Context Servers | 160 |
-| Snippets | 105 |
+| Snippets | 106 |
 | Slash Commands | 63 |
 | Debug Adapters | 43 |
 | Docs Providers | 16 |
@@ -70,6 +70,8 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Description |
 |---|---|---|
+| [snacc-lang/zed-snacc](https://github.com/snacc-lang/zed-snacc) | 0 | snacc for Zed |
+| [zaaldian/alabaster-zed-theme](https://github.com/zaaldian/alabaster-zed-theme) | 4 | Light and Dark theme for Zed editor |
 | [ybbat/zed-banners](https://github.com/ybbat/zed-banners) | 0 | Zed extension + language server to pad banner comments to a fixed width |
 | [aefly/zed-rpc](https://github.com/aefly/zed-rpc) | 0 | 🖥️ Discord Rich Presence that also works over WSL, SSH and dev containers. |
 | [birchseek/zed-seo-check](https://github.com/birchseek/zed-seo-check) | 0 | Zed extension that checks Markdown and MDX posts for SEO problems while you writ... |
@@ -88,8 +90,6 @@ cd website && npm install && npm run dev
 | [hypertext-instruments/zed-hark](https://github.com/hypertext-instruments/zed-hark) | 0 | HARK, a rule language for matching HAR files, in the Zed editor |
 | [radiosilence/monokoan-themes](https://github.com/radiosilence/monokoan-themes) | 0 | monokōan: Monokai Pro's hues on kōan's greys, for editors, terminals, Herdr and ... |
 | [oxstyle/oxstyle-zed](https://github.com/oxstyle/oxstyle-zed) | 0 | Zed extension for the oxstyle CSS, SCSS, Sass and Less linter |
-| [luuuuuqui/umbra-zed-theme](https://github.com/luuuuuqui/umbra-zed-theme) | 0 | a port of greven's umbra theme for zed, with a few personal tweaks. |
-| [NicholasKrupenin/miasma-zed](https://github.com/NicholasKrupenin/miasma-zed) | 0 | Miasma theme for the Zed editor: dark, earthy greens, browns and sand. Port of x... |
 
 ## Top starred (under 500)
 
@@ -120,12 +120,14 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [ybbat/zed-banners](https://github.com/ybbat/zed-banners) | 0 | 2027-01-01 | Zed extension + language server to pad banner comments to a ... |
+| [snacc-lang/zed-snacc](https://github.com/snacc-lang/zed-snacc) | 0 | 2027-01-01 | snacc for Zed |
+| [plumlang/zed-plum](https://github.com/plumlang/zed-plum) | 0 | 2027-01-01 | Plumlang support for the Zed editor: syntax highlighting, ou... |
+| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2027-01-01 | True Dark Theme for Zed IDE |
 | [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 2 | 2027-01-01 | Zed extension that formats and lints HTML templates with djL... |
-| [ybbat/zed-banners](https://github.com/ybbat/zed-banners) | 0 | 2026-12-31 | Zed extension + language server to pad banner comments to a ... |
 | [aefly/zed-rpc](https://github.com/aefly/zed-rpc) | 0 | 2026-12-31 | 🖥️ Discord Rich Presence that also works over WSL, SSH and ... |
 | [radiosilence/monokoan-themes](https://github.com/radiosilence/monokoan-themes) | 0 | 2026-12-31 | monokōan: Monokai Pro's hues on kōan's greys, for editors, t... |
 | [bhaskar0210s/revs](https://github.com/bhaskar0210s/revs) | 1 | 2026-12-31 | Git line history for Zed, like GitLens: open the previous or... |
-| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2026-12-31 | True Dark Theme for Zed IDE |
 | [TheGiraffe3/zed-bzw-highlighter](https://github.com/TheGiraffe3/zed-bzw-highlighter) | 0 | 2026-12-31 | A Zed extension that provides a language highlighter for BZF... |
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2026-12-31 | Zed editor support for Carve, a modern light markup language |
 | [chiploom/zed-wit](https://github.com/chiploom/zed-wit) | 0 | 2026-12-31 | Modern WIT language support for Zed, with Tree-sitter syntax... |
@@ -138,13 +140,12 @@ cd website && npm install && npm run dev
 | [sonyrsa/zed-bun-debug](https://github.com/sonyrsa/zed-bun-debug) | 0 | 2026-12-30 | Debug Adapter Protocol (DAP) extension for step-debugging Bu... |
 | [MathieuAlphamosa/zed-spip](https://github.com/MathieuAlphamosa/zed-spip) | 1 | 2026-12-30 | SPIP template language extension for the Zed editor |
 | [abhinaaaavvv/truly-zen-theme](https://github.com/abhinaaaavvv/truly-zen-theme) | 0 | 2026-12-30 | A zed editor theme for total concentration. |
-| [livetennisapi/zed-livetennis-mcp](https://github.com/livetennisapi/zed-livetennis-mcp) | 1 | 2026-12-30 | Zed extension that runs the Live Tennis MCP server. Real-tim... |
-| [dvigo/modern-dark-pro-zed](https://github.com/dvigo/modern-dark-pro-zed) | 0 | 2026-12-29 | A modern, clean, and professional Zed theme family with Mono... |
 
 ## Run history
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2027-01-01T12:44 | 2 | 867 | 2662 |
 | 2027-01-01T06:47 | 0 | 868 | 2660 |
 | 2027-01-01T00:54 | 0 | 868 | 2660 |
 | 2026-12-31T18:43 | 4 | 864 | 2660 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-30T18:43 | 1 | 864 | 2654 |
 | 2026-12-30T12:44 | 3 | 861 | 2654 |
 | 2026-12-30T06:47 | 1 | 860 | 2651 |
-| 2026-12-30T00:51 | 2 | 858 | 2650 |
 
 ---
 

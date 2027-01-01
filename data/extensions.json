@@ -144,7 +144,7 @@
     "license": "MIT",
     "created_at": "2024-02-22T02:32:46Z",
     "updated_at": "2026-12-14T22:08:14Z",
-    "pushed_at": "2026-12-31T08:40:03Z",
+    "pushed_at": "2027-01-01T08:56:34Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true,
     "extension": {
@@ -53201,7 +53201,7 @@
     "language": "JavaScript",
     "license": "MIT",
     "created_at": "2026-06-01T12:22:18Z",
-    "updated_at": "2026-12-27T11:37:28Z",
+    "updated_at": "2027-01-01T10:26:19Z",
     "pushed_at": "2026-12-31T01:02:24Z",
     "discovered_at": "2026-07-09T13:39:01.645Z",
     "official": true,
@@ -67386,7 +67386,7 @@
     "license": "MIT",
     "created_at": "2026-11-23T18:58:53Z",
     "updated_at": "2026-12-13T10:07:52Z",
-    "pushed_at": "2026-12-15T17:15:40Z",
+    "pushed_at": "2027-01-01T09:45:39Z",
     "discovered_at": "2026-11-24T00:49:46.685Z",
     "official": false,
     "extension": {
@@ -71006,7 +71006,7 @@
     "license": "MIT",
     "created_at": "2026-12-31T17:46:37Z",
     "updated_at": "2026-12-31T18:02:36Z",
-    "pushed_at": "2026-12-31T19:21:47Z",
+    "pushed_at": "2027-01-01T11:19:46Z",
     "discovered_at": "2026-12-31T18:43:48.139Z",
     "official": false,
     "extension": {
@@ -71062,6 +71062,84 @@
       ],
       "categories": [
         "context-server"
+      ]
+    }
+  },
+  "snacc-lang/zed-snacc": {
+    "name": "snacc-lang/zed-snacc",
+    "url": "https://github.com/snacc-lang/zed-snacc",
+    "description": "snacc for Zed",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "snacc",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "Unlicense",
+    "created_at": "2027-01-01T10:46:05Z",
+    "updated_at": "2027-01-01T10:46:32Z",
+    "pushed_at": "2027-01-01T10:59:03Z",
+    "discovered_at": "2027-01-01T12:44:03.781Z",
+    "official": false,
+    "extension": {
+      "id": "snacc",
+      "name": "snacc",
+      "description": "Colors, mistakes as you type, completion, tests and debugging for the snacc language",
+      "version": "0.1.0",
+      "schema_version": 1,
+      "authors": [
+        "the snacc authors"
+      ],
+      "repository": "https://github.com/snacc-lang/zed-snacc",
+      "snippets": "./snippets/snacc.json",
+      "sections": [
+        "language_servers",
+        "grammars",
+        "debug_locators"
+      ],
+      "categories": [
+        "grammar",
+        "language-server",
+        "snippets"
+      ]
+    }
+  },
+  "zaaldian/alabaster-zed-theme": {
+    "name": "zaaldian/alabaster-zed-theme",
+    "url": "https://github.com/zaaldian/alabaster-zed-theme",
+    "description": "Light and Dark theme for Zed editor",
+    "stars": 4,
+    "forks": 0,
+    "topics": [
+      "color-scheme",
+      "theme",
+      "zed",
+      "zed-editor",
+      "zed-extension",
+      "zed-theme"
+    ],
+    "language": null,
+    "license": "MIT",
+    "created_at": "2025-11-28T13:53:04Z",
+    "updated_at": "2026-12-04T04:38:22Z",
+    "pushed_at": "2026-06-09T07:00:02Z",
+    "discovered_at": "2027-01-01T12:44:03.781Z",
+    "official": false,
+    "extension": {
+      "id": "findrakecil-alabaster",
+      "name": "Alabaster",
+      "description": "Light and Dark theme ported from https://github.com/tonsky/sublime-scheme-alabaster",
+      "version": "1.0.3",
+      "schema_version": 1,
+      "authors": [
+        "Liffindra Angga Zaaldian <lzaaldian@gmail.com>"
+      ],
+      "repository": "https://github.com/findrakecil/alabaster-zed-theme",
+      "snippets": null,
+      "sections": [],
+      "categories": [
+        "theme"
       ]
     }
   }

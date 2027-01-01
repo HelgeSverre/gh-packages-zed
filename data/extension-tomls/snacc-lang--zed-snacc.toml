@@ -1,0 +1,18 @@
+id = "snacc"
+name = "snacc"
+description = "Colors, mistakes as you type, completion, tests and debugging for the snacc language"
+version = "0.1.0"
+schema_version = 1
+authors = ["the snacc authors"]
+repository = "https://github.com/snacc-lang/zed-snacc"
+snippets = "./snippets/snacc.json"
+
+[language_servers.snacc]
+name = "snacc"
+languages = ["snacc"]
+
+[grammars.snacc]
+repository = "https://github.com/snacc-lang/tree-sitter-snacc"
+commit = "92f44107d4ec260ece64d91cae683e5a5e8060a3"
+
+[debug_locators.snacc]

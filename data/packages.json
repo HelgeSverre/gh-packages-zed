@@ -159,7 +159,7 @@
     "license": "MIT",
     "created_at": "2024-02-22T02:32:46Z",
     "updated_at": "2026-12-14T22:08:14Z",
-    "pushed_at": "2026-12-31T08:40:03Z",
+    "pushed_at": "2027-01-01T08:56:34Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": true
   },
@@ -4795,7 +4795,7 @@
     "name": "Dylanmurzello/zed-android-port",
     "url": "https://github.com/Dylanmurzello/zed-android-port",
     "description": "Native Android port of the Zed code editor,  gpui rendering through Vulkan, integrated Termux for LSPs and tooling, remote SSH support. Runs as an APK on tablets and Android desktop modes.",
-    "stars": 312,
+    "stars": 314,
     "forks": 35,
     "topics": [
       "android",
@@ -4822,7 +4822,7 @@
     "language": "Rust",
     "license": "NOASSERTION",
     "created_at": "2026-05-07T00:12:10Z",
-    "updated_at": "2026-12-30T16:46:15Z",
+    "updated_at": "2027-01-01T12:05:29Z",
     "pushed_at": "2026-12-03T00:38:59Z",
     "discovered_at": "2026-05-19T19:54:12.053Z",
     "official": false
@@ -17357,7 +17357,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2027-01-01T00:54:59Z",
+    "pushed_at": "2027-01-01T06:48:13Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -31460,7 +31460,7 @@
     "language": "JavaScript",
     "license": "MIT",
     "created_at": "2026-06-01T12:22:18Z",
-    "updated_at": "2026-12-27T11:37:28Z",
+    "updated_at": "2027-01-01T10:26:19Z",
     "pushed_at": "2026-12-31T01:02:24Z",
     "discovered_at": "2026-07-09T13:39:01.645Z",
     "official": true
@@ -32534,7 +32534,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-05-17T07:32:27Z",
     "updated_at": "2026-12-31T01:08:28Z",
-    "pushed_at": "2026-12-19T08:43:30Z",
+    "pushed_at": "2027-01-01T07:49:47Z",
     "discovered_at": "2026-07-26T01:12:51.640Z",
     "official": false
   },
@@ -33968,7 +33968,7 @@
     "license": "MIT",
     "created_at": "2026-04-28T16:41:12Z",
     "updated_at": "2026-12-11T04:41:16Z",
-    "pushed_at": "2026-12-24T15:27:46Z",
+    "pushed_at": "2027-01-01T09:43:06Z",
     "discovered_at": "2026-08-11T01:04:41.365Z",
     "official": true
   },
@@ -36830,7 +36830,7 @@
     "name": "josephsintum/zed-claude-code-connect",
     "url": "https://github.com/josephsintum/zed-claude-code-connect",
     "description": "Use the Claude Code CLI in your own terminal, and let it see the file and selection you have open in Zed.",
-    "stars": 1,
+    "stars": 2,
     "forks": 1,
     "topics": [
       "ai-coding",
@@ -36846,7 +36846,7 @@
     "language": "Rust",
     "license": "MIT",
     "created_at": "2026-09-15T17:23:19Z",
-    "updated_at": "2026-10-30T20:53:59Z",
+    "updated_at": "2027-01-01T11:41:43Z",
     "pushed_at": "2026-10-08T18:22:45Z",
     "discovered_at": "2026-09-17T21:44:30.134Z",
     "official": false
@@ -43663,7 +43663,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-21T22:47:11Z",
     "updated_at": "2026-11-22T18:12:18Z",
-    "pushed_at": "2026-12-31T09:44:18Z",
+    "pushed_at": "2027-01-01T09:40:33Z",
     "discovered_at": "2026-11-22T00:52:50.657Z",
     "official": false
   },
@@ -44146,7 +44146,7 @@
     "license": "MIT",
     "created_at": "2026-11-23T18:58:53Z",
     "updated_at": "2026-12-13T10:07:52Z",
-    "pushed_at": "2026-12-15T17:15:40Z",
+    "pushed_at": "2027-01-01T09:45:39Z",
     "discovered_at": "2026-11-24T00:49:46.685Z",
     "official": false
   },
@@ -45728,7 +45728,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-12-08T18:02:31Z",
     "updated_at": "2026-12-31T15:25:50Z",
-    "pushed_at": "2027-01-01T05:25:48Z",
+    "pushed_at": "2027-01-01T10:05:40Z",
     "discovered_at": "2026-12-11T12:50:16.651Z",
     "official": false
   },
@@ -46227,7 +46227,7 @@
     "name": "ujjwalvivek/notepad-rs",
     "url": "https://github.com/ujjwalvivek/notepad-rs",
     "description": "A native text editor for Windows.",
-    "stars": 1,
+    "stars": 4,
     "forks": 0,
     "topics": [
       "minimal",
@@ -46238,7 +46238,7 @@
     "language": "Rust",
     "license": "MIT",
     "created_at": "2026-12-11T22:59:05Z",
-    "updated_at": "2027-01-01T03:59:32Z",
+    "updated_at": "2027-01-01T11:40:17Z",
     "pushed_at": "2026-12-31T11:38:34Z",
     "discovered_at": "2026-12-14T01:03:38.476Z",
     "official": false
@@ -47008,7 +47008,7 @@
     "license": "MIT",
     "created_at": "2026-12-20T15:04:55Z",
     "updated_at": "2026-12-20T15:05:14Z",
-    "pushed_at": "2026-12-20T16:29:54Z",
+    "pushed_at": "2027-01-01T09:53:07Z",
     "discovered_at": "2026-12-20T18:44:30.322Z",
     "official": false
   },
@@ -47123,8 +47123,8 @@
     "name": "SimaoMoreira5228/mosaic",
     "url": "https://github.com/SimaoMoreira5228/mosaic",
     "description": "Mosaic is a small systems language with explicit ownership, linear types and a self-contained toolchain.",
-    "stars": 0,
-    "forks": 0,
+    "stars": 1,
+    "forks": 1,
     "topics": [
       "clang",
       "compiler",
@@ -47137,7 +47137,7 @@
     "language": "C++",
     "license": "Apache-2.0",
     "created_at": "2026-12-21T09:23:28Z",
-    "updated_at": "2026-12-21T11:16:15Z",
+    "updated_at": "2027-01-01T10:45:19Z",
     "pushed_at": "2026-12-31T23:21:34Z",
     "discovered_at": "2026-12-21T12:44:00.548Z",
     "official": false
@@ -47232,7 +47232,7 @@
     "license": "MIT",
     "created_at": "2026-12-20T20:29:48Z",
     "updated_at": "2026-12-30T12:40:25Z",
-    "pushed_at": "2026-12-31T20:49:46Z",
+    "pushed_at": "2027-01-01T10:44:54Z",
     "discovered_at": "2026-12-21T18:43:52.792Z",
     "official": false
   },
@@ -47870,7 +47870,7 @@
     "license": "GPL-3.0",
     "created_at": "2026-12-27T00:24:47Z",
     "updated_at": "2026-12-27T18:28:11Z",
-    "pushed_at": "2027-01-01T00:49:31Z",
+    "pushed_at": "2027-01-01T09:55:49Z",
     "discovered_at": "2026-12-27T18:43:53.990Z",
     "official": false
   },
@@ -48267,7 +48267,7 @@
     "license": null,
     "created_at": "2026-12-30T15:26:56Z",
     "updated_at": "2026-12-30T15:31:37Z",
-    "pushed_at": "2026-12-31T02:17:53Z",
+    "pushed_at": "2027-01-01T10:39:29Z",
     "discovered_at": "2026-12-30T18:43:58.561Z",
     "official": false
   },
@@ -48331,7 +48331,7 @@
     "license": "MIT",
     "created_at": "2026-12-31T17:46:37Z",
     "updated_at": "2026-12-31T18:02:36Z",
-    "pushed_at": "2026-12-31T19:21:47Z",
+    "pushed_at": "2027-01-01T11:19:46Z",
     "discovered_at": "2026-12-31T18:43:48.139Z",
     "official": false
   },
@@ -48377,7 +48377,7 @@
     "license": "MIT",
     "created_at": "2026-12-31T12:34:33Z",
     "updated_at": "2026-12-31T15:15:53Z",
-    "pushed_at": "2026-12-31T14:21:46Z",
+    "pushed_at": "2027-01-01T10:42:24Z",
     "discovered_at": "2026-12-31T18:43:48.140Z",
     "official": false
   },
@@ -48402,6 +48402,46 @@
     "updated_at": "2026-12-31T12:49:40Z",
     "pushed_at": "2026-12-31T11:35:51Z",
     "discovered_at": "2026-12-31T18:43:48.141Z",
+    "official": false
+  },
+  "snacc-lang/zed-snacc": {
+    "name": "snacc-lang/zed-snacc",
+    "url": "https://github.com/snacc-lang/zed-snacc",
+    "description": "snacc for Zed",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "snacc",
+      "zed-extension"
+    ],
+    "language": "Rust",
+    "license": "Unlicense",
+    "created_at": "2027-01-01T10:46:05Z",
+    "updated_at": "2027-01-01T10:46:32Z",
+    "pushed_at": "2027-01-01T10:59:03Z",
+    "discovered_at": "2027-01-01T12:44:03.781Z",
+    "official": false
+  },
+  "zaaldian/alabaster-zed-theme": {
+    "name": "zaaldian/alabaster-zed-theme",
+    "url": "https://github.com/zaaldian/alabaster-zed-theme",
+    "description": "Light and Dark theme for Zed editor",
+    "stars": 4,
+    "forks": 0,
+    "topics": [
+      "color-scheme",
+      "theme",
+      "zed",
+      "zed-editor",
+      "zed-extension",
+      "zed-theme"
+    ],
+    "language": null,
+    "license": "MIT",
+    "created_at": "2025-11-28T13:53:04Z",
+    "updated_at": "2026-12-04T04:38:22Z",
+    "pushed_at": "2026-06-09T07:00:02Z",
+    "discovered_at": "2027-01-01T12:44:03.781Z",
     "official": false
   }
 }
