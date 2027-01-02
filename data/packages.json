@@ -3124,12 +3124,13 @@
   "droodotfoo/synthwave84-zed": {
     "name": "DROOdotFOO/synthwave84-zed",
     "url": "https://github.com/DROOdotFOO/synthwave84-zed",
-    "description": "Synthwave84 themes for Zed editor",
+    "description": "Synthwave84 themes for Zed and Orca editor",
     "stars": 5,
     "forks": 0,
     "topics": [
       "fluoromachine",
       "monaspace",
+      "orca-plugin",
       "synthwave-84",
       "themes",
       "zed-editor",
@@ -3138,8 +3139,8 @@
     "language": "Python",
     "license": "MIT",
     "created_at": "2025-07-22T11:50:47Z",
-    "updated_at": "2026-09-12T13:22:25Z",
-    "pushed_at": "2026-09-12T14:17:27Z",
+    "updated_at": "2027-01-02T03:33:39Z",
+    "pushed_at": "2027-01-02T06:28:08Z",
     "discovered_at": "2026-05-19T19:19:12.409Z",
     "official": false
   },
@@ -6224,7 +6225,7 @@
     "name": "wnkz/monoglow.nvim",
     "url": "https://github.com/wnkz/monoglow.nvim",
     "description": "🎆 A dark, mostly monochrome colorscheme with a touch of glowing.",
-    "stars": 180,
+    "stars": 181,
     "forks": 13,
     "topics": [
       "ghostty-theme",
@@ -6238,7 +6239,7 @@
     "language": "Lua",
     "license": "Apache-2.0",
     "created_at": "2024-10-05T14:40:58Z",
-    "updated_at": "2026-12-23T03:52:37Z",
+    "updated_at": "2027-01-02T03:18:43Z",
     "pushed_at": "2026-04-18T14:33:26Z",
     "discovered_at": "2026-05-19T19:54:12.054Z",
     "official": false
@@ -17357,7 +17358,7 @@
     "license": "MIT",
     "created_at": "2026-05-19T20:35:24Z",
     "updated_at": "2026-11-18T20:41:47Z",
-    "pushed_at": "2027-01-01T18:44:36Z",
+    "pushed_at": "2027-01-02T00:49:43Z",
     "discovered_at": "2026-05-19T21:39:08.391Z",
     "official": false
   },
@@ -30757,7 +30758,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-04-30T15:29:50Z",
     "updated_at": "2026-11-07T10:28:41Z",
-    "pushed_at": "2027-01-01T22:24:41Z",
+    "pushed_at": "2027-01-02T03:45:08Z",
     "discovered_at": "2026-06-26T18:36:57.330Z",
     "official": false
   },
@@ -36086,7 +36087,7 @@
     "license": "MIT",
     "created_at": "2026-09-07T16:00:35Z",
     "updated_at": "2026-12-31T19:03:50Z",
-    "pushed_at": "2026-12-30T15:33:07Z",
+    "pushed_at": "2027-01-02T06:01:44Z",
     "discovered_at": "2026-09-07T18:46:27.369Z",
     "official": false
   },
@@ -36524,7 +36525,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-08-28T14:03:54Z",
     "updated_at": "2026-09-18T02:36:17Z",
-    "pushed_at": "2026-12-26T07:55:44Z",
+    "pushed_at": "2027-01-02T04:47:10Z",
     "discovered_at": "2026-09-13T21:07:24.622Z",
     "official": false
   },
@@ -38109,7 +38110,7 @@
     "license": "MIT",
     "created_at": "2026-09-23T19:16:23Z",
     "updated_at": "2026-11-24T08:39:56Z",
-    "pushed_at": "2027-01-01T16:19:48Z",
+    "pushed_at": "2027-01-02T01:39:04Z",
     "discovered_at": "2026-09-24T05:21:56.495Z",
     "official": false
   },
@@ -41818,7 +41819,7 @@
     "license": "MIT",
     "created_at": "2026-11-01T01:34:22Z",
     "updated_at": "2026-12-18T00:57:31Z",
-    "pushed_at": "2027-01-01T03:06:33Z",
+    "pushed_at": "2027-01-02T01:32:45Z",
     "discovered_at": "2026-11-01T12:43:52.373Z",
     "official": false
   },
@@ -46078,7 +46079,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-12-12T13:10:34Z",
     "updated_at": "2026-12-26T14:14:11Z",
-    "pushed_at": "2027-01-01T15:44:17Z",
+    "pushed_at": "2027-01-02T05:22:18Z",
     "discovered_at": "2026-12-12T18:45:11.074Z",
     "official": false
   },
@@ -46227,7 +46228,7 @@
     "name": "ujjwalvivek/notepad-rs",
     "url": "https://github.com/ujjwalvivek/notepad-rs",
     "description": "A native text editor for Windows.",
-    "stars": 5,
+    "stars": 6,
     "forks": 0,
     "topics": [
       "minimal",
@@ -46238,7 +46239,7 @@
     "language": "Rust",
     "license": "MIT",
     "created_at": "2026-12-11T22:59:05Z",
-    "updated_at": "2027-01-01T13:54:02Z",
+    "updated_at": "2027-01-02T01:35:18Z",
     "pushed_at": "2026-12-31T11:38:34Z",
     "discovered_at": "2026-12-14T01:03:38.476Z",
     "official": false
@@ -47232,7 +47233,7 @@
     "license": "MIT",
     "created_at": "2026-12-20T20:29:48Z",
     "updated_at": "2026-12-30T12:40:25Z",
-    "pushed_at": "2027-01-01T10:44:54Z",
+    "pushed_at": "2027-01-02T03:05:00Z",
     "discovered_at": "2026-12-21T18:43:52.792Z",
     "official": false
   },
@@ -48484,6 +48485,55 @@
     "updated_at": "2027-01-01T19:36:10Z",
     "pushed_at": "2026-12-21T19:50:34Z",
     "discovered_at": "2027-01-02T00:49:11.797Z",
+    "official": false
+  },
+  "zaynedoc/zed-delta-relay": {
+    "name": "zaynedoc/zed-delta-relay",
+    "url": "https://github.com/zaynedoc/zed-delta-relay",
+    "description": "Private-first conversation handoff between Zed and Delta.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "agents",
+      "delta",
+      "zed",
+      "zed-editor"
+    ],
+    "language": "Python",
+    "license": null,
+    "created_at": "2027-01-01T03:52:03Z",
+    "updated_at": "2027-01-02T06:44:37Z",
+    "pushed_at": "2027-01-02T06:11:27Z",
+    "discovered_at": "2027-01-02T06:45:00.705Z",
+    "official": false
+  },
+  "kay-ki/atthis": {
+    "name": "kay-ki/atthis",
+    "url": "https://github.com/kay-ki/atthis",
+    "description": "Neutral grey interface, petrol accent, Snazzy-inspired syntax colors. Light and dark. For VS Code, Neovim, Zed, Ghostty, tmux and other terminals.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "color-scheme",
+      "colorscheme",
+      "dark-theme",
+      "ghostty-theme",
+      "light-theme",
+      "neovim",
+      "neovim-colorscheme",
+      "terminal-theme",
+      "tmux-plugin",
+      "tmux-theme",
+      "vscode",
+      "vscode-theme",
+      "zed-theme"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "created_at": "2027-01-01T19:08:51Z",
+    "updated_at": "2027-01-02T03:42:45Z",
+    "pushed_at": "2027-01-02T03:03:53Z",
+    "discovered_at": "2027-01-02T06:45:00.706Z",
     "official": false
   }
 }
