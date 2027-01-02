@@ -1,0 +1,176 @@
+<!DOCTYPE html><html lang="en" class="h-full antialiased"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Abaqus - Zed Extension Safari</title><meta name="description" content="Zed Syntax Higlighter For Dassault Simulia Abaqus"><link rel="canonical" href="https://helgesverre.github.io/gh-packages-zed/package/QutritLogic/zed-abaqus/"><!-- Open Graph --><meta property="og:type" content="website"><meta property="og:title" content="Abaqus - Zed Extension Safari"><meta property="og:description" content="Zed Syntax Higlighter For Dassault Simulia Abaqus"><meta property="og:url" content="https://helgesverre.github.io/gh-packages-zed/package/QutritLogic/zed-abaqus/"><meta property="og:image" content="https://helgesverre.github.io/gh-packages-zed/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Zed Extension Safari"><!-- Twitter Card --><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Abaqus - Zed Extension Safari"><meta name="twitter:description" content="Zed Syntax Higlighter For Dassault Simulia Abaqus"><meta name="twitter:image" content="https://helgesverre.github.io/gh-packages-zed/og-image.png"><link rel="icon" type="image/png" href="/gh-packages-zed/favicon.png"><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="animate"><script type="module" src="/gh-packages-zed/_astro/ClientRouter.astro_astro_type_script_index_0_lang.ClVLs1kt.js"></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Abaqus","description":"Zed Syntax Higlighter For Dassault Simulia Abaqus","applicationCategory":"DeveloperApplication","operatingSystem":"macOS, Linux, Windows","url":"https://zed.dev/extensions/abaqus","codeRepository":"https://github.com/QutritLogic/zed-abaqus","author":[{"@type":"Person","name":"Daniel Sandberg"}],"softwareVersion":"0.1.0","license":"MIT","keywords":"grammar, snippets","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script><script>
+        (function () {
+            try {
+                var params = new URLSearchParams(window.location.search);
+                var override = params.get('zed-theme');
+                var stored = localStorage.getItem('zed-theme');
+                var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+                var theme = (override === 'light' || override === 'dark')
+                    ? override
+                    : (stored || (prefersDark ? 'dark' : 'light'));
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'light');
+            }
+        })();
+    </script><link rel="stylesheet" href="/gh-packages-zed/_astro/Layout.CGDlMdWE.css"><script type="module" src="/gh-packages-zed/_astro/page.B8i1Zz-u.js"></script></head> <body class="flex h-full flex-col scroll-smooth" style="background:var(--zed-bg);color:var(--zed-text);"> <a href="#main" class="skip-to-content">Skip to content</a> <button id="theme-toggle" type="button" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode" data-astro-transition-persist="astro-fhchcgd7-1"> <svg class="theme-toggle-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <circle cx="12" cy="12" r="4"></circle> <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path> </svg> <svg class="theme-toggle-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path> </svg> </button>  <script type="application/json" id="pkg-extras">{"url":"https://github.com/QutritLogic/zed-abaqus","language":"C","license":"MIT","topics":["abaqus","zed-extension"],"extension":{"authors":["Daniel Sandberg"],"schema_version":1}}</script> <header class="zed-grid relative" style="border-bottom:1px solid var(--zed-border);"> <div class="max-w-6xl mx-auto px-4 py-8 sm:px-6 lg:px-8"> <nav class="text-sm font-mono mb-10"> <a href="/gh-packages-zed" class="transition hover:underline" style="color:var(--zed-blue-deep);">← All extensions</a> </nav> <div class="max-w-3xl mx-auto text-center"> <div class="font-mono text-xs mb-3" style="color:var(--zed-muted);"> QutritLogic/zed-abaqus </div> <h1 class="text-4xl sm:text-5xl font-semibold break-words leading-tight tracking-tight" style="color:var(--zed-blue-deep);"> Abaqus </h1> <p class="mt-4 text-base sm:text-lg text-pretty" style="color:var(--zed-text-muted);"> Abaqus input files (.inp, .inc, .incl): syntax highlighting, outline, text objects and snippets. </p> <div class="mt-5 flex flex-wrap items-center justify-center gap-2"> <span class="cat-badge" data-cat="grammar">Grammar</span><span class="cat-badge" data-cat="snippets">Snippets</span> </div> </div> </div> </header> <main id="main" class="flex-1 max-w-6xl mx-auto w-full px-4 py-8 sm:px-6 lg:px-8"> <div class="grid gap-6 lg:grid-cols-[320px_minmax(0,1fr)] lg:items-start"> <aside class="rounded-lg p-5 lg:sticky lg:top-6" style="background:var(--zed-surface);border:1px solid var(--zed-border);"> <div class="flex flex-col gap-3"> <a href="https://zed.dev/extensions/abaqus" target="_blank" rel="noopener" class="zed-btn-primary inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md text-sm font-medium">
+Open on zed.dev
+<span aria-hidden="true">↗</span> </a> <a href="https://github.com/QutritLogic/zed-abaqus" target="_blank" rel="noopener" class="zed-btn-ghost inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md text-sm font-medium"> <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"> <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path> </svg>
+View source
+</a> </div> <h2 class="mt-6 text-xs uppercase font-mono" style="color:var(--zed-muted);">Details</h2> <dl class="mt-3"> <div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Version</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">v0.1.0</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Extension ID</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">abaqus</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Language</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">C</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">License</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">MIT</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Stars</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">0</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Updated</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">12/21/2026</dd> </div><div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Schema</dt> <dd class="mt-1 text-sm break-words" style="color:var(--zed-text);">v1</dd> </div> <div class="py-3" style="border-top:1px solid var(--zed-border);"> <dt class="text-xs font-mono" style="color:var(--zed-muted);">Authors</dt> <dd class="mt-1 text-sm" style="color:var(--zed-text);">Daniel Sandberg</dd> </div> </dl>  <h2 class="mt-5 text-xs uppercase font-mono" style="color:var(--zed-muted);">Topics</h2> <div class="mt-3 flex flex-wrap gap-1.5"> <span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> abaqus </span><span class="px-2 py-0.5 text-xs rounded-md" style="background:var(--zed-surface-soft);color:var(--zed-text-muted);border:1px solid var(--zed-border);"> zed-extension </span> </div>  </aside> <section class="min-w-0 rounded-lg p-5 sm:p-7" style="background:var(--zed-surface);border:1px solid var(--zed-border);"> <article class="prose readme-prose max-w-none"><h1 id="user-content-abaqus-for-zed"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#abaqus-for-zed"><span class="heading-anchor-icon">#</span></a>Abaqus for Zed</h1>
+<p>Syntax highlighting and editor support for <a href="https://www.3ds.com/products/simulia/abaqus">Abaqus</a> input files (<code>.inp</code>, <code>.inc</code>, <code>.incl</code>) in the <a href="https://zed.dev">Zed</a> editor, built on a new Tree-sitter grammar.</p>
+<p>Abaqus is the finite element analysis software from Dassault Systèmes SIMULIA. This extension helps you read and edit Abaqus input decks; it doesn't run Abaqus and doesn't need an Abaqus installation.</p>
+<p>Website: <a href="https://qutrit.se/zed-abaqus/">qutrit.se/zed-abaqus</a></p>
+<p><img src="https://raw.githubusercontent.com/QutritLogic/zed-abaqus/HEAD/docs/preview.png" alt="Highlighting preview"></p>
+<h2 id="user-content-features"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#features"><span class="heading-anchor-icon">#</span></a>Features</h2>
+<ul>
+<li><strong>Syntax highlighting</strong>
+<ul>
+<li>comments</li>
+<li><code>*Keywords</code></li>
+<li>parameter names and values</li>
+<li><code>YES</code>/<code>NO</code> flags</li>
+<li>numbers, including Fortran-style <code>2.5D+1</code></li>
+<li>strings and <code>&#x3C;parameter></code> references</li>
+<li>data lines</li>
+</ul>
+</li>
+<li><strong>Structural keywords stand out.</strong> <code>*Part</code>, <code>*Assembly</code>, <code>*Instance</code>, <code>*Step</code> and their <code>*End</code> lines get their own colour.</li>
+<li><strong>Outline</strong> ("outline: toggle" for quick jump, "outline panel: toggle focus" for the panel):
+<ul>
+<li>parts, assemblies, instances and steps, nested</li>
+<li>every named definition: materials, sets, surfaces, amplitudes …</li>
+</ul>
+</li>
+<li><strong>Vim text objects and motions</strong>:
+<ul>
+<li><code>]]</code> / <code>[[</code> jump between parts, instances and steps; <code>ac</code> / <code>ic</code> select one</li>
+<li><code>]m</code> / <code>[m</code> jump between keyword blocks; <code>af</code> selects a whole block, <code>if</code> only its data lines</li>
+</ul>
+</li>
+<li><strong>67 snippets.</strong> Type <code>*</code>, then a keyword such as <code>node</code>, <code>material</code>, <code>static</code> or <code>contact pair</code>, and pick the snippet. Tab moves through the fields.</li>
+<li><strong>Comment toggling</strong> with <code>Ctrl+/</code>, using <code>** </code>.</li>
+<li><strong>Large files.</strong> A 28 MB / 550,000-line mesh parses in a few seconds in the background, and highlighting stays on.</li>
+</ul>
+<h2 id="user-content-install"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#install"><span class="heading-anchor-icon">#</span></a>Install</h2>
+<p>The extension isn't in Zed's extension registry yet, so you install it from this repository as a dev extension. This works on Linux, macOS and Windows.</p>
+<p><strong>You need:</strong> <a href="https://zed.dev">Zed</a> and <a href="https://git-scm.com">git</a>. Zed compiles the grammar itself; nothing else needs to be built by hand.</p>
+<ol>
+<li>Clone the repository:
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">git</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> clone</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> https://github.com/QutritLogic/zed-abaqus.git</span></span></code></pre>
+</li>
+<li>In Zed, open the command palette (<code>Ctrl+Shift+P</code>, or <code>Cmd+Shift+P</code> on macOS), run <strong>zed: install dev extension</strong>, and choose the <code>zed-abaqus</code> folder you just cloned.</li>
+<li>Wait a moment while Zed downloads and compiles the grammar. <strong>Abaqus</strong> then appears on the Extensions page (<code>zed: extensions</code>).</li>
+</ol>
+<p>Open an <code>.inp</code> file. The language indicator in the status bar should say <strong>Abaqus</strong>.</p>
+<p><strong>If it doesn't work:</strong></p>
+<ul>
+<li>Run <code>zed: open log</code> and look for errors about the Abaqus extension or grammar.</li>
+<li>The first install downloads a compiler toolchain (wasi-sdk, about 70 MB from <code>github.com</code>) and fetches the grammar from GitHub, with no progress shown, so it can take a minute. On a company network, a proxy, firewall or endpoint-security tool can block the download, the grammar fetch, or running the downloaded <code>clang.exe</code> from <code>%LOCALAPPDATA%\Zed\extensions\build\</code>. The last <code>extension_builder</code> line in the log shows which step stopped.</li>
+<li>You don't need Rust for this extension; it contains no Rust code.</li>
+<li>If the file opens as plain text, check that it really ends in <code>.inp</code>, <code>.inc</code> or <code>.incl</code>; Zed picks the language by file extension. Also see <em>File-type conflicts</em> under <a href="#known-limits">Known limits</a>.</li>
+</ul>
+<h3 id="user-content-updating"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#updating"><span class="heading-anchor-icon">#</span></a>Updating</h3>
+<p>Run <code>git pull</code> in the cloned folder, then press <strong>Rebuild</strong> on the Abaqus entry in Zed's Extensions page.</p>
+<h3 id="user-content-uninstalling"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#uninstalling"><span class="heading-anchor-icon">#</span></a>Uninstalling</h3>
+<p>Press <strong>Uninstall</strong> on the Abaqus entry in Zed's Extensions page, then delete the cloned folder.</p>
+<h2 id="user-content-changing-the-grammar-or-queries"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#changing-the-grammar-or-queries"><span class="heading-anchor-icon">#</span></a>Changing the grammar or queries</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>What you change</th><th>What to do afterwards</th></tr></thead><tbody><tr><td>Colours / captures</td><td>Edit <code>languages/abaqus/highlights.scm</code>, then <strong>Rebuild</strong> the extension on Zed's Extensions page.</td></tr><tr><td>Outline / text objects</td><td>Edit <code>outline.scm</code> / <code>textobjects.scm</code>, then Rebuild.</td></tr><tr><td>Snippets</td><td>Edit <code>make_snippets.py</code>, run <code>python3 make_snippets.py</code>, then Rebuild.</td></tr><tr><td>Grammar</td><td>Edit <code>tree-sitter-abaqus/grammar.js</code>, then run <code>tree-sitter generate</code> and <code>tree-sitter test</code> (needs <code>npm i -g tree-sitter-cli</code>). Run <code>bash install.sh</code> (Linux / macOS) or <code>powershell -ExecutionPolicy Bypass -File .\install.ps1</code> (Windows), then Rebuild.</td></tr></tbody></table>
+<p>Zed builds the grammar from the git commit named in <code>extension.toml</code>, not from your working folder. By default that is a commit on GitHub. While you work on the grammar, <code>install.sh</code> (<code>install.ps1</code> on Windows) commits <code>tree-sitter-abaqus/</code> locally and points <code>extension.toml</code> at your clone and that commit. Don't commit that <code>extension.toml</code> change; run <code>git checkout extension.toml</code> to go back to the GitHub version. When your grammar changes are pushed, set <code>rev</code> to the pushed commit.</p>
+<p><code>tree-sitter-abaqus/queries/</code> holds a copy of the queries for Tree-sitter's own tools (<code>tree-sitter highlight</code>, Neovim, Helix). Keep it in sync if you use those.</p>
+<h3 id="user-content-recolouring-without-touching-the-extension"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#recolouring-without-touching-the-extension"><span class="heading-anchor-icon">#</span></a>Recolouring without touching the extension</h3>
+<p>The captures used are:</p>
+<ul>
+<li><code>keyword</code>, <code>tag</code> (structural keywords), <code>property</code> (parameter names)</li>
+<li><code>constant</code> (parameter values), <code>boolean</code>, <code>number</code>, <code>string</code></li>
+<li><code>variable</code> (data identifiers), <code>variable.special</code> (<code>&#x3C;param></code>)</li>
+<li><code>comment</code></li>
+</ul>
+<p>Override any of them in your Zed <code>settings.json</code>:</p>
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#032F62;--shiki-dark:#9ECBFF">"theme_overrides"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">  "One Dark"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">    "syntax"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "tag"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">:      { </span><span style="color:#005CC5;--shiki-dark:#79B8FF">"color"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"#e5c07b"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#005CC5;--shiki-dark:#79B8FF">"font_weight"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#005CC5;--shiki-dark:#79B8FF">700</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> },</span></span>
+<span class="line"><span style="color:#005CC5;--shiki-dark:#79B8FF">      "property"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: { </span><span style="color:#005CC5;--shiki-dark:#79B8FF">"color"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"#61afef"</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">    }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">  }</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+<h2 id="user-content-known-limits"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#known-limits"><span class="heading-anchor-icon">#</span></a>Known limits</h2>
+<ul>
+<li><strong>Folding per keyword block isn't possible.</strong> Zed folds by indentation and Abaqus decks aren't indented. Use the outline panel to jump instead, or select a block with <code>af</code> in Vim mode and run "editor: fold selected ranges".</li>
+<li><strong>No equivalent to the VS Code "run job" helper.</strong> Running Abaqus works the same in Zed's terminal (<code>abaqus job=name input=name.inp cpus=4 interactive</code>). You could also add it as a Zed task.</li>
+<li><strong>File-type conflicts.</strong> If another extension also claims <code>.inp</code> or <code>.inc</code>, set it explicitly in <code>settings.json</code>:
+<pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#032F62;--shiki-dark:#9ECBFF">"file_types"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: { </span><span style="color:#005CC5;--shiki-dark:#79B8FF">"Abaqus"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: [</span><span style="color:#032F62;--shiki-dark:#9ECBFF">"inp"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"inc"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">, </span><span style="color:#032F62;--shiki-dark:#9ECBFF">"incl"</span><span style="color:#24292E;--shiki-dark:#E1E4E8">] }</span></span></code></pre>
+</li>
+<li><strong>Comment lines are not grouped into blocks.</strong> Comments (<code>**</code>) sit between blocks in the syntax tree. A data line that follows a comment in the middle of a block still highlights correctly.</li>
+</ul>
+<h2 id="user-content-repository-layout"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#repository-layout"><span class="heading-anchor-icon">#</span></a>Repository layout</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Path</th><th>Contents</th></tr></thead><tbody><tr><td><code>extension.toml</code>, <code>languages/</code>, <code>snippets/</code></td><td>The Zed extension</td></tr><tr><td><code>tree-sitter-abaqus/</code></td><td>The grammar: <code>grammar.js</code>, the generated parser in <code>src/</code>, tests in <code>test/corpus/</code></td></tr><tr><td><code>install.sh</code>, <code>install.ps1</code></td><td>Points the extension at your local clone while you work on the grammar</td></tr><tr><td><code>make_snippets.py</code></td><td>Generates <code>snippets/abaqus.json</code></td></tr></tbody></table>
+<h2 id="user-content-publishing-to-the-zed-registry-planned"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#publishing-to-the-zed-registry-planned"><span class="heading-anchor-icon">#</span></a>Publishing to the Zed registry (planned)</h2>
+<p><code>extension.toml</code> already points at this GitHub repository and a pushed commit, and the project has a license, both of which Zed's registry needs. The rest of the process is described in <a href="https://zed.dev/docs/extensions/publishing/overview.html">Zed's publishing guide</a>.</p>
+<h2 id="user-content-license"><a class="heading-anchor" aria-hidden="true" tabindex="-1" href="#license"><span class="heading-anchor-icon">#</span></a>License</h2>
+<p><a href="https://github.com/QutritLogic/zed-abaqus/blob/HEAD/LICENSE" target="_blank" rel="noopener">MIT</a>.</p>
+<p>Abaqus and SIMULIA are trademarks or registered trademarks of Dassault Systèmes or its subsidiaries. This project is independent and not affiliated with or endorsed by Dassault Systèmes.</p></article> </section> </div> </main> <footer class="mt-auto zed-blue-band"> <div class="max-w-6xl mx-auto px-4 py-6 sm:px-6 lg:px-8 text-sm" style="color:var(--zed-on-accent-muted);"> <a href="/gh-packages-zed" class="hover:underline transition" style="color:white;">
+← Back to extension list
+</a> </div> </footer>  <script>
+    (function () {
+        var btn = document.getElementById('theme-toggle');
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+            var current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+            var next = current === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', next);
+            try { localStorage.setItem('zed-theme', next); } catch (e) {}
+        });
+    })();
+</script> </body> </html>

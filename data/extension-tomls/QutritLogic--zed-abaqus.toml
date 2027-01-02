@@ -1,0 +1,18 @@
+id = "abaqus"
+name = "Abaqus"
+version = "0.1.0"
+schema_version = 1
+authors = ["Daniel Sandberg <qutritlogic@proton.me>"]
+repository = "https://github.com/QutritLogic/zed-abaqus"
+description = "Abaqus input files (.inp, .inc, .incl): syntax highlighting, outline, text objects and snippets."
+
+snippets = ["./snippets/abaqus.json"]
+
+# The grammar lives in tree-sitter-abaqus/ inside this repository. Zed builds
+# it from the commit given in rev, so rev must be a pushed commit that
+# contains the current grammar. When working on the grammar locally,
+# install.sh points this at your clone instead; don't commit that change.
+[grammars.abaqus]
+repository = "https://github.com/QutritLogic/zed-abaqus"
+rev = "7c81b2eeb76fd0c8563708109162c2e6569cb45b"
+path = "tree-sitter-abaqus"
