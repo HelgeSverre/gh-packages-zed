@@ -17,7 +17,7 @@ A searchable, browsable directory of every Zed editor extension and theme on Git
 | Total tracked | **2043** |
 | In official registry | 1380 |
 | Discovered via topics | 663 |
-| Last updated | 2027-01-02 06:45 UTC |
+| Last updated | 2027-01-02 12:43 UTC |
 
 ### By capability
 
@@ -120,6 +120,7 @@ cd website && npm install && npm run dev
 
 | Package | Stars | Last push | Description |
 |---|---|---|---|
+| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2027-01-02 | True Dark Theme for Zed IDE |
 | [DROOdotFOO/synthwave84-zed](https://github.com/DROOdotFOO/synthwave84-zed) | 5 | 2027-01-02 | Synthwave84 themes for Zed and Orca editor |
 | [isanjaymenon/hackerone-zed-theme](https://github.com/isanjaymenon/hackerone-zed-theme) | 0 | 2027-01-02 | Unofficial HackerOne Dark and Light Theme |
 | [djlint/djlint-zed](https://github.com/djlint/djlint-zed) | 2 | 2027-01-02 | Zed extension that formats and lints HTML templates with djL... |
@@ -131,7 +132,6 @@ cd website && npm install && npm run dev
 | [markup-carve/zed-carve](https://github.com/markup-carve/zed-carve) | 1 | 2027-01-01 | Zed editor support for Carve, a modern light markup language |
 | [ybbat/zed-banners](https://github.com/ybbat/zed-banners) | 0 | 2027-01-01 | Zed extension + language server to pad banner comments to a ... |
 | [plumlang/zed-plum](https://github.com/plumlang/zed-plum) | 0 | 2027-01-01 | Plumlang support for the Zed editor: syntax highlighting, ou... |
-| [Imgkl/the-dark-side](https://github.com/Imgkl/the-dark-side) | 107 | 2027-01-01 | True Dark Theme for Zed IDE |
 | [aefly/zed-rpc](https://github.com/aefly/zed-rpc) | 0 | 2026-12-31 | 🖥️ Discord Rich Presence that also works over WSL, SSH and ... |
 | [radiosilence/monokoan-themes](https://github.com/radiosilence/monokoan-themes) | 0 | 2026-12-31 | monokōan: Monokai Pro's hues on kōan's greys, for editors, t... |
 | [bhaskar0210s/revs](https://github.com/bhaskar0210s/revs) | 1 | 2026-12-31 | Git line history for Zed, like GitLens: open the previous or... |
@@ -145,6 +145,7 @@ cd website && npm install && npm run dev
 
 | Run | New | Updated | Total |
 |---|---|---|---|
+| 2027-01-02T12:43 | 0 | 871 | 2666 |
 | 2027-01-02T06:45 | 2 | 869 | 2666 |
 | 2027-01-02T00:49 | 1 | 869 | 2664 |
 | 2027-01-01T18:44 | 1 | 869 | 2663 |
@@ -154,7 +155,6 @@ cd website && npm install && npm run dev
 | 2026-12-31T18:43 | 4 | 864 | 2660 |
 | 2026-12-31T12:43 | 0 | 866 | 2656 |
 | 2026-12-31T06:48 | 0 | 867 | 2656 |
-| 2026-12-31T00:48 | 2 | 865 | 2656 |
 
 ---
 
